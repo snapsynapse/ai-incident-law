@@ -1,5 +1,7 @@
 # AI Incident Law
 
+[![Project Status: Inactive – The project has reached a stable, usable state but is no longer being actively developed; support/maintenance will be provided as time allows.](https://www.repostatus.org/badges/latest/inactive.svg)](https://www.repostatus.org/#inactive)
+
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-green.svg)](DATA_LICENSE)
 [![Release](https://img.shields.io/github/v/release/snapsynapse/ai-incident-law)](https://github.com/snapsynapse/ai-incident-law/releases)

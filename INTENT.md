@@ -9,6 +9,8 @@ tags: [intent, strategy, ai-incident-law, regulation, standards]
 
 # AI Incident Law INTENT
 
+Project status: Inactive (repostatus.org), as of 2026-12-10.
+
 Strategy for the AI Incident Law dataset and the aiincidentlaw.org canonical home. Scoped to the curated incident corpus, the static reference site, and surrounding maintainer tooling. Subscribes to portfolio-level working hypotheses (see https://github.com/snapsynapse/paice-foundation/blob/main/INTENT.md).
 
 ## Frozen operating state
