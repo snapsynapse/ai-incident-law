@@ -308,6 +308,15 @@ for (const fixture of fixtureFile.fixtures) {
   });
 }
 
+test("Swanson stops at a notice and cannot start a live allegation traversal", () => {
+  const id = "aiel-2026-019-allegation";
+  const notice = graph.byId.get(id);
+  assert.equal(notice["@type"], "of:Tombstone");
+  assert.equal(notice.former_type, "of:Allegation");
+  assert.throws(() => traverse(graph, { kind: "allegation", id }), /of:Tombstone/);
+  assert.ok(!ofType(graph, "of:Proceeding").some(p => list(p.hasAllegation).includes(notice["@id"])));
+});
+
 test("no inferred hop is presented as curated anywhere in the generated projection", () => {
   for (const record of graph.byId.values()) {
     const state = basisToState(record.projection_basis);

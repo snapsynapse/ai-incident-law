@@ -153,7 +153,7 @@
           AI Incident Law does not stand alone. It is the fourth layer of a connected representation of AI law built
           by <a href="https://paice.work/" rel="noopener">PAICE.work PBC</a>: from the shared schema that names
           things, to the statutes that define obligations, to the records that verify conduct, to the cases that show
-          what courts and agencies did and the obligation categories a Determination interpreted or applied.
+          what courts and agencies did and how editors classify those decisions.
         </p>
         <p>
           Each layer answers a distinct question. Together they make the full chain programmable.
@@ -190,7 +190,7 @@
             <div>
               <span class="layer-name">AI Incident Law</span>
               <p class="layer-desc">Case and enforcement evidence -- curated corpus of litigation, tribunal records, and enforcement actions involving AI-related incidents.</p>
-              <p class="layer-question">"What did courts and agencies actually do, and which obligation categories did a Determination interpret or apply?"</p>
+              <p class="layer-question">"What did courts and agencies do, and which topics connect those decisions to other records?"</p>
             </div>
           </li>
         </ol>
@@ -198,7 +198,8 @@
         <h2>The anchor relationship</h2>
         <p>
           Included records in this dataset may carry an <code>obligation_first_anchors</code> field: a list of
-          Obligation-First IRIs pointing to the EveryAILaw obligation categories a Determination interpreted or applied. Every current anchor is an obligation-category IRI.
+          Obligation-First IRIs pointing to EveryAILaw obligation categories. Editors use these links to group related topics.
+          An anchor alone cannot establish that a particular law applied or that a decision interpreted it.
           For example, a hiring-algorithm discrimination case might anchor to
           <code>https://everyailaw.com/obligation-category/bias-prevention.json</code>.
         </p>
@@ -206,8 +207,8 @@
           This makes the graph traversable in both directions:
         </p>
         <ul>
-          <li>Obligation &rarr; Consequence: start at an EveryAILaw obligation category, follow anchors to every AI Incident Law Determination that interpreted or applied it.</li>
-          <li>Consequence &rarr; Obligation: start at a case, read its anchors to learn which obligation categories its Determination interpreted or applied.</li>
+          <li>Obligation &rarr; Consequence: start at an EveryAILaw obligation category, follow anchors to the AI Incident Law Determinations linked to that topic.</li>
+          <li>Consequence &rarr; Obligation: start at a case, follow its category links to explore related obligations.</li>
         </ul>
 
         <h2>Procedural fidelity and stable identifiers</h2>
@@ -225,6 +226,13 @@
           retired, so graph consumers can distinguish a reviewed correction from a missing record.
         </p>
 
+        <p>
+          The frozen dataset retains Swanson v. IBM (AIEL-2026-019) as a historical lead. Its proceeding,
+          allegation, party and case-specific authority records now resolve to retirement notices alongside
+          the earlier determination notice. The withdrawal concerns this dataset only. It makes no finding
+          about the court, the outcome of the case or the use of AI.
+        </p>
+
         <h2>Cross-graph query example: dated transcript from 2026-06-10</h2>
         <p>
           What follows is a dated recipe run on <strong>2026-06-10</strong> against all three published
@@ -232,6 +240,14 @@
           <em>"What obligations does an automated decision system used in Colorado trigger under state law, what
           is the authoritative public-record statute citation, and what is the public litigation record when those
           obligations are breached?"</em>
+        </p>
+
+        <p>
+          <strong>Q3 edition note.</strong> This transcript records an earlier interpretation.
+          <em>Moffatt v. Air Canada</em> remains searchable as a boundary example outside the
+          v1 admitted count. The tribunal described a chatbot without establishing AI involvement.
+          Its decision does not establish the application of Colorado law. A category match cannot
+          establish a statutory holding, and an empty search cannot establish that no cases exist.
         </p>
 
         <h3>1. Configure all three MCP servers</h3>
@@ -341,8 +357,7 @@
           As of 2026-06-10, no other publicly available stack identified in the review could answer this query
           programmatically. DAIL, Fisher Phillips, McKool Smith, and Hogan Lovells trackers were human-browsable only
           -- no API, no structured obligation linkage. The PAICE legal graph is built so an agent can traverse from a
-          specific regulation, to the obligations it creates, to the obligation categories a Determination interpreted or applied, in
-          one session.
+          regulation to its obligations and then explore cases linked by category. The case source must independently support any claim that a duty applied.
         </p>
         <p>
           The recipe above can be rerun to get the same shape of answer. The dataset is frozen at the 2026-09-22

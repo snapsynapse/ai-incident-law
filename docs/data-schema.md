@@ -84,7 +84,7 @@ These appear primarily on `included` records and are the main fields rendered by
 | `confidence_score` | Editorial confidence label, `high` or `medium`, on included records; a separate axis from `admission_status` |
 | `neutral_citation` | Optional court or tribunal neutral citation, such as `2024 BCCRT 149`; exported as `neutral_citation` on the Proceeding and Determination and as `source_citation` in provenance |
 | `case_sameAs` | Optional URL or list of URLs for external records of the same case; exported as `describesSameEntityAs` on the Proceeding and Determination |
-| `obligation_first_anchors` | Optional array or semicolon-delimited list of EveryAILaw Obligation-First IRIs interpreted or applied by the matter's Determination |
+| `obligation_first_anchors` | Optional array or semicolon-delimited list of EveryAILaw Obligation-First IRIs linked to a Determination. A category link alone establishes no statutory finding |
 | `legal_graph` | Curated procedural projection used when display-oriented matter fields are not precise enough to generate truthful Obligation-First records |
 
 ## Candidate-oriented fields
@@ -121,11 +121,11 @@ No full-schema validator; `validate:data` enforces bucket, identity, title, URL,
 
 ## Obligation-First export
 
-Included records are exported under `/api/v1/of/` as Obligation-First v0.6 records:
+The frozen `included` bucket retains AIEL-2026-019 as historical evidence. The [retirement plan](../ops/q3-retirements.json) preserves its five published identifiers as notices only. Active matters are exported under `/api/v1/of/` as Obligation-First v0.6 records.
 
 - each simple jurisdiction becomes an `of:Authority` unless a curated `legal_graph` projection declares the actual bodies
-- each included matter becomes an `of:Proceeding`
-- each included matter becomes one `of:Allegation` describing the AI-related failure asserted in the public record
+- each active matter has one or more `of:Proceeding` records
+- each active matter has one `of:Allegation` describing the AI-related failure asserted in the public record
 - each named participant becomes an `of:Party` in `parties.json`; currently that is the included record's `deployer`, and a repeated name links to its first Party through `describesSameEntityAs`
 - included matters with settled, ordered, sanctioned, resolved, or dismissed postures also become `of:Determination` records
 - records with `obligation_first_anchors` pass those IRIs through to `of:Determination.anchors`

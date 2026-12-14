@@ -95,7 +95,8 @@ export function createReport(data, { asOf }) {
         dataset: datasetKey,
         id: recordId(record, datasetKey, index),
         title: record.error_title || record.candidate_title || record.translated_title || record.original_title || "",
-        verification_date: date.date,
+        verification_date: date.field === "last_verified_date" ? date.date : null,
+        age_reference_date: date.date,
         date_field: date.field,
         date_status: date.status,
         days_stale: date.days ?? null,
@@ -124,7 +125,7 @@ export function formatText(report) {
   const older = report.records.filter((row) => row.days_stale !== null && row.days_stale > 180).slice(0, 15);
   if (older.length) {
     lines.push("", "Oldest record dates (>180d), up to 15:");
-    for (const row of older) lines.push(`  ${String(row.days_stale).padStart(4)}d  ${row.date_field}=${row.verification_date}  ${row.dataset}.${row.id}`);
+    for (const row of older) lines.push(`  ${String(row.days_stale).padStart(4)}d  ${row.date_field}=${row.age_reference_date}  ${row.dataset}.${row.id}`);
   } else {
     lines.push("", "No record date is older than 180 days. This age result is not a verification or currentness finding.");
   }

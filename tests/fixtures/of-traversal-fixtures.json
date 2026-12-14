@@ -20,9 +20,9 @@
     "matters_with_legal_graph_block": 16,
     "matters_with_curated_proceedings": 14,
     "matters_with_curated_determinations": 13,
-    "matters_with_inferred_proceedings": 58,
+    "matters_with_inferred_proceedings": 57,
     "proceedings_curated": 16,
-    "proceedings_inferred": 58,
+    "proceedings_inferred": 57,
     "determinations_curated": 13,
     "determinations_inferred": 55,
     "determinations_with_category_anchors": 59,
@@ -314,27 +314,27 @@
     },
     {
       "id": "F15-06-allegation-start-retired-determination",
-      "source_record_id": "AIEL-2026-019",
+      "source_record_id": "AIEL-2026-020",
       "synthetic": false,
       "start": {
         "kind": "allegation",
-        "id": "aiel-2026-019-allegation"
+        "id": "aiel-2026-020-allegation"
       },
       "hops": [
         {
           "hop": "determination",
           "ids": [],
           "retired_ids": [
-            "aiel-2026-019-determination"
+            "aiel-2026-020-determination"
           ],
           "retired_projection_basis": "curated-retirement",
           "state": "missing",
-          "reason": "filing_status 'filed'. The legal_graph block declares determinations: [] and retires aiel-2026-019-determination as a Tombstone; no live Determination decides this Allegation."
+          "reason": "filing_status 'filed'. The legal_graph block declares determinations: [] and retires aiel-2026-020-determination as a Tombstone; no live Determination decides this Allegation."
         },
         {
           "hop": "allegation",
           "ids": [
-            "aiel-2026-019-allegation"
+            "aiel-2026-020-allegation"
           ],
           "projection_basis": "native-record-projection",
           "state": "curated"
@@ -342,7 +342,7 @@
         {
           "hop": "proceeding",
           "ids": [
-            "aiel-2026-019-proceeding"
+            "aiel-2026-020-proceeding"
           ],
           "projection_basis": "legacy-record-inference",
           "state": "inferred",

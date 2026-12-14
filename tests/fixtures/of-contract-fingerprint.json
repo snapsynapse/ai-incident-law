@@ -1,7 +1,7 @@
 {
   "actor_roles": {
     "roles": {
-      "deployer": 72
+      "deployer": 71
     }
   },
   "adopter": "https://aiincidentlaw.org/",
@@ -191,16 +191,6 @@
       "https://aiincidentlaw.org/allegation/aiel-2026-005-allegation.json",
       "related_to_party",
       "https://aiincidentlaw.org/party/aiel-2026-005-deployer.json"
-    ],
-    [
-      "https://aiincidentlaw.org/allegation/aiel-2026-019-allegation.json",
-      "related_to",
-      "https://aiincidentlaw.org/incident/aiel-2026-019#ai-system"
-    ],
-    [
-      "https://aiincidentlaw.org/allegation/aiel-2026-019-allegation.json",
-      "related_to_party",
-      "https://aiincidentlaw.org/party/aiel-2026-019-deployer.json"
     ],
     [
       "https://aiincidentlaw.org/allegation/aiel-2026-020-allegation.json",
@@ -896,11 +886,6 @@
       "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-louisiana.json",
       "sameAs",
       "https://wikidata.org/entity/Q7891831"
-    ],
-    [
-      "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-texas.json",
-      "sameAs",
-      "https://wikidata.org/entity/Q7891837"
     ],
     [
       "https://aiincidentlaw.org/authority/u-s-federal-trade-commission.json",
@@ -2293,21 +2278,6 @@
       "https://aiincidentlaw.org/party/aiel-2026-005-deployer.json"
     ],
     [
-      "https://aiincidentlaw.org/proceeding/aiel-2026-019-proceeding.json",
-      "hasAllegation",
-      "https://aiincidentlaw.org/allegation/aiel-2026-019-allegation.json"
-    ],
-    [
-      "https://aiincidentlaw.org/proceeding/aiel-2026-019-proceeding.json",
-      "heardBy",
-      "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-texas.json"
-    ],
-    [
-      "https://aiincidentlaw.org/proceeding/aiel-2026-019-proceeding.json",
-      "parties",
-      "https://aiincidentlaw.org/party/aiel-2026-019-deployer.json"
-    ],
-    [
       "https://aiincidentlaw.org/proceeding/aiel-2026-020-proceeding.json",
       "hasAllegation",
       "https://aiincidentlaw.org/allegation/aiel-2026-020-allegation.json"
@@ -3363,225 +3333,225 @@
       "https://aiincidentlaw.org/party/aiel-2026-073-deployer.json"
     ]
   ],
-  "exact_edges_sha256": "6db00e444978d563f6270e5693f52e257d85956ecd718fa5bd1f665ae654ca62",
+  "exact_edges_sha256": "8db3b3e218cff0aab7a7e35497ef257e03a6e76fea0dfaecc1d47fed58d6efe6",
   "field_coverage": {
     "of:Allegation": {
       "@context": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "@id": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "@type": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "admission_status": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "ai_incident_law_record_id": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "ai_system_name": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "asserted_by": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "canonical_source_conflicted": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "deployer": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "domain": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "error_type": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "evidence_type": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "id": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "mitigation_gap": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "related_to": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "related_to_party": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "reliance_or_harm": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "source": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "source_citation": {
-        "missing": 67,
+        "missing": 66,
         "populated": 5,
         "present": 5
       },
       "source_locator": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "source_review_unresolved": {
-        "missing": 48,
+        "missing": 47,
         "populated": 24,
         "present": 24
       },
       "text": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "verified": {
         "missing": 5,
-        "populated": 67,
-        "present": 67
+        "populated": 66,
+        "present": 66
       }
     },
     "of:Authority": {
       "@context": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "@id": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "@type": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "admission_status": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "evidence_type": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "id": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "institutional_scope": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "jurisdiction": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "organization": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "sameAs": {
         "missing": 28,
-        "populated": 35,
-        "present": 35
+        "populated": 34,
+        "present": 34
       },
       "source": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "source_citation": {
-        "missing": 58,
+        "missing": 57,
         "populated": 5,
         "present": 5
       },
       "source_locator": {
         "missing": 0,
-        "populated": 63,
-        "present": 63
+        "populated": 62,
+        "present": 62
       },
       "source_review_unresolved": {
-        "missing": 43,
+        "missing": 42,
         "populated": 20,
         "present": 20
       },
       "territorial_scope": {
         "missing": 3,
-        "populated": 60,
-        "present": 60
+        "populated": 59,
+        "present": 59
       },
       "verified": {
         "missing": 4,
-        "populated": 59,
-        "present": 59
+        "populated": 58,
+        "present": 58
       }
     },
     "of:Determination": {
@@ -3709,328 +3679,328 @@
     "of:Party": {
       "@context": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "@id": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "@type": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "admission_status": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "evidence_type": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "id": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "name": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 54,
+        "explicit_unknown": 53,
         "missing": 0,
         "populated": 18,
-        "present": 72
+        "present": 71
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "roles": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "source": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "source_citation": {
-        "missing": 67,
+        "missing": 66,
         "populated": 5,
         "present": 5
       },
       "source_locator": {
         "missing": 0,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "source_review_unresolved": {
-        "missing": 48,
+        "missing": 47,
         "populated": 24,
         "present": 24
       },
       "verified": {
         "missing": 5,
-        "populated": 67,
-        "present": 67
+        "populated": 66,
+        "present": 66
       }
     },
     "of:Proceeding": {
       "@context": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "@id": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "@type": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "admission_status": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "ai_incident_law_record_id": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "describesSameEntityAs": {
-        "missing": 73,
+        "missing": 72,
         "populated": 1,
         "present": 1
       },
       "evidence_type": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "filed_date": {
         "missing": 8,
-        "populated": 66,
-        "present": 66
+        "populated": 65,
+        "present": 65
       },
       "filing_date_source": {
         "missing": 2,
-        "populated": 72,
-        "present": 72
+        "populated": 71,
+        "present": 71
       },
       "filing_status": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "hasAllegation": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "hasDetermination": {
-        "empty_array": 6,
+        "empty_array": 5,
         "missing": 0,
         "populated": 68,
-        "present": 74
+        "present": 73
       },
       "heardBy": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "id": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "institutional_scope": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "jurisdiction": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "matter_type": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "neutral_citation": {
-        "missing": 69,
+        "missing": 68,
         "populated": 5,
         "present": 5
       },
       "parties": {
         "missing": 1,
-        "populated": 73,
-        "present": 73
+        "populated": 72,
+        "present": 72
       },
       "procedural_stage": {
-        "missing": 60,
+        "missing": 59,
         "populated": 14,
         "present": 14
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "source": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "source_citation": {
-        "missing": 69,
+        "missing": 68,
         "populated": 5,
         "present": 5
       },
       "source_locator": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "source_review_unresolved": {
-        "missing": 49,
+        "missing": 48,
         "populated": 25,
         "present": 25
       },
       "territorial_scope": {
         "missing": 3,
-        "populated": 71,
-        "present": 71
+        "populated": 70,
+        "present": 70
       },
       "title": {
         "missing": 0,
-        "populated": 74,
-        "present": 74
+        "populated": 73,
+        "present": 73
       },
       "verified": {
         "missing": 5,
-        "populated": 69,
-        "present": 69
+        "populated": 68,
+        "present": 68
       }
     },
     "of:Tombstone": {
       "@context": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "@id": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "@type": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "admission_status": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "ai_incident_law_record_id": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "deprecated": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "evidence_type": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "former_type": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "id": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "notes": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "source": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "source_locator": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       },
       "source_review_unresolved": {
-        "missing": 4,
+        "missing": 8,
         "populated": 4,
         "present": 4
       },
       "verified": {
         "missing": 0,
-        "populated": 8,
-        "present": 8
+        "populated": 12,
+        "present": 12
       }
     }
   },
   "fingerprint_version": 3,
   "id_inventory": {
     "of:Allegation": {
-      "count": 72,
-      "file_names_sha256": "df7ca5348e65733dcb221c280c1d29f29e4eff0fd05037a7886727679c1dacd0",
-      "ids_sha256": "038c04e2d7f7539e3c5a0dc2a16811dad9ee3a7325cffbacde187709f73feeaf"
+      "count": 71,
+      "file_names_sha256": "b00443cc3a5cfe170fe0114d8c9d765a5b3f8e213b2e4cc1f1e1fc731741b9a6",
+      "ids_sha256": "21d6fa492268c281e99cda40958792e305666d9a81f447b6240bb6357bad81a1"
     },
     "of:Authority": {
-      "count": 63,
-      "file_names_sha256": "786252cadaf974fa50c3436b5329b753a983fa5d23a0ba941d9877dd5a8caaac",
-      "ids_sha256": "ac17baf11d070b3122aa4732dc17f66366e3b68c963eed3227a39160dc818181"
+      "count": 62,
+      "file_names_sha256": "de42f5e7278fb37dd24fcbd9ac00b6a4eb3f02045b2ab1b47accd0d42c372167",
+      "ids_sha256": "e14fdbe3238e5b1b5549f47b441e9465724e7a6e6f35f1e9c050c56753d76967"
     },
     "of:Determination": {
       "count": 68,
@@ -4038,24 +4008,24 @@
       "ids_sha256": "e09b954809cefd9bb40517a984b89f454ee3bfab1971c6636e9204f64dc387c7"
     },
     "of:Party": {
-      "count": 72,
-      "file_names_sha256": "4aa95cf9677023a7af55ed98278c95a0aadd311a42594108589d8b5f7020c751",
-      "ids_sha256": "ec8c7c5bdac513c593a374fc0388767a84b04cc3fe070447fbf646e241340434"
+      "count": 71,
+      "file_names_sha256": "775d2531904bd5bee032b0198e593ce8ee11190608836bcc211a06a4561c4f51",
+      "ids_sha256": "0e209395c2415f9f6659e897059e45869b0b74f4ef9b6cb86651767894dc2e55"
     },
     "of:Proceeding": {
-      "count": 74,
-      "file_names_sha256": "1dc75bf346778f1c5ffb7b51e1238ac4960fa39e9e5bcd50d1fd04d6108283ab",
-      "ids_sha256": "17aa9c4197f4d8d0cc35c193cff82f6b9d6669c839c67aaf5d4be8741b37e9f2"
+      "count": 73,
+      "file_names_sha256": "78295a1bfe0d13121a0f7191ef6ba8f3add245b5c2c5c39dab632681f242b1cf",
+      "ids_sha256": "a11dc07f646b501b226ad6105fb06cad29b85f85f7dd625c1a9bcba91371d1f1"
     },
     "of:Tombstone": {
-      "count": 8,
-      "file_names_sha256": "3725ca7fc26f7b6482a9254a1ef7463c2f915fb47349727f398ed6607c195588",
-      "ids_sha256": "df45e0f5bb254665f004f2c55c8f0eefd10c9f167db49f6dabd1c9c4fe12c2ae"
+      "count": 12,
+      "file_names_sha256": "3ee81248e22d558ef45d7146971702802efc287c4fd74a9d2cc2d3b44fac4a32",
+      "ids_sha256": "9454e98b3b310cecb11e9f6465973fe16cd6e097430ac1e34fdca753bfa47ec6"
     }
   },
   "jurisdiction_shapes": {
-    "missing": 152,
-    "object:of:Jurisdiction": 205
+    "missing": 154,
+    "object:of:Jurisdiction": 203
   },
   "naming_profile_entities": [
     "Allegation",
@@ -4681,9 +4651,8 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-019-allegation.json": {
       "admission_status": "legacy-unreviewed",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "ADEA and applicant-specific rehire eligibility records",
       "evidence_type": "primary record",
-      "projection_basis": "native-record-projection",
+      "projection_basis": "curated-retirement",
       "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
       "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382"
     },
@@ -5824,7 +5793,7 @@
       "admission_status": "legacy-unreviewed",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-jurisdiction-inference",
+      "projection_basis": "curated-retirement",
       "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
       "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382"
     },
@@ -6697,7 +6666,7 @@
       "admission_status": "legacy-unreviewed",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "native-record-projection",
+      "projection_basis": "curated-retirement",
       "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
       "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382"
     },
@@ -7387,7 +7356,7 @@
       "admission_status": "legacy-unreviewed",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-retirement",
       "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
       "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382"
     },
@@ -8210,12 +8179,12 @@
   },
   "records": {
     "by_type": {
-      "of:Allegation": 72,
-      "of:Authority": 63,
+      "of:Allegation": 71,
+      "of:Authority": 62,
       "of:Determination": 68,
-      "of:Party": 72,
-      "of:Proceeding": 74,
-      "of:Tombstone": 8
+      "of:Party": 71,
+      "of:Proceeding": 73,
+      "of:Tombstone": 12
     },
     "total": 357
   },
@@ -8242,10 +8211,10 @@
       }
     },
     "hasAllegation": {
-      "edges": 74,
-      "sources": 74,
+      "edges": 73,
+      "sources": 73,
       "target_hosts": {
-        "aiincidentlaw.org": 74
+        "aiincidentlaw.org": 73
       }
     },
     "hasDetermination": {
@@ -8256,10 +8225,10 @@
       }
     },
     "heardBy": {
-      "edges": 74,
-      "sources": 74,
+      "edges": 73,
+      "sources": 73,
       "target_hosts": {
-        "aiincidentlaw.org": 74
+        "aiincidentlaw.org": 73
       }
     },
     "issuedBy": {
@@ -8270,37 +8239,37 @@
       }
     },
     "parties": {
-      "edges": 73,
-      "sources": 73,
+      "edges": 72,
+      "sources": 72,
       "target_hosts": {
-        "aiincidentlaw.org": 73
+        "aiincidentlaw.org": 72
       }
     },
     "related_to": {
-      "edges": 72,
-      "sources": 72,
+      "edges": 71,
+      "sources": 71,
       "target_hosts": {
-        "aiincidentlaw.org": 72
+        "aiincidentlaw.org": 71
       }
     },
     "related_to_party": {
-      "edges": 72,
-      "sources": 72,
+      "edges": 71,
+      "sources": 71,
       "target_hosts": {
-        "aiincidentlaw.org": 72
+        "aiincidentlaw.org": 71
       }
     },
     "sameAs": {
-      "edges": 35,
-      "sources": 35,
+      "edges": 34,
+      "sources": 34,
       "target_hosts": {
-        "wikidata.org": 35
+        "wikidata.org": 34
       }
     }
   },
   "source_identity": {
     "ai_incident_law_record_id": {
-      "records": 222,
+      "records": 224,
       "unique_values": 72,
       "values_sha256": "242a0d9f7404934f0e711008ce869aa5064f62ab291737302f7267637424bdc4"
     },
@@ -8311,10 +8280,13 @@
     }
   },
   "tombstones": {
-    "count": 8,
+    "count": 12,
     "former_types": {
-      "of:Authority": 6,
-      "of:Determination": 2
+      "of:Allegation": 1,
+      "of:Authority": 7,
+      "of:Determination": 2,
+      "of:Party": 1,
+      "of:Proceeding": 1
     },
     "replacement_edges": 0,
     "replacements_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"

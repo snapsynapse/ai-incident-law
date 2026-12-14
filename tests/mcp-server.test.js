@@ -379,3 +379,51 @@ test("compact listings carry admission status too, not only single-record reads"
         );
     }
 });
+
+test("list, search and age results preserve the source of each record date", () => {
+  const { datasets } = require("../data/data.json");
+  for (const [dataset, bucket] of Object.entries(datasets)) {
+    const originals = new Map(bucket.records.map(r => [r.error_id || r.candidate_id, r]));
+    const [listed, ages, ...searches] = callMcp([
+      toolCall(1, "list_records", { dataset, limit: 100 }),
+      toolCall(2, "get_staleness_report", { dataset, limit: 200, as_of: "2026-09-30" }),
+      ...[...originals.keys()].map((id, i) => toolCall(i + 3, "search_records", { query: id, dataset }))
+    ]).map(payload);
+    assert.equal(listed.data.length, originals.size);
+    assert.equal(ages.data.length, originals.size);
+    assert.equal(searches.length, originals.size);
+    const hits = [...originals.keys()].map((id, i) => searches[i].data.find(row => row.id === id));
+    for (const row of [...listed.data, ...ages.data, ...hits]) {
+      const original = originals.get(row.id);
+      assert.equal(row.last_verified_date, original.last_verified_date ?? null, row.id);
+      assert.equal(row.last_checked_date, original.last_checked_date ?? null, row.id);
+    }
+    for (const row of ages.data) {
+      const original = originals.get(row.id);
+      const field = original.last_verified_date ? "last_verified_date" : "last_checked_date";
+      assert.equal(row.date_field, field);
+      assert.equal(row.age_reference_date, original[field]);
+      assert.equal(row.verification_date, original.last_verified_date ?? null);
+      assert.equal(row.days_stale, (Date.parse("2026-09-30") - Date.parse(original[field])) / 86400000);
+    }
+    const verified = bucket.records.map(r => r.last_verified_date).filter(Boolean).sort();
+    assert.equal(ages.summary.oldest_verification, verified[0] ?? null);
+    assert.equal(ages.summary.newest_verification, verified.at(-1) ?? null);
+    assert.equal(ages.summary.undated, 0);
+  }
+});
+
+test("a checked-only record has age without a verification even in a limited report", () => {
+  const [report, invalid] = callMcp([
+    toolCall(1, "get_staleness_report", { dataset: "review", limit: 1 }),
+    toolCall(2, "get_staleness_report", { as_of: "2026-02-30" })
+  ]);
+  const { data, summary } = payload(report);
+  assert.ok(summary.total > data.length);
+  assert.equal(data[0].days_stale, null);
+  assert.equal(data[0].verification_date, null);
+  assert.equal(data[0].age_reference_date, data[0].last_checked_date);
+  assert.equal(summary.oldest_verification, null);
+  assert.equal(summary.newest_verification, null);
+  assert.equal(payload(invalid).error, "invalid_input");
+});

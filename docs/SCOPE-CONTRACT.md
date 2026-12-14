@@ -28,15 +28,21 @@ identity, which `jurisdictionRef` now maps for District of Columbia matters. The
 baseline diff is additive: 36 claims added, none removed and none changed. Coverage remains
 unspecified, therefore unknown.
 
+## September 30 edition retirement
+
+The [Swanson retirement plan](../ops/q3-retirements.json) removes four scope assertions each from the proceeding and Western District of Texas authority records. The affected paths are `territorial_scope`, `institutional_scope` and their two nested `jurisdiction` equivalents. The records cease to describe active entities. Their earlier declarations remain in the historical projection. No recognition rule or jurisdiction identity changes.
+
+The default graph now has 661 claims after eight removals from 669. The [migration test](../README.md#swanson-graph-retirement) reconstructs the historical projection from the frozen inputs. It verifies the eight removals and the six withdrawn relationships against the reviewed graph, then checks the migration against committed owner history. An unexpected scope value or path fails even if the total remains 661.
+
 ## Checks and maintenance
 
-The existing `check:of-fingerprint` wrapper runs the scope companion before checking or rewriting fingerprint v2. Existing fingerprint baselines and generated exports remain unchanged. Federation also requires all three inventories and baselines, compares known kind/parent declarations, and retains the existing source-rebuild, graph, JSON-LD, correspondence and edge/provenance gates.
+The existing `check:of-fingerprint` wrapper runs the scope companion before checking or rewriting the fingerprint. The filing-date preview cannot be used to refresh the retirement baseline. Federation also requires all three inventories and baselines, compares known kind/parent declarations, and retains the existing source-rebuild, graph, JSON-LD, correspondence and edge/provenance gates.
 
 New source vocabulary needs a reviewed entry with evidence. Changes to existing inventory semantics require an inventory-version change and review of the baseline diff. The initial-capture writer refuses to overwrite an existing baseline. A normal build or checker must never regenerate expected values to accept itself. Source spelling and scope specificity are preserved exactly; unknown evidence is not agreement, zero or legal inapplicability.
 
 ## Delivery and remaining work
 
-Canonical CI checks out the Obligation-First checker at the commit pinned in `.github/workflows/validate.yml`; that file is the authority for the current pin. The repository checks do not change the published MCP runtime or package version. Missing OF follows the existing optional local-check policy; canonical CI requires `CHECK_OF_REQUIRED=1`.
+Canonical CI checks out the Obligation-First checker at the commit pinned in `.github/workflows/validate.yml`; that file is the authority for the current pin. The repository checks do not change the published MCP runtime or package version. The full check requires the pinned checker. Canonical CI sets `CHECK_OF_REQUIRED=1`.
 
 At the 2026-09-05 integration, the coordinated release state was recorded in [Obligation-First's delivery evidence](https://github.com/snapsynapse/obligation-first/blob/main/reference/release-preparation-v0.6.4.json). A compatible pin is static wiring evidence; hosted acceptance additionally requires the actual workflow and deployment results for the accepted repository revisions.
 

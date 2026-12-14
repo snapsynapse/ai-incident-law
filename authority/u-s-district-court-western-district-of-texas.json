@@ -19,36 +19,18 @@
       "source_review_unresolved": "ail:sourceReviewUnresolved"
     }
   ],
-  "@type": "of:Authority",
+  "@type": "of:Tombstone",
   "@id": "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-texas.json",
   "id": "u-s-district-court-western-district-of-texas",
-  "organization": {
-    "@type": "gist:GovernmentOrganization",
-    "name": "U.S. District Court, Western District of Texas"
-  },
-  "jurisdiction": {
-    "@type": "of:Jurisdiction",
-    "territorial_scope": [
-      "us-tx"
-    ],
-    "institutional_scope": [
-      "U.S. District Court, Western District of Texas"
-    ]
-  },
-  "territorial_scope": [
-    "us-tx"
-  ],
-  "institutional_scope": [
-    "U.S. District Court, Western District of Texas"
-  ],
+  "deprecated": true,
+  "former_type": "of:Authority",
+  "notes": "AIEL-2026-019 is a historical lead only in the 2026-09-30 edition. This authority record was derived solely from the historical lead. Only the dataset representation is retired. The court's status is unaffected. The verification date belongs to the historical record.",
   "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
   "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382",
   "evidence_type": "primary record",
   "verified": "2026-06-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-jurisdiction-inference",
+  "projection_basis": "curated-retirement",
   "admission_status": "legacy-unreviewed",
-  "sameAs": [
-    "https://wikidata.org/entity/Q7891837"
-  ]
+  "ai_incident_law_record_id": "AIEL-2026-019"
 }

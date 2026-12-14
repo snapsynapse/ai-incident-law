@@ -23,13 +23,14 @@ test("validation workflow uses the canonical fail-closed entrypoint", () => {
   assert.equal(packageLock.packages[""].version, packageJson.version, "package-lock root version must match package.json");
   assert.match(workflow, /run: npm run verify:ci$/m);
   assert.match(workflow, /CHECK_OF_REQUIRED: "1"/);
+  assert.match(workflow, /repository: snapsynapse\/obligation-first\s+ref: [0-9a-f]{40}\s+path: obligation-first/);
   assert.match(workflow, /comparison_base:[\s\S]*required: true/);
   assert.match(workflow, /node obligation-first\/scripts\/resolve-admission-base.mjs --root \. --github-env/);
   assert.doesNotMatch(workflow, /SOURCE_ADMISSION_BASE:.*github\.sha/);
   for (const gate of ["npm, [\"run\", \"build\"]", "npm, [\"run\", \"check\"]", "[\"diff\", \"--check\"]", "[\"diff\", \"--exit-code\"]"]) {
     assert.ok(verifier.includes(gate), `verify-ci.mjs omits ${gate}`);
   }
-  for (const gate of ["eval:of", "check:of", "validate:of", "check:of-fingerprint", "check:of-continuity", "test:build-of", "test:mcp"]) {
+  for (const gate of ["eval:of", "check:of", "validate:of", "check:of-fingerprint", "check:of-continuity", "test:build-of", "test:mcp", "test:q3-migration"]) {
     assert.match(packageJson.scripts.check, new RegExp(`npm run ${gate.replace(":", "\\:")}(?: |$)`), `package check omits ${gate}`);
   }
 });
@@ -84,6 +85,7 @@ test("frozen maintenance removes recurring source collection while preserving ma
   assert.match(links, /^  workflow_dispatch:/m);
   assert.doesNotMatch(links, /^\s+schedule:|^\s+- cron:/m);
   assert.match(links, /run: npm run check:links/);
-  assert.match(age, /cron: "47 13 \* \* 1"/);
+  const triggers = age.match(/^on:\s*\n((?:[ \t]+[^\n]+\n)+)/m)?.[1];
+  assert.equal(triggers?.trim(), "workflow_dispatch:");
   assert.doesNotMatch(age, /check:links|observe:matters|fetch-source/);
 });

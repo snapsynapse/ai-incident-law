@@ -1,6 +1,6 @@
 # AI Incident Law
 
-[![Project Status: Inactive – The project has reached a stable, usable state but is no longer being actively developed; support/maintenance will be provided as time allows.](https://www.repostatus.org/badges/latest/inactive.svg)](https://www.repostatus.org/#inactive)
+[![Project Status: Inactive](https://repostatus.org/badges/latest/inactive.svg)](https://repostatus.org/#inactive)
 
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-green.svg)](DATA_LICENSE)
@@ -11,7 +11,7 @@ When an AI system causes harm, the legal and regulatory fallout ends up scattere
 It ships as a standalone, dependency-free single-page application over a curated dataset of public matters involving AI-related incidents, failures, and resulting legal or regulatory action.
 
 ## Frozen corpus
-Frozen by the owner on November 18, 2026. The retained dataset snapshot is September 22, 2026; individual record dates and unresolved source qualifications still apply. This is not a current or complete account of later legal developments. The website, existing npm package and MCP artifacts remain available, and [correction/source-challenge issues](https://github.com/snapsynapse/ai-incident-law/issues/new?template=record_correction.md) remain open. Routine discovery and curation have stopped.
+Frozen by the owner on November 18, 2026. The retained dataset snapshot is September 22, 2026; individual record dates and unresolved source qualifications still apply. This is not a current or complete account of later legal developments. The website, existing npm package and MCP artifacts remain available, and [correction/source-challenge issues](https://github.com/snapsynapse/ai-incident-law/issues/new?template=record_correction.md) remain open. Routine discovery and curation have stopped. There is no promised response time, update cadence or support period.
 
 ## Who this is for
 
@@ -44,11 +44,37 @@ Published packages, signed tags, GitHub Releases, and Official MCP Registry entr
 
 ## Part of the PAICE legal graph
 
-AI Incident Law is one component of the PAICE legal graph (with EveryAILaw, PubLedge, and Obligation First). It is intentionally open: code under MIT, dataset under CC BY 4.0, commercial use permitted with attribution. The open siblings are funded by EveryAILaw Pro, the graph's single restricted layer; openness here is a deliberate PBC-charter choice. The canonical model is in the PAICE Foundation INTENT. Attribution: "AI Incident Law, PAICE.work PBC, CC BY 4.0".
+AI Incident Law is one component of the PAICE legal graph (with EveryAILaw, PubLedge, and Obligation First). It is intentionally open: code under MIT, dataset under CC BY 4.0, commercial use permitted with attribution. EveryAILaw Pro retired on December 13, 2026. This dataset and its local tools operate independently of that service. Attribution: "AI Incident Law, PAICE.work PBC, CC BY 4.0".
 
 ## Maintenance scope
 
-Recurring source-link collection is retired; `check-source-links.yml` runs only by manual dispatch for selected corrections and is not authorization to make source requests. The weekly record-age diagnostic reports age only and does not reverify sources. Quarterly source and coverage review is dormant. See [INTENT](INTENT.md) "Frozen operating state", the [operating record](ops/lifecycle-decision-candidate-2026-11-18.md), and the [dated matter-monitor pilot](ops/MATTER-MONITOR-PILOT.md) for preserved limits.
+Recurring source-link collection is retired; `check-source-links.yml` runs only by manual dispatch for selected corrections and is not authorization to make source requests. The record-age diagnostic in this checkout runs only on request through the CLI or GitHub Actions. It does not reverify sources. Quarterly source and coverage review is dormant. See [INTENT](INTENT.md) "Frozen operating state", the [operating record](ops/lifecycle-decision-candidate-2026-11-18.md), and the [dated matter-monitor pilot](ops/MATTER-MONITOR-PILOT.md) for preserved limits.
+
+## Reviewing the Q3 edition
+
+From a full source checkout, run `npm run --silent review:edition` for an offline JSON inventory of the September 30, 2026 edition under review. The installed MCP package omits the source evidence needed for this report. The existing site and package still represent the frozen snapshot described above.
+
+Each ID retains its historical bucket and admission digest. The report distinguishes [editorial decisions](INTENT.md#q3-edition-decisions) from the original receipt questions. A null question list means no current receipt. Review counts measure work remaining and do not establish a final admitted total.
+
+For selected dated evidence, `in-period` means the act falls on or before September 30, `later` means it falls outside the edition, and `unknown` leaves the date unestablished. A later review may support an earlier act. A future deadline establishes no compliance outcome. Run `npm run test:edition` for the negative controls and `npm run check:admission` separately to compare receipt history in Git.
+
+### Swanson graph retirement
+
+The [Q3 retirement plan](ops/q3-retirements.json) withdraws four Swanson projections from active collections and preserves their original URLs as `of:Tombstone` records. The earlier determination notice stays intact. Only the authority record derived from this matter is retired. The court remains distinct from its representation here.
+
+From a full checkout run `npm run test:edition` to exercise the local routes and MCP graph lookups. To reproduce the default graph in isolation, run `npm run prepare:q3-graph` with one new output directory as its argument. The parent directory must exist. The builder refuses to overwrite an existing destination. Inspect `review.json` and `api/v1/of/tombstones.json` there.
+
+Run `npm run test:q3-migration` in a full Git checkout with the Obligation First revision pinned in [Validate](.github/workflows/validate.yml) (2fa511c479c4d213a09a6446e5655d9e3aebd826). Install its locked dependencies and set `OBLIGATION_FIRST_DIR` to that checkout. The test reconstructs the prior graph and checks the default export against exactly eight withdrawn scope claims and six withdrawn relationships. The migration requires the ordinary owner admission check. A version number alone cannot identify the required checker.
+
+The default graph build applies the retirement after validating the frozen native records. The historical dataset still includes Swanson (AIEL-2026-019). Its inclusion there records an earlier editorial decision. It remains outside the proposed v1 incident count. Graph consumers can retrieve the five original IDs from the tombstone collection. The filing-date preview is separate.
+
+### Proceeding dates in the Q3 preview
+
+The historical `filing_date` can describe an order. For the edition, a proceeding needs its own evidence of filing or removal. For example, Mata entered federal court on February 22, 2022. Its sanctions order followed on June 22, 2023. In Neusom the March 8, 2024 order supplies no start date for the proceeding.
+
+Run `npm run prepare:q3-dates` with a new output directory outside the checkout. This builds a second preview after the isolated retirement. The [date evidence](ops/q3-filing-dates.json) ties each supported date to a specific proceeding, source version and location. Review `filing_dates` in the output's `review.json` for evidence roles and gaps. The check uses retained files in a full checkout and makes no source requests.
+
+Unknown dates omit both `filed_date` and `filing_date_source`. That omission says nothing about whether a filing occurred. The historical graph retains original values and partial precision. Determination dates and verification dates are unchanged. This preview tests date handling only. It still contains historical material outside the final edition and must stay separate from the retirement migration and public distribution.
 
 ## Repo layout
 
@@ -100,7 +126,7 @@ npm run check
 
 The steps in the gate are defined by the `check` script in `package.json`; read it rather than relying on a list here. The `check:of*` steps need a sibling checkout of `snapsynapse/obligation-first`.
 
-To rank records by age (age is not source verification):
+To rank records by age offline, use the command below. An optional ISO calendar date fixes the reference day for a replay. In a fork with Actions enabled, the equivalent manual route is Actions → Record age diagnostic → Run workflow. The workflow produces a text report and JSON for the run date. Neither path contacts legal sources or updates records.
 
 Literal
 ```bash
@@ -141,7 +167,7 @@ Then open the local server in your browser.
 - URL normalization is intentionally narrow: insecure HTTP scheme input is rewritten to `https://`, leading `www.` is stripped, surrounding whitespace is trimmed, and the URL parser serializes the final value.
 - URL validation rejects appended prose, empty list entries, protocol-relative URLs, non-HTTP schemes, credentials, backslashes, encoded backslashes, embedded whitespace, control characters, and unsafe raw delimiters.
 - URL-policy evals run malformed-source fixtures through the real build and validation scripts in temporary directories.
-- Included records are exported to Obligation-First as `of:Proceeding`, `of:Allegation`, and, when supported by a sourced adjudicative act, `of:Determination` records.
+- Active graph records are exported to Obligation-First as `of:Proceeding`, `of:Allegation`, and, when supported by a sourced adjudicative act, `of:Determination` records.
 - `review` and `global` records are editorial queues and are not exported to Obligation-First.
 
 ## MCP access
@@ -164,6 +190,10 @@ Advertised tools:
 - `get_authority`
 - `get_obligation_first_record`
 - `get_staleness_report`
+
+### Record dates in this checkout
+
+List and search results expose `last_verified_date` and `last_checked_date` separately. A missing date is null. The MCP and command-line age reports use `age_reference_date` and `date_field` to identify the date used for age, preferring verification when available. A check alone leaves `verification_date` null and does not contribute to the MCP verification range. Clients reading the older combined field should use `age_reference_date` for age. In published 0.4.5, compact MCP results can put a check date in a verification field. Consult the native record for that version.
 
 ## Assistant guide and trust boundary
 

@@ -175,8 +175,8 @@
           Admission and correction run under a source-admission contract: each accepted change carries a review
           receipt bound to retained primary-source bytes, and every exported record reports an
           <code>admission_status</code>. Of the 72 included records, 48 remain <code>legacy-unreviewed</code>,
-          meaning their fields were frozen at the pre-contract baseline and never reviewed against retained source
-          bytes; the other 24 carry review receipts covering only the changed fields they name. See the
+          meaning they have no change receipt under this contract. Earlier source reviews may exist.
+          The other 24 carry review receipts covering only the changed fields they name. See the
           <a href="https://github.com/snapsynapse/ai-incident-law/blob/main/ops/SOURCE-ADMISSION.md">source-admission contract on GitHub</a>.
         </p>
         <h2>Freshness</h2>
@@ -190,7 +190,7 @@
           to surface record age only, not verification. The former quarterly source-decay and coverage-gap cadence is dormant under the freeze.
         </p>
         <p>
-          Recurring legal-source link collection is disabled in the frozen maintenance policy. Manual source checking requires separately selected bounded correction work. The offline record-age diagnostic does not verify sources, and its schedule remains a separate owner choice. Historical pilot observations and source-access failures remain dated evidence, not proof that later filings were checked.
+          Recurring legal-source link collection is disabled in the frozen maintenance policy. Manual source checking requires separately selected bounded correction work. The offline record-age diagnostic runs on request and measures age only. Historical pilot observations and source-access failures remain dated evidence, not proof that later filings were checked.
         </p>
         <h2>Agent trust boundary</h2>
         <p>

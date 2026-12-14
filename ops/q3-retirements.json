@@ -1,0 +1,33 @@
+{
+  "record": "AIEL-2026-019",
+  "decision_date": "2026-12-13",
+  "edition_as_of": "2026-09-30",
+  "prior_release": "v0.4.5",
+  "keep_tombstone_sha256": "f82fe34df3ee22717553f17c855beac9ab8c255fd3e3cc3d23d62a37b5bb9bea",
+  "retire": [
+    {
+      "path": "proceeding/aiel-2026-019-proceeding.json",
+      "former_type": "of:Proceeding",
+      "prior_sha256": "92d1aada2f768ff416ae71ae30ba75d234c659b843810b4db8614d69ce4959a2",
+      "reason": "The filing remains in the historical record. Withdrawing this incident projection makes no claim about the case's disposition."
+    },
+    {
+      "path": "allegation/aiel-2026-019-allegation.json",
+      "former_type": "of:Allegation",
+      "prior_sha256": "3403a3c1febe890261c5bbfc7bb45a56dc359b7d9bd8f3afd4cfb425c42e53c7",
+      "reason": "The screening claim remains a reported allegation. The reviewed evidence does not establish the technology used or a finding of liability."
+    },
+    {
+      "path": "party/aiel-2026-019-deployer.json",
+      "former_type": "of:Party",
+      "prior_sha256": "98eabe1ee059145d7a4c2e75593b6074e0fcede51c1206ce34713d0034d1b67b",
+      "reason": "The case-specific party record is withdrawn. The filing alone does not establish deployment of an AI system."
+    },
+    {
+      "path": "authority/u-s-district-court-western-district-of-texas.json",
+      "former_type": "of:Authority",
+      "prior_sha256": "419113924e44ab5401556f6b03817ba60b526c6da8edade7375c7389dd82f1cb",
+      "reason": "This authority record was derived solely from the historical lead. Only the dataset representation is retired. The court's status is unaffected."
+    }
+  ]
+}

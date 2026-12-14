@@ -305,6 +305,151 @@
         "The letter establishes counsel’s report and request. The court’s decision on either the motion or the request and later docket events were not verified."
       ],
       "ai_incident_law_record_id": "AIEL-2026-020"
+    },
+    {
+      "@context": [
+        "https://obligationfirst.org/v1/context.jsonld",
+        {
+          "ail": "https://aiincidentlaw.org/vocab/",
+          "id": "ail:id",
+          "ai_incident_law_record_id": "ail:recordId",
+          "matter_type": "ail:matterType",
+          "filing_status": "ail:filingStatus",
+          "ai_system_name": "ail:aiSystemName",
+          "deployer": "ail:deployer",
+          "domain": "ail:domain",
+          "error_type": "ail:errorType",
+          "canonical_source_conflicted": "ail:canonicalSourceConflicted",
+          "mitigation_gap": "ail:mitigationGap",
+          "reliance_or_harm": "ail:relianceOrHarm",
+          "projection_basis": "ail:projectionBasis",
+          "admission_status": "ail:admissionStatus",
+          "source_review_unresolved": "ail:sourceReviewUnresolved"
+        }
+      ],
+      "@type": "of:Tombstone",
+      "@id": "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-texas.json",
+      "id": "u-s-district-court-western-district-of-texas",
+      "deprecated": true,
+      "former_type": "of:Authority",
+      "notes": "AIEL-2026-019 is a historical lead only in the 2026-09-30 edition. This authority record was derived solely from the historical lead. Only the dataset representation is retired. The court's status is unaffected. The verification date belongs to the historical record.",
+      "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
+      "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382",
+      "evidence_type": "primary record",
+      "verified": "2026-06-01",
+      "asserted_by_adopter": "https://aiincidentlaw.org/",
+      "projection_basis": "curated-retirement",
+      "admission_status": "legacy-unreviewed",
+      "ai_incident_law_record_id": "AIEL-2026-019"
+    },
+    {
+      "@context": [
+        "https://obligationfirst.org/v1/context.jsonld",
+        {
+          "ail": "https://aiincidentlaw.org/vocab/",
+          "id": "ail:id",
+          "ai_incident_law_record_id": "ail:recordId",
+          "matter_type": "ail:matterType",
+          "filing_status": "ail:filingStatus",
+          "ai_system_name": "ail:aiSystemName",
+          "deployer": "ail:deployer",
+          "domain": "ail:domain",
+          "error_type": "ail:errorType",
+          "canonical_source_conflicted": "ail:canonicalSourceConflicted",
+          "mitigation_gap": "ail:mitigationGap",
+          "reliance_or_harm": "ail:relianceOrHarm",
+          "projection_basis": "ail:projectionBasis",
+          "admission_status": "ail:admissionStatus",
+          "source_review_unresolved": "ail:sourceReviewUnresolved"
+        }
+      ],
+      "@type": "of:Tombstone",
+      "@id": "https://aiincidentlaw.org/party/aiel-2026-019-deployer.json",
+      "id": "aiel-2026-019-deployer",
+      "deprecated": true,
+      "former_type": "of:Party",
+      "notes": "AIEL-2026-019 is a historical lead only in the 2026-09-30 edition. The case-specific party record is withdrawn. The filing alone does not establish deployment of an AI system. The verification date belongs to the historical record.",
+      "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
+      "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382",
+      "evidence_type": "primary record",
+      "verified": "2026-06-01",
+      "asserted_by_adopter": "https://aiincidentlaw.org/",
+      "projection_basis": "curated-retirement",
+      "admission_status": "legacy-unreviewed",
+      "ai_incident_law_record_id": "AIEL-2026-019"
+    },
+    {
+      "@context": [
+        "https://obligationfirst.org/v1/context.jsonld",
+        {
+          "ail": "https://aiincidentlaw.org/vocab/",
+          "id": "ail:id",
+          "ai_incident_law_record_id": "ail:recordId",
+          "matter_type": "ail:matterType",
+          "filing_status": "ail:filingStatus",
+          "ai_system_name": "ail:aiSystemName",
+          "deployer": "ail:deployer",
+          "domain": "ail:domain",
+          "error_type": "ail:errorType",
+          "canonical_source_conflicted": "ail:canonicalSourceConflicted",
+          "mitigation_gap": "ail:mitigationGap",
+          "reliance_or_harm": "ail:relianceOrHarm",
+          "projection_basis": "ail:projectionBasis",
+          "admission_status": "ail:admissionStatus",
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "filing_date_source": "ail:filingDateSource"
+        }
+      ],
+      "@type": "of:Tombstone",
+      "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-019-proceeding.json",
+      "id": "aiel-2026-019-proceeding",
+      "deprecated": true,
+      "former_type": "of:Proceeding",
+      "notes": "AIEL-2026-019 is a historical lead only in the 2026-09-30 edition. The filing remains in the historical record. Withdrawing this incident projection makes no claim about the case's disposition. The verification date belongs to the historical record.",
+      "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
+      "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382",
+      "evidence_type": "primary record",
+      "verified": "2026-06-01",
+      "asserted_by_adopter": "https://aiincidentlaw.org/",
+      "projection_basis": "curated-retirement",
+      "admission_status": "legacy-unreviewed",
+      "ai_incident_law_record_id": "AIEL-2026-019"
+    },
+    {
+      "@context": [
+        "https://obligationfirst.org/v1/context.jsonld",
+        {
+          "ail": "https://aiincidentlaw.org/vocab/",
+          "id": "ail:id",
+          "ai_incident_law_record_id": "ail:recordId",
+          "matter_type": "ail:matterType",
+          "filing_status": "ail:filingStatus",
+          "ai_system_name": "ail:aiSystemName",
+          "deployer": "ail:deployer",
+          "domain": "ail:domain",
+          "error_type": "ail:errorType",
+          "canonical_source_conflicted": "ail:canonicalSourceConflicted",
+          "mitigation_gap": "ail:mitigationGap",
+          "reliance_or_harm": "ail:relianceOrHarm",
+          "projection_basis": "ail:projectionBasis",
+          "admission_status": "ail:admissionStatus",
+          "source_review_unresolved": "ail:sourceReviewUnresolved"
+        }
+      ],
+      "@type": "of:Tombstone",
+      "@id": "https://aiincidentlaw.org/allegation/aiel-2026-019-allegation.json",
+      "id": "aiel-2026-019-allegation",
+      "deprecated": true,
+      "former_type": "of:Allegation",
+      "notes": "AIEL-2026-019 is a historical lead only in the 2026-09-30 edition. The screening claim remains a reported allegation. The reviewed evidence does not establish the technology used or a finding of liability. The verification date belongs to the historical record.",
+      "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
+      "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382",
+      "evidence_type": "primary record",
+      "verified": "2026-06-01",
+      "asserted_by_adopter": "https://aiincidentlaw.org/",
+      "projection_basis": "curated-retirement",
+      "admission_status": "legacy-unreviewed",
+      "ai_incident_law_record_id": "AIEL-2026-019"
     }
   ]
 }

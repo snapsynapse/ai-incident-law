@@ -19,6 +19,12 @@ function runScript(fixture, script, env = {}) {
   assert.equal(result.status, 0, result.stderr || result.stdout);
 }
 
+async function copyBuildInputs(fixture) {
+  for (const relative of ["scripts", "data", "ops/q3-retirements.json"]) {
+    await cp(path.join(ROOT, relative), path.join(fixture, relative), { recursive: true });
+  }
+}
+
 async function treeHashes(root, dir = root, output = {}) {
   for (const entry of await readdir(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
@@ -60,8 +66,7 @@ async function freezeSyntheticAdmissionBaseline(fixture) {
 test("build:of removes stale companion artifacts", async () => {
   const fixture = await mkdtemp(path.join(tmpdir(), "aiel-build-of-"));
   try {
-    await cp(path.join(ROOT, "scripts"), path.join(fixture, "scripts"), { recursive: true });
-    await cp(path.join(ROOT, "data"), path.join(fixture, "data"), { recursive: true });
+    await copyBuildInputs(fixture);
 
     const staleDir = path.join(fixture, "determination");
     const staleFile = path.join(staleDir, "aiel-2026-039-determination.json");
@@ -76,6 +81,19 @@ test("build:of removes stale companion artifacts", async () => {
 
     await assert.rejects(readFile(staleFile, "utf8"), { code: "ENOENT" });
     await assert.rejects(readFile(staleFlatFile, "utf8"), { code: "ENOENT" });
+
+    // A changed plan must fail before any part of the previous graph is removed.
+    const api = path.join(fixture, "api");
+    const prior = await treeHashes(api);
+    const planFile = path.join(fixture, "ops/q3-retirements.json");
+    const plan = JSON.parse(await readFile(planFile, "utf8"));
+    plan.retire[0].reason = "Unreviewed withdrawal";
+    await writeFile(planFile, JSON.stringify(plan));
+    const result = spawnSync(process.execPath, [path.join(fixture, "scripts/build-obligation-first.mjs")],
+      { cwd: fixture, encoding: "utf8" });
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /Unreviewed Swanson retirement plan/);
+    assert.deepEqual(await treeHashes(api), prior);
   } finally {
     await rm(fixture, { recursive: true, force: true });
   }
@@ -84,8 +102,7 @@ test("build:of removes stale companion artifacts", async () => {
 test("complete generated export is byte-deterministic across UTC and America/Denver", async () => {
   const fixture = await mkdtemp(path.join(tmpdir(), "aiel-deterministic-build-"));
   try {
-    await cp(path.join(ROOT, "scripts"), path.join(fixture, "scripts"), { recursive: true });
-    await cp(path.join(ROOT, "data"), path.join(fixture, "data"), { recursive: true });
+    await copyBuildInputs(fixture);
     runScript(fixture, "build-data.mjs", { TZ: "UTC" });
     runScript(fixture, "build-obligation-first.mjs", { TZ: "UTC" });
     const first = await treeHashes(fixture);
@@ -119,7 +136,7 @@ test("procedural graph uses distinct Authorities for formerly composite matters"
   const tombstones = JSON.parse(await readFile(path.join(ROOT, "api", "v1", "of", "tombstones.json"), "utf8")).tombstones;
 
   assert.equal(authorities.some(record => record.organization.name.includes(";")), false);
-  assert.equal(tombstones.filter(record => record.former_type === "of:Authority").length, 6);
+  assert.equal(tombstones.filter(record => record.former_type === "of:Authority").length, 7);
 
   const michiganStages = proceedings.filter(record => record.ai_incident_law_record_id === "AIEL-2022-011");
   assert.deepEqual(michiganStages.map(record => record.procedural_stage).sort(), ["appeal", "trial"]);
@@ -243,8 +260,7 @@ test("source follow-up preserves source roles and projects the promoted Mitchell
 test("partial filing dates remain source strings without fabricated day precision", async () => {
   const fixture = await mkdtemp(path.join(tmpdir(), "aiel-date-precision-"));
   try {
-    await cp(path.join(ROOT, "scripts"), path.join(fixture, "scripts"), { recursive: true });
-    await cp(path.join(ROOT, "data"), path.join(fixture, "data"), { recursive: true });
+    await copyBuildInputs(fixture);
     const file = path.join(fixture, "data/data.json");
     const source = JSON.parse(await readFile(file, "utf8"));
     const target = source.datasets.included.records.find(record => !record.legal_graph);
@@ -264,8 +280,7 @@ test("partial filing dates remain source strings without fabricated day precisio
 test("curated dates retain precedence and partial provenance and issuance dates stay absent", async () => {
   const fixture = await mkdtemp(path.join(tmpdir(), "aiel-curated-date-precision-"));
   try {
-    await cp(path.join(ROOT, "scripts"), path.join(fixture, "scripts"), { recursive: true });
-    await cp(path.join(ROOT, "data"), path.join(fixture, "data"), { recursive: true });
+    await copyBuildInputs(fixture);
     const file = path.join(fixture, "data/data.json");
     const source = JSON.parse(await readFile(file, "utf8"));
     const target = source.datasets.included.records.find(record =>

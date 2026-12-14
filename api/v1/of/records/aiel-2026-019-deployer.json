@@ -19,19 +19,18 @@
       "source_review_unresolved": "ail:sourceReviewUnresolved"
     }
   ],
-  "@type": "of:Party",
+  "@type": "of:Tombstone",
   "@id": "https://aiincidentlaw.org/party/aiel-2026-019-deployer.json",
   "id": "aiel-2026-019-deployer",
-  "name": "International Business Machines Corporation",
-  "party_kind": "unknown",
-  "roles": [
-    "deployer"
-  ],
+  "deprecated": true,
+  "former_type": "of:Party",
+  "notes": "AIEL-2026-019 is a historical lead only in the 2026-09-30 edition. The case-specific party record is withdrawn. The filing alone does not establish deployment of an AI system. The verification date belongs to the historical record.",
   "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
   "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382",
   "evidence_type": "primary record",
   "verified": "2026-06-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "projection_basis": "curated-retirement",
+  "admission_status": "legacy-unreviewed",
+  "ai_incident_law_record_id": "AIEL-2026-019"
 }

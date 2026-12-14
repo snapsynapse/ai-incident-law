@@ -46,12 +46,12 @@
 
   const reviewFlagLabels = { no: "Not flagged", yes: "Flagged for review" };
   const sourceReviewLabels = {
-    "legacy-unreviewed": "Legacy record, unreviewed",
+    "legacy-unreviewed": "Legacy record, no admission receipt",
     "source-consistency-reviewed-changes": "Changed units reviewed",
     "not-applicable-candidate": "Candidate, not admitted",
   };
   const sourceReviewNotes = {
-    "legacy-unreviewed": "Fields have not been reviewed against retained source bytes.",
+    "legacy-unreviewed": "No change receipt exists under the current admission contract. Earlier reviews may exist.",
     "source-consistency-reviewed-changes": "Only the changed units named in a review receipt were checked, not the whole record.",
     "not-applicable-candidate": "Review and global candidates are not admitted to the graph.",
   };
