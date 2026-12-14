@@ -122,7 +122,30 @@ for (const [dir, expectedFiles] of expectedCompanionFiles) {
 }
 
 const source = await readJson(sourceFile);
-const included = source.datasets?.included?.records || [];
+const historical = source.datasets?.included?.records || [];
+const retirement = await readJson(path.join(root, "ops/q3-retirements.json"));
+const included = historical.filter(row => row.error_id !== retirement.record);
+if (retirement.record !== "AIEL-2026-019" || historical.length - included.length !== 1 || retirement.retire.length !== 4) {
+  fail("Expected one historical Swanson matter and four withdrawn projections");
+}
+for (const item of retirement.retire) {
+  const iri = "https://aiincidentlaw.org/" + item.path;
+  const notice = recordsById.get(iri);
+  if (!byKind.tombstones?.includes(notice) || notice?.["@type"] !== "of:Tombstone" ||
+      notice.deprecated !== true || notice.former_type !== item.former_type ||
+      notice.ai_incident_law_record_id !== retirement.record || notice.admission_status !== "legacy-unreviewed") {
+    fail("Missing or invalid Swanson retirement: " + iri);
+  }
+}
+for (const [kind, rows] of Object.entries(byKind)) {
+  if (kind === "tombstones") continue;
+  for (const row of rows) {
+    if (row.ai_incident_law_record_id === retirement.record ||
+        retirement.retire.some(item => JSON.stringify(row).includes("https://aiincidentlaw.org/" + item.path))) {
+      fail("Active Swanson record or reference: " + row.id);
+    }
+  }
+}
 const review = source.datasets?.review?.records || [];
 const global = source.datasets?.global?.records || [];
 const includedIds = new Set(included.map(record => record.error_id));
@@ -141,7 +164,7 @@ for (const record of included) {
   else expectedAuthorityIds.add(String(record.jurisdiction || "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
 }
 const expectedAuthorities = expectedAuthorityIds.size;
-const expectedTombstones = included.reduce((count, record) => count + (record.legal_graph?.retired_identifiers || []).length, 0);
+const expectedTombstones = retirement.retire.length + historical.reduce((count, record) => count + (record.legal_graph?.retired_identifiers || []).length, 0);
 
 if ((byKind.proceedings || []).length !== expectedProceedings) {
   fail(`proceeding count does not match legal graph projections: ${(byKind.proceedings || []).length} != ${expectedProceedings}`);
@@ -270,7 +293,7 @@ for (const record of [...(byKind.proceedings || []), ...(byKind.determinations |
   if (scopes.some(scope => String(scope).includes(";"))) fail(`${record.id} carries a composite institutional scope`);
 }
 
-for (const retired of included.flatMap(record => record.legal_graph?.retired_identifiers || [])) {
+for (const retired of historical.flatMap(record => record.legal_graph?.retired_identifiers || [])) {
   const iri = `https://aiincidentlaw.org/${retired.kind}/${retired.id}.json`;
   const tombstone = recordsById.get(iri);
   if (!tombstone || tombstone["@type"] !== "of:Tombstone") fail(`${iri} is not preserved as a Tombstone`);

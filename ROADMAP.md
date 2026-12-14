@@ -2,32 +2,20 @@
 
 ## Frozen operation and bounded correction queue
 Sam selected frozen and unarchived on November 18, retaining the existing website, package and MCP artifacts, publishing frozen/as-of limitations and keeping correction/source-challenge issues open. [INTENT](INTENT.md) owns this component decision; the [operating record](ops/lifecycle-decision-candidate-2026-11-18.md) preserves retained evidence and delivery boundaries.
-Recurring source-link collection is removed (merged to main 2026-11-19 in PR #18); its manual route remains for separately selected bounded corrections. The offline record-age cron is unchanged, with its continuation/disable choice still unselected. The freeze itself made no external settings, publication, archive or source retrieval change. Older discovery, schema, calibration and feature priorities are kept under "Dormant pre-freeze record (not work orders)" below as historical proposals.
+Recurring source-link collection is removed (merged to main 2026-11-19 in PR #18); its manual route remains for separately selected bounded corrections. The steward chose manual-only age reporting on December 13. The CLI and workflow dispatch remain available. The freeze itself made no external settings, publication, archive or source retrieval change. Older discovery, schema, calibration and feature priorities are kept under "Dormant pre-freeze record (not work orders)" below as historical proposals.
 ### Deferred qualification-preservation proposals
 - Calibration eval: deterministic served-payload fixtures for undetermined AI attribution, allegation versus finding, legacy-unreviewed admission status, category versus statutory applicability and considered-but-declined matters. Assert qualifiers, confidence caps, admission state and unresolved receipt limits structurally, with a failing negative control for every safeguard. No LLM judge, paid inference, new records, source work or admission changes. Keep separate from the canonical gate until it demonstrates a real catch. Tests cannot establish legal accuracy, completeness or downstream reasoning quality.
 - Structured terminal dispositions: a proposed candidate field with closed states `open`, `terminal-not-admissible`, `promoted`, `superseded`; decision date, closed rule, operative reason and explicit `reopen_if`. Preserve Maxwell (AIEL-CAND-013), Contreras (015) and Mullins (017) as terminal under existing policy. Preserve each native reopening condition: Maxwell is closed on the competing non-AI-mechanism merits and has no next verification step; hallmarks language alone cannot reopen it. Contreras may reopen only if a later published decision or disciplinary proceeding in the same matter introduces AI attribution into the record. Mullins may reopen only if a later order in the same proceeding establishes an actual AI-attributable defect. Without that qualifying new evidence, do not re-triage; do not label source-blocked candidates terminal by inference. Serve state through MCP/filter tools and validate against contradictory included promotion. Every edited candidate requires admission evidence unless a reviewed explicit contract exemption for steward reasoning is selected. Neither an exemption nor schema/MCP expansion is approved by this proposal.
 - The calibration considered/declined case depends on structured dispositions. Backfill only the three established terminal decisions if this work is later selected; align methodology, validator, MCP and admission tests. CAND-033/034 and GLOB-023/024 remain open on source gate 2. Do not invent decisions for stalled records.
 - These proposals remain dormant under the selected frozen lifecycle. Their former measurement-strategy context is not authority to build scoring infrastructure; component qualification preservation does not depend on that portfolio choice.
 
-## Open steward decisions
+## September 30, 2026 edition
 
-Verified on 2026-09-22. AIEL-CAND-031 was decided that day and promoted to AIEL-2026-069;
-the three below remain open. Each is a human call, not agent work, and each
-implementation is a record change requiring an admission receipt under
-`ops/SOURCE-ADMISSION.md`.
+The [steward decisions](INTENT.md#q3-edition-decisions) settle Moffatt, Matos and Swanson. Keep the published snapshot and v1 classifications separate. Verify the resulting search visibility, identifier continuity, counts and exclusions before release. Source changes still require the [admission contract](ops/SOURCE-ADMISSION.md). AIEL-CAND-031 was already promoted to AIEL-2026-069 on September 22.
 
-- **AIEL-2024-001 Moffatt v. Air Canada.** Whether "chatbot" in the tribunal's own voice
-  satisfies criterion 1. Named in INTENT.md "Status" as the pending criterion challenge;
-  the record stays included with `needs_review` until it is disposed of.
-- **AIEL-CAND-032 In re Anthony Matos.** Decline, or retain in `review` as a limiting
-  precedent alongside Mullins v. Duquesne and Maxwell v. Michael. Criterion 1 is not
-  satisfied on the current reading: the order records a denial of AI drafting and adopts an
-  internet-search mechanism, and the generative-AI CLE requirement is a remedy rather than
-  the source discussing AI in connection with the defect.
-- **AIEL-2026-019 Swanson v. IBM.** AI attribution and complaint-versus-findings wording.
-  This is unfinished source work rather than a policy call: the tool is unnamed, the
-  machine-learning versus rules-based nature is unverified, and the complaint has not been
-  pulled from PACER. Sibling matter: Loeffler v. IBM, No. 2:25-cv-05765 (C.D. Cal.).
+### Record-age reporting
+
+Run the [offline diagnostic](README.md#maintainer-workflow) on demand. The former Monday 13:47 UTC schedule measured age without checking sources or sending notices. A future maintainer choosing to resume weekly reporting can restore that trigger in `.github/workflows/staleness-report.yml`, update the two manual-only assertions in the workflow and staleness tests, and verify a manual run before enabling recurrence. Keep source collection separate. Check the default branch and provider run history before claiming a schedule change is live.
 
 ## Standing maintenance cautions
 
@@ -132,20 +120,8 @@ AIEL-CAND-027 (New York Official Reports lag Westlaw by weeks — re-check the s
 index rather than treating it as permanently unsourced), AIEL-CAND-028 (courts.wa.gov),
 AIEL-CAND-029 (PACER), AIEL-GLOB-018, AIEL-GLOB-019, AIEL-GLOB-020.
 
-**Held on a steward decision, not on sourcing.** Each has a retained primary source and a
-receipt under `data/admission/`; what is missing is a human admission or policy call:
+**Historical research gaps.** The December 13 decisions above govern Moffatt, Matos and Swanson. Earlier admission packets retain their original questions. Other recorded gaps include the following.
 
-- AIEL-2024-001 (Moffatt v. Air Canada): whether a chatbot whose technical nature the
-  decision does not describe satisfies the criterion 1 AI-discussion rule. See INTENT.md
-  "Status".
-- AIEL-CAND-032 (In re Anthony Matos, USPTO OED D2025-13): retained official order; the
-  order records a denial of AI drafting and an internet-search mechanism, so the
-  recommendation is decline or hold as a limiting precedent beside Mullins and Maxwell.
-  The 2024-02-07 TTAB opinion in Cancellation No. 92077944 has not been read.
-- AIEL-2026-019 (Swanson v. IBM): the record must keep complaint allegations distinct from
-  judicial findings on whether an ML tool, rather than a rules-based screen, was used. The
-  2026-09-09 docket pass found no court document describing the tool; an answer exists only
-  as a docket-entry title and the complaint itself is not in RECAP.
 - AIEL-2024-015 (Parks v. McCormac): whether a Rule 41 dismissal was entered after the
   2024-09-05 settlement filing, and a primary source for the removal date. RECAP holds
   nothing after Dkt. 126 and the CourtListener docket page blocks scripted access.
@@ -282,13 +258,11 @@ calibration-eval proposals ahead of any narrowing.
 
 ### Known projection gaps
 
-- AIEL-2026-019 and AIEL-2026-020 carry `legal_graph` blocks without a `proceedings` key,
-  so their Proceedings are still emitted by legacy record inference. Fixture F15-06 in
-  `tests/fixtures/of-traversal-fixtures.json` pins that state. Curating the projection is a
-  record change and fails `check:admission` without an admission receipt grounded in
-  retained docket bytes. CourtListener 403s still block that for AIEL-2026-019, which has no
-  receipt. AIEL-2026-020 now has retained bytes and a receipt (the complaint, plus the ECF 42
-  letter added in PR #28), but no curated `proceedings` projection has been written for it.
+- AIEL-2026-019 is a historical lead with five graph retirement notices. Its original
+  receipt gap remains. AIEL-2026-020 has a retained complaint and receipt but no curated
+  `proceedings` projection. Fixture F15-06 in `tests/fixtures/of-traversal-fixtures.json`
+  uses that active allegation to test the inferred proceeding and retired determination.
+  The subsequent ECF 42 letter falls outside the Q3 edition.
 - As of 2026-09-22, only 3 of 62 Determination/Proceeding pairs were day-precise on both sides, so the temporal
   check mostly reported unknown. Curating `issued_date` on Determinations is the lever.
 

@@ -1,7 +1,7 @@
 ---
 title: "AI Incident Law INTENT"
-version: "0.7.1"
-last_updated: 2026-11-24
+version: "0.8.0"
+last_updated: 2026-12-13
 status: working-hypothesis
 description: "Standards-level strategy for the AI Incident Law dataset and reference site. Subscribes to portfolio-level working hypotheses. Defines stewardship principles, record admission criteria, frozen operating state, and contribution norms."
 tags: [intent, strategy, ai-incident-law, regulation, standards]
@@ -15,9 +15,9 @@ Strategy for the AI Incident Law dataset and the aiincidentlaw.org canonical hom
 
 ## Frozen operating state
 Decided by Sam on 2026-11-18: freeze this corpus and keep the repository unarchived. Retain the existing website, npm package and MCP artifacts. Keep correction and source-challenge issues open. Public surfaces state that the corpus is frozen, with dataset snapshot date 2026-09-22. Record dates do not establish present legal currentness or completeness. Post-freeze corrections may change record content without changing `generated_at` or record dates; see CHANGELOG.md.
-Recurring source-link collection is removed (committed 2026-11-18, merged to main 2026-11-19 in PR #18). Manual source-link tooling remains available only for an explicitly selected bounded correction/access packet; its availability does not authorize source retrieval or replay failed routes. The offline record-age schedule is unchanged pending a separate owner choice; age reporting is not source verification.
+Recurring source-link collection is removed (committed 2026-11-18, merged to main 2026-11-19 in PR #18). Manual source-link tooling remains available only for an explicitly selected bounded correction/access packet; its availability does not authorize source retrieval or replay failed routes. On December 13 the owner chose manual-only record-age reporting. Retain local reports and manual dispatch. Neither verifies a source.
 Routine discovery, expansion, quarterly coverage/source sweeps, annual recalibration and older roadmap features are dormant. Narrow evidence-backed corrections may be proposed via an issue or PR under existing admission rules. Freeze does not accept sources, settle unresolved attribution or legal questions, renew human dates, delete evidence, or close pending qualifications. Package/site retention is not a release, publication, unpublication or archival action.
-The [operating record](ops/lifecycle-decision-candidate-2026-11-18.md) retains the decision, implementation boundary and pending age-schedule choice.
+The [operating record](ops/lifecycle-decision-candidate-2026-11-18.md) preserves the November freeze and the options considered at that time.
 
 ## Purpose
 
@@ -97,7 +97,7 @@ Decided 2026-08-19.
 
 **`global` is not a jurisdiction bucket. It is `review` for non-US matters** — a staging queue for candidates that need translation, jurisdiction-specific framing, or normalization before they can be admitted. It is not a destination, and non-US records are not published from it: like `review`, it holds the candidate record shape rather than the admitted one.
 
-It follows that **the four admission criteria are the only test, and jurisdiction is not among them.** A non-US matter that satisfies all four is admitted to `included` on exactly the same terms as a US one. There is no presumption that non-US matters remain in `global`, and a record whose only remaining gap is that it is not American has no remaining gap. AIEL-2024-001 (British Columbia Civil Resolution Tribunal) is this rule correctly applied, not an anomaly to be reconciled.
+It follows that **the four admission criteria are the only test, and jurisdiction is not among them.** A non-US matter that satisfies all four is admitted to `included` on exactly the same terms as a US one. There is no presumption that non-US matters remain in `global`, and a record whose only remaining gap is that it is not American has no remaining gap. The Q3 treatment of AIEL-2024-001 turns on the evidence for AI attribution, independently of its Canadian jurisdiction.
 
 **Source language does not block admission.** Criterion 2 asks for a primary or reliable public source and says nothing about the language it is written in. Criterion 4 requires the record's publication fields to be present and consistent, which requires the **record** to be in English, the corpus's working language — not the source. A steward who can read the source well enough to write accurate English fields has satisfied criterion 4. Reading a translation requirement into the criteria would permanently exclude most of the EU, Latin America, and Asia, making a corpus that claims to be a global evidence layer structurally Anglophone.
 
@@ -166,11 +166,16 @@ Note, 2026-09-22: whether measurement remains the portfolio's organizing proposi
 
 Current tier: working hypothesis.
 
-Last review: 2026-11-18 (freeze); last criterion review 2026-08-19. Three criterion clarifications (outcome valence, undetermined AI attribution, jurisdiction and the `global` bucket) were decided and recorded in the changelog below; none required a dataset version bump.
+The August 19, 2026 admission clarifications and November 18 freeze remain part of the project history. Routine source reviews remain dormant.
 
-The former November 30 quarterly review is dormant under the November 18 freeze. No next source/currentness review is scheduled by this policy. The offline age-report schedule remains a separate unresolved owner choice.
+## Q3 edition decisions
 
-Pending criterion challenge: AIEL-2024-001 (Moffatt v. Air Canada). The primary source establishes a chatbot defect and negligent misrepresentation but does not describe the chatbot's technical nature, and the undetermined-attribution rule requires the primary source itself to discuss AI. Whether "chatbot" in the record's own voice satisfies criterion 1 is a steward decision; until it is made the record stays included with `needs_review` set and its receipt lists the question as unresolved.
+On December 13, 2026 the steward selected a bounded retrospective edition through September 30, 2026 inclusive. Use actual legal and observation dates. A later source may document an earlier event. Separate subsequent developments from Q3 answers. Keep the September 22 snapshot, historical inclusion, original receipts, verification dates and existing releases intact. This policy does not certify the Q3 edition or change the meaning of the v0.4.5 dataset.
+
+- **Proceeding dates.** A filing date needs evidence of the filing in that specific proceeding or procedural stage. A trial filing cannot supply an appeal date. An order date alone cannot establish when a proceeding began. Preserve the actual order dates, observation dates and historical values independently. Leave unsupported dates unknown and retain the original precision of partial dates in the historical record.
+- **Moffatt v. Air Canada (AIEL-2024-001).** Preserve the stable ID and legal outcome as a searchable boundary example outside admitted AI-incident counts. The word “chatbot” alone does not meet criterion 1. The tribunal described automation without identifying the underlying technology. Its finding of negligent misrepresentation and C$812.02 order establish neither AI attribution nor payment. The exact proceeding filing date and appeal status remain unverified. See [2024 BCCRT 149](https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do), paragraphs 14, 28–32 and 44–46.
+- **In re Anthony Matos (AIEL-CAND-032).** Retain as a non-admitted methodology example. The respondent reported generative AI use to learn procedure and denied using it to draft the brief. An AI training requirement cannot establish that AI caused the citation defects. The February 7, 2024 TTAB opinion in Cancellation No. 92077944 remains unretrieved. Reopen only if a primary source connects AI to the citation defects. See the [USPTO order](data/admission/raw/aiel-cand-032/uspto-final-order.txt), paragraphs 11–13 and 20(b), and the public reprimand.
+- **Swanson v. IBM (AIEL-2026-019).** Historical lead only. Preserve filing evidence, the reported allegation and all stable identifiers, including the retired determination. Preserve the proceeding, allegation, case-specific party and sole-source authority URLs through retirement notices. This withdraws only the exported representations. Exclude the matter from v1 published incident records and counts. A docket title does not supply the answer text. The reviewed material lacks the complaint and answer texts and does not establish the screening technology, liability or September 30 procedural posture. See the [retained docket review](ops/evidence/docket-followup-2026-09-09.md#aiel-2026-019-swanson-v-ibm).
 
 ## Related docs
 
@@ -190,6 +195,8 @@ Pending criterion challenge: AIEL-2024-001 (Moffatt v. Air Canada). The primary 
   discovery artifact.
 
 ## Changelog
+
+- 0.8.0 (2026-12-13): Record the Q3 cutoff, three v1 editorial dispositions and manual-only age reporting. Preserve the historical corpus and evidence.
 
 - 0.7.1 (2026-11-24): Factual corrections only. Bard is held in `review` on sourcing, not admitted; the source-link cron removal is merged rather than a local candidate; post-freeze corrections can change record content without moving `generated_at`. No decision, criterion or principle change.
 - 0.7.0 (2026-11-18): Records owner-selected frozen/unarchived operation, retained website/package/MCP and correction issues, local removal of recurring source-link collection, and dormant discovery/review cadence. Offline age schedule remains unselected; no corpus/admission/date change.

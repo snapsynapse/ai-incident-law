@@ -1,7 +1,9 @@
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
+import { existsSync, realpathSync } from "node:fs";
 
-import { LEGACY_SHA256, hash, validateAdmission, admissionStatus, sourceReviewUnresolved } from "./lib/source-admission.mjs";
+import { retireSwanson } from "./lib/swanson-retirement.mjs";
+import { readRegular, LEGACY_SHA256, hash, validateAdmission, admissionStatus, sourceReviewUnresolved } from "./lib/source-admission.mjs";
 
 const SOURCE_PATH = new URL("../data/data.json", import.meta.url);
 const ADMISSIONS_PATH = new URL("../data/admission/receipts.json", import.meta.url);
@@ -443,6 +445,30 @@ async function writeJson(url, value) {
   await writeFile(url, `${JSON.stringify(value, null, 2)}\n`, "utf8");
 }
 
+export function historicalProjection(source, admissions) {
+  const included = source.datasets.included.records;
+  return {
+    authorities: buildAuthorityRecords(included, admissions),
+    parties: buildPartyRecords(included, admissions),
+    ...buildMatterRecords(included, admissions),
+    tombstones: buildTombstoneRecords(included, admissions)
+  };
+}
+
+export function loadRetirementPlan() {
+  return JSON.parse(readRegular(fileURLToPath(ROOT_DIR), "ops/q3-retirements.json"));
+}
+
+export function graphIndex(recordsByKind, generated) {
+  const files = {};
+  const counts = {};
+  for (const [kind, records] of Object.entries(recordsByKind)) {
+    files[kind] = kind + ".json";
+    counts[kind] = records.length;
+  }
+  return { "@context": OF_CONTEXT, generated, files, counts };
+}
+
 async function writeRecords(recordsByKind, generated) {
   await rm(API_DIR, { recursive: true, force: true });
   await mkdir(RECORDS_DIR, { recursive: true });
@@ -452,12 +478,9 @@ async function writeRecords(recordsByKind, generated) {
     await mkdir(companionDir, { recursive: true });
   }
 
-  const files = {};
-  const counts = {};
+  const index = graphIndex(recordsByKind, generated);
   for (const [kind, records] of Object.entries(recordsByKind)) {
-    files[kind] = `${kind}.json`;
-    counts[kind] = records.length;
-    await writeJson(new URL(files[kind], API_DIR), {
+    await writeJson(new URL(index.files[kind], API_DIR), {
       "@context": OF_CONTEXT,
       generated,
       [kind]: records
@@ -469,42 +492,31 @@ async function writeRecords(recordsByKind, generated) {
     }
   }
 
-  await writeJson(new URL("index.json", API_DIR), {
-    "@context": OF_CONTEXT,
-    generated,
-    files,
-    counts
+  await writeJson(new URL("index.json", API_DIR), index);
+}
+
+async function main() {
+  const [source, admissions, legacyBytes] = await Promise.all([
+    readFile(SOURCE_PATH, "utf8").then(JSON.parse),
+    readFile(ADMISSIONS_PATH, "utf8").then(JSON.parse),
+    readFile(LEGACY_ADMISSION_PATH)
+  ]);
+  if (hash(legacyBytes) !== LEGACY_SHA256) throw new Error("Pinned source-admission baseline bytes changed");
+  const admission = validateAdmission({
+    data: source,
+    legacy: JSON.parse(legacyBytes),
+    admissions,
+    root: fileURLToPath(ROOT_DIR)
   });
+  if (admission.status !== "passed") {
+    throw new Error(`Source admission failed before projection:\n${admission.errors.join("\n")}`);
+  }
+  const graph = retireSwanson(historicalProjection(source, admissions), loadRetirementPlan());
+  await writeRecords(graph, source.generated_at);
+  console.log(`Built Obligation-First binding with ${graph.proceedings.length} proceedings and ${graph.tombstones.length} retirement notices.`);
 }
 
-const [source, admissions, legacyBytes] = await Promise.all([
-  readFile(SOURCE_PATH, "utf8").then(JSON.parse),
-  readFile(ADMISSIONS_PATH, "utf8").then(JSON.parse),
-  readFile(LEGACY_ADMISSION_PATH)
-]);
-if (hash(legacyBytes) !== LEGACY_SHA256) throw new Error("Pinned source-admission baseline bytes changed");
-const admission = validateAdmission({
-  data: source,
-  legacy: JSON.parse(legacyBytes),
-  admissions,
-  root: fileURLToPath(ROOT_DIR)
-});
-if (admission.status !== "passed") {
-  throw new Error(`Source admission failed before projection:\n${admission.errors.join("\n")}`);
+// A macOS temporary checkout may be addressed through /var or /private/var.
+if (process.argv[1] && existsSync(process.argv[1]) && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  await main();
 }
-const included = source.datasets?.included?.records || [];
-const authorities = buildAuthorityRecords(included, admissions);
-const parties = buildPartyRecords(included, admissions);
-const { proceedings, allegations, determinations } = buildMatterRecords(included, admissions);
-const tombstones = buildTombstoneRecords(included, admissions);
-
-await writeRecords({
-  authorities,
-  parties,
-  proceedings,
-  allegations,
-  determinations,
-  tombstones
-}, source.generated_at);
-
-console.log(`Built Obligation-First binding for ${included.length} AI Incident Law records.`);

@@ -57,7 +57,7 @@ function safePath(value) {
   return value;
 }
 
-function readRegular(root, relative) {
+export function readRegular(root, relative) {
   safePath(relative);
   let current = root;
   for (const part of relative.split("/")) {

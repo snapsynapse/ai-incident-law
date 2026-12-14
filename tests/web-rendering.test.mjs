@@ -67,12 +67,13 @@ test("legacy review is distinct from inclusion, a review flag and historical dat
   const card = element("cardsView").innerHTML;
   assert.match(card, />Included<\/span>/);
   assert.match(card, /Not flagged/);
-  assert.match(card, /Legacy record, unreviewed/);
-  assert.match(card, /Fields have not been reviewed against retained source bytes/);
+  assert.match(card, /Legacy record, no admission receipt/);
+  assert.match(card, /No change receipt exists under the current admission contract/);
   assert.match(card, /verification <time datetime="2026-09-01">2026-09-01<\/time>; check Not recorded/);
-  assert.match(element("tableView").innerHTML, /Legacy record, unreviewed/);
+  assert.match(element("tableView").innerHTML, /Legacy record, no admission receipt/);
   assert.match(element("tableView").innerHTML, /2026-09-01/);
-  assert.doesNotMatch(card, /Verified seed/);
+  assert.match(card, /Earlier reviews may exist/);
+  assert.doesNotMatch(card, /Verified seed|Fields have not been reviewed/);
   const options = element("reviewFilter").options.map(o => [o.text, o.value]);
   assert.deepEqual(options, [["All review flags", "all"], ["Not flagged", "no"], ["Flagged for review", "yes"]]);
   element("reviewFilter").emit("change", "yes");

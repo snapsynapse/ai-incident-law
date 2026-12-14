@@ -2,8 +2,6 @@ name: Record age diagnostic
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "47 13 * * 1"
 
 permissions:
   contents: read

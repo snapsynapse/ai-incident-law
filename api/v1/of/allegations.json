@@ -889,52 +889,6 @@
         }
       ],
       "@type": "of:Allegation",
-      "@id": "https://aiincidentlaw.org/allegation/aiel-2026-019-allegation.json",
-      "id": "aiel-2026-019-allegation",
-      "text": "Plaintiff, a 24-year IBM veteran, alleges an algorithmic hiring/rehire screening tool blocked his rehire at age 48, constituting age discrimination. Filed as Swanson v. International Business Machines Corporation in the Western District of Texas on 2026-05-23. The precise technical nature of the tool (machine-learning vs. rules-based) is not yet established on the public record.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
-      "related_to": "https://aiincidentlaw.org/incident/aiel-2026-019#ai-system",
-      "related_to_party": [
-        "https://aiincidentlaw.org/party/aiel-2026-019-deployer.json"
-      ],
-      "ai_system_name": "Unnamed IBM algorithmic hiring/rehire screening tool",
-      "deployer": "International Business Machines Corporation",
-      "domain": "employment",
-      "error_type": "discriminatory output",
-      "canonical_source_conflicted": "ADEA and applicant-specific rehire eligibility records",
-      "mitigation_gap": "Alleged absence of meaningful human review of an automated rehire-eligibility screen and no disparate-impact safeguard against age-based exclusion.",
-      "reliance_or_harm": "Plaintiff alleges denial of rehire after 24 years of prior IBM employment, attributed to an automated screen.",
-      "ai_incident_law_record_id": "AIEL-2026-019",
-      "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
-      "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382",
-      "evidence_type": "primary record",
-      "verified": "2026-06-01",
-      "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
-    },
-    {
-      "@context": [
-        "https://obligationfirst.org/v1/context.jsonld",
-        {
-          "ail": "https://aiincidentlaw.org/vocab/",
-          "id": "ail:id",
-          "ai_incident_law_record_id": "ail:recordId",
-          "matter_type": "ail:matterType",
-          "filing_status": "ail:filingStatus",
-          "ai_system_name": "ail:aiSystemName",
-          "deployer": "ail:deployer",
-          "domain": "ail:domain",
-          "error_type": "ail:errorType",
-          "canonical_source_conflicted": "ail:canonicalSourceConflicted",
-          "mitigation_gap": "ail:mitigationGap",
-          "reliance_or_harm": "ail:relianceOrHarm",
-          "projection_basis": "ail:projectionBasis",
-          "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
-        }
-      ],
-      "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-020-allegation.json",
       "id": "aiel-2026-020-allegation",
       "text": "CNN (a Warner Bros. Discovery subsidiary) sued Perplexity AI in the Southern District of New York (No. 1:26-cv-04427, filed 2026-05-28; jury demanded). The complaint alleges a two-stage harm: at the input stage, Perplexity’s \"PerplexityBot\" and \"Perplexity-User\" crawlers copy CNN content (over 17,000 works) to build an \"AI-First\" search index; at the output stage, Perplexity’s GenAI products (answer engine, enterprise chatbot, APIs, Comet browser) generate verbatim or substantially similar reproductions. CNN brings Copyright Act (17 U.S.C. § 101 et seq.) and Lanham Act claims, the latter including \"confabulated or ‘hallucinated’ content that Perplexity falsely attributes to CNN.\"",

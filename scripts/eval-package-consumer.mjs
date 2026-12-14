@@ -125,12 +125,15 @@ try {
     { jsonrpc: "2.0", id: 5, method: "tools/call", params: { name: "get_obligation_first_record", arguments: { kind: "proceedings", id: "aiel-2024-001-proceeding" } } },
     { jsonrpc: "2.0", id: 6, method: "tools/call", params: { name: "get_obligation_first_record", arguments: { kind: "unknown", id: "missing" } } },
     { jsonrpc: "2.0", id: 7, method: "tools/call", params: { name: "get_record", arguments: { id: "missing" } } },
+    { jsonrpc: "2.0", id: 8, method: "tools/call", params: { name: "get_staleness_report", arguments: { dataset: "global", limit: 1 } } },
+    { jsonrpc: "2.0", id: 9, method: "tools/call", params: { name: "get_obligation_first_record", arguments: { kind: "proceedings", id: "aiel-2026-019-proceeding" } } },
+    { jsonrpc: "2.0", id: 10, method: "tools/call", params: { name: "get_obligation_first_record", arguments: { kind: "tombstones", id: "aiel-2026-019-proceeding" } } },
   ].map(message => JSON.stringify(message)).join("\n") + "\n";
   const mcp = run(process.execPath, [path.join(installedRoot, "scripts", "mcp-server.js")], {
     cwd: consumerDir,
     input: mcpInput,
   });
-  const [initialized, listed, discovered, source, projection, badKind, unknownId] = readResponses(mcp.stdout);
+  const [initialized, listed, discovered, source, projection, badKind, unknownId, age, retired, notice] = readResponses(mcp.stdout);
   assert.equal(initialized.result.serverInfo.name, installedPackage.name);
   assert.equal(initialized.result.serverInfo.version, installedPackage.version);
   assert.equal(listed.result.tools.length, 8, "installed MCP tool inventory changed");
@@ -143,10 +146,19 @@ try {
   const payload = response => JSON.parse(response.result.content[0].text);
   assert.equal(payload(source).data.error_id, "AIEL-2024-001");
   assert.equal(payload(projection).data["@type"], "of:Proceeding");
+  assert.equal(payload(retired).error, "not_found");
+  assert.equal(payload(notice).data["@type"], "of:Tombstone");
+  assert.equal(payload(notice).data.former_type, "of:Proceeding");
+  assert.equal(payload(notice).data.admission_status, "legacy-unreviewed");
   assert.equal(badKind.result.isError, true);
   assert.equal(payload(badKind).error, "invalid_input");
   assert.equal(unknownId.result.isError, true);
   assert.equal(payload(unknownId).error, "not_found");
+  const [candidate] = payload(age).data;
+  assert.equal(candidate.date_field, "last_checked_date");
+  assert.equal(candidate.age_reference_date, candidate.last_checked_date);
+  assert.equal(candidate.last_verified_date, null);
+  assert.equal(candidate.verification_date, null);
 
   console.log(JSON.stringify({
     status: "pass",

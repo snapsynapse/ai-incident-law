@@ -20,45 +20,18 @@
       "filing_date_source": "ail:filingDateSource"
     }
   ],
-  "@type": "of:Proceeding",
+  "@type": "of:Tombstone",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-019-proceeding.json",
   "id": "aiel-2026-019-proceeding",
-  "title": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382",
-  "filed_date": "2026-05-23",
-  "filing_date_source": "2026-05-23",
-  "heardBy": [
-    "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-texas.json"
-  ],
-  "jurisdiction": {
-    "@type": "of:Jurisdiction",
-    "territorial_scope": [
-      "us-tx"
-    ],
-    "institutional_scope": [
-      "U.S. District Court, Western District of Texas"
-    ]
-  },
-  "territorial_scope": [
-    "us-tx"
-  ],
-  "institutional_scope": [
-    "U.S. District Court, Western District of Texas"
-  ],
-  "parties": [
-    "https://aiincidentlaw.org/party/aiel-2026-019-deployer.json"
-  ],
-  "hasAllegation": [
-    "https://aiincidentlaw.org/allegation/aiel-2026-019-allegation.json"
-  ],
-  "hasDetermination": [],
+  "deprecated": true,
+  "former_type": "of:Proceeding",
+  "notes": "AIEL-2026-019 is a historical lead only in the 2026-09-30 edition. The filing remains in the historical record. Withdrawing this incident projection makes no claim about the case's disposition. The verification date belongs to the historical record.",
   "source": "https://courtlistener.com/docket/73387361/swanson-v-international-business-machines-corporation/",
   "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382",
   "evidence_type": "primary record",
   "verified": "2026-06-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
+  "projection_basis": "curated-retirement",
   "admission_status": "legacy-unreviewed",
-  "ai_incident_law_record_id": "AIEL-2026-019",
-  "matter_type": "federal lawsuit",
-  "filing_status": "filed"
+  "ai_incident_law_record_id": "AIEL-2026-019"
 }

@@ -75,17 +75,16 @@ CI (`validate.yml`) runs the build, URL-policy tests/evals, checks out sibling `
 
 ## Current state
 
-- Released version 0.4.4. Verify publication state at
+- Verify the published version and delivery state at
   https://aiincidentlaw.org/design/publication-state.json rather than inferring it from
   this file or from `package.json`.
 - Corpus at 2026-09-22: 72 `included`, 30 `review`, 23 `global`. Treat these as a dated
   observation and read `data/data.json` for the current figures.
 - 48 of the 72 included records remain `legacy-unreviewed` (24 have review receipts),
-  meaning their fields were frozen at the pre-contract baseline and never reviewed against
-  retained source bytes. This is the corpus's largest outstanding debt and it is disclosed
-  rather than hidden: both the MCP dataset tools and the graph tools report
+  meaning they have no change receipt under the current contract. Earlier reviews may exist.
+  Both the MCP dataset tools and the graph tools report
   `admission_status` per record.
-- Open steward decisions and known gaps live in `ROADMAP.md`. Four candidates are held on
+- Q3 edition decisions and known gaps live in `ROADMAP.md`. Four candidates are held on
   sourcing alone behind CAPTCHA-walled or failing court hosts, and two access blockers
   (CanLII, SAFLII) need credentials only the maintainer can obtain.
 - Frozen since 2026-11-18 (INTENT.md "Frozen operating state"); narrow evidence-backed corrections only.

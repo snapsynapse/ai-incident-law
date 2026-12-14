@@ -28,6 +28,13 @@ test("report distinguishes verified dates, checked dates, missing dates, invalid
   const byId = Object.fromEntries(report.records.map((row) => [row.id, row]));
   assert.deepEqual([byId.verified.date_field, byId.verified.days_stale, byId.verified.bucket], ["last_verified_date", 180, "aging (91-180d)"]);
   assert.deepEqual([byId.checked.date_field, byId.checked.days_stale], ["last_checked_date", 90]);
+  assert.equal(byId.verified.verification_date, "2025-07-05");
+  assert.equal(byId.checked.verification_date, null);
+  assert.equal(byId.checked.age_reference_date, "2025-10-03");
+  const old = createReport({ datasets: { review: { records: [
+    { candidate_id: "check-only", last_checked_date: "2025-07-04" }
+  ] } } }, { asOf: "2026-01-01" });
+  assert.match(formatText(old), /last_checked_date=2025-07-04/);
   assert.deepEqual([byId.missing.date_status, byId.missing.bucket], ["missing", "undated"]);
   assert.deepEqual([byId.invalid.date_status, byId.invalid.bucket], ["invalid", "invalid date"]);
   assert.deepEqual([byId.future.date_status, byId.future.days_stale, byId.future.bucket], ["future", -1, "future date"]);
@@ -49,11 +56,11 @@ test("arguments reject invalid calendar dates, duplicate dates, duplicate JSON f
   }
 });
 
-test("scheduled workflow retains the diagnostic-only reporting contract", async () => {
+test("manual-only workflow retains the diagnostic-only reporting contract", async () => {
   const workflow = await readFile(new URL("../.github/workflows/staleness-report.yml", import.meta.url), "utf8");
   const script = await readFile(new URL("../scripts/staleness-report.mjs", import.meta.url), "utf8");
   assert.match(workflow, /workflow_dispatch:/);
-  assert.match(workflow, /cron: "47 13 \* \* 1"/);
+  assert.doesNotMatch(workflow, /^(?:\s+schedule:|\s+- cron:)/m);
   assert.match(workflow, /group: record-age-diagnostic/);
   assert.match(workflow, /cancel-in-progress: false/);
   assert.match(workflow, /timeout-minutes: 5/);
