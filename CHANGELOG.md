@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- Corrected the outcome in Torres Campos v. Munoz (AIEL-2026-032). The court
+  affirmed the family court order and separately sanctioned counsel $5,000.
+  The March 13 modification left the judgment unchanged. The record now
+  distinguishes counsel’s use of AI tools from uncertain attribution of the
+  fictitious citations. Confidence is medium. The [retained opinion and
+  modification](data/admission/raw/aiel-2026-032/campos-modifying-order.txt)
+  support the correction. The original verification date is unchanged.
+
 ### Added
 - Publication evidence for 0.4.5: npm, MCP Registry, GitHub tag and GitHub Release
   observations under `design/provider-evidence/`, the published MCP snapshot, and

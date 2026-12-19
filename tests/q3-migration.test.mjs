@@ -2,12 +2,13 @@
 // a baseline writer or substitute the candidate for the owner's Git history.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { historicalProjection } from "../scripts/build-obligation-first.mjs";
+import { retireSwanson } from "../scripts/lib/swanson-retirement.mjs";
+import { historicalProjection, loadRetirementPlan } from "../scripts/build-obligation-first.mjs";
 import { loadInputs } from "../scripts/review-edition.mjs";
 import { prepare } from "../scripts/prepare-q3-graph.mjs";
 
@@ -40,16 +41,26 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "--baseline", fixture("of-identifier-continuity")]);
 
   const records = (await loadRecordDir(recordsDir, { root: recordsDir })).map(e => e.record);
-  // Rebuild the predecessor independently so the transition stays testable
-  // after the new graph itself becomes the owner comparison in Git.
-  const historical = Object.values(historicalProjection(...loadInputs())).flat();
-  const originalDir = path.join(temp, "historical");
-  mkdirSync(originalDir);
-  for (const row of historical) {
-    writeFileSync(path.join(originalDir, row.id + ".json"), JSON.stringify(row), { flag: "wx" });
+  // Replay both immutable sides of the retirement from its actual parent.
+  // Later source corrections must never become the historical evidence.
+  const predecessor = "fa6d8bf4a23564e69188c4da37a59e0d86c3e650";
+  const frozen = file => JSON.parse(execFileSync("git", ["show",
+    predecessor + ":" + file], { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
+  const historical = historicalProjection(frozen("data/data.json"), frozen("data/admission/receipts.json"));
+  const retired = retireSwanson(historical, loadRetirementPlan());
+  async function snapshot(graph, name) {
+    const dir = path.join(temp, name);
+    mkdirSync(dir);
+    for (const row of Object.values(graph).flat()) {
+      writeFileSync(path.join(dir, row.id + ".json"), JSON.stringify(row), { flag: "wx" });
+    }
+    return buildAdopterFingerprint({ recordsDir: dir, profilePath });
   }
-  const before = await buildAdopterFingerprint({ recordsDir: originalDir, profilePath });
+  const before = await snapshot(historical, "historical");
+  const withdrawal = await snapshot(retired, "withdrawal");
   assert.equal(digest(before), "e000247d7b17fe9ee9705030e2ee09b0b7ca33647a1413ce690685fc45fb050d");
+  assert.equal(digest(withdrawal), "ce00ed088b845d3833fada0aa096ff91df8d5981e90af9c145cbc4a5ade3b6c4");
+  const originalDir = path.join(temp, "historical");
   const emitted = (await loadRecordDir(originalDir, { root: originalDir })).map(e => e.record);
   const prior = makeScopeBaseline(emitted, read(profilePath), read(fixture("of-scope-inventory")));
   assert.equal(scopeDigest(prior), "ba6b54e1c658dd30c6f5503543b5e64e075ea201e72be45bd62d4a6efccfd849");
@@ -74,19 +85,30 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const actual = await buildAdopterFingerprint({ recordsDir, profilePath });
   assert.equal(actual.records.total, 357);
   assert.deepEqual(actual, read(expectedPath));
-  assert.equal(digest(actual), "ce00ed088b845d3833fada0aa096ff91df8d5981e90af9c145cbc4a5ade3b6c4");
   assert.deepEqual(actual.provenance_dates, before.provenance_dates);
-  const changes = relationshipChanges(before, actual);
+  const changes = relationshipChanges(before, withdrawal);
   assert.equal(changes.length, 6);
   assert.ok(changes.every(c => c.new_targets.length === 0));
-  assert.deepEqual(relationshipChanges(actual, before), [], "no new edges");
+  assert.deepEqual(relationshipChanges(withdrawal, before), [], "no new edges");
+
+  // Only the remedy narrative and five source qualifications may differ
+  // from the retired graph. Derive their values from the admitted inputs.
+  const [data, receipts] = loadInputs();
+  const campos = data.datasets.included.records.find(row => row.error_id === "AIEL-2026-032");
+  const limits = receipts.records["included/AIEL-2026-032"].unresolved;
+  const corrected = structuredClone(withdrawal);
+  const decision = "https://aiincidentlaw.org/determination/aiel-2026-032-determination.json";
+  corrected.nested_semantics[decision].remedy.notes = campos.notes_on_resolution;
+  const affected = Object.values(corrected.provenance_claims).filter(c => c.source === campos.public_record_link);
+  assert.equal(affected.length, 5);
+  for (const claim of affected) claim.source_review_unresolved = limits;
+  assert.deepEqual(actual, corrected);
   const checked = await checkRelationshipMigrations({ expectedPath, recordsDir, actual });
   const base = process.env.SOURCE_ADMISSION_BASE || "HEAD";
   const committed = JSON.parse(execFileSync("git", ["show", base + ":tests/fixtures/of-contract-fingerprint.json"],
     { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
-  const transitioning = digest(committed) === digest(before);
-  if (!transitioning) assert.deepEqual(committed, actual);
-  assert.equal(checked.changes, transitioning ? 6 : 0);
+  assert.ok([digest(withdrawal), digest(actual)].includes(digest(committed)), "Land the retirement separately");
+  assert.equal(checked.changes, 0);
   const wrong = { ...actual, exact_edges: actual.exact_edges.slice(1) };
   await assert.rejects(checkRelationshipMigrations({ expectedPath, recordsDir, actual: wrong }),
     /Only the six reviewed|Unreviewed AIL candidate fingerprint|migration receipt/i);
@@ -109,8 +131,14 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   }
   assert.deepEqual(after, permitted);
   assert.deepEqual(relationshipChanges(actual, after), []);
-  if (transitioning) {
-    await assert.rejects(checkRelationshipMigrations({ expectedPath, recordsDir: dir, actual: after }),
-      /Unreviewed AIL record content or path/);
+  // Neither the native correction nor the later date preview can travel
+  // under the previous six-edge exception, even with a refreshed fingerprint.
+  for (const candidate of [recordsDir, dir]) {
+    const combined = spawnSync(process.execPath, [
+      path.resolve(of, "scripts/check-adopter-fingerprint.mjs"), "--records", candidate,
+      "--profile", profilePath, "--expected", expectedPath
+    ], { cwd: root, encoding: "utf8", env: { ...process.env, CI: "true", SOURCE_ADMISSION_BASE: predecessor } });
+    assert.equal(combined.status, 1);
+    assert.match(combined.stderr, /Swanson withdrawal cannot change data\/data\.json/);
   }
 });

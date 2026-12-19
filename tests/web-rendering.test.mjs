@@ -145,3 +145,14 @@ test("empty search and Reset preserve ordinary recovery", () => {
   assert.equal(element("searchInput").value, "");
   assert.equal(element("resultCount").textContent, "Showing 125 of 125 records");
 });
+
+test("Torres Campos search shows affirmance and keeps the AI qualification", () => {
+  const { element } = browser();
+  element("searchInput").emit("input", "AIEL-2026-032");
+  assert.match(element("resultCount").textContent, /^Showing 1 of /);
+  const card = element("cardsView").innerHTML;
+  assert.match(card, /affirms family court order.*\$5,000/);
+  assert.match(card, /attribution not determined/);
+  assert.match(card, /payment, State Bar reporting and any later discipline were not verified/);
+  assert.doesNotMatch(card + element("tableView").innerHTML, /reversed|AI-hallucinated|admitted-ai|referral confirmed/i);
+});
