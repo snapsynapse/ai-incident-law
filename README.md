@@ -207,6 +207,7 @@ This is a reviewability and trust-boundary artifact, not a safety claim. Agents 
 - [SECURITY.md](SECURITY.md) documents private security reporting expectations.
 - [ROADMAP.md](ROADMAP.md) records the frozen state, the bounded correction queue and dormant pre-freeze proposals.
 - [docs/data-schema.md](docs/data-schema.md) documents the dataset structure and field intent.
+- [docs/ruml-adjudicative-evidence.md](docs/ruml-adjudicative-evidence.md) explains, with a synthetic example, what evidence must exist before an adjudicative record connects to an obligation represented by a RUML rulemap.
 - [docs/methodology.html](https://aiincidentlaw.org/docs/methodology.html) summarizes public corpus scope, admission criteria, source policy, freshness, and exclusions.
 - [.well-known/assistant-guide.txt](.well-known/assistant-guide.txt) documents bounded assistant maintainer and query instructions using the GuideCheck Human-Verifiable Assistant Guide profile.
 - [validate.yml](.github/workflows/validate.yml) runs the build and validation pipeline on pushes and pull requests.

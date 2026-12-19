@@ -17,6 +17,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   support the correction. The original verification date is unchanged.
 
 ### Added
+- Documentation of what evidence must exist before a proceeding, allegation or
+  determination connects to an obligation represented by a RUML rulemap
+  ([docs/ruml-adjudicative-evidence.md](docs/ruml-adjudicative-evidence.md)). It uses a wholly
+  synthetic example, including a negative case where a true RUML result produces no
+  Determination. No records, sources or dates changed.
 - Publication evidence for 0.4.5: npm, MCP Registry, GitHub tag and GitHub Release
   observations under `design/provider-evidence/`, the published MCP snapshot, and
   `design/publication-state.json` updated to the verified 0.4.5 state.
