@@ -15,7 +15,7 @@ if (!obligationFirstDir) {
 const args = [path.join(obligationFirstDir, checker), "--records", path.join(root, "api", "v1", "of", "records"), "--baseline", path.join(root, "tests", "fixtures", "of-identifier-continuity.json")];
 if (process.argv.includes("--write-baseline")) {
   const version = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8")).version;
-  args.push("--write-baseline", "--adopter", "AI Incident Law", "--release", `v${version}`);
+  args.push("--write-baseline", "--adopter", "https://aiincidentlaw.org/", "--release", `v${version}`);
 }
 const result = spawnSync(process.execPath, args, { cwd: root, stdio: "inherit" });
 if (result.error || result.signal || !Number.isInteger(result.status)) {
