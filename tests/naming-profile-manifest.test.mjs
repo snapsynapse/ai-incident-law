@@ -14,6 +14,19 @@ test("current naming-profile manifest matches its exact canonical bytes", () => 
   assert.doesNotThrow(() => validateNamingProfileManifest(profile, manifest));
 });
 
+test("Tombstones retain their original public paths without accepting unrelated routes", () => {
+  const naming = JSON.parse(profile);
+  const pattern = new RegExp(naming.entities.Tombstone["void:uriRegexPattern"]);
+  const { tombstones } = JSON.parse(readFileSync(new URL("../api/v1/of/tombstones.json", import.meta.url)));
+  for (const type of ["of:Party", "of:Proceeding", "of:Allegation"]) {
+    assert(tombstones.some(row => row.former_type === type));
+  }
+  for (const row of tombstones) assert.match(row["@id"], pattern);
+  for (const invalid of ["term/x.json", "party/x.json.bak", "allegation/other/x.json"]) {
+    assert.doesNotMatch(naming.adopter + invalid, pattern);
+  }
+});
+
 for (const [key, value] of Object.entries({
   "profile-version": "1.1.0",
   "spec-version-range": ">=0.4.0, <0.6.0",

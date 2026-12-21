@@ -48,13 +48,16 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     predecessor + ":" + file], { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
   const historical = historicalProjection(frozen("data/data.json"), frozen("data/admission/receipts.json"));
   const retired = retireSwanson(historical, loadRetirementPlan());
+  // Freeze the profile version with the graph. Current exports still use profilePath.
+  const historicalProfile = path.join(temp, "historical-profile.jsonld");
+  writeFileSync(historicalProfile, JSON.stringify(frozen(".well-known/obligation-first-naming-profile.jsonld")));
   async function snapshot(graph, name) {
     const dir = path.join(temp, name);
     mkdirSync(dir);
     for (const row of Object.values(graph).flat()) {
       writeFileSync(path.join(dir, row.id + ".json"), JSON.stringify(row), { flag: "wx" });
     }
-    return buildAdopterFingerprint({ recordsDir: dir, profilePath });
+    return buildAdopterFingerprint({ recordsDir: dir, profilePath: historicalProfile });
   }
   const before = await snapshot(historical, "historical");
   const withdrawal = await snapshot(retired, "withdrawal");
@@ -62,7 +65,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.equal(digest(withdrawal), "ce00ed088b845d3833fada0aa096ff91df8d5981e90af9c145cbc4a5ade3b6c4");
   const originalDir = path.join(temp, "historical");
   const emitted = (await loadRecordDir(originalDir, { root: originalDir })).map(e => e.record);
-  const prior = makeScopeBaseline(emitted, read(profilePath), read(fixture("of-scope-inventory")));
+  const prior = makeScopeBaseline(emitted, read(historicalProfile), read(fixture("of-scope-inventory")));
   assert.equal(scopeDigest(prior), "ba6b54e1c658dd30c6f5503543b5e64e075ea201e72be45bd62d4a6efccfd849");
   const ids = new Set([
     "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-texas.json",
@@ -91,8 +94,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.ok(changes.every(c => c.new_targets.length === 0));
   assert.deepEqual(relationshipChanges(withdrawal, before), [], "no new edges");
 
-  // Only the remedy narrative and five source qualifications may differ
-  // from the retired graph. Derive their values from the admitted inputs.
+  // Derive the remedy narrative and five source qualifications from admitted inputs.
   const [data, receipts] = loadInputs();
   const campos = data.datasets.included.records.find(row => row.error_id === "AIEL-2026-032");
   const limits = receipts.records["included/AIEL-2026-032"].unresolved;
@@ -102,12 +104,15 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const affected = Object.values(corrected.provenance_claims).filter(c => c.source === campos.public_record_link);
   assert.equal(affected.length, 5);
   for (const claim of affected) claim.source_review_unresolved = limits;
+  const beforeProfileCorrection = digest(corrected);
+  assert.equal(corrected.naming_profile_version, "2.0.0");
+  corrected.naming_profile_version = "2.0.1";
   assert.deepEqual(actual, corrected);
   const checked = await checkRelationshipMigrations({ expectedPath, recordsDir, actual });
   const base = process.env.SOURCE_ADMISSION_BASE || "HEAD";
   const committed = JSON.parse(execFileSync("git", ["show", base + ":tests/fixtures/of-contract-fingerprint.json"],
     { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
-  assert.ok([digest(withdrawal), digest(actual)].includes(digest(committed)), "Land the retirement separately");
+  assert.ok([digest(withdrawal), beforeProfileCorrection, digest(actual)].includes(digest(committed)), "Land the retirement separately");
   assert.equal(checked.changes, 0);
   const wrong = { ...actual, exact_edges: actual.exact_edges.slice(1) };
   await assert.rejects(checkRelationshipMigrations({ expectedPath, recordsDir, actual: wrong }),
