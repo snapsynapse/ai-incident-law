@@ -1,0 +1,33 @@
+{
+  "level": 2,
+  "profile": ".well-known/obligation-first-naming-profile.jsonld",
+  "profileManifest": ".well-known/obligation-first-naming-profile-manifest.txt",
+  "baseline": "tests/fixtures/of-identifier-continuity.json",
+  "apiDir": "api/v1/of",
+  "kinds": [
+    "authorities",
+    "parties",
+    "proceedings",
+    "allegations",
+    "determinations",
+    "tombstones"
+  ],
+  "companions": {
+    "root": ".",
+    "dirs": {
+      "authorities": "authority",
+      "parties": "party",
+      "proceedings": "proceeding",
+      "allegations": "allegation",
+      "determinations": "determination"
+    }
+  },
+  "deprecated": {
+    "notApplicable": "Deprecated records included inline."
+  },
+  "tombstones": "included",
+  "layout": {
+    "individual": "stem",
+    "tombstones": "former-type"
+  }
+}
