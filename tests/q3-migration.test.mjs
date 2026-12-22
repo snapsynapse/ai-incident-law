@@ -87,7 +87,12 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
 
   const actual = await buildAdopterFingerprint({ recordsDir, profilePath });
   assert.equal(actual.records.total, 357);
-  assert.deepEqual(actual, read(expectedPath));
+  const publishedDir = path.join(root, "api/v1/of/records");
+  const published = await buildAdopterFingerprint({ recordsDir: publishedDir, profilePath });
+  assert.equal(published.records.total, 360);
+  assert.deepEqual(published, read(expectedPath));
+  assert.deepEqual(relationshipChanges(actual, published), []);
+  assert.equal(relationshipChanges(published, actual).length, 3);
   assert.deepEqual(actual.provenance_dates, before.provenance_dates);
   const changes = relationshipChanges(before, withdrawal);
   assert.equal(changes.length, 6);
@@ -108,14 +113,14 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.equal(corrected.naming_profile_version, "2.0.0");
   corrected.naming_profile_version = "2.0.1";
   assert.deepEqual(actual, corrected);
-  const checked = await checkRelationshipMigrations({ expectedPath, recordsDir, actual });
+  const checked = await checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: published });
   const base = process.env.SOURCE_ADMISSION_BASE || "HEAD";
   const committed = JSON.parse(execFileSync("git", ["show", base + ":tests/fixtures/of-contract-fingerprint.json"],
     { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
-  assert.ok([digest(withdrawal), beforeProfileCorrection, digest(actual)].includes(digest(committed)), "Land the retirement separately");
+  assert.ok([digest(withdrawal), beforeProfileCorrection, digest(actual), digest(published)].includes(digest(committed)), "Land the retirement separately");
   assert.equal(checked.changes, 0);
-  const wrong = { ...actual, exact_edges: actual.exact_edges.slice(1) };
-  await assert.rejects(checkRelationshipMigrations({ expectedPath, recordsDir, actual: wrong }),
+  const wrong = { ...published, exact_edges: published.exact_edges.slice(1) };
+  await assert.rejects(checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: wrong }),
     /Only the six reviewed|Unreviewed AIL candidate fingerprint|migration receipt/i);
 
   // Filing claims change only after retirement. Do not pass the second

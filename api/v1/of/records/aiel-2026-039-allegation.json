@@ -1,0 +1,34 @@
+{
+  "@context": [
+    "https://obligationfirst.org/v1/context.jsonld",
+    {
+      "ail": "https://aiincidentlaw.org/vocab/",
+      "id": "ail:id",
+      "ai_incident_law_record_id": "ail:recordId",
+      "matter_type": "ail:matterType",
+      "filing_status": "ail:filingStatus",
+      "ai_system_name": "ail:aiSystemName",
+      "deployer": "ail:deployer",
+      "domain": "ail:domain",
+      "error_type": "ail:errorType",
+      "canonical_source_conflicted": "ail:canonicalSourceConflicted",
+      "mitigation_gap": "ail:mitigationGap",
+      "reliance_or_harm": "ail:relianceOrHarm",
+      "projection_basis": "ail:projectionBasis",
+      "admission_status": "ail:admissionStatus",
+      "source_review_unresolved": "ail:sourceReviewUnresolved"
+    }
+  ],
+  "@type": "of:Tombstone",
+  "@id": "https://aiincidentlaw.org/allegation/aiel-2026-039-allegation.json",
+  "id": "aiel-2026-039-allegation",
+  "deprecated": true,
+  "former_type": "of:Allegation",
+  "replaced_by": [
+    "https://aiincidentlaw.org/allegation/aiel-2026-026-allegation.json"
+  ],
+  "projection_basis": "curated-retirement",
+  "asserted_by_adopter": "https://aiincidentlaw.org/",
+  "source": "https://github.com/snapsynapse/ai-incident-law/commit/fb770231c81ebeb91004a4bbdfd0f8156af25cdb",
+  "notes": "Duplicate AIEL-2026-039 merged into AIEL-2026-026. See CHANGELOG.md and owner commit fb77023."
+}

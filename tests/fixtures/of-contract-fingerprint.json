@@ -9,7 +9,7 @@
   "contexts": {
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 14,
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 60,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 283
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 286
   },
   "exact_edges": [
     [
@@ -381,6 +381,11 @@
       "https://aiincidentlaw.org/allegation/aiel-2026-038-allegation.json",
       "related_to_party",
       "https://aiincidentlaw.org/party/aiel-2026-038-deployer.json"
+    ],
+    [
+      "https://aiincidentlaw.org/allegation/aiel-2026-039-allegation.json",
+      "replaced_by",
+      "https://aiincidentlaw.org/allegation/aiel-2026-026-allegation.json"
     ],
     [
       "https://aiincidentlaw.org/allegation/aiel-2026-040-allegation.json",
@@ -1421,6 +1426,11 @@
       "https://aiincidentlaw.org/determination/aiel-2026-038-determination.json",
       "issuedBy",
       "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-alabama.json"
+    ],
+    [
+      "https://aiincidentlaw.org/determination/aiel-2026-039-determination.json",
+      "replaced_by",
+      "https://aiincidentlaw.org/determination/aiel-2026-026-determination.json"
     ],
     [
       "https://aiincidentlaw.org/determination/aiel-2026-040-determination.json",
@@ -2653,6 +2663,11 @@
       "https://aiincidentlaw.org/party/aiel-2026-038-deployer.json"
     ],
     [
+      "https://aiincidentlaw.org/proceeding/aiel-2026-039-proceeding.json",
+      "replaced_by",
+      "https://aiincidentlaw.org/proceeding/aiel-2026-026-proceeding.json"
+    ],
+    [
       "https://aiincidentlaw.org/proceeding/aiel-2026-040-proceeding.json",
       "hasAllegation",
       "https://aiincidentlaw.org/allegation/aiel-2026-040-allegation.json"
@@ -3333,7 +3348,7 @@
       "https://aiincidentlaw.org/party/aiel-2026-073-deployer.json"
     ]
   ],
-  "exact_edges_sha256": "8db3b3e218cff0aab7a7e35497ef257e03a6e76fea0dfaecc1d47fed58d6efe6",
+  "exact_edges_sha256": "1078951c44a9a710caea8fbe236b030cef2e2c9c6dbfcddf1771d16ac5ec2a9c",
   "field_coverage": {
     "of:Allegation": {
       "@context": {
@@ -3910,81 +3925,86 @@
     "of:Tombstone": {
       "@context": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
       },
       "@id": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
       },
       "@type": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
       },
       "admission_status": {
-        "missing": 0,
+        "missing": 3,
         "populated": 12,
         "present": 12
       },
       "ai_incident_law_record_id": {
-        "missing": 0,
+        "missing": 3,
         "populated": 12,
         "present": 12
       },
       "asserted_by_adopter": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
       },
       "deprecated": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
       },
       "evidence_type": {
-        "missing": 0,
+        "missing": 3,
         "populated": 12,
         "present": 12
       },
       "former_type": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
       },
       "id": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
       },
       "notes": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
       },
       "projection_basis": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
+      },
+      "replaced_by": {
+        "missing": 12,
+        "populated": 3,
+        "present": 3
       },
       "source": {
         "missing": 0,
-        "populated": 12,
-        "present": 12
+        "populated": 15,
+        "present": 15
       },
       "source_locator": {
-        "missing": 0,
+        "missing": 3,
         "populated": 12,
         "present": 12
       },
       "source_review_unresolved": {
-        "missing": 8,
+        "missing": 11,
         "populated": 4,
         "present": 4
       },
       "verified": {
-        "missing": 0,
+        "missing": 3,
         "populated": 12,
         "present": 12
       }
@@ -4018,13 +4038,13 @@
       "ids_sha256": "a11dc07f646b501b226ad6105fb06cad29b85f85f7dd625c1a9bcba91371d1f1"
     },
     "of:Tombstone": {
-      "count": 12,
-      "file_names_sha256": "3ee81248e22d558ef45d7146971702802efc287c4fd74a9d2cc2d3b44fac4a32",
-      "ids_sha256": "9454e98b3b310cecb11e9f6465973fe16cd6e097430ac1e34fdca753bfa47ec6"
+      "count": 15,
+      "file_names_sha256": "a553e66f08ee21ede359344c22e9c5ddf652f170881c7c2a05a71058dc47fb12",
+      "ids_sha256": "f9daedb18ad4f0989302398ee60e5bc441a43bf710bd923bdeeb4a8842dcc195"
     }
   },
   "jurisdiction_shapes": {
-    "missing": 154,
+    "missing": 157,
     "object:of:Jurisdiction": 203
   },
   "naming_profile_entities": [
@@ -4847,6 +4867,11 @@
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
       "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
+    },
+    "https://aiincidentlaw.org/allegation/aiel-2026-039-allegation.json": {
+      "asserted_by_adopter": "https://aiincidentlaw.org/",
+      "projection_basis": "curated-retirement",
+      "source": "https://github.com/snapsynapse/ai-incident-law/commit/fb770231c81ebeb91004a4bbdfd0f8156af25cdb"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-040-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -6176,6 +6201,11 @@
       "projection_basis": "legacy-filing-status-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
       "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
+    },
+    "https://aiincidentlaw.org/determination/aiel-2026-039-determination.json": {
+      "asserted_by_adopter": "https://aiincidentlaw.org/",
+      "projection_basis": "curated-retirement",
+      "source": "https://github.com/snapsynapse/ai-incident-law/commit/fb770231c81ebeb91004a4bbdfd0f8156af25cdb"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-040-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -7541,6 +7571,11 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
       "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
     },
+    "https://aiincidentlaw.org/proceeding/aiel-2026-039-proceeding.json": {
+      "asserted_by_adopter": "https://aiincidentlaw.org/",
+      "projection_basis": "curated-retirement",
+      "source": "https://github.com/snapsynapse/ai-incident-law/commit/fb770231c81ebeb91004a4bbdfd0f8156af25cdb"
+    },
     "https://aiincidentlaw.org/proceeding/aiel-2026-040-proceeding.json": {
       "admission_status": "legacy-unreviewed",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
@@ -8194,9 +8229,9 @@
       "of:Determination": 68,
       "of:Party": 71,
       "of:Proceeding": 73,
-      "of:Tombstone": 12
+      "of:Tombstone": 15
     },
-    "total": 357
+    "total": 360
   },
   "relations": {
     "anchors": {
@@ -8269,6 +8304,13 @@
         "aiincidentlaw.org": 71
       }
     },
+    "replaced_by": {
+      "edges": 3,
+      "sources": 3,
+      "target_hosts": {
+        "aiincidentlaw.org": 3
+      }
+    },
     "sameAs": {
       "edges": 34,
       "sources": 34,
@@ -8284,21 +8326,21 @@
       "values_sha256": "242a0d9f7404934f0e711008ce869aa5064f62ab291737302f7267637424bdc4"
     },
     "id": {
-      "records": 357,
-      "unique_values": 357,
-      "values_sha256": "543feb668daa07af145960e53989094354f2b3902273691058d93032c85789c7"
+      "records": 360,
+      "unique_values": 360,
+      "values_sha256": "925edb0a4ea50cf387eedbeb635179bc37f229e1e8270502eb9ad87c61a259d4"
     }
   },
   "tombstones": {
-    "count": 12,
+    "count": 15,
     "former_types": {
-      "of:Allegation": 1,
+      "of:Allegation": 2,
       "of:Authority": 7,
-      "of:Determination": 2,
+      "of:Determination": 3,
       "of:Party": 1,
-      "of:Proceeding": 1
+      "of:Proceeding": 2
     },
-    "replacement_edges": 0,
-    "replacements_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    "replacement_edges": 3,
+    "replacements_sha256": "c06a15bd94e8444e4593aa9818ea93c60bdfe0614f8a301df3c12258cdf51bc2"
   }
 }

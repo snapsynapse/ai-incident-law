@@ -164,7 +164,19 @@ for (const record of included) {
   else expectedAuthorityIds.add(String(record.jurisdiction || "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
 }
 const expectedAuthorities = expectedAuthorityIds.size;
-const expectedTombstones = retirement.retire.length + historical.reduce((count, record) => count + (record.legal_graph?.retired_identifiers || []).length, 0);
+for (const type of ["Proceeding", "Allegation", "Determination"]) {
+  const kind = type.toLowerCase();
+  const uri = n => `https://aiincidentlaw.org/${kind}/aiel-2026-${n}-${kind}.json`;
+  const notice = recordsById.get(uri("039"));
+  const successor = recordsById.get(uri("026"));
+  if (!byKind.tombstones.includes(notice) || notice?.["@type"] !== "of:Tombstone" ||
+      notice.deprecated !== true || notice.former_type !== "of:" + type ||
+      JSON.stringify(notice.replaced_by) !== JSON.stringify([uri("026")]) ||
+      successor?.["@type"] !== notice.former_type || successor.ai_incident_law_record_id !== "AIEL-2026-026") {
+    fail("Invalid duplicate replacement for " + uri("039"));
+  }
+}
+const expectedTombstones = 3 + retirement.retire.length + historical.reduce((count, record) => count + (record.legal_graph?.retired_identifiers || []).length, 0);
 
 if ((byKind.proceedings || []).length !== expectedProceedings) {
   fail(`proceeding count does not match legal graph projections: ${(byKind.proceedings || []).length} != ${expectedProceedings}`);
