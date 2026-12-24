@@ -69,7 +69,7 @@ test("build:of removes stale companion artifacts", async () => {
     await copyBuildInputs(fixture);
 
     const staleDir = path.join(fixture, "determination");
-    const staleFile = path.join(staleDir, "aiel-2026-039-determination.json");
+    const staleFile = path.join(staleDir, "obsolete-test-determination.json");
     const staleFlatDir = path.join(fixture, "api", "v1", "of", "records");
     const staleFlatFile = path.join(staleFlatDir, "stale.json");
     await mkdir(staleDir, { recursive: true });
