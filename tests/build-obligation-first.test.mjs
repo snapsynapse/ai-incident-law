@@ -319,7 +319,9 @@ test("reviewed citation claims preserve the speaker, ruling scope and existing l
   const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
   const expected = {
     "AIEL-2024-003": ["2023-09-09", "2024-01-30", /Second Circuit/, /Bourguignon/],
-    "AIEL-2026-042": ["2025-07-31", "2026-05-20", /Magistrate judge/i, /Berg/]
+    "AIEL-2026-042": ["2025-07-31", "2026-05-20", /Magistrate judge/i, /Berg/],
+    "AIEL-2026-072": ["2026-02-03", "2026-09-09", /District of Utah/, /BYU/],
+    "AIEL-2026-073": ["2026-01-27", "2026-09-02", /Central District of Illinois/, /Reyes/]
   };
   for (const [key, [event, issued, speaker, subject]] of Object.entries(expected)) {
     const native = data.datasets.included.records.find(r => r.error_id === key);
@@ -353,5 +355,27 @@ test("reviewed citation claims preserve the speaker, ruling scope and existing l
     assert.equal(ruling.projection_basis, "curated-legal-graph");
     assert.equal(ruling.summary, native.determination_summary);
     assert.equal(ruling.disposition, "confirmed");
+  }
+});
+
+test("BYU keeps individual acts distinct and Cole separates citation locations from errors", async () => {
+  const cases = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8")).datasets.included.records;
+  const byu = cases.find(row => row.error_id === "AIEL-2026-072");
+  assert.equal(byu.counsel_role, "joint counsel");
+  assert.match(byu.error_description, /Pehrson’s signature/);
+  assert.match(byu.mitigation_gap, /Clark reported no review before filing/);
+  assert.doesNotMatch(byu.deployer, /signing attorney/);
+  assert.match(byu.reliance_or_harm, /Pehrson to pay \$2,000 and Clark \$1,000/);
+  const cole = cases.find(row => row.error_id === "AIEL-2026-073");
+  assert.match(cole.error_description, /five paragraph locations.*four citation errors/);
+  assert.match(cole.determination_summary, /Reyes violated Rule 11/);
+  assert.doesNotMatch(cole.determination_summary, /injunctive|declaratory/);
+  for (const record of [byu, cole]) {
+    const authority = record.legal_graph.proceedings[0].heard_by[0];
+    for (const id of [authority, ...["allegation", "determination", "proceeding", "deployer"]
+      .map(kind => record.error_id.toLowerCase() + "-" + kind)]) {
+      const copy = JSON.parse(await readFile(path.join(ROOT, "api/v1/of/records", id + ".json"), "utf8"));
+      assert.doesNotMatch(copy.source_review_unresolved.join(" "), /no incident date/i);
+    }
   }
 });

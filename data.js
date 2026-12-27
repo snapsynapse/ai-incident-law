@@ -2618,24 +2618,24 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-072",
-          "error_title": "D. Utah penalizes two attorneys over briefing drafted with four generative AI tools",
-          "ai_system_name": "ClearBrief, Claude, ChatGPT and Gemini (named; admitted)",
-          "deployer": "Chad Pehrson (drafting attorney) and Robert S. Clark (signing attorney), counsel for Brigham Young University",
+          "error_title": "District of Utah sanctions BYU counsel over unverified citations in AI-assisted briefs",
+          "ai_system_name": "ClearBrief, Claude, ChatGPT and Gemini (reported by Chad Pehrson for drafting)",
+          "deployer": "Chad Pehrson (drafted and reported AI use) and Robert S. Clark (co-counsel, no prefiling review), counsel for Brigham Young University",
           "domain": "legal services",
           "error_type": "fabricated and misattributed authority",
-          "error_description": "Briefing filed for BYU contained errors and citations that appeared to be AI-hallucinated. At a show-cause hearing the drafting attorney stated that he relied on several AI models in drafting the briefing, naming ClearBrief, Claude, ChatGPT and Gemini. Before the show-cause order issued he had filed a notice of errata identifying and correcting twelve errors, and counsel had voluntarily refunded opposing counsel’s fees. The court found a Rule 11(b) violation as to both attorneys on their own admissions.",
-          "canonical_source_conflicted": "The holdings of cited authority, including Oxford Health Plans, which counsel cited for a proposition about evident partiality under 9 U.S.C. section 10(a)(2) that the case does not address",
-          "mitigation_gap": "Four separate AI tools were used in drafting and none of them, nor the signing attorney’s review, caught the fabricated and misattributed authority. The order draws no distinction between ClearBrief, a citation-checking product, and the three general-purpose models, and attributes all four to drafting rather than verification.",
-          "reliance_or_harm": "The court ordered the drafting attorney to complete two CLE courses on the ethical use of AI within six months, and ordered penalties paid to the court of $2,000 from Mr Pehrson and $1,000 from Mr Clark, with proof of payment within thirty days. The refund of opposing counsel’s fees was voluntary and preceded the order, so it is not a fee-shifting sanction.",
+          "error_description": "BYU’s February 3, 2026 opposition and reply bear Chad Pehrson’s signature and list Robert S. Clark as co-counsel. Pehrson’s May 22 errata attributed errors to insufficient citation checking. The July 30 show-cause order described at least ten corrections. The September 9 ruling reported twelve. At the hearing Pehrson said he drafted the briefs using ClearBrief, Claude, ChatGPT and Gemini. The court found both attorneys violated Rule 11(b) by failing to make a reasonable inquiry into the existence and accuracy of the authorities.",
+          "canonical_source_conflicted": "The court said the opposition relied on Oxford Health Plans for an issue of evident partiality it did not address and attributed another decision’s citation to a nonexistent Scandinavian Reinsurance case as cited.",
+          "mitigation_gap": "Pehrson acknowledged inadequate accuracy checks. Clark reported no review before filing. The record does not identify which tool contributed to any particular error or establish that Clark used AI.",
+          "reliance_or_harm": "Before the hearing, counsel reported reimbursing opposing counsel’s fees. The court ordered Pehrson to pay $2,000 and Clark $1,000 to the court, with proof of payment within 30 days of the September 9 order. Pehrson alone must complete two CLE courses on ethical AI use and submit proof of each within six months of that order.",
           "public_matter_type": "sanctions order (Rule 11)",
           "public_matter_name": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 385",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, District of Utah",
           "filing_date": "2026-09-09",
-          "error_date": "2026",
+          "error_date": "2026-02-03",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.385.0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "Memorandum decision and order of Judge Ted Stewart, 9 September 2026, following a show-cause order of 30 July 2026 and a hearing on 2 September 2026. The penalties are several and unequal, $2,000 and $1,000 against two named attorneys rather than a single $3,000 obligation, and the CLE requirement binds only the drafting attorney; the signing attorney told the court he had already enrolled in a course himself. This is the corpus’s first record naming four distinct AI tools in one matter, and the only one to date in which a citation-checking product appears alongside general-purpose models without the order distinguishing their roles.",
+          "notes_on_resolution": "The July 30 notice raised possible striking of Dkt. 375 and possible sanctions against counsel and their firms. After the September 2 hearing, the September 9 order imposed separate penalties on the two attorneys. Clark reported voluntary CLE enrollment. The September 14 merits order separately denied the Robertson Trust’s motion to vacate and confirmed the arbitration award.",
           "tags": "fabricated-citations; misattributed-authority; rule-11; multiple-tools; clearbrief; claude; chatgpt; gemini; cle-ordered; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -2651,7 +2651,8 @@ window.AIEL_DATA = {
                 "determination_ids": [
                   "aiel-2026-072-determination"
                 ],
-                "procedural_stage": "trial"
+                "procedural_stage": "trial",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -2664,29 +2665,35 @@ window.AIEL_DATA = {
                 "disposition": "confirmed"
               }
             ]
-          }
+          },
+          "determination_summary": "The District of Utah found that Pehrson and Clark violated Rule 11(b) by failing to make a reasonable inquiry into the existence and accuracy of authorities cited in BYU’s briefing.",
+          "counsel_role": "joint counsel",
+          "allegation_summary": "The District of Utah challenged apparent AI-related citation errors in BYU’s February 3, 2026 opposition and reply. It identified unsupported propositions and a nonexistent case as cited in the opposition.",
+          "allegation_speaker": "U.S. District Court, District of Utah",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.380.0.pdf",
+          "allegation_locator": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 380, July 30, 2026, pages 1–4"
         },
         {
           "error_id": "AIEL-2026-073",
-          "error_title": "C.D. Illinois fines counsel whose AI-built motion template carried hallucinated citations",
+          "error_title": "Central District of Illinois fines counsel over defective citations in a motion using an AI-assisted template",
           "ai_system_name": "Unnamed generative AI (admitted by counsel)",
           "deployer": "David Baldemar Reyes, counsel for plaintiff Morgan Cole",
           "domain": "legal services",
-          "error_type": "fabricated authority",
-          "error_description": "Granting default judgment in part on 24 July 2026, the court found the motion contained several hallucinated citations carrying what it called classic indicators of unverified artificial intelligence usage. Responding to the resulting show-cause order, counsel stated that the citations were included because he had prepared a template using AI which inserted them, and accepted full responsibility for the errors.",
-          "canonical_source_conflicted": "Seventh Circuit and district case law on remedies under the Americans with Disabilities Act, against citations the court could not locate",
-          "mitigation_gap": "The defective citations lived in a reusable motion template rather than in a single filing, so the same unverified AI output could recur across matters. Counsel had admitted prior AI hallucinations in another case seven days before filing this motion.",
-          "reliance_or_harm": "The court ordered counsel personally to pay a fine of $1,000 to the Clerk of Court within sixty days, to send a copy of the order to the Illinois Attorney Registration and Disciplinary Commission, and to file a status report on compliance within sixty days. The court described the penalty as deliberately modest because at the time of this filing the only consequence counsel had faced was a stricken motion. No fees or costs were awarded, none having been timely requested.",
+          "error_type": "fabricated and misrepresented authority",
+          "error_description": "On July 24, 2026, the court ordered David Baldemar Reyes to explain citation inaccuracies in his January 27 default-judgment motion and address any AI use. Reyes said he reused part of an AI-assisted template, failed to check every authority and accepted responsibility. He denied intentional misrepresentation. The court’s notice identified five paragraph locations. Its September 2 sanctions order described four citation errors and found a Rule 11 violation.",
+          "canonical_source_conflicted": "The court could not locate two cited authorities and identified other citations that did not support the stated propositions about injunctive relief, damages and the cost of accessibility fixes.",
+          "mitigation_gap": "Reyes reported incomplete verification of the template and the final motion. The court distinguished his January 20, 2026 admission in Pittman from the motion he filed in Cole seven days later.",
+          "reliance_or_harm": "The court ordered Reyes to pay $1,000 to the clerk and file a compliance status report within 60 days. It separately required him to send the order to the Illinois Attorney Registration and Disciplinary Commission without specifying a separate deadline. The court declined to award fees or costs because no timely request was made.",
           "public_matter_type": "sanctions order (Rule 11)",
           "public_matter_name": "Cole v. Hobby Town Unlimited, Inc., No. 4:25-cv-04217-SLD-RLH (C.D. Ill.), ECF No. 33",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, Central District of Illinois",
           "filing_date": "2026-09-02",
-          "error_date": "2026",
+          "error_date": "2026-01-27",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.33.0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "Order of Chief Judge Sara Darrow, 2 September 2026, the post-judgment sanctions phase following the 24 July 2026 default-judgment order that first identified the citations. The template mechanism is what distinguishes this record: the fabrications were embedded in reusable drafting material rather than produced for one brief. The order cross-references two other matters involving the same attorney, Hippe v. Retention Brands, No. 2:25-cv-00596 (E.D. Wis.) and Pittman v. Hazel & Olive, No. 1:25-cv-07791 (N.D. Ill.), neither of which is in this corpus. The docket’s CourtListener title reflects the stale original caption naming a terminated co-defendant.",
-          "tags": "fabricated-citations; reusable-template; rule-11; attribution-admitted; ardc-referral; repeat-conduct; legal-services",
+          "notes_on_resolution": "The July 24 order denied declaratory relief and granted injunctive relief. It initially set August 7 for the sanctions response. After an extension, Reyes responded on August 21. The September 2 sanction addressed his citation conduct. The earlier stricken filing was in Pittman. The order also discusses Hippe, a separate matter.",
+          "tags": "fabricated-citations; misrepresented-authority; reusable-template; rule-11; attribution-admitted; ardc-notice; repeat-conduct; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_checked_date": "2026-09-22",
@@ -2701,7 +2708,8 @@ window.AIEL_DATA = {
                 "determination_ids": [
                   "aiel-2026-073-determination"
                 ],
-                "procedural_stage": "trial"
+                "procedural_stage": "trial",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -2714,7 +2722,13 @@ window.AIEL_DATA = {
                 "disposition": "confirmed"
               }
             ]
-          }
+          },
+          "determination_summary": "The Central District of Illinois found that Reyes violated Rule 11 by citing nonexistent cases and misrepresenting others in the default-judgment motion.",
+          "counsel_role": "plaintiff counsel",
+          "allegation_summary": "The Central District of Illinois challenged Reyes’s citations in Cole’s January 27, 2026 default-judgment motion. The court could not locate the first authorities in paragraphs 18 and 19 and said the authorities in paragraphs 17, 25 and 26 failed to support the stated propositions.",
+          "allegation_speaker": "U.S. District Court, Central District of Illinois",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.27.0.pdf",
+          "allegation_locator": "Cole v. Hobby Town Unlimited, Inc., No. 4:25-cv-04217-SLD-RLH (C.D. Ill.), ECF 27, July 24, 2026, pages 11–13"
         }
       ]
     },
@@ -3674,15 +3688,15 @@ window.AIEL_DATA = {
     "AIEL-2026-072": {
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "Pehrson did not assign individual citation errors to particular tools. Clark’s use of AI is not established.",
+        "Payment, course completion and any later disciplinary action were not verified."
       ]
     },
     "AIEL-2026-073": {
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The particular AI system used for the template is unidentified.",
+        "Payment, compliance reporting, delivery to the Illinois disciplinary authority and any subsequent disciplinary outcome were not verified."
       ]
     }
   }

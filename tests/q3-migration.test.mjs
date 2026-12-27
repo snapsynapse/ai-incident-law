@@ -121,7 +121,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const oldReceipts = original("data/admission/receipts.json").records;
   const replay = structuredClone(data);
   const replayReceipts = structuredClone(receipts);
-  const pilot = ["AIEL-2024-003", "AIEL-2026-042"];
+  const pilot = ["AIEL-2024-003", "AIEL-2026-042", "AIEL-2026-072", "AIEL-2026-073"];
   for (const id of pilot) {
     const key = "included/" + id;
     const index = replay.datasets.included.records.findIndex(row => row.error_id === id);
@@ -149,7 +149,13 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const base = process.env.SOURCE_ADMISSION_BASE || "HEAD";
   const committed = JSON.parse(execFileSync("git", ["show", base + ":tests/fixtures/of-contract-fingerprint.json"],
     { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
-  assert.ok([digest(withdrawal), beforeProfileCorrection, digest(actual), digest(original("tests/fixtures/of-contract-fingerprint.json")), digest(published)].includes(digest(committed)), "Land the retirement separately");
+  // An incremental comparison can start at the reviewed Park/Davis commit 928b924.
+  const firstPair = "a72886b967d54b05466f8a2011238594bb2c3cd0cb584224a8e2602a8d478193";
+  const acceptedBases = [
+    digest(withdrawal), beforeProfileCorrection, digest(actual),
+    digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)
+  ];
+  assert.ok(acceptedBases.includes(digest(committed)), "Land the retirement separately");
   assert.equal(checked.changes, 0);
   const wrong = { ...published, exact_edges: published.exact_edges.slice(1) };
   await assert.rejects(checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: wrong }),
