@@ -5,7 +5,7 @@ import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { tmpdir } from "node:os";
 import { prepare } from "../scripts/prepare-q3-graph.mjs";
-import { historicalProjection, loadRetirementPlan } from "../scripts/build-obligation-first.mjs";
+import { duplicateNotices, historicalProjection, loadRetirementPlan } from "../scripts/build-obligation-first.mjs";
 import { retireSwanson } from "../scripts/lib/swanson-retirement.mjs";
 import { loadInputs } from "../scripts/review-edition.mjs";
 
@@ -32,7 +32,20 @@ test("only four exact Swanson representations retire, all five old routes still 
   for (const kind of Object.keys(counts)) {
     const aggregate = JSON.parse(readFileSync(path.join(output, "api/v1/of", kind + ".json")));
     assert.equal(aggregate[kind].length, counts[kind]);
-    assert.deepEqual(aggregate, JSON.parse(readFileSync(new URL("api/v1/of/" + kind + ".json", root))));
+    const published = JSON.parse(readFileSync(new URL("api/v1/of/" + kind + ".json", root)));
+    if (kind === "tombstones") {
+      // Only the current export includes the three post-Q3 compatibility notices.
+      const extra = published.tombstones.splice(counts.tombstones);
+      assert.deepEqual(extra, duplicateNotices(retireSwanson(original(), plan)));
+      for (const notice of extra) {
+        const route = new URL(notice["@id"]).pathname.slice(1);
+        const flat = readFileSync(new URL("api/v1/of/records/" + notice.id + ".json", root));
+        assert.deepEqual(flat, readFileSync(new URL(route, root)));
+        assert.deepEqual(JSON.parse(flat), notice);
+        assert.deepEqual(notice.replaced_by, [notice["@id"].replace("-039-", "-026-")]);
+      }
+    }
+    assert.deepEqual(aggregate, published);
     for (const record of aggregate[kind]) {
       const iri = record["@id"];
       const route = new URL(iri).pathname.slice(1);
@@ -110,4 +123,16 @@ test("retirement fails closed if another proceeding uses the court or any source
   assert.throws(() => retireSwanson(altered, plan), /Existing determination changed/);
   graph.allegations = graph.allegations.filter(row => !affected.has(row.id));
   assert.throws(() => retireSwanson(graph, plan), /Missing retirement input/);
+});
+
+test("duplicate retirement requires the surviving record of the same type", () => {
+  for (const mutation of ["missing", "crossed", "reused"]) {
+    const graph = original();
+    const index = graph.allegations.findIndex(row => row.id === "aiel-2026-026-allegation");
+    assert(index >= 0);
+    if (mutation === "missing") graph.allegations.splice(index, 1);
+    if (mutation === "crossed") graph.allegations[index]["@type"] = "of:Proceeding";
+    if (mutation === "reused") graph.allegations.push({ id: "aiel-2026-039-allegation" });
+    assert.throws(() => duplicateNotices(graph), /Invalid duplicate retirement/);
+  }
 });

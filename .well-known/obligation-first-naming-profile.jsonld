@@ -1,7 +1,7 @@
 {
   "@context": "https://obligationfirst.org/v1/context.jsonld",
   "@type": "of:NamingProfile",
-  "profileVersion": "2.0.0",
+  "profileVersion": "2.0.1",
   "appliesTo": "obligation-first >=0.6.0 <0.7.0",
   "adopter": "https://aiincidentlaw.org/",
   "entities": {
@@ -45,7 +45,7 @@
     },
     "Tombstone": {
       "void:uriSpace": "https://aiincidentlaw.org/",
-      "void:uriRegexPattern": "^https://aiincidentlaw\\.org/(?:authority|determination)/[a-z0-9-]+\\.json$",
+      "void:uriRegexPattern": "^https://aiincidentlaw\\.org/(?:authority|determination|party|proceeding|allegation)/[a-z0-9-]+\\.json$",
       "crosswalks": []
     }
   }

@@ -440,6 +440,33 @@ function buildTombstoneRecords(records, admissions) {
   })));
 }
 
+// Owner merge fb77023, reviewed 2026-12-21. Keep the frozen corpus and Q3 replay unchanged.
+export function duplicateNotices(graph) {
+  return ["Proceeding", "Allegation", "Determination"].map(type => {
+    const kind = type.toLowerCase();
+    const id = `aiel-2026-039-${kind}`;
+    const target = graphRecordUri(kind, `aiel-2026-026-${kind}`);
+    const rows = Object.values(graph).flat();
+    const matches = rows.filter(row => row["@id"] === target);
+    if (matches.length !== 1 || matches[0]["@type"] !== "of:" + type ||
+        matches[0].ai_incident_law_record_id !== "AIEL-2026-026" ||
+        rows.some(row => row.id === id || row["@id"] === graphRecordUri(kind, id))) {
+      throw new Error("Invalid duplicate retirement or successor for " + id);
+    }
+    return {
+      "@context": RECORD_CONTEXT,
+      "@type": "of:Tombstone",
+      "@id": graphRecordUri(kind, id),
+      id, deprecated: true, former_type: "of:" + type,
+      replaced_by: [target],
+      projection_basis: "curated-retirement",
+      asserted_by_adopter: `${SITE_BASE}/`,
+      source: "https://github.com/snapsynapse/ai-incident-law/commit/fb770231c81ebeb91004a4bbdfd0f8156af25cdb",
+      notes: "Duplicate AIEL-2026-039 merged into AIEL-2026-026. See CHANGELOG.md and owner commit fb77023."
+    };
+  });
+}
+
 async function writeJson(url, value) {
   await mkdir(new URL(".", url), { recursive: true });
   await writeFile(url, `${JSON.stringify(value, null, 2)}\n`, "utf8");
@@ -512,6 +539,7 @@ async function main() {
     throw new Error(`Source admission failed before projection:\n${admission.errors.join("\n")}`);
   }
   const graph = retireSwanson(historicalProjection(source, admissions), loadRetirementPlan());
+  graph.tombstones.push(...duplicateNotices(graph));
   await writeRecords(graph, source.generated_at);
   console.log(`Built Obligation-First binding with ${graph.proceedings.length} proceedings and ${graph.tombstones.length} retirement notices.`);
 }
