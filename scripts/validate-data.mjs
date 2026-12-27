@@ -26,6 +26,27 @@ function slugify(value) {
     .replace(/^-|-$/g, "");
 }
 
+function validateClaim(record, datasetKey, id) {
+  const fields = ["allegation_summary", "allegation_speaker", "allegation_source", "allegation_locator"];
+  if (fields.some(field => Object.hasOwn(record, field))) {
+    for (const field of fields) {
+      if (typeof record[field] !== "string" || !record[field].trim()) {
+        addIssue(`${datasetKey}.${id} requires a nonempty ${field}`);
+      }
+    }
+    if (datasetKey !== "included") addIssue(`${id} requires an included record for a curated claim`);
+  }
+  if (Object.hasOwn(record, "counsel_role") && (!record.deployer ||
+      !["appellant counsel", "plaintiff counsel", "joint counsel"].includes(record.counsel_role))) {
+    addIssue(`${id} needs named counsel and a supported counsel_role`);
+  }
+  if (Object.hasOwn(record, "determination_summary") &&
+      (typeof record.determination_summary !== "string" || !record.determination_summary.trim() ||
+       record.legal_graph?.determinations?.length !== 1)) {
+    addIssue(`${id} requires a nonempty determination_summary for exactly one curated ruling`);
+  }
+}
+
 function validateLegalGraph(record, datasetKey, id) {
   const graph = record.legal_graph;
   if (graph === undefined) return;
@@ -133,6 +154,7 @@ for (const [datasetKey, bucket] of Object.entries(data.datasets || {})) {
   bucket.records.forEach((record, index) => {
     const id = recordId(record, datasetKey, index);
 
+    validateClaim(record, datasetKey, id);
     validateLegalGraph(record, datasetKey, id);
 
     if (seenIds.has(id)) {

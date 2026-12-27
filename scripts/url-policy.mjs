@@ -1,5 +1,6 @@
 export const URL_FIELD_POLICIES = {
   public_record_link: "single",
+  allegation_source: "single",
   secondary_source_links: "list",
   best_available_sources: "list",
 };

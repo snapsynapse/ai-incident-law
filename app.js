@@ -422,7 +422,7 @@
         <p class="case-description">${escapeHtml(record.description)}</p>
         <div class="meta-grid">
           ${metaItem("System", raw.ai_system_name || raw.authority_type || raw.event_grain || "Candidate")}
-          ${metaItem("Deployer", raw.deployer || raw.country || "Unspecified")}
+          ${metaItem(raw.counsel_role ? "Counsel" : "Deployer", raw.deployer || raw.country || "Unspecified")}
           ${metaItem("Domain", record.domain)}
           ${metaItem("Status", truncate(record.status, 80))}
           ${metaItem("Country", record.country)}

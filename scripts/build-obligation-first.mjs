@@ -294,8 +294,9 @@ function buildPartyRecords(records, admissions) {
       "@id": uri,
       id,
       name: record.deployer,
-      party_kind: partyKind(record.deployer),
-      roles: ["deployer"],
+      party_kind: record.counsel_role === "joint counsel" ? "unknown"
+        : record.counsel_role ? "person" : partyKind(record.deployer),
+      roles: record.counsel_role ? ["counsel"] : ["deployer"],
       describesSameEntityAs: prior ? [prior] : undefined,
       ...provenance(record, "native-record-projection", admissionStatus(record, admissions), sourceReviewUnresolved(record, admissions))
     };
@@ -344,6 +345,8 @@ function buildMatterRecords(records, admissions) {
         : record.deployer
           ? [partyId(record)]
           : [];
+      // An explicit null withholds the date. The native matter date may describe a ruling.
+      const filed = projection.filed_date === undefined ? record.filing_date : projection.filed_date;
       const proceeding = {
         "@context": recordContext({
           filing_date_source: "ail:filingDateSource",
@@ -353,8 +356,8 @@ function buildMatterRecords(records, admissions) {
         "@id": graphRecordUri("proceeding", projection.id),
         id: projection.id,
         title: projection.title || record.public_matter_name,
-        filed_date: normalizeDate(projection.filed_date || record.filing_date),
-        filing_date_source: projection.filed_date || record.filing_date || undefined,
+        filed_date: normalizeDate(filed),
+        filing_date_source: filed || undefined,
         heardBy,
         jurisdiction,
         territorial_scope: projection.territorial_scope || jurisdiction.territorial_scope,
@@ -374,12 +377,17 @@ function buildMatterRecords(records, admissions) {
     }
 
     allegations.push({
-      "@context": RECORD_CONTEXT,
+      "@context": recordContext(record.allegation_summary ? {
+        allegation_source: { "@id": "ail:allegationSource", "@type": "@id" },
+        allegation_locator: "ail:allegationLocator"
+      } : {}),
       "@type": "of:Allegation",
       "@id": allegationUri,
       id: allegationId,
-      text: record.error_description,
-      asserted_by: "asserting party not identified in the indexed source fields",
+      // OF 0.6 requires text even for a paraphrase. Keep its compatibility copy claim-only.
+      text: record.allegation_summary ?? record.error_description,
+      summary: record.allegation_summary,
+      asserted_by: record.allegation_speaker ?? "asserting party not identified in the indexed source fields",
       related_to: `${SITE_BASE}/incident/${stem}#ai-system`,
       related_to_party: record.deployer ? [partyUri(record)] : undefined,
       ai_system_name: record.ai_system_name,
@@ -390,6 +398,9 @@ function buildMatterRecords(records, admissions) {
       mitigation_gap: record.mitigation_gap,
       reliance_or_harm: record.reliance_or_harm,
       ai_incident_law_record_id: record.error_id,
+      // Keep the ruling's provenance distinct from evidence of the prior assertion.
+      allegation_source: record.allegation_source,
+      allegation_locator: record.allegation_locator,
       ...provenance(record, "native-record-projection", status, sourceReviewUnresolved(record, admissions))
     });
 
@@ -404,6 +415,7 @@ function buildMatterRecords(records, admissions) {
         jurisdiction: projectedJurisdiction(record, issuedByIds, projection.jurisdiction),
         decides: stringArray(projection.decides || [allegationId]).map(id => graphRecordUri("allegation", id)),
         disposition: projection.disposition,
+        summary: record.determination_summary,
         issued_date: normalizeDate(projection.issued_date),
         remedy: {
           status: record.filing_status,

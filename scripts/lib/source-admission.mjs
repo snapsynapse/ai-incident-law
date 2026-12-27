@@ -333,6 +333,19 @@ export function validateAdmission({ data, legacy, admissions, root, priorAdmissi
     }
 
     const allEvidence = [...usedEvidence].map(id => receipt.evidence[id]);
+    // A different document in the same packet cannot substantiate the cited charge.
+    for (const name of ["allegation_source", "allegation_locator", "allegation_summary", "allegation_speaker"]) {
+      const unit = receipt.units["field:" + name];
+      if (unit && currentRecord[name] !== undefined) {
+        requireValue(unit.evidence.some(id => receipt.evidence[id].official_url === currentRecord.allegation_source),
+          name + " must bind the cited allegation source");
+      }
+    }
+    const finding = receipt.units["field:determination_summary"];
+    if (finding && currentRecord.determination_summary !== undefined) {
+      requireValue(finding.evidence.some(id => ADJUDICATIVE_DOCUMENT.test(receipt.evidence[id].document_type)),
+        "Determination summary requires its own adjudicative evidence");
+    }
     if (changed.includes("field:public_record_link")) {
       requireValue(
         allEvidence.some(evidence => evidence.official_url === currentRecord.public_record_link),

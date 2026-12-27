@@ -103,6 +103,7 @@ function compactRecord(record) {
     title: recordTitle(record),
     ai_system_name: record.ai_system_name || null,
     deployer: record.deployer || null,
+    ...(record.counsel_role ? { counsel_role: record.counsel_role } : {}),
     domain: record.domain || record.region || null,
     error_type: record.error_type || record.event_grain || null,
     public_matter_type: record.public_matter_type || null,

@@ -751,3 +751,26 @@ test("supersession cannot point at an absent receipt or at itself", async () => 
     await rm(root, { recursive: true, force: true });
   }
 });
+
+test("a claim and a ruling require evidence bound to their own fields", async () => {
+  const f = await fixture();
+  try {
+    for (const [changes, reason] of [
+      [{ allegation_source: "https://agency.example/unrelated" }, /bind the cited allegation source/],
+      [{ determination_summary: "The court confirmed the charge." }, /own adjudicative evidence/]
+    ]) {
+      const after = dataOf(record(changes));
+      const receipt = receiptFor({
+        before: f.before, after, source: f.source, evidence: { document_type: "complaint" }
+      });
+      const result = validateAdmission({
+        data: after, legacy: f.legacy, root: f.root,
+        admissions: { version: 1, records: { "included/AIEL-TEST-001": receipt } }
+      });
+      assert.equal(result.status, "failed");
+      assert.match(result.errors.join("\n"), reason);
+    }
+  } finally {
+    await rm(f.root, { recursive: true, force: true });
+  }
+});
