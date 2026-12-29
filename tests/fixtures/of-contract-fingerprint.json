@@ -8,10 +8,10 @@
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 61,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 50,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 24,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 225
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 65,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 53,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 21,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 221
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 10,
-        "populated": 61,
-        "present": 61
+        "missing": 6,
+        "populated": 65,
+        "present": 65
       },
       "allegation_source": {
-        "missing": 10,
-        "populated": 61,
-        "present": 61
+        "missing": 6,
+        "populated": 65,
+        "present": 65
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 61,
-        "populated": 10,
-        "present": 10
+        "missing": 65,
+        "populated": 6,
+        "present": 6
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 61,
-        "populated": 10,
-        "present": 10
+        "missing": 65,
+        "populated": 6,
+        "present": 6
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 67,
-        "present": 67
+        "missing": 2,
+        "populated": 69,
+        "present": 69
       },
       "summary": {
-        "missing": 10,
-        "populated": 61,
-        "present": 61
+        "missing": 6,
+        "populated": 65,
+        "present": 65
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 58,
-        "present": 58
+        "missing": 2,
+        "populated": 60,
+        "present": 60
       },
       "territorial_scope": {
         "missing": 3,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 8,
-        "populated": 60,
-        "present": 60
+        "missing": 5,
+        "populated": 63,
+        "present": 63
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 57,
-        "populated": 11,
-        "present": 11
+        "missing": 61,
+        "populated": 7,
+        "present": 7
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 64,
-        "present": 64
+        "missing": 2,
+        "populated": 66,
+        "present": 66
       },
       "summary": {
-        "missing": 11,
-        "populated": 57,
-        "present": 57
+        "missing": 7,
+        "populated": 61,
+        "present": 61
       },
       "verified": {
         "missing": 5,
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 67,
-        "present": 67
+        "missing": 2,
+        "populated": 69,
+        "present": 69
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 50,
-        "populated": 23,
-        "present": 23
+        "missing": 54,
+        "populated": 19,
+        "present": 19
       },
       "filing_date_source": {
-        "missing": 50,
-        "populated": 23,
-        "present": 23
+        "missing": 54,
+        "populated": 19,
+        "present": 19
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 23,
-        "populated": 50,
-        "present": 50
+        "missing": 20,
+        "populated": 53,
+        "present": 53
       },
       "projection_basis": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 69,
-        "present": 69
+        "missing": 2,
+        "populated": 71,
+        "present": 71
       },
       "territorial_scope": {
         "missing": 3,
@@ -4259,7 +4259,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-034-determination.json": {
       "remedy": {
-        "notes": "$250 Harris + $1,000 Roquemore; St. Raymond admonished only; Harris fully admitted ChatGPT use. In a separate September 2, 2026 merits order (ECF 58), the court dismissed Gentry’s federal claims against all defendants with prejudice and his state-law claims without prejudice.",
+        "notes": "The court ordered Harris to pay $250 and Roquemore $1,000 to the clerk by 5 p.m. on April 22, 2026. It formally admonished St. Raymond without imposing a sanction on him.",
         "status": "sanctioned"
       }
     },
@@ -4289,7 +4289,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-040-determination.json": {
       "remedy": {
-        "notes": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13).",
+        "notes": "The court ordered Kachouroff and McSweeney Cynkar & Kachouroff PLLC to pay one $5,000 sanction jointly and severally to the district court registry by May 21, 2026.",
         "status": "sanctioned"
       }
     },
@@ -4343,7 +4343,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-049-determination.json": {
       "remedy": {
-        "notes": "Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The sanction was payable to the court clerk within 30 days after the remittitur was filed. The opinion did not identify the AI system. The March 13, 2026 modification concerned a different passage and left the judgment unchanged. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
+        "notes": "The court ordered Azar alone to pay $900 to the clerk within 30 days after filing of the remittitur.",
         "status": "sanctioned"
       }
     },
@@ -4373,7 +4373,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-054-determination.json": {
       "remedy": {
-        "notes": "The fabricated citations sat in the trial court’s own signed order, but the opinion states that order was largely prepared by the prosecutor as a proposed order, and the AI use is entirely prosecutor-side; the trial judge was neither sanctioned nor found to have used AI. Recorded here as prosecutor-side conduct that contaminated an adjudicative document, not as adjudicator-side AI use. No product named — the opinion says only “artificial intelligence software”. Footnote 4 preserves separate State Bar and Judicial Qualifications Commission proceedings, so a later disciplinary phase is possible. Two justices concurred in part and dissented in part, objecting only to admonishing the district attorney’s office. Official caption spells the appellant “Hannah Renea Payne”. URL note: the bare domain gasupreme.us fails TLS with a certificate hostname mismatch, so this link must retain the www host — see WWW_REQUIRED_HOSTS in scripts/url-policy.mjs.",
+        "notes": "The opinion dates the inquiry March 20, 2026, but later refers to March 20, 2025. The appellant’s March 27 motion identifies 2026. The original directive remains unverified. Withdrawal of appellate authorities does not establish AI drafting of the appellate brief. The court ordered a new ruling on the motion, without granting a new trial. Footnote 4 preserves separate disciplinary proceedings without establishing that any occurred. Two justices dissented in part over admonishing the elected district attorney. Reinstatement is unverified.",
         "status": "sanctioned"
       }
     },
@@ -4475,7 +4475,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-071-determination.json": {
       "remedy": {
-        "notes": "Published per curiam order of 3 September 2026 (Easterly and Shanker, Associate Judges; Glickman, Senior Judge, concurring), on responses to a show-cause order. The tool is recorded exactly as the order describes it and is deliberately not resolved to Gemini or AI Overviews, neither of which the order names. This is active use of a consumer search tool for legal research, which distinguishes it from the corpus’s passive-exposure records AIEL-2026-064 and AIEL-GLOB-013, where an AI summary appeared unsolicited in ordinary search results. The concurrence’s discussion of firm-level controls and the Rules Committee referral are both about institutional response rather than this attorney’s conduct.",
+        "notes": "The court struck the appellee’s brief and referred the matter to the Office of Disciplinary Counsel for any investigation it deemed appropriate.",
         "status": "brief stricken; referred for discipline"
       }
     },
@@ -4771,13 +4771,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-023-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Genuine holdings of the cited authorities and the duty of candor to the tribunal",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-024-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -4910,7 +4913,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
       "source_locator": "Gentry v. Thompson, No. 2:25-cv-01260-CJB-EJD (E.D. La.)",
       "source_review_unresolved": [
-        "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
+        "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
+        "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-035-allegation.json": {
@@ -4977,7 +4981,8 @@
       "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
       "source_review_unresolved": [
         "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
-        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+        "Payment and any separate disciplinary action outside Document 424 remain unverified.",
+        "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-041-allegation.json": {
@@ -5091,7 +5096,8 @@
       "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
       "source_locator": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
       "source_review_unresolved": [
-        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified."
+        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified.",
+        "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-050-allegation.json": {
@@ -5145,13 +5151,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-054-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Non-existent and misattributed Georgia authorities, including a cited decision the Court found appears not to exist at all; Ga. Sup. Ct. R. 7; OCGA 15-1-3(4)",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-055-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5359,7 +5368,8 @@
       "source_locator": "Douglas v. Deutsche Bank National Trust Company, No. 24-CV-1099 (D.C. Ct. App.)",
       "source_review_unresolved": [
         "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The filing date of the brief is unknown. The native incident year does not establish when the appeal was filed.",
+        "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-072-allegation.json": {
@@ -5497,7 +5507,8 @@
       "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
       "source_locator": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
       "source_review_unresolved": [
-        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified."
+        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified.",
+        "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/authority/connecticut-supreme-court.json": {
@@ -5546,7 +5557,8 @@
       "source_locator": "Douglas v. Deutsche Bank National Trust Company, No. 24-CV-1099 (D.C. Ct. App.)",
       "source_review_unresolved": [
         "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The filing date of the brief is unknown. The native incident year does not establish when the appeal was filed.",
+        "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/authority/eeoc-u-s-district-court-eastern-district-of-new-york.json": {
@@ -5664,12 +5676,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/supreme-court-of-georgia.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/authority/supreme-court-of-oklahoma.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5749,12 +5764,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-sixth-circuit.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-tenth-circuit.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5810,7 +5828,8 @@
       "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
       "source_review_unresolved": [
         "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
-        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+        "Payment and any separate disciplinary action outside Document 424 remain unverified.",
+        "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-connecticut.json": {
@@ -5914,7 +5933,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
       "source_locator": "Gentry v. Thompson, No. 2:25-cv-01260-CJB-EJD (E.D. La.)",
       "source_review_unresolved": [
-        "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
+        "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
+        "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-michigan.json": {
@@ -6410,12 +6430,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-023-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-filing-status-inference",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-024-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6533,11 +6556,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
       "source_locator": "Gentry v. Thompson, No. 2:25-cv-01260-CJB-EJD (E.D. La.)",
       "source_review_unresolved": [
-        "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
+        "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
+        "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-035-determination.json": {
@@ -6594,12 +6618,13 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
       "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
       "source_review_unresolved": [
         "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
-        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+        "Payment and any separate disciplinary action outside Document 424 remain unverified.",
+        "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-041-determination.json": {
@@ -6700,11 +6725,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
       "source_locator": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
       "source_review_unresolved": [
-        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified."
+        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified.",
+        "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-050-determination.json": {
@@ -6754,12 +6780,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-054-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-filing-status-inference",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-055-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6950,7 +6979,8 @@
       "source_locator": "Douglas v. Deutsche Bank National Trust Company, No. 24-CV-1099 (D.C. Ct. App.)",
       "source_review_unresolved": [
         "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The filing date of the brief is unknown. The native incident year does not establish when the appeal was filed.",
+        "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-072-determination.json": {
@@ -7234,12 +7264,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-023-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-024-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7361,7 +7394,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
       "source_locator": "Gentry v. Thompson, No. 2:25-cv-01260-CJB-EJD (E.D. La.)",
       "source_review_unresolved": [
-        "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
+        "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
+        "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-035-deployer.json": {
@@ -7418,7 +7452,8 @@
       "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
       "source_review_unresolved": [
         "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
-        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+        "Payment and any separate disciplinary action outside Document 424 remain unverified.",
+        "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-041-deployer.json": {
@@ -7523,7 +7558,8 @@
       "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
       "source_locator": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
       "source_review_unresolved": [
-        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified."
+        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified.",
+        "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-050-deployer.json": {
@@ -7573,12 +7609,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-054-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-055-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7769,7 +7808,8 @@
       "source_locator": "Douglas v. Deutsche Bank National Trust Company, No. 24-CV-1099 (D.C. Ct. App.)",
       "source_review_unresolved": [
         "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The filing date of the brief is unknown. The native incident year does not establish when the appeal was filed.",
+        "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-072-deployer.json": {
@@ -8076,12 +8116,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-023-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-record-inference",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-024-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8199,11 +8242,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
       "source_locator": "Gentry v. Thompson, No. 2:25-cv-01260-CJB-EJD (E.D. La.)",
       "source_review_unresolved": [
-        "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
+        "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
+        "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-035-proceeding.json": {
@@ -8260,12 +8304,13 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
       "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
       "source_review_unresolved": [
         "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
-        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+        "Payment and any separate disciplinary action outside Document 424 remain unverified.",
+        "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-041-proceeding.json": {
@@ -8366,11 +8411,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
       "source_locator": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
       "source_review_unresolved": [
-        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified."
+        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified.",
+        "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-050-proceeding.json": {
@@ -8420,12 +8466,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-054-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-record-inference",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-055-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8616,7 +8665,8 @@
       "source_locator": "Douglas v. Deutsche Bank National Trust Company, No. 24-CV-1099 (D.C. Ct. App.)",
       "source_review_unresolved": [
         "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The filing date of the brief is unknown. The native incident year does not establish when the appeal was filed.",
+        "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-072-proceeding.json": {

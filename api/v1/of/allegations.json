@@ -1198,7 +1198,7 @@
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-023-allegation.json",
       "id": "aiel-2026-023-allegation",
-      "text": "In a published per curiam opinion, the Sixth Circuit found that attorney Steven N. Howe used Westlaw CoCounsel to draft appellate briefs and filed them without verifying the authorities. The briefs contained three fabricated quotations attributed to real cases and misrepresented the holdings of United States v. Washington and United States v. Anthony. Howe admitted the AI-generated errors.",
+      "text": "In a published per curiam opinion, the Sixth Circuit found that attorney Steven N. Howe used Westlaw CoCounsel to draft appellate briefs and filed them without adequately verifying the authorities. The briefs contained three fabricated quotations attributed to real cases and misrepresented the holdings of United States v. Washington and United States v. Anthony. Howe admitted the AI-generated errors.",
       "asserted_by": "asserting party not identified in the indexed source fields",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-023#ai-system",
       "related_to_party": [
@@ -1209,7 +1209,7 @@
       "domain": "legal services",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Genuine holdings of the cited authorities and the duty of candor to the tribunal",
-      "mitigation_gap": "Relied on non-attorney \"staff\" to supervise AI output; no verification of citations before filing.",
+      "mitigation_gap": "The court found that Howe relied on staff to supervise AI-generated work and inadequately verified the citations before filing.",
       "reliance_or_harm": "False quotations and misleading legal arguments submitted in a criminal appeal; judicial resources expended; indigent defendant’s appeal delayed.",
       "ai_incident_law_record_id": "AIEL-2026-023",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
@@ -1218,7 +1218,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     {
       "@context": [
@@ -1784,14 +1787,20 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-034-allegation.json",
       "id": "aiel-2026-034-allegation",
-      "text": "According to the court, Jalen R. Harris said he first searched Westlaw for relevant cases, then used ChatGPT and cited nine nonexistent cases in the brief without checking them. The court imposed $250 on Harris and $1,000 on supervising attorney James Roquemore under Rule 11, and formally admonished co-counsel Corwin St. Raymond. Harris took full responsibility and acknowledged he never read the fabricated cases.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The court directed Harris, Roquemore, St. Raymond and Gipson to show cause under Rule 11 over nine citations that did not exist as cited in the defense memorandum supporting the motion to dismiss.",
+      "summary": "The court directed Harris, Roquemore, St. Raymond and Gipson to show cause under Rule 11 over nine citations that did not exist as cited in the defense memorandum supporting the motion to dismiss.",
+      "asserted_by": "U.S. District Court for the Eastern District of Louisiana",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-034#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-034-deployer.json"
@@ -1801,9 +1810,9 @@
       "domain": "legal services",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Nine non-existent federal cases cited in the brief; genuine federal law",
-      "mitigation_gap": "Drafting attorney used ChatGPT without verifying output; supervising attorney failed to catch the hallucinations.",
-      "reliance_or_harm": "$1,250 in monetary sanctions ($250 + $1,000); formal admonishment of co-counsel.",
       "ai_incident_law_record_id": "AIEL-2026-034",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+      "allegation_locator": "ECF 25, pages 1–2, reporting the March 5 Rule 11 order",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
       "source_locator": "Gentry v. Thompson, No. 2:25-cv-01260-CJB-EJD (E.D. La.)",
       "evidence_type": "primary record",
@@ -1812,7 +1821,8 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
+        "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
+        "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage."
       ]
     },
     {
@@ -2054,14 +2064,20 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-040-allegation.json",
       "id": "aiel-2026-040-allegation",
-      "text": "Christopher Kachouroff admitted using AI to draft an earlier brief. A later response (Document 404) attributed Capital Solutions, a district court decision, to the Tenth Circuit and misstated its holding on punitive damages. The court questioned Kachouroff’s account but did not determine whether AI contributed to the later error. It imposed a single $5,000 sanction jointly and severally on Kachouroff and McSweeney Cynkar & Kachouroff PLLC.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The court directed Kachouroff, DeMaster and Frankspeech to show cause under Rule 11 because response 404 described Capital Solutions as a Tenth Circuit decision and cited it for a proposition it did not support.",
+      "summary": "The court directed Kachouroff, DeMaster and Frankspeech to show cause under Rule 11 because response 404 described Capital Solutions as a Tenth Circuit decision and cited it for a proposition it did not support.",
+      "asserted_by": "U.S. District Court for the District of Colorado",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-040#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-040-deployer.json"
@@ -2071,9 +2087,9 @@
       "domain": "legal services",
       "error_type": "Misattributed authority and misrepresented holding",
       "canonical_source_conflicted": "Capital Solutions, LLC v. Konica Minolta Business Solutions USA, Inc., 695 F. Supp. 2d 1149 (D. Kan. 2010), addressed who initially determines the amount of punitive damages. It did not establish the finality of the jury’s award under the Reexamination Clause.",
-      "mitigation_gap": "Kachouroff failed to verify the court that issued Capital Solutions and whether the decision supported the claimed finality of the jury’s punitive damages award.",
-      "reliance_or_harm": "The misattribution of Capital Solutions to the Tenth Circuit and misstatement of its holding led to one $5,000 Rule 11 sanction against Kachouroff and McSweeney Cynkar & Kachouroff PLLC, jointly and severally.",
       "ai_incident_law_record_id": "AIEL-2026-040",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+      "allegation_locator": "Document 424, pages 4–5, reporting Document 413 at 26–28",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
       "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
       "evidence_type": "primary record",
@@ -2083,7 +2099,8 @@
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
         "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
-        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+        "Payment and any separate disciplinary action outside Document 424 remain unverified.",
+        "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage."
       ]
     },
     {
@@ -2544,14 +2561,20 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-049-allegation.json",
       "id": "aiel-2026-049-allegation",
-      "text": "David Azar signed EFD’s opening brief. He reported asking a consultant to prepare an AI-assisted draft. The consultant warned him to check the citations. Azar said he asked a paralegal to check them before an AI system shortened the brief. The court found no indication that Azar checked for citation changes afterward. Azar attributed the opening brief errors to the shortening step. He separately reported asking an appellate specialist to check the reply after AI shortening. The court identified fabricated quotations attributed to real decisions in both briefs and misrepresentations of what the authorities decided. It attributed the errors primarily to Azar’s inadequate safeguards against AI hallucinations. Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The court asked why Azar and Keiter should not be sanctioned for pursuing a frivolous appeal, pointing to apparently fabricated quotations in EFD’s briefing in the R appeal.",
+      "summary": "The court asked why Azar and Keiter should not be sanctioned for pursuing a frivolous appeal, pointing to apparently fabricated quotations in EFD’s briefing in the R appeal.",
+      "asserted_by": "California Court of Appeal, Second Appellate District, Division Three",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-049#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-049-deployer.json"
@@ -2561,9 +2584,9 @@
       "domain": "legal services",
       "error_type": "fabricated quotations and misrepresented holdings",
       "canonical_source_conflicted": "As the court explained, Lilienthal addressed summary adjudication, not settlement offsets. Riverisland did not address settlements, mediation or arbitration. Leaf involved nuisance, not a contested contract. None contained the attributed language. Dell’Oca declined to resolve the offset issue and a section 877 offset was not at issue in Dillingham. The reply attributed language absent from Rudick and Milstein. Rudick concerned an appellant’s implicit concession, not a respondent’s waiver.",
-      "mitigation_gap": "Azar reported asking a paralegal to check the opening brief citations after the consultant warned him to verify them. The court found no indication of renewed verification after AI shortening. The initial request does not establish completion. Azar separately reported requesting a check after shortening the reply, which still contained fabricated quotations.",
-      "reliance_or_harm": "The court spent time trying to locate the purported quotations. Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The court separately affirmed the judgments and the order denying a new trial.",
       "ai_incident_law_record_id": "AIEL-2026-049",
+      "allegation_source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
+      "allegation_locator": "B329314, Discussion I, preargument order to show cause",
       "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
       "source_locator": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
       "evidence_type": "primary record",
@@ -2572,7 +2595,8 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified."
+        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified.",
+        "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal."
       ]
     },
     {
@@ -2821,7 +2845,7 @@
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-054-allegation.json",
       "id": "aiel-2026-054-allegation",
-      "text": "An assistant district attorney used artificial-intelligence software to draft the State’s briefs opposing a motion for new trial, a proposed order for the trial court, and the State’s appellate brief, without independently verifying the citations it produced. The trial court signed the proposed order largely as submitted, so the fabricated authority entered a judge’s signed ruling. The Supreme Court of Georgia identified at least nine defective citations in that order, twelve further cases the prosecutor herself later identified in her trial-court briefing, and nine authorities withdrawn from the State’s appellate brief.",
+      "text": "Assistant District Attorney Deborah Leslie acknowledged using AI-assisted legal research to prepare the State’s briefs opposing a new trial and its proposed order denying that motion. She included some AI-generated citations without independently verifying them. Leslie said the trial court revised her draft. The Supreme Court of Georgia found that the order denying a new trial was largely prepared by Leslie and contained fictitious or misattributed citations. The Supreme Court of Georgia initially flagged nine citations in the trial court’s order. Leslie listed twelve problematic citations across the State’s trial-court briefs, including a repeated citation. Some authorities appeared in both the briefs and the order. Leslie separately withdrew reliance on nine authorities cited in the State’s appellate brief.",
       "asserted_by": "asserting party not identified in the indexed source fields",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-054#ai-system",
       "related_to_party": [
@@ -2832,8 +2856,8 @@
       "domain": "criminal justice",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Non-existent and misattributed Georgia authorities, including a cited decision the Court found appears not to exist at all; Ga. Sup. Ct. R. 7; OCGA 15-1-3(4)",
-      "mitigation_gap": "The prosecutor did not verify AI-generated citations before filing, and the reviewing court signed a proposed order without independent checking — two verification failures compounding, with the second laundering the first into a judicial act.",
-      "reliance_or_harm": "Prosecutor and the Clayton County district attorney’s office admonished; the prosecutor’s privilege to practise before the Supreme Court of Georgia suspended for six months, reinstatement conditioned on 12 hours of continuing legal education beyond normal requirements covering ethics, brief writing, and the proper use of artificial-intelligence software; the trial court’s order denying a new trial vacated and the case remanded for a new order free of fabricated citations.",
+      "mitigation_gap": "Leslie did not independently verify some AI-generated citations. Citation errors remained in the trial court’s final order.",
+      "reliance_or_harm": "The court admonished Leslie and the Clayton County District Attorney’s Office. The Supreme Court of Georgia suspended Leslie’s privilege to practice before it for six months. The court required her to complete and certify 12 hours of continuing legal education beyond the usual requirements, covering ethics, brief writing and proper use of AI software in the legal system. Once the suspension expired and she completed the coursework, she was required to demonstrate compliance in a petition for reinstatement. The Supreme Court of Georgia vacated the order denying Payne’s motion for a new trial. It directed the trial court to prepare and issue a new order on that motion without fictitious or misattributed citations. Neither party’s counsel could prepare the new order.",
       "ai_incident_law_record_id": "AIEL-2026-054",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
       "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
@@ -2841,7 +2865,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     {
       "@context": [
@@ -3731,14 +3758,20 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-071-allegation.json",
       "id": "aiel-2026-071-allegation",
-      "text": "Ordered to show cause why its brief should not be stricken for citing nonexistent cases, appellee’s counsel responded that she had used Google’s generative artificial intelligence search tool to assist in locating case authority and did not verify the existence or accuracy of the citations before filing. The court found four cited decisions do not exist and declined to reproduce the fabricated citations in its own opinion. In his concurrence, Judge Glickman said it was unknown whether Hall also used the tool to draft the brief.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The court asked why it should not strike the appellee’s brief for citing nonexistent cases possibly produced by AI.",
+      "summary": "The court asked why it should not strike the appellee’s brief for citing nonexistent cases possibly produced by AI.",
+      "asserted_by": "District of Columbia Court of Appeals",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-071#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-071-deployer.json"
@@ -3748,9 +3781,9 @@
       "domain": "legal services",
       "error_type": "fabricated authority",
       "canonical_source_conflicted": "District of Columbia case law, against four cited decisions that do not exist: Abadie v. District of Columbia, Cason v. National Consumer Co-op Bank, Osborne v. District of Columbia and Woods v. United States",
-      "mitigation_gap": "No verification step stood between a consumer search tool’s generative output and a brief filed on behalf of a major financial institution. Two further attorneys were listed on the brief and the firm responded separately, so the firm’s own review did not catch the fabrications either.",
-      "reliance_or_harm": "The brief was stricken and the matter referred to the District of Columbia Office of Disciplinary Counsel for any investigation it deems appropriate. No monetary sanction was imposed. The court separately referred to its own Rules Committee the question of the scope of its sanctions authority in these circumstances, which the concurring opinion describes as unclear.",
       "ai_incident_law_record_id": "AIEL-2026-071",
+      "allegation_source": "https://dccourts.gov/sites/default/files/2026-09/Douglas%20v.%20Deutsche%20Bank%20Nat%27l%20Trt%20Co.%2024-CV-1099%20ORDER.pdf",
+      "allegation_locator": "September 3 order, page 2, reporting the June 22 show-cause order",
       "source": "https://dccourts.gov/sites/default/files/2026-09/Douglas%20v.%20Deutsche%20Bank%20Nat%27l%20Trt%20Co.%2024-CV-1099%20ORDER.pdf",
       "source_locator": "Douglas v. Deutsche Bank National Trust Company, No. 24-CV-1099 (D.C. Ct. App.)",
       "evidence_type": "primary record",
@@ -3759,7 +3792,8 @@
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
         "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The filing date of the brief is unknown. The native incident year does not establish when the appeal was filed.",
+        "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal."
       ]
     },
     {

@@ -63,7 +63,7 @@ test("Mata has a working human category route and keeps its machine identifier",
 
 test("legacy review is distinct from inclusion, a review flag and historical dates", () => {
   const { element } = browser();
-  element("searchInput").emit("input", "AIEL-2026-023");
+  element("searchInput").emit("input", "AIEL-2026-031");
   const card = element("cardsView").innerHTML;
   assert.match(card, />Included<\/span>/);
   assert.match(card, /Not flagged/);
@@ -167,7 +167,7 @@ test("curated remedy and speaker searches return the supporting text on the case
   assert.match(card, /Claim by Counsel for Thomas Murphy and counsel for Charlotte Mountain/);
   assert.match(card, /<strong>Outcome<\/strong>.*Rule 11/);
   assert.match(card, /<strong>Remedy<\/strong>.*\$500.*14 days.*December 31, 2026/);
-  element("searchInput").emit("input", "AIEL-2026-034");
+  element("searchInput").emit("input", "AIEL-2026-023");
   assert.doesNotMatch(element("cardsView").innerHTML, /<summary>Claim/);
 });
 

@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-049-allegation.json",
   "id": "aiel-2026-049-allegation",
-  "text": "David Azar signed EFD’s opening brief. He reported asking a consultant to prepare an AI-assisted draft. The consultant warned him to check the citations. Azar said he asked a paralegal to check them before an AI system shortened the brief. The court found no indication that Azar checked for citation changes afterward. Azar attributed the opening brief errors to the shortening step. He separately reported asking an appellate specialist to check the reply after AI shortening. The court identified fabricated quotations attributed to real decisions in both briefs and misrepresentations of what the authorities decided. It attributed the errors primarily to Azar’s inadequate safeguards against AI hallucinations. Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The court asked why Azar and Keiter should not be sanctioned for pursuing a frivolous appeal, pointing to apparently fabricated quotations in EFD’s briefing in the R appeal.",
+  "summary": "The court asked why Azar and Keiter should not be sanctioned for pursuing a frivolous appeal, pointing to apparently fabricated quotations in EFD’s briefing in the R appeal.",
+  "asserted_by": "California Court of Appeal, Second Appellate District, Division Three",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-049#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-049-deployer.json"
@@ -33,9 +39,9 @@
   "domain": "legal services",
   "error_type": "fabricated quotations and misrepresented holdings",
   "canonical_source_conflicted": "As the court explained, Lilienthal addressed summary adjudication, not settlement offsets. Riverisland did not address settlements, mediation or arbitration. Leaf involved nuisance, not a contested contract. None contained the attributed language. Dell’Oca declined to resolve the offset issue and a section 877 offset was not at issue in Dillingham. The reply attributed language absent from Rudick and Milstein. Rudick concerned an appellant’s implicit concession, not a respondent’s waiver.",
-  "mitigation_gap": "Azar reported asking a paralegal to check the opening brief citations after the consultant warned him to verify them. The court found no indication of renewed verification after AI shortening. The initial request does not establish completion. Azar separately reported requesting a check after shortening the reply, which still contained fabricated quotations.",
-  "reliance_or_harm": "The court spent time trying to locate the purported quotations. Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The court separately affirmed the judgments and the order denying a new trial.",
   "ai_incident_law_record_id": "AIEL-2026-049",
+  "allegation_source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
+  "allegation_locator": "B329314, Discussion I, preargument order to show cause",
   "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
   "source_locator": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
   "evidence_type": "primary record",
@@ -44,6 +50,7 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified."
+    "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified.",
+    "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal."
   ]
 }

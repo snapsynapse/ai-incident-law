@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-040-allegation.json",
   "id": "aiel-2026-040-allegation",
-  "text": "Christopher Kachouroff admitted using AI to draft an earlier brief. A later response (Document 404) attributed Capital Solutions, a district court decision, to the Tenth Circuit and misstated its holding on punitive damages. The court questioned Kachouroff’s account but did not determine whether AI contributed to the later error. It imposed a single $5,000 sanction jointly and severally on Kachouroff and McSweeney Cynkar & Kachouroff PLLC.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The court directed Kachouroff, DeMaster and Frankspeech to show cause under Rule 11 because response 404 described Capital Solutions as a Tenth Circuit decision and cited it for a proposition it did not support.",
+  "summary": "The court directed Kachouroff, DeMaster and Frankspeech to show cause under Rule 11 because response 404 described Capital Solutions as a Tenth Circuit decision and cited it for a proposition it did not support.",
+  "asserted_by": "U.S. District Court for the District of Colorado",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-040#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-040-deployer.json"
@@ -33,9 +39,9 @@
   "domain": "legal services",
   "error_type": "Misattributed authority and misrepresented holding",
   "canonical_source_conflicted": "Capital Solutions, LLC v. Konica Minolta Business Solutions USA, Inc., 695 F. Supp. 2d 1149 (D. Kan. 2010), addressed who initially determines the amount of punitive damages. It did not establish the finality of the jury’s award under the Reexamination Clause.",
-  "mitigation_gap": "Kachouroff failed to verify the court that issued Capital Solutions and whether the decision supported the claimed finality of the jury’s punitive damages award.",
-  "reliance_or_harm": "The misattribution of Capital Solutions to the Tenth Circuit and misstatement of its holding led to one $5,000 Rule 11 sanction against Kachouroff and McSweeney Cynkar & Kachouroff PLLC, jointly and severally.",
   "ai_incident_law_record_id": "AIEL-2026-040",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+  "allegation_locator": "Document 424, pages 4–5, reporting Document 413 at 26–28",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
   "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
   "evidence_type": "primary record",
@@ -45,6 +51,7 @@
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
     "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
-    "Payment and any separate disciplinary action outside Document 424 remain unverified."
+    "Payment and any separate disciplinary action outside Document 424 remain unverified.",
+    "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage."
   ]
 }

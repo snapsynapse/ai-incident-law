@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-040-proceeding.json",
   "id": "aiel-2026-040-proceeding",
   "title": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
-  "filed_date": "2026-05-07",
-  "filing_date_source": "2026-05-07",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-colorado.json"
   ],
@@ -58,13 +57,15 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
+  "projection_basis": "curated-legal-graph",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
     "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
-    "Payment and any separate disciplinary action outside Document 424 remain unverified."
+    "Payment and any separate disciplinary action outside Document 424 remain unverified.",
+    "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage."
   ],
   "ai_incident_law_record_id": "AIEL-2026-040",
   "matter_type": "sanctions order (Rule 11) — second order",
-  "filing_status": "sanctioned"
+  "filing_status": "sanctioned",
+  "procedural_stage": "sanctions"
 }

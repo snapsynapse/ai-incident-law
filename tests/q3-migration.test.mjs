@@ -136,7 +136,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "AIEL-2026-029", "AIEL-2026-043", "AIEL-2026-044", "AIEL-2026-066", "AIEL-2026-068",
     "AIEL-2023-009", "AIEL-2023-013", "AIEL-2024-017", "AIEL-2025-018", "AIEL-2026-021",
     "AIEL-2026-036", "AIEL-2026-048", "AIEL-2026-064", "AIEL-2026-065", "AIEL-2017-012",
-    "AIEL-2022-011"
+    "AIEL-2022-011", "AIEL-2026-023", "AIEL-2026-054"
   ];
   for (const id of corrections) {
     const key = "included/" + id;
@@ -258,6 +258,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "79e5e56f9628c81599a3e160db49617e132085860f991c7576f109dd00ca6c06",
     // Batch 12 at 2e22784.
     "ebd2ba9c64592c80d708c53ec1f86d9276bd1c71163366152999d8982a886bf2",
+    // Completed 13-batch inventory at 8311068.
+    "d1d974ada8e3cfc63413abd5be5a2a808e411e8b4a11dff053cb3892158f43bb",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)
