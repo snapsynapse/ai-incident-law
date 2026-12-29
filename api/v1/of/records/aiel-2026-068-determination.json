@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-068-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court confirmed the two false quotations in the fee response and found violations including Rule 11(b)(2). It considered additional briefs when assessing discipline.",
+  "issued_date": "2026-08-24",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Order by Judge Dominic W. Lanza, resolved through the CourtListener RECAP path (PACER case id azd.1348340, entry 179). This is the terminal order of a three-stage proceeding (Doc. 163 order to show cause, Doc. 172 finding of AI misuse, Doc. 179 final reprimand); no earlier phase of this matter previously existed in the corpus. Note: the hallucination tracker's separate entry for an earlier July 28, 2026 phase of this same matter attributes one of the fabricated quotations to \"Claude AI,\" but this order quotes counsel's own admission that she \"utilized ChatGPT\" for that same brief — treat any future Claude attribution for this matter with caution pending re-verification against Doc. 172."
+    "notes": "The court issued a formal public reprimand. Tate must disclose this discipline wherever she is required to report past attorney discipline."
   },
-  "notes": "Order by Judge Dominic W. Lanza, resolved through the CourtListener RECAP path (PACER case id azd.1348340, entry 179). This is the terminal order of a three-stage proceeding (Doc. 163 order to show cause, Doc. 172 finding of AI misuse, Doc. 179 final reprimand); no earlier phase of this matter previously existed in the corpus. Note: the hallucination tracker's separate entry for an earlier July 28, 2026 phase of this same matter attributes one of the fabricated quotations to \"Claude AI,\" but this order quotes counsel's own admission that she \"utilized ChatGPT\" for that same brief — treat any future Claude attribution for this matter with caution pending re-verification against Doc. 172.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
   "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
   "evidence_type": "primary record",
   "verified": "2026-09-02",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-068",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

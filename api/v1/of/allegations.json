@@ -1456,33 +1456,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-029-allegation.json",
       "id": "aiel-2026-029-allegation",
-      "text": "A district court struck a pro se plaintiff’s Rule 59(e) motion and sanctioned her $5,000 under Rule 11 after finding she \"generated each brief using AI.\" The filings contained at least 13 hallucinated cases, quotations, and statements of law and fact.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The chart at Dkt. 92-1 identified 13 fabricated cases, quotations and statements of law in Obi’s Rule 59(e) motion.",
+      "summary": "The chart at Dkt. 92-1 identified 13 fabricated cases, quotations and statements of law in Obi’s Rule 59(e) motion.",
+      "asserted_by": "Chart filed at Dkt. 92-1 (author unidentified)",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-029#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-029-deployer.json"
       ],
       "ai_system_name": "Unnamed generative AI (court finding)",
-      "deployer": "Pro se plaintiff Ifeoma Delliane Chinedu Obi",
+      "deployer": "Ifeoma Delliane Chinedu Obi, pro se plaintiff",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Genuine case law; Rule 11",
-      "mitigation_gap": "No verification of AI-generated content; repeated violations after notice.",
-      "reliance_or_harm": "Multiple filings riddled with fabricated authority; motion struck.",
+      "canonical_source_conflicted": "The court distinguished the 13 items identified in the motion from at least 17 instances in an earlier filing.",
       "ai_incident_law_record_id": "AIEL-2026-029",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
+      "allegation_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096, Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
       "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ]
     },
     {
       "@context": [
@@ -2141,33 +2150,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-043-allegation.json",
       "id": "aiel-2026-043-allegation",
-      "text": "The Seventh Circuit found that an immigration appeal brief was \"riddled with AI hallucinations\" including two dozen fabricated quotations and seven cases wrongly cited as circuit precedent. The brief was drafted by contracted attorney Farah Chalisa using ChatGPT, and filed by counsel of record Abdullah Salah. Salah was sanctioned $5,000 under Fed. R. App. P. 46(c); Chalisa was referred to the Illinois ARDC but not directly sanctioned because she had not appeared before the circuit.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The panel alerted Salah on January 23, 2026 to hallucinations in the opening brief. It later notified Salah and Chalisa that both versions might violate appellate rules.",
+      "summary": "The panel alerted Salah on January 23, 2026 to hallucinations in the opening brief. It later notified Salah and Chalisa that both versions might violate appellate rules.",
+      "asserted_by": "U.S. Court of Appeals for the Seventh Circuit",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-043#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-043-deployer.json"
       ],
-      "ai_system_name": "ChatGPT (named; court-found)",
-      "deployer": "Abdullah Salah (counsel of record); Farah Chalisa (contracted brief-drafter)",
+      "ai_system_name": "ChatGPT (copyediting acknowledged by Chalisa)",
+      "deployer": "Abdullah Salah (counsel of record) and Farah Chalisa (contracted drafter who did not enter an appearance)",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Seventh Circuit immigration precedent; Fed. R. App. P. 46(c)",
-      "mitigation_gap": "Contracted drafter used ChatGPT for copyediting without verification; counsel of record signed and filed without reviewing for AI hallucinations.",
-      "reliance_or_harm": "$5,000 sanction on Salah; ARDC referral for Chalisa; court placed Salah on notice of potential disbarment; petition denied.",
+      "canonical_source_conflicted": "The court identified AI-generated defects in citations, legal propositions and factual representations.",
       "ai_incident_law_record_id": "AIEL-2026-043",
+      "allegation_source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
+      "allegation_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.), No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
       "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ]
     },
     {
       "@context": [
@@ -2187,33 +2205,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-044-allegation.json",
       "id": "aiel-2026-044-allegation",
-      "text": "The New York Appellate Division, Third Department, found that defendant's five appellate filings contained at least 23 fabricated case citations. Document metadata showed the filings originated from a program in the client's name. Despite the defendant denying AI use, the court made an express, unhedged finding of generative-AI misuse — the first reported GenAI sanctions decision at the New York appellate level. Sanctions of $7,500 were imposed on counsel and $2,500 on the client.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Deutsche Bank flagged six fictitious cases in the opening brief as possible products of AI and sought sanctions against Jean LeTennier and defense counsel.",
+      "summary": "Deutsche Bank flagged six fictitious cases in the opening brief as possible products of AI and sought sanctions against Jean LeTennier and defense counsel.",
+      "asserted_by": "Deutsche Bank National Trust Company",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-044#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-044-deployer.json"
       ],
-      "ai_system_name": "Unnamed generative AI (court finding; filer denied AI use)",
-      "deployer": "Joshua A. Douglass (defense appellate counsel) and Jean LeTennier (defendant/client)",
+      "ai_system_name": "Unnamed AI (Douglass acknowledged AI use, the panel addressed generative AI misuse)",
+      "deployer": "Joshua A. Douglass, appellate counsel for Jean LeTennier",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "23 non-existent case citations; 22 NYCRR 130-1.1 (frivolous conduct)",
-      "mitigation_gap": "Neither counsel nor client verified AI-generated citations before filing; client apparently ran the AI tool and counsel signed submissions without review.",
-      "reliance_or_harm": "$10,000 in sanctions ($7,500 on attorney Douglass + $2,500 on LeTennier); appeals affirmed with costs.",
+      "canonical_source_conflicted": "The panel identified at least 23 fabricated authorities and misstatements of real holdings across five filings.",
       "ai_incident_law_record_id": "AIEL-2026-044",
+      "allegation_source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
+      "allegation_locator": "2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
       "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ]
     },
     {
       "@context": [
@@ -3339,33 +3366,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-066-allegation.json",
       "id": "aiel-2026-066-allegation",
-      "text": "Plaintiff's counsel filed briefs in a slip-and-fall suit against Kroger containing fabricated case citations and misrepresentations of real authority. At a June 26, 2026 hearing, when directly questioned, counsel denied using artificial intelligence. In his later response to the court's order to show cause, he acknowledged that he had \"consulted\" AI tools in drafting the filings.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Kroger’s counsel questioned Johnson’s reliance on AI tools and the accuracy of the authorities cited for Booker in support of adding a party and remanding the case.",
+      "summary": "Kroger’s counsel questioned Johnson’s reliance on AI tools and the accuracy of the authorities cited for Booker in support of adding a party and remanding the case.",
+      "asserted_by": "Counsel for The Kroger Co.",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-066#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-066-deployer.json"
       ],
-      "ai_system_name": "Unnamed generative AI (admitted by counsel)",
+      "ai_system_name": "Unspecified AI tools (Johnson acknowledged consultation)",
       "deployer": "Plaintiff's counsel (identified in the record only as \"Mr. Johnson\"), counsel for plaintiff Erin Booker",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Four fake, false, or misleading case authorities cited in filings, and counsel's direct denial of AI use under questioning at a June 26, 2026 hearing",
-      "mitigation_gap": "Counsel did not verify AI-generated citations before filing them, and when first asked about AI use in open court he denied it rather than disclosing it; the false denial, not merely the fabrications, is what the court sanctioned most heavily.",
-      "reliance_or_harm": "The court imposed $1,000 per fake, false, or misleading authority (four total), doubled to $8,000 for counsel's false denial, payable to the court registry's general sanctions fund within 30 days. In lieu of ordering additional AI training, the court instead ordered counsel to file, within 7 days, documentation verifying the ethics-and-technology CLE training he claimed to have already completed, and reserved the question of further sanctions. Defendant's request for attorney's fees was declined as too difficult to apportion.",
+      "canonical_source_conflicted": "The court identified false and misleading authorities and found that Johnson misrepresented his AI use.",
       "ai_incident_law_record_id": "AIEL-2026-066",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
+      "allegation_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66, ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
       "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ]
     },
     {
       "@context": [
@@ -3441,33 +3477,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-068-allegation.json",
       "id": "aiel-2026-068-allegation",
-      "text": "Plaintiff's counsel used ChatGPT to draft portions of a fee-response brief and other filings, producing a false direct quotation attributed to a Ninth Circuit case (Osazuwa) and additional fabricated quotations across three further briefs, plus an inaccurate AI-generated case summary of a Third Circuit case (Ansell v. Green Acres). This was the terminal order in a three-stage sanctions proceeding that began with a July 8, 2026 order to show cause and a July 28, 2026 order finding the errors attributable to generative-AI misuse.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "On July 8, 2026, the court charged Elizabeth Tate with including two false quotations from Ninth Circuit cases in Ruiz’s response to the defendant’s request for attorney fees.",
+      "summary": "On July 8, 2026, the court charged Elizabeth Tate with including two false quotations from Ninth Circuit cases in Ruiz’s response to the defendant’s request for attorney fees.",
+      "asserted_by": "U.S. District Court, District of Arizona",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-068#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-068-deployer.json"
       ],
-      "ai_system_name": "ChatGPT (named; admitted)",
+      "ai_system_name": "ChatGPT (reported by Tate for particular filings)",
       "deployer": "Elizabeth Tate, counsel for plaintiff Michael L. Ruiz",
       "domain": "legal services",
-      "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Multiple AI-generated false quotations and an inaccurate case summary across four separate briefs, cited to non-existent supporting language in real Ninth and Third Circuit opinions",
-      "mitigation_gap": "Counsel did not verify AI-generated quotations against the actual case text before filing, across multiple briefs and after at least one earlier warning within the same proceeding.",
-      "reliance_or_harm": "The court issued a formal public reprimand of counsel, which she must report in any future context requiring disclosure of past attorney discipline. The court cited prior discipline, a pattern of misconduct, and counsel's substantial experience as aggravating factors. No monetary sanction, CLE requirement, or State Bar referral was ordered in this final order.",
+      "error_type": "fabricated quotations and misrepresented holdings",
+      "canonical_source_conflicted": "The fee response contained two false Ninth Circuit quotations. The separate impeachment account involved Antonakeas and Osazuwa. The fourth defect was an inaccurate summary of Ansell, not another false quotation.",
       "ai_incident_law_record_id": "AIEL-2026-068",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
+      "allegation_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179, Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
       "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ]
     },
     {
       "@context": [

@@ -1,17 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "counsel": 37,
-      "deployer": 34
+      "counsel": 41,
+      "deployer": 30
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 45,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 42,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 32,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 241
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 50,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 45,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 29,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 236
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 26,
-        "populated": 45,
-        "present": 45
+        "missing": 21,
+        "populated": 50,
+        "present": 50
       },
       "allegation_source": {
-        "missing": 26,
-        "populated": 45,
-        "present": 45
+        "missing": 21,
+        "populated": 50,
+        "present": 50
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 45,
-        "populated": 26,
-        "present": 26
+        "missing": 50,
+        "populated": 21,
+        "present": 21
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 45,
-        "populated": 26,
-        "present": 26
+        "missing": 50,
+        "populated": 21,
+        "present": 21
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 18,
-        "populated": 53,
-        "present": 53
+        "missing": 13,
+        "populated": 58,
+        "present": 58
       },
       "summary": {
-        "missing": 26,
-        "populated": 45,
-        "present": 45
+        "missing": 21,
+        "populated": 50,
+        "present": 50
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 19,
-        "populated": 43,
-        "present": 43
+        "missing": 14,
+        "populated": 48,
+        "present": 48
       },
       "territorial_scope": {
         "missing": 3,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 20,
-        "populated": 48,
-        "present": 48
+        "missing": 15,
+        "populated": 53,
+        "present": 53
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 44,
-        "populated": 24,
-        "present": 24
+        "missing": 49,
+        "populated": 19,
+        "present": 19
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 18,
-        "populated": 50,
-        "present": 50
+        "missing": 13,
+        "populated": 55,
+        "present": 55
       },
       "summary": {
-        "missing": 24,
-        "populated": 44,
-        "present": 44
+        "missing": 19,
+        "populated": 49,
+        "present": 49
       },
       "verified": {
         "missing": 5,
@@ -3755,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 32,
+        "explicit_unknown": 29,
         "missing": 0,
-        "populated": 39,
+        "populated": 42,
         "present": 71
       },
       "projection_basis": {
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 18,
-        "populated": 53,
-        "present": 53
+        "missing": 13,
+        "populated": 58,
+        "present": 58
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 39,
-        "populated": 34,
-        "present": 34
+        "missing": 44,
+        "populated": 29,
+        "present": 29
       },
       "filing_date_source": {
-        "missing": 38,
-        "populated": 35,
-        "present": 35
+        "missing": 43,
+        "populated": 30,
+        "present": 30
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 31,
-        "populated": 42,
-        "present": 42
+        "missing": 28,
+        "populated": 45,
+        "present": 45
       },
       "projection_basis": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 19,
-        "populated": 54,
-        "present": 54
+        "missing": 14,
+        "populated": 59,
+        "present": 59
       },
       "territorial_scope": {
         "missing": 3,
@@ -4229,7 +4229,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-029-determination.json": {
       "remedy": {
-        "notes": "Motion struck (Local Rule 7.1) and $5,000 Rule 11 sanction. NOTE: Charlotin reported $4,999; the order imposes $5,000. Pro se status did not shelter the plaintiff from sanctions.",
+        "notes": "The court ordered Obi to pay $5,000 to the clerk within two weeks of the corrected order under Rule 11.",
         "status": "sanctioned"
       }
     },
@@ -4307,13 +4307,13 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-043-determination.json": {
       "remedy": {
-        "notes": "$5,000 on Salah (not $4,997 as in tracker); ARDC referral for Chalisa; 24 fabricated quotations and 7 wrong-circuit citations documented.",
+        "notes": "The panel fined Salah $5,000 and directed the clerk to send the opinion, both briefs, responses and oral argument recording to the Illinois Attorney Registration and Disciplinary Commission. Both lawyers must report whether the commission investigated within seven days of final action or one year after the decision, whichever comes first.",
         "status": "sanctioned"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2026-044-determination.json": {
       "remedy": {
-        "notes": "$7,500 on counsel + $2,500 on client = $10,000; metadata showed filings originated from client's AI program; first NY appellate-level GenAI sanctions decision. Source is the New York Official Reports slip opinion (official reporter, HTML). Tooling note: nycourts.gov returns HTTP 403 to bare scripted requests but 200 to a browser-like User-Agent, so an automated link-check failure here is a known false negative; both the bare and www hosts serve the document.",
+        "notes": "The court imposed $5,000 on Joshua A. Douglass for misuse and $2,500 each on Douglass and Jean LeTennier for pursuing the appeal. Within 60 days of the order Douglass had to deposit $7,500 with the Lawyers’ Fund for Client Protection and LeTennier $2,500 with the court clerk for transmission to the Commissioner of Taxation and Finance. Proof of payment was to be filed with the court. The sanctions motion was granted in part with costs.",
         "status": "sanctioned"
       }
     },
@@ -4445,7 +4445,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-066-determination.json": {
       "remedy": {
-        "notes": "Opinion and Order of Sanctions by Judge Steven D. Grimberg, resolved through the CourtListener RECAP path (PACER case id gand.358237, entry 66). No AI product is named anywhere in the order — \"ChatGPT\" appears only inside the title of a CLE course counsel claimed to have completed (\"ChatGPT, Alexa, and Siri Are Out to Get You!\") — so the tracker's implied product tag does not survive. The tracker's outcome tag (\"Monetary Sanctions; CLE\") is inaccurate: the court expressly declined to order additional CLE and instead required documentation of previously completed training.",
+        "notes": "The court doubled $4,000 ($1,000 per selected example) to $8,000 for dishonesty. Johnson must pay the court registry’s general sanctions fund within 30 days of the order and include case and order numbers on the check. Within seven days he must file a notice attaching documentation of all ethics and technology CLE courses enrolled in and completed from the June 26 hearing through his August 11 response. The court reserved further sanctions and declined defense fees.",
         "status": "sanctioned"
       }
     },
@@ -4457,7 +4457,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-068-determination.json": {
       "remedy": {
-        "notes": "Order by Judge Dominic W. Lanza, resolved through the CourtListener RECAP path (PACER case id azd.1348340, entry 179). This is the terminal order of a three-stage proceeding (Doc. 163 order to show cause, Doc. 172 finding of AI misuse, Doc. 179 final reprimand); no earlier phase of this matter previously existed in the corpus. Note: the hallucination tracker's separate entry for an earlier July 28, 2026 phase of this same matter attributes one of the fabricated quotations to \"Claude AI,\" but this order quotes counsel's own admission that she \"utilized ChatGPT\" for that same brief — treat any future Claude attribution for this matter with caution pending re-verification against Doc. 172.",
+        "notes": "The court issued a formal public reprimand. Tate must disclose this discipline wherever she is required to report past attorney discipline.",
         "status": "sanctioned"
       }
     },
@@ -4825,13 +4825,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-029-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Genuine case law; Rule 11",
+      "canonical_source_conflicted": "The court distinguished the 13 items identified in the motion from at least 17 instances in an earlier filing.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
-      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
+      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-030-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -4986,22 +4989,28 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-043-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Seventh Circuit immigration precedent; Fed. R. App. P. 46(c)",
+      "canonical_source_conflicted": "The court identified AI-generated defects in citations, legal propositions and factual representations.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
-      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)"
+      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-044-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "23 non-existent case citations; 22 NYCRR 130-1.1 (frivolous conduct)",
+      "canonical_source_conflicted": "The panel identified at least 23 fabricated authorities and misstatements of real holdings across five filings.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
-      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)"
+      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-045-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5249,13 +5258,16 @@
       "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-066-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Four fake, false, or misleading case authorities cited in filings, and counsel's direct denial of AI use under questioning at a June 26, 2026 hearing",
+      "canonical_source_conflicted": "The court identified false and misleading authorities and found that Johnson misrepresented his AI use.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
-      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66"
+      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-067-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5271,13 +5283,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-068-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Multiple AI-generated false quotations and an inaccurate case summary across four separate briefs, cited to non-existent supporting language in real Ninth and Third Circuit opinions",
+      "canonical_source_conflicted": "The fee response contained two false Ninth Circuit quotations. The separate impeachment account involved Antonakeas and Osazuwa. The fourth defect was an inaccurate summary of Ansell, not another false quotation.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
-      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179"
+      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-069-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5555,12 +5570,15 @@
       "source_locator": "Bauserman v. Unemployment Insurance Agency"
     },
     "https://aiincidentlaw.org/authority/new-york-supreme-court-appellate-division-third-department.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
-      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)"
+      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ]
     },
     "https://aiincidentlaw.org/authority/ohio-court-of-appeals-sixth-appellate-district.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5666,12 +5684,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-seventh-circuit.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
-      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)"
+      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-sixth-circuit.json": {
       "admission_status": "legacy-unreviewed",
@@ -5713,12 +5734,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-arizona.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
-      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179"
+      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-colorado.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5914,20 +5938,26 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-georgia.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
-      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66"
+      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-illinois.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
-      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
+      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-indiana.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6359,12 +6389,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-029-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
-      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
+      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-030-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6507,20 +6540,26 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-043-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
-      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)"
+      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-044-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
-      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)"
+      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-045-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6747,12 +6786,15 @@
       "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-066-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
-      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66"
+      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-067-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6767,12 +6809,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-068-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
-      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179"
+      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-069-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7140,12 +7185,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-029-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
-      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
+      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-030-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7283,20 +7331,26 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-043-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
-      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)"
+      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-044-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
-      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)"
+      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-045-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7523,12 +7577,15 @@
       "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
     },
     "https://aiincidentlaw.org/party/aiel-2026-066-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
-      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66"
+      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-067-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7543,12 +7600,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-068-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
-      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179"
+      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-069-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7936,12 +7996,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-029-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
-      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
+      "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-030-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8084,20 +8147,26 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-043-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
-      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)"
+      "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-044-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
-      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)"
+      "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-045-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8324,12 +8393,15 @@
       "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-066-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
-      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66"
+      "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-067-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8344,12 +8416,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-068-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
-      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179"
+      "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-069-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",

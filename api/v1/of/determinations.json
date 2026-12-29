@@ -1507,18 +1507,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-029-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found fictitious authorities, quotations and false statements and imposed a Rule 11 sanction.",
+      "issued_date": "2026-04-09",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Motion struck (Local Rule 7.1) and $5,000 Rule 11 sanction. NOTE: Charlotin reported $4,999; the order imposes $5,000. Pro se status did not shelter the plaintiff from sanctions."
+        "notes": "The court ordered Obi to pay $5,000 to the clerk within two weeks of the corrected order under Rule 11."
       },
-      "notes": "Motion struck (Local Rule 7.1) and $5,000 Rule 11 sanction. NOTE: Charlotin reported $4,999; the order imposes $5,000. Pro se status did not shelter the plaintiff from sanctions.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
       "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-029",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2296,19 +2300,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-043-allegation.json"
       ],
-      "disposition": "confirmed",
+      "disposition": "partial",
+      "summary": "The panel sanctioned Salah under Rule 46(c), admonished Chalisa without sanctioning her at that time and kept the show-cause order open.",
+      "issued_date": "2026-06-01",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$5,000 on Salah (not $4,997 as in tracker); ARDC referral for Chalisa; 24 fabricated quotations and 7 wrong-circuit citations documented."
+        "notes": "The panel fined Salah $5,000 and directed the clerk to send the opinion, both briefs, responses and oral argument recording to the Illinois Attorney Registration and Disciplinary Commission. Both lawyers must report whether the commission investigated within seven days of final action or one year after the decision, whichever comes first."
       },
-      "notes": "$5,000 on Salah (not $4,997 as in tracker); ARDC referral for Chalisa; 24 fabricated quotations and 7 wrong-circuit citations documented.",
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
       "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-043",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2353,19 +2361,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-044-allegation.json"
       ],
-      "disposition": "confirmed",
+      "disposition": "partial",
+      "summary": "The panel confirmed the fictitious citations and granted the sanctions motion in part under 22 NYCRR 130-1.1. It separated counsel’s misuse of generative AI from pursuit of the frivolous appeal.",
+      "issued_date": "2026-01-08",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$7,500 on counsel + $2,500 on client = $10,000; metadata showed filings originated from client's AI program; first NY appellate-level GenAI sanctions decision. Source is the New York Official Reports slip opinion (official reporter, HTML). Tooling note: nycourts.gov returns HTTP 403 to bare scripted requests but 200 to a browser-like User-Agent, so an automated link-check failure here is a known false negative; both the bare and www hosts serve the document."
+        "notes": "The court imposed $5,000 on Joshua A. Douglass for misuse and $2,500 each on Douglass and Jean LeTennier for pursuing the appeal. Within 60 days of the order Douglass had to deposit $7,500 with the Lawyers’ Fund for Client Protection and LeTennier $2,500 with the court clerk for transmission to the Commissioner of Taxation and Finance. Proof of payment was to be filed with the court. The sanctions motion was granted in part with costs."
       },
-      "notes": "$7,500 on counsel + $2,500 on client = $10,000; metadata showed filings originated from client's AI program; first NY appellate-level GenAI sanctions decision. Source is the New York Official Reports slip opinion (official reporter, HTML). Tooling note: nycourts.gov returns HTTP 403 to bare scripted requests but 200 to a browser-like User-Agent, so an automated link-check failure here is a known false negative; both the bare and www hosts serve the document.",
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
       "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-044",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3663,18 +3675,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-066-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found repeated Rule 11 violations for fake, false and misleading authorities and found that Johnson lied about AI use.",
+      "issued_date": "2026-08-28",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Opinion and Order of Sanctions by Judge Steven D. Grimberg, resolved through the CourtListener RECAP path (PACER case id gand.358237, entry 66). No AI product is named anywhere in the order — \"ChatGPT\" appears only inside the title of a CLE course counsel claimed to have completed (\"ChatGPT, Alexa, and Siri Are Out to Get You!\") — so the tracker's implied product tag does not survive. The tracker's outcome tag (\"Monetary Sanctions; CLE\") is inaccurate: the court expressly declined to order additional CLE and instead required documentation of previously completed training."
+        "notes": "The court doubled $4,000 ($1,000 per selected example) to $8,000 for dishonesty. Johnson must pay the court registry’s general sanctions fund within 30 days of the order and include case and order numbers on the check. Within seven days he must file a notice attaching documentation of all ethics and technology CLE courses enrolled in and completed from the June 26 hearing through his August 11 response. The court reserved further sanctions and declined defense fees."
       },
-      "notes": "Opinion and Order of Sanctions by Judge Steven D. Grimberg, resolved through the CourtListener RECAP path (PACER case id gand.358237, entry 66). No AI product is named anywhere in the order — \"ChatGPT\" appears only inside the title of a CLE course counsel claimed to have completed (\"ChatGPT, Alexa, and Siri Are Out to Get You!\") — so the tracker's implied product tag does not survive. The tracker's outcome tag (\"Monetary Sanctions; CLE\") is inaccurate: the court expressly declined to order additional CLE and instead required documentation of previously completed training.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
       "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-066",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3782,18 +3798,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-068-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court confirmed the two false quotations in the fee response and found violations including Rule 11(b)(2). It considered additional briefs when assessing discipline.",
+      "issued_date": "2026-08-24",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Order by Judge Dominic W. Lanza, resolved through the CourtListener RECAP path (PACER case id azd.1348340, entry 179). This is the terminal order of a three-stage proceeding (Doc. 163 order to show cause, Doc. 172 finding of AI misuse, Doc. 179 final reprimand); no earlier phase of this matter previously existed in the corpus. Note: the hallucination tracker's separate entry for an earlier July 28, 2026 phase of this same matter attributes one of the fabricated quotations to \"Claude AI,\" but this order quotes counsel's own admission that she \"utilized ChatGPT\" for that same brief — treat any future Claude attribution for this matter with caution pending re-verification against Doc. 172."
+        "notes": "The court issued a formal public reprimand. Tate must disclose this discipline wherever she is required to report past attorney discipline."
       },
-      "notes": "Order by Judge Dominic W. Lanza, resolved through the CourtListener RECAP path (PACER case id azd.1348340, entry 179). This is the terminal order of a three-stage proceeding (Doc. 163 order to show cause, Doc. 172 finding of AI misuse, Doc. 179 final reprimand); no earlier phase of this matter previously existed in the corpus. Note: the hallucination tracker's separate entry for an earlier July 28, 2026 phase of this same matter attributes one of the fabricated quotations to \"Claude AI,\" but this order quotes counsel's own admission that she \"utilized ChatGPT\" for that same brief — treat any future Claude attribution for this matter with caution pending re-verification against Doc. 172.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
       "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-068",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"

@@ -18507,6 +18507,1482 @@
         "reviewed_at": "2026-12-29T05:54:48Z",
         "packet_sha256": "e9e2f1a6e8aa582535a89ed023213708a712e6cfe3dd340a4ab5cb9c1c3b2c93"
       }
+    },
+    "included/AIEL-2026-029": {
+      "baseline_sha256": "5b2d99cbe5c92cea1e2ac3ead89bbf078ea9660393143399251a0fa6fe224361",
+      "record_sha256": "181216d765cbf597d4b23bce8558c81d8243949530ba37ea30ba6bc2e7381cc5",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-029/029.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
+          "sha256": "3be1d84ffb584341c24796c2e98809d4b18e4b6b960a4c452b0df3811a4a685b",
+          "document_id": "1:25-cv-03096",
+          "document_title": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
+          "issuing_body": "U.S. District Court, Northern District of Illinois",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2026-04-09.",
+          "locator": "Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+          "excerpt": "and fact. (Dkt. 90); (see also Dkt. 92-1) (identifying 13 hallucinated cases, quotes, and statements",
+          "identity_excerpts": [
+            "1:25-cv-03096",
+            "Case: 1:25-cv-03096 Document #: 97 Filed: 04/09/26 Page 1 of 5 PageID #:1733"
+          ],
+          "ai_attribution_excerpt": "11 violations, however, foreclose any such possibility. Plaintiff generated each brief using AI.",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:40.636Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-029/029.pdf",
+            "original_sha256": "3055cd68b8e389806de41572a2b4b90bd0b9f5a434fa63f13386b7fa3d282898"
+          }
+        }
+      },
+      "units": {
+        "field:canonical_source_conflicted": {
+          "before_sha256": "43c25c2b1de58896a47891e5f09aab62ee34c7d6c817be8919508cab33407d28",
+          "after_sha256": "548b958e6e1c9005f906ef5b22e4dc5cf49e3d41aa3e57ac2b4a25c8d3017df0",
+          "candidate_content": "The court distinguished the 13 items identified in the motion from at least 17 instances in an earlier filing.",
+          "reason": "The order identifies false material but does not establish the verification process used for this motion.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 canonical_source_conflicted only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "bba6624631bb2d72bbd5e783ffe4907ede3872a5c4fa5a7a831c3f592a22c805",
+          "after_sha256": "e722926f9fa0535613b9eb7cf49e9a4654a66cb270a428325a027adfbe96912d",
+          "candidate_content": "Ifeoma Delliane Chinedu Obi, pro se plaintiff",
+          "reason": "Limit conduct attribution to the role identified for Ifeoma Delliane Chinedu Obi, pro se plaintiff.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 deployer only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "10f785c6e4f662128181cf1aa7b39172a90d34faa840224dcb8a717019a21224",
+          "candidate_content": "2025",
+          "reason": "The supported event precision is 2025. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 error_date only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "c8728f8a977347d9fa5a0f4c65e736cf801ca030ff5295d332d73f61ea3568e6",
+          "after_sha256": "13b4957e97df4c8f5d5b9b8dbf908ea828bb18773410674fa90d828e7b495b5d",
+          "candidate_content": "Obi filed a Rule 59(e) motion in 2025 after the November 18 judgment. The court attributed the motion and replies to AI and found fabricated authorities and statements. The chart’s 13 items concern that motion.",
+          "reason": "The order identifies false material but does not establish the verification process used for this motion.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 error_description only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "438d7514f96198b41fc01b7c67c9eacfeb9ac4f35cab34572d7eca75e8357365",
+          "after_sha256": "afc556e0174bb4e447aefc00337db659b010241b50e6f31aad878d95e7d7b525",
+          "candidate_content": "Court imposes $5,000 Rule 11 sanction on Obi for false authorities and statements",
+          "reason": "The order identifies false material but does not establish the verification process used for this motion.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 error_title only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "a5f70e46775e57084987d39f4fddd3ea5ed7415907580b24a2cc9d5972fba7c7",
+          "after_sha256": "1b70eec584d5219fa187ff1181ad4d3088917c4eaccdec78f815c2c0db0688d7",
+          "candidate_content": "The order identifies false material but does not establish the verification process used for this motion.",
+          "reason": "The order identifies false material but does not establish the verification process used for this motion.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 mitigation_gap only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "d9ffc47726cd91443de932d56e9526555d671b0f63c5b8dd498026a3ff663957",
+          "after_sha256": "ad3c80a5d0e653c4203b25779f67d0214e0793a0d78cbc702464b21b1892801d",
+          "candidate_content": "The court separately struck the motion and replies for exceeding Local Rule 7.1 length limits.",
+          "reason": "The court found fictitious authorities, quotations and false statements and imposed a Rule 11 sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 notes_on_resolution only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "bf8637b2f08723bfa688dd83023d598eb5bcf22cb4c4320a6561f6e4ff9640d7",
+          "after_sha256": "aead1058d6e2eb268f5de98f83bb39baf93d2819c5008ea9a96770759554d148",
+          "candidate_content": "The court ordered Obi to pay $5,000 to the clerk within two weeks of the corrected order under Rule 11.",
+          "reason": "The court found fictitious authorities, quotations and false statements and imposed a Rule 11 sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 reliance_or_harm only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "358991795868dd92829757fdb6dd7d02fee7c627160dc70345627adbb04b7686",
+          "candidate_content": "Obi v. Cook County, Illinois, No. 1:25-cv-03096, Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+          "reason": "The court records this challenge separately from its findings. The chart at Dkt. 92-1 identified 13 fabricated cases, quotations and statements of law in Obi’s Rule 59(e) motion.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 allegation_locator only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "607094ff45cf2e4f4b08b15af2341aae46f25a070d27d816265ababbb98a630b",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
+          "reason": "The court records this challenge separately from its findings. The chart at Dkt. 92-1 identified 13 fabricated cases, quotations and statements of law in Obi’s Rule 59(e) motion.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 allegation_source only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "ae755c0d9d23aaf815afc543b5e6b8a720912c8b95cea253a9a8075be6328291",
+          "candidate_content": "Chart filed at Dkt. 92-1 (author unidentified)",
+          "reason": "The court records this challenge separately from its findings. The chart at Dkt. 92-1 identified 13 fabricated cases, quotations and statements of law in Obi’s Rule 59(e) motion.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 allegation_speaker only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "4f138a4ad94e4c046fa4aab27d65242362ae5b123d34ca560effa2c85037ee23",
+          "candidate_content": "The chart at Dkt. 92-1 identified 13 fabricated cases, quotations and statements of law in Obi’s Rule 59(e) motion.",
+          "reason": "The court records this challenge separately from its findings. The chart at Dkt. 92-1 identified 13 fabricated cases, quotations and statements of law in Obi’s Rule 59(e) motion.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 allegation_summary only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "1f588e8491309eb93ac625c53718f9ffb24c76a51893ef51b221fbc02360a4f5",
+          "candidate_content": "The court found fictitious authorities, quotations and false statements and imposed a Rule 11 sanction.",
+          "reason": "The court found fictitious authorities, quotations and false statements and imposed a Rule 11 sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 determination_summary only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "cf92a02d05adb1f4e79a3cf77b0607bb967399dd9c8aa5ac92f29b2b9e00aff1",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-029-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-illinois"
+                ],
+                "determination_ids": [
+                  "aiel-2026-029-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-029-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-illinois"
+                ],
+                "issued_date": "2026-04-09",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-029-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "The supported event precision is 2025. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 legal_graph only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "aead1058d6e2eb268f5de98f83bb39baf93d2819c5008ea9a96770759554d148",
+          "candidate_content": "The court ordered Obi to pay $5,000 to the clerk within two weeks of the corrected order under Rule 11.",
+          "reason": "The court found fictitious authorities, quotations and false statements and imposed a Rule 11 sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-029 remedy_summary only. Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
+            "exceptions": "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved.",
+            "time": "Ruling dated 2026-04-09. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by Chart filed at Dkt. 92-1 (author unidentified), related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:58:53.273Z",
+        "packet_sha256": "f750d4da710d272503b71ee488ddaa0e63082b576f6c11840168614ebc44d4f8"
+      }
+    },
+    "included/AIEL-2026-043": {
+      "baseline_sha256": "2dbac94daa51d3bdaee382c17cd7502925b8b1ec6470513751973ab0e1034756",
+      "record_sha256": "30491914b72736658ba8ac26c80f48eda31bced9938a065aac2e456fd89be560",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-043/043.txt",
+          "official_url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
+          "sha256": "4c31145ab6170c00944de4ca143cee914a3883252a64aff56f3b3e13beab71cb",
+          "document_id": "25-1988",
+          "document_title": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
+          "issuing_body": "U.S. Court of Appeals for the Seventh Circuit",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2026-06-01.",
+          "locator": "No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+          "excerpt": "rected at both Salah and Chalisa. We noted that both briefs",
+          "identity_excerpts": [
+            "25-1988",
+            "2                                                    No. 25-1988"
+          ],
+          "ai_attribution_excerpt": "ChatGPT for “stylistic and grammatical review” that resulted",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:40.565Z",
+            "content_type": "application/pdf",
+            "final_url": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
+            "original_path": "data/admission/raw/aiel-2026-043/043.pdf",
+            "original_sha256": "fd506528f787b6f426c87ad628dce279414b9e86c2d3cba3fabfd6037dd78651"
+          }
+        }
+      },
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "fdd6299776e5dbd096e5bb93c1b5024f1d07de68c6de695bacf2a9ff4f2003be",
+          "after_sha256": "6d0dfeac30f8f6bfb137dfec25a1232b3413790582dc8b964733d9e49e84e7b0",
+          "candidate_content": "ChatGPT (copyediting acknowledged by Chalisa)",
+          "reason": "Salah did not check either version adequately. Chalisa reported sending the edited draft without further review. The panel questioned her explanation.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 ai_system_name only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "18d32ea008c71d6b55c085d6442efb293932373e958876d4f494b9c84bd349c9",
+          "after_sha256": "f1f43a2b241787f8e1548fc68cdddeefd0597a51f8cc589acfabed3e87f99e95",
+          "candidate_content": "The court identified AI-generated defects in citations, legal propositions and factual representations.",
+          "reason": "Salah did not check either version adequately. Chalisa reported sending the edited draft without further review. The panel questioned her explanation.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 canonical_source_conflicted only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "f9496c5858d3654c7e4defb86aaebe6819a0902c2ee57f25a2546d3200b03e2f",
+          "after_sha256": "4598a05d165607fd0a8f6573538e1c4c4f82f75307563274deb0730fb4913698",
+          "candidate_content": "Abdullah Salah (counsel of record) and Farah Chalisa (contracted drafter who did not enter an appearance)",
+          "reason": "Limit conduct attribution to the role identified for Abdullah Salah (counsel of record) and Farah Chalisa (contracted drafter who did not enter an appearance).",
+          "qualifications": {
+            "scope": "AIEL-2026-043 deployer only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "No filing year is established for the challenged submission. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 error_date only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "991dc7d936316a00a34fd84ac27ce58abe0e30e4a6a0999b089c0033532f5bef",
+          "after_sha256": "e2852681c57dc1f0bd971fa7b565e6aa1841ac5b962c8ac6e01d6b447ebc6bdb",
+          "candidate_content": "Salah attributed the errors to Chalisa. She acknowledged using ChatGPT for copyediting and denied using it for research or drafting. She said the process introduced errors. The court faulted Salah for signing and submitting both versions without checking them.",
+          "reason": "Salah did not check either version adequately. Chalisa reported sending the edited draft without further review. The panel questioned her explanation.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 error_description only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "f47bd0d586f185be79654d9eeab7a412d543ee21d10b8e060a87cbaeed701649",
+          "after_sha256": "33ee782b12637d97af9b553c15d291bcdddb450c007d50df96f0c66b23c96969",
+          "candidate_content": "Seventh Circuit fines Salah $5,000 and admonishes Chalisa over errors in appellate filings",
+          "reason": "Salah did not check either version adequately. Chalisa reported sending the edited draft without further review. The panel questioned her explanation.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 error_title only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "81654db9c594d4b7cb7bac7c61a7b79ee49c69b0e57a301c9b1fb06aaae91614",
+          "after_sha256": "fad72e7918d0e240cbb791692ca00165da499af2e087ceeebfb9a73966961a49",
+          "candidate_content": "Salah did not check either version adequately. Chalisa reported sending the edited draft without further review. The panel questioned her explanation.",
+          "reason": "Salah did not check either version adequately. Chalisa reported sending the edited draft without further review. The panel questioned her explanation.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 mitigation_gap only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "032444bd760c004f98eaa117441ea8eb84b30b3fcac1bc6c3b63422f37a831c3",
+          "after_sha256": "a52ae18713446f1a1d8cafb241fa94f0e995b92950c6f4cbe045764da8f40e65",
+          "candidate_content": "The court separately denied the petition. Additional sanctions remained possible after disciplinary review.",
+          "reason": "The panel sanctioned Salah under Rule 46(c), admonished Chalisa without sanctioning her at that time and kept the show-cause order open.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 notes_on_resolution only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "791e432b02a271b5b31d45a0376fd26f6f5336bee22a73392043d58d364dbd4d",
+          "after_sha256": "1ab2e8de7223ef0d094a33f41d8df657e93a3938537a40efc9730af10ca4f4c9",
+          "candidate_content": "The panel fined Salah $5,000 and directed the clerk to send the opinion, both briefs, responses and oral argument recording to the Illinois Attorney Registration and Disciplinary Commission. Both lawyers must report whether the commission investigated within seven days of final action or one year after the decision, whichever comes first.",
+          "reason": "The panel sanctioned Salah under Rule 46(c), admonished Chalisa without sanctioning her at that time and kept the show-cause order open.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 reliance_or_harm only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "90fd1ba9d6c76923cea652a3d57a5821370dc66d6b166b4d9e167bb3f6fb32fb",
+          "candidate_content": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.), No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+          "reason": "The court records this challenge separately from its findings. The panel alerted Salah on January 23, 2026 to hallucinations in the opening brief. It later notified Salah and Chalisa that both versions might violate appellate rules.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 allegation_locator only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "fa4bbaca6e5b923fb5b5caf48688ba44b8230f2384a89ae3423c33c29d8873a9",
+          "candidate_content": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
+          "reason": "The court records this challenge separately from its findings. The panel alerted Salah on January 23, 2026 to hallucinations in the opening brief. It later notified Salah and Chalisa that both versions might violate appellate rules.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 allegation_source only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "543f7b6633ef9f426e7002f7d5e06c3170cf49ff8287dff5c5f461886d0b13a7",
+          "candidate_content": "U.S. Court of Appeals for the Seventh Circuit",
+          "reason": "The court records this challenge separately from its findings. The panel alerted Salah on January 23, 2026 to hallucinations in the opening brief. It later notified Salah and Chalisa that both versions might violate appellate rules.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 allegation_speaker only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "0d1d1c853be3dfb27d0646f2a5525d6b88355c837a7dbd31c8d33b17c681956f",
+          "candidate_content": "The panel alerted Salah on January 23, 2026 to hallucinations in the opening brief. It later notified Salah and Chalisa that both versions might violate appellate rules.",
+          "reason": "The court records this challenge separately from its findings. The panel alerted Salah on January 23, 2026 to hallucinations in the opening brief. It later notified Salah and Chalisa that both versions might violate appellate rules.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 allegation_summary only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "0b76835f8c5cd06965af80d43ff6ef02e737d1636857c91075b29fc1c2e73dbf",
+          "candidate_content": "joint counsel",
+          "reason": "Limit conduct attribution to the role identified for Abdullah Salah (counsel of record) and Farah Chalisa (contracted drafter who did not enter an appearance).",
+          "qualifications": {
+            "scope": "AIEL-2026-043 counsel_role only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "29fa6fce42eeeaf0bd938a815f947de67a91a6cc9431b7a5a0a1d21b1a909cde",
+          "candidate_content": "The panel sanctioned Salah under Rule 46(c), admonished Chalisa without sanctioning her at that time and kept the show-cause order open.",
+          "reason": "The panel sanctioned Salah under Rule 46(c), admonished Chalisa without sanctioning her at that time and kept the show-cause order open.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 determination_summary only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "624ac416bb9365767185ae3abdc794b634bd9a8219142340b35f22970480fdb1",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-043-proceeding",
+                "heard_by": [
+                  "u-s-court-of-appeals-for-the-seventh-circuit"
+                ],
+                "determination_ids": [
+                  "aiel-2026-043-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-043-determination",
+                "issued_by": [
+                  "u-s-court-of-appeals-for-the-seventh-circuit"
+                ],
+                "issued_date": "2026-06-01",
+                "disposition": "partial",
+                "decides": [
+                  "aiel-2026-043-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "No filing year is established for the challenged submission. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 legal_graph only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "1ab2e8de7223ef0d094a33f41d8df657e93a3938537a40efc9730af10ca4f4c9",
+          "candidate_content": "The panel fined Salah $5,000 and directed the clerk to send the opinion, both briefs, responses and oral argument recording to the Illinois Attorney Registration and Disciplinary Commission. Both lawyers must report whether the commission investigated within seven days of final action or one year after the decision, whichever comes first.",
+          "reason": "The panel sanctioned Salah under Rule 46(c), admonished Chalisa without sanctioning her at that time and kept the show-cause order open.",
+          "qualifications": {
+            "scope": "AIEL-2026-043 remedy_summary only. No. 25-1988, June 1, 2026, pages 9–12 and 17–20",
+            "exceptions": "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified.",
+            "time": "Ruling dated 2026-06-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by U.S. Court of Appeals for the Seventh Circuit, related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:58:53.280Z",
+        "packet_sha256": "05e5224b00b9dcb80fac227c4091fd691299d69b479164e4301764737da2ae72"
+      }
+    },
+    "included/AIEL-2026-044": {
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "3e91fee8d9e1d7c82ec8f82517e98ce5754317e66c6b364a9e858028c01da26d",
+          "after_sha256": "13cfa4cd8b9a007a7572329cd22d944d36b2a058aaa5caedfef5832bd6df10f6",
+          "candidate_content": "Unnamed AI (Douglass acknowledged AI use, the panel addressed generative AI misuse)",
+          "reason": "Align ai_system_name with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 ai_system_name only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "c00561668560a9ab475cc88b81fdaab89b4e9403b3e47832b3425b0b124ab509",
+          "after_sha256": "e1b340f331c42ec94be2ee7142c38f71a35dbf3a1e2b3a150351534d8646215e",
+          "candidate_content": "The panel identified at least 23 fabricated authorities and misstatements of real holdings across five filings.",
+          "reason": "Align canonical_source_conflicted with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 canonical_source_conflicted only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:deployer": {
+          "before_sha256": "7462038413cd1289e3e5668158d5d5551d499e664bb3bdeb4a3c5332762d6dcb",
+          "after_sha256": "d87d8c87db88382cb8b5a8849f263a7c6e9af594ea046cd1008904ce204f0532",
+          "candidate_content": "Joshua A. Douglass, appellate counsel for Jean LeTennier",
+          "reason": "Align deployer with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 deployer only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 error_date only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "d93cccae6c8245ad5f8d1651496d6d0ca200c46da805049b465707bbc2348bb4",
+          "after_sha256": "1f0810fb09a6cb9c56eb34238f8e950ee7132b4908c4a2321a80a63f03614579",
+          "candidate_content": "Joshua A. Douglass acknowledged using AI and said he checked his papers. The panel distinguished AI from generative AI. It identified at least 23 fabricated authorities in five filings and misstatements of actual holdings, including further problems after notice.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 error_description only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_title": {
+          "before_sha256": "62f2cee7cf9a436c9fcfe1b9a04e46adff8a0dec3efdba38badcdd26d1293f4b",
+          "after_sha256": "e4e9e1e9bc0677e622b54ef22be48cad30c6a88dc7353a247431b74baeb434bc",
+          "candidate_content": "New York appellate court separates counsel’s $5,000 misuse sanction from two $2,500 sanctions for the appeal",
+          "reason": "Align error_title with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 error_title only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "a16125362e808acbf96d16413b69e91e9717e18866facfe67f7473f945f58209",
+          "after_sha256": "30ce896870f61f7f5a2083a5e8827edad54c0d03fe01fe3b066472cbff38114f",
+          "candidate_content": "The court found the filings contradicted counsel’s claim that he checked the papers. Client-name metadata does not identify an AI operator.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 mitigation_gap only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "1ee7c84f7ca2a607312aeb2871564121f6fee1836e2708b238c479dc671cd2d2",
+          "after_sha256": "28ad2aa756766f3c1991356e12b0f54b53c18deae551db57c90b20c9b8456703",
+          "candidate_content": "The panel characterized this as New York’s first appellate-level case addressing sanctions for generative AI misuse. It separately affirmed the orders with costs.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 notes_on_resolution only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "fec1fbac6a06afd519ef820da920dbda6bcfbaa6f28a4356e52377a8ccb0a6c2",
+          "after_sha256": "5af03aa7c1e9f62ea31a577ccf40736b26aae8c40fb438f7e18969925dd076ba",
+          "candidate_content": "The court imposed $5,000 on Joshua A. Douglass for misuse and $2,500 each on Douglass and Jean LeTennier for pursuing the appeal. Within 60 days of the order Douglass had to deposit $7,500 with the Lawyers’ Fund for Client Protection and LeTennier $2,500 with the court clerk for transmission to the Commissioner of Taxation and Finance. Proof of payment was to be filed with the court. The sanctions motion was granted in part with costs.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 reliance_or_harm only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "cf9b198528f6f3794eb3d217772b42cd231919f1763950e9b151e3d6726b0b4d",
+          "candidate_content": "2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+          "reason": "Attribute the specific predecision challenge to Deutsche Bank National Trust Company and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 allegation_locator only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "13ce4853e5d027e0f8e6a1f4d29c515299f6254c18a50fbc1bce89a336bd370d",
+          "candidate_content": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
+          "reason": "Attribute the specific predecision challenge to Deutsche Bank National Trust Company and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 allegation_source only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "72394b783a9f50c665f335943773a4f036aef29c220cbaf54bc7c7f418f70c45",
+          "candidate_content": "Deutsche Bank National Trust Company",
+          "reason": "Attribute the specific predecision challenge to Deutsche Bank National Trust Company and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 allegation_speaker only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "75e64546cb8a1acb1b88793477c528b00c3381ec17d01d8b47dcad15b0e3878a",
+          "candidate_content": "Deutsche Bank flagged six fictitious cases in the opening brief as possible products of AI and sought sanctions against Jean LeTennier and defense counsel.",
+          "reason": "Attribute the specific predecision challenge to Deutsche Bank National Trust Company and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 allegation_summary only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "6cd8eea3512d4aae389b2374288a298712be239cfccaced6744a1a34f860c167",
+          "candidate_content": "appellant counsel",
+          "reason": "Align counsel_role with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 counsel_role only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "c3433daa2b37cda61eed076223e2133c54eaa33dc0dbfe105909cb05bffaaf5e",
+          "candidate_content": "The panel confirmed the fictitious citations and granted the sanctions motion in part under 22 NYCRR 130-1.1. It separated counsel’s misuse of generative AI from pursuit of the frivolous appeal.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 determination_summary only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "68b50fc145591a0fa3fd8f544203c5c3fa783a4110d17c97f2384f7acf536b13",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-044-proceeding",
+                "heard_by": [
+                  "new-york-supreme-court-appellate-division-third-department"
+                ],
+                "determination_ids": [
+                  "aiel-2026-044-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-044-determination",
+                "issued_by": [
+                  "new-york-supreme-court-appellate-division-third-department"
+                ],
+                "issued_date": "2026-01-08",
+                "disposition": "partial",
+                "decides": [
+                  "aiel-2026-044-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 legal_graph only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "5af03aa7c1e9f62ea31a577ccf40736b26aae8c40fb438f7e18969925dd076ba",
+          "candidate_content": "The court imposed $5,000 on Joshua A. Douglass for misuse and $2,500 each on Douglass and Jean LeTennier for pursuing the appeal. Within 60 days of the order Douglass had to deposit $7,500 with the Lawyers’ Fund for Client Protection and LeTennier $2,500 with the court clerk for transmission to the Commissioner of Taxation and Finance. Proof of payment was to be filed with the court. The sanctions motion was granted in part with costs.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-044 remedy_summary only. 2026 NY Slip Op 00040, star page 3, opening brief and motion for sanctions",
+            "exceptions": "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-044/order.txt",
+          "sha256": "88ad106270c1a30ff45067b46be4039f8d79272ec7de654f6e59114036aef51e",
+          "official_url": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
+          "document_id": "2026 NY Slip Op 00040, CV-23-0713",
+          "document_title": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
+          "document_type": "opinion and order",
+          "issuing_body": "New York Supreme Court, Appellate Division, Third Department",
+          "version": "January 8, 2026 indexed official New York slip opinion. Direct retrieval returned 403. No byte comparison claimed.",
+          "locator": "Star pages 3–8, notes 5, 7 and 10, selected text and notes.",
+          "excerpt": "six cases which do not exist",
+          "identity_excerpts": [
+            "2026 NY Slip Op 00040",
+            "CV-23-0713"
+          ],
+          "ai_attribution_excerpt": "conceded during oral argument that he used AI",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ],
+      "baseline_sha256": "97a683eea139ea5b8431b7c3d50499d0bee70ae068afa25d1a404936883dbc6e",
+      "record_sha256": "e4d924393d36b33a5ab624ef32d7382614c7964b72ab6ff0cfc03c1c9e560df9",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t).",
+        "reviewed_at": "2026-12-29T06:00:35.995Z",
+        "packet_sha256": "558dd2b8fb3f22272d9d762d9f3a0acabe2517c95b972e59eb4e1c0aa5d90c56"
+      }
+    },
+    "included/AIEL-2026-066": {
+      "evidence": {
+        "0660": {
+          "path": "data/admission/raw/aiel-2026-066/0660.txt",
+          "sha256": "896bdc7fdd6cc5d259d1993758f9c875fba024b8c2c0db6150557598de2384d9",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
+          "document_id": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+          "document_title": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
+          "issuing_body": "U.S. District Court, Northern District of Georgia",
+          "document_type": "order",
+          "version": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+          "locator": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+          "excerpt": "Counsel for Defendant was the first to raise concerns",
+          "identity_excerpts": [
+            "Case 1:26-cv-02006-SDG       Document 66     Filed 08/28/26   Page 1 of 6",
+            "IN THE UNITED STATES DISTRICT COURT"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-066/0660.pdf",
+            "sha256": "ea403780c57123eac0dfa4f031df36280cd950922273c0674dadacbace1cc4c6"
+          },
+          "ai_attribution_excerpt": "“consulted” AI tools"
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "643c29dc1a63ce021d0feb97af8c88c82a1d0f0460f288fbf5dec5b6e38c9bcf",
+          "candidate_content": "Counsel for The Kroger Co.",
+          "reason": "Attribute the narrow challenge independently of relief to Counsel for The Kroger Co..",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "bbc0d6dc2c2489cf1b7da5323a646194e0d316e50c98a9d9d8bdf21d50127833",
+          "candidate_content": "Kroger’s counsel questioned Johnson’s reliance on AI tools and the accuracy of the authorities cited for Booker in support of adding a party and remanding the case.",
+          "reason": "Attribute the narrow challenge independently of relief to Counsel for The Kroger Co..",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "92b9ef9b2d77f37c0ce868fd935b1917c6c3c11d3fa95d8c39929c30c2f6733f",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
+          "reason": "Attribute the narrow challenge independently of relief to Counsel for The Kroger Co..",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "1e4dc980e5a02af4cd4e198e451b0bf27c965f1be6fb13f464dfd7f2b69ac04a",
+          "candidate_content": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66, ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+          "reason": "Attribute the narrow challenge independently of relief to Counsel for The Kroger Co..",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Keep the supported actor, event and verification scope for counsel_role distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "95bdd7d62ffb64858e07e6c5ec8780aaae2e55a23fd79baf2d727c7ed55d822f",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-066-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-georgia"
+                ],
+                "determination_ids": [
+                  "aiel-2026-066-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-066-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-georgia"
+                ],
+                "issued_date": "2026-08-28",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-066-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "3feeaab66510292d382ae0239bd46e8105e28cf655e4c986062869904d530ba0",
+          "after_sha256": "e434962e3f7a64494662b1b7cd1a034c6a3eb0cb43625851c29768280f25ad32",
+          "candidate_content": "Georgia court doubles Johnson’s citation sanction to $8,000 over dishonesty",
+          "reason": "Keep the supported actor, event and verification scope for error_title distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "9dadca3c289dac715d2d9af4644b23bed5d5d92cb681f93600912a86cdf3b7ae",
+          "after_sha256": "7241b556ba3c304536dbf73c1eed37f336f19237cb714194c5f20f810bfbc303",
+          "candidate_content": "Unspecified AI tools (Johnson acknowledged consultation)",
+          "reason": "Keep the supported actor, event and verification scope for ai_system_name distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "5a83d3b737df8cf37668b51ff3f5e390d9174120aa312a9ac524ea59488206ec",
+          "after_sha256": "629966b53ad3444681109843b274937e2fde0eeb7e021b9911f669dc16ccfc74",
+          "candidate_content": "At the June 26 hearing Johnson first qualified his response and then denied using AI. In his August 11 response he acknowledged consulting AI tools in drafting filings. The court selected four particularly serious examples of defective authority.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "09b0ab8cd6ac4d20355b7ac473723042b96f140fb27c7236094f787c84752031",
+          "after_sha256": "f7707900c98633e6c2bb201719448426dfff393623a1769d3e5bdb4d7dc42c0b",
+          "candidate_content": "The court identified false and misleading authorities and found that Johnson misrepresented his AI use.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "a157a982808971a87d87f803a760052513e1873bbdc223ec2eebd22e4f6a55fc",
+          "after_sha256": "e8bc948d5a0dc82c5343acca34b5cff12fb9a7a0311e2f8840582229a4bfad0c",
+          "candidate_content": "The court held Johnson responsible for checking filed authorities and answering the court truthfully. The extent of machine generation is unresolved.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "6838eff20af465d52486cb58ada3f09da7f91a5addfe98fec357638fdb7909a0",
+          "candidate_content": "The court found repeated Rule 11 violations for fake, false and misleading authorities and found that Johnson lied about AI use.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "8d4623f747cc198db878a8265c6848f90aba6616df8b691bf2d6d520649a140e",
+          "candidate_content": "The court doubled $4,000 ($1,000 per selected example) to $8,000 for dishonesty. Johnson must pay the court registry’s general sanctions fund within 30 days of the order and include case and order numbers on the check. Within seven days he must file a notice attaching documentation of all ethics and technology CLE courses enrolled in and completed from the June 26 hearing through his August 11 response. The court reserved further sanctions and declined defense fees.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "f772bb51d34b2dd0b787c04d888c951bd2f76157335e939b0f6ed3231af047ea",
+          "after_sha256": "8d4623f747cc198db878a8265c6848f90aba6616df8b691bf2d6d520649a140e",
+          "candidate_content": "The court doubled $4,000 ($1,000 per selected example) to $8,000 for dishonesty. Johnson must pay the court registry’s general sanctions fund within 30 days of the order and include case and order numbers on the check. Within seven days he must file a notice attaching documentation of all ethics and technology CLE courses enrolled in and completed from the June 26 hearing through his August 11 response. The court reserved further sanctions and declined defense fees.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "760bbc74550e23c1a0075d5f0d567472527ca16d57acfd4d0bf4312a86aef717",
+          "after_sha256": "8d4623f747cc198db878a8265c6848f90aba6616df8b691bf2d6d520649a140e",
+          "candidate_content": "The court doubled $4,000 ($1,000 per selected example) to $8,000 for dishonesty. Johnson must pay the court registry’s general sanctions fund within 30 days of the order and include case and order numbers on the check. Within seven days he must file a notice attaching documentation of all ethics and technology CLE courses enrolled in and completed from the June 26 hearing through his August 11 response. The court reserved further sanctions and declined defense fees.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+            "exceptions": "The product and extent of generation remain unknown. No payment or completed training is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0660"
+          ]
+        }
+      },
+      "unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ],
+      "baseline_sha256": "64e1b165b3edba9b94b7dd0c9ea25a1e1637d83c0d7a0ff2c07acb125d251fd4",
+      "record_sha256": "a0731394e23fac7480f218da12ffab73b4b3ef9f51b1a29599acfe978c6eb598",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-066 changed fields only. ECF 66, August 28, 2026, pages 1–6 (ECF 8 and 9, note 1)",
+        "reviewed_at": "2026-12-29T05:55:27Z",
+        "packet_sha256": "2fefb05ae844f91877e96013355796098cdb716396b007f48430916251571941"
+      }
+    },
+    "included/AIEL-2026-068": {
+      "evidence": {
+        "0680": {
+          "path": "data/admission/raw/aiel-2026-068/0680.txt",
+          "sha256": "c597371b9231c3ed1921c306013f03d07431d86e23fe33befbf4eefd34e8613a",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
+          "document_id": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+          "document_title": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
+          "issuing_body": "U.S. District Court, District of Arizona",
+          "document_type": "order",
+          "version": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+          "locator": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+          "excerpt": "two false quotations from Ninth Circuit cases",
+          "identity_excerpts": [
+            "Case 2:23-cv-02090-DWL        Document 179       Filed 08/24/26     Page 1 of 5",
+            "6                       IN THE UNITED STATES DISTRICT COURT"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-068/0680.pdf",
+            "sha256": "c65f2c3bfbca35bfec9dc6c276031409068ab7a26914fcf194a39e5dbbf584ab"
+          },
+          "ai_attribution_excerpt": "Tate utilized ChatGPT"
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "62c4ec22e96a3231df124a8cec78f3219dd6e05b634aeb6b3fd4300863233949",
+          "candidate_content": "U.S. District Court, District of Arizona",
+          "reason": "Attribute the narrow challenge independently of relief to U.S. District Court, District of Arizona.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "8bc75b6c19e79579546f8c28c962d3787dd5ba3331ad7455cfa24f5ee8651b80",
+          "candidate_content": "On July 8, 2026, the court charged Elizabeth Tate with including two false quotations from Ninth Circuit cases in Ruiz’s response to the defendant’s request for attorney fees.",
+          "reason": "Attribute the narrow challenge independently of relief to U.S. District Court, District of Arizona.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "cadffe29e17559d5ce0da08d9259b29b84fec7d17919a36483705a63b21938e0",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
+          "reason": "Attribute the narrow challenge independently of relief to U.S. District Court, District of Arizona.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "da4185d1c7cc8dbd698e9da2070fe55187a4e187712a7a4f3b6d65f9e06d39cf",
+          "candidate_content": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179, Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+          "reason": "Attribute the narrow challenge independently of relief to U.S. District Court, District of Arizona.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Keep the supported actor, event and verification scope for counsel_role distinct from the disposition.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "520c99859703e1b5c3a3c222e0f644687d827389e21a57c4bd287a2307d716c8",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-068-proceeding",
+                "heard_by": [
+                  "u-s-district-court-district-of-arizona"
+                ],
+                "determination_ids": [
+                  "aiel-2026-068-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-068-determination",
+                "issued_by": [
+                  "u-s-district-court-district-of-arizona"
+                ],
+                "issued_date": "2026-08-24",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-068-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "54bab1e00a6742def8f51ea71e6e136863af7c3f3a4aad7369788de72a04d9ec",
+          "after_sha256": "0b3e64f35d7ef18e9e0747a8ecb51aed27c91b703ad13385ad1e428ae8b2e43d",
+          "candidate_content": "Court publicly reprimands Elizabeth Tate for false quotations in three briefs and an inaccurate case summary in a fourth",
+          "reason": "Keep the supported actor, event and verification scope for error_title distinct from the disposition.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:error_type": {
+          "before_sha256": "0052a5cede7604b8aaf1af91eed32d8c8dda9ae7b5a60cda138b404de9a7d649",
+          "after_sha256": "0f6552223ac23d157348c7924bd6c6b42707736511c2c22088fffe9cfa853b90",
+          "candidate_content": "fabricated quotations and misrepresented holdings",
+          "reason": "Keep the supported actor, event and verification scope for error_type distinct from the disposition.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "440ce1839512c943846d0c10085edf55e8e696bd992c7590c3aa94cfcb06d074",
+          "after_sha256": "3efa27b99af4f4e8190f82424ddda994f0924fbf1527a9218508e272c32a405a",
+          "candidate_content": "ChatGPT (reported by Tate for particular filings)",
+          "reason": "Keep the supported actor, event and verification scope for ai_system_name distinct from the disposition.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "d03a372ec3c2d9c9e9346fcc1568ac6af5039178564e6d12f1b68f059b50d29f",
+          "after_sha256": "374c202c5d6c7f6db89e32673ff5183acbc7b9be3c519800e488a19711de5630",
+          "candidate_content": "fabricated-quotations; misrepresented-holdings; attorney-discipline; admitted-ai; named-ai; chatgpt; reprimand; legal-services",
+          "reason": "Keep the supported actor, event and verification scope for tags distinct from the disposition.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "f0619d09b2c79229cdd8f571e638656b5fdde35c21d9e5091966f3d93357d96e",
+          "after_sha256": "6b1c6298705a2e67a2ff0900222e840377c094aa0510a08f1da61c1faff0d8b9",
+          "candidate_content": "The court challenged two quotations in Ruiz’s fee response. Doc. 172 raised possible AI involvement in other errors. Tate acknowledged AI-generated quotation errors in three briefs and an inaccurate AI-generated summary in another. She described ChatGPT use in connection with the Ansell summary and the impeachment brief.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "bb756847b98b5f1794cf2dbd9f3bacf658f958c18366b290aa79c862bd7078b7",
+          "after_sha256": "def0a6e6edd0fee725d489c02b681bb7526da8a014c2fd6df9caab9af0fda97f",
+          "candidate_content": "The fee response contained two false Ninth Circuit quotations. The separate impeachment account involved Antonakeas and Osazuwa. The fourth defect was an inaccurate summary of Ansell, not another false quotation.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "e960a84dc0ddd3aadf99398da0bab495a694add8d89a7e3ba28ef31a273f6733",
+          "after_sha256": "d87e60e4f62ec0ccf927a8df3063e23f712df800e83537dafd8fd85fc86effae",
+          "candidate_content": "Tate’s review did not establish that quoted words appeared in the cited cases or that the Ansell summary was accurate.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "b39f81fa3c8cf3ff7bd9f8f4de69f5f08b1cb85f22fa6444a78ace460941d71c",
+          "candidate_content": "The court confirmed the two false quotations in the fee response and found violations including Rule 11(b)(2). It considered additional briefs when assessing discipline.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "854e66ba8765a84ea62052a48bc0551630cf4542f10668736df5b40722937fbc",
+          "candidate_content": "The court issued a formal public reprimand. Tate must disclose this discipline wherever she is required to report past attorney discipline.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "507884f65ce3529946c970c37931a572d846d11f9297966afe516c0abe33790d",
+          "after_sha256": "854e66ba8765a84ea62052a48bc0551630cf4542f10668736df5b40722937fbc",
+          "candidate_content": "The court issued a formal public reprimand. Tate must disclose this discipline wherever she is required to report past attorney discipline.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "7f0346d13e86689998c490a9318e51bcdf107e1b0b3adb2152e058276ae4bc3e",
+          "after_sha256": "854e66ba8765a84ea62052a48bc0551630cf4542f10668736df5b40722937fbc",
+          "candidate_content": "The court issued a formal public reprimand. Tate must disclose this discipline wherever she is required to report past attorney discipline.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+            "exceptions": "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0680"
+          ]
+        }
+      },
+      "unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ],
+      "baseline_sha256": "e5fb84cdb2f8c9368f96a7b837d650464cf0194c24720fb9a87fcb128308991d",
+      "record_sha256": "8e48e0aeda8b4d6035c7dd5a1fa0d15c9c83cb3fc61fa09e448f0383bf659dee",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-068 changed fields only. Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
+        "reviewed_at": "2026-12-29T05:55:27Z",
+        "packet_sha256": "7e12d35b1c81d3f32e98349be00b209295f6aa0a8f7b87c0819c7da4b13aff98"
+      }
     }
   }
 }

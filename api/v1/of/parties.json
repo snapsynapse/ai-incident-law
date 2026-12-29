@@ -1105,7 +1105,7 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-029-deployer.json",
       "id": "aiel-2026-029-deployer",
-      "name": "Pro se plaintiff Ifeoma Delliane Chinedu Obi",
+      "name": "Ifeoma Delliane Chinedu Obi, pro se plaintiff",
       "party_kind": "unknown",
       "roles": [
         "deployer"
@@ -1116,7 +1116,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ]
     },
     {
       "@context": [
@@ -1625,10 +1628,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-043-deployer.json",
       "id": "aiel-2026-043-deployer",
-      "name": "Abdullah Salah (counsel of record); Farah Chalisa (contracted brief-drafter)",
+      "name": "Abdullah Salah (counsel of record) and Farah Chalisa (contracted drafter who did not enter an appearance)",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
       "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
@@ -1636,7 +1639,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ]
     },
     {
       "@context": [
@@ -1662,10 +1668,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-044-deployer.json",
       "id": "aiel-2026-044-deployer",
-      "name": "Joshua A. Douglass (defense appellate counsel) and Jean LeTennier (defendant/client)",
-      "party_kind": "unknown",
+      "name": "Joshua A. Douglass, appellate counsel for Jean LeTennier",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
       "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
@@ -1673,7 +1679,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ]
     },
     {
       "@context": [
@@ -2533,9 +2542,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-066-deployer.json",
       "id": "aiel-2026-066-deployer",
       "name": "Plaintiff's counsel (identified in the record only as \"Mr. Johnson\"), counsel for plaintiff Erin Booker",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
       "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
@@ -2543,7 +2552,10 @@
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ]
     },
     {
       "@context": [
@@ -2611,9 +2623,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-068-deployer.json",
       "id": "aiel-2026-068-deployer",
       "name": "Elizabeth Tate, counsel for plaintiff Michael L. Ruiz",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
       "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
@@ -2621,7 +2633,10 @@
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ]
     },
     {
       "@context": [
