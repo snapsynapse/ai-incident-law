@@ -634,6 +634,9 @@ test("reviewed proceedings preserve the scope of each objection and its relief",
     ["2026-044", /Deutsche Bank.*six/, /in part/, /60 days.*7,500.*2,500.*Proof/],
     ["2026-066", /Kroger.*Johnson/, /lied about AI/, /8,000.*30 days.*seven days.*declined defense fees/],
     ["2026-068", /Tate.*two false quotations/, /fee response/, /public reprimand.*disclose/],
+    ["2023-009", /EEOC.*55.*60/, /consent decree.*denial/, /365,000.*resuming.*interview/],
+    ["2023-013", /FTC alleged.*alerts/, /Commission reopened.*modified/, /C-4308.*separate federal injunction/],
+    ["2026-021", /Bar Association.*five.*two filings/, /reciprocal discipline/, /publicly reprimanded/],
   ];
   for (const [id, objection, finding, relief] of cases) {
     const native = data.datasets.included.records.find(r => r.error_id === "AIEL-" + id);
@@ -654,5 +657,23 @@ test("reviewed proceedings preserve the scope of each objection and its relief",
     assert.match(ruling.summary, finding, id);
     assert.match(ruling.remedy.notes, relief, id);
     assert.equal(ruling.remedy.notes, native.remedy_summary);
+  }
+});
+
+test("Murphy remand and Mobley preliminary certification leave the claims unresolved", async () => {
+  const load = async file => JSON.parse(await readFile(path.join(ROOT, file), "utf8"));
+  const { proceedings } = await load("api/v1/of/proceedings.json");
+  const { determinations } = await load("api/v1/of/determinations.json");
+  const { records } = (await load("data/data.json")).datasets.included;
+  for (const [id, count] of [["AIEL-2024-017", 2], ["AIEL-2025-018", 1]]) {
+    const native = records.find(r => r.error_id === id);
+    assert.equal(native.error_date, undefined);
+    const stages = proceedings.filter(r => r.ai_incident_law_record_id === id);
+    assert.equal(stages.length, count);
+    for (const stage of stages) {
+      assert.deepEqual(stage.hasDetermination, []);
+      assert.deepEqual(stage.hasAllegation, ["https://aiincidentlaw.org/allegation/" + id.toLowerCase() + "-allegation.json"]);
+    }
+    assert.ok(!determinations.some(r => r.ai_incident_law_record_id === id));
   }
 });

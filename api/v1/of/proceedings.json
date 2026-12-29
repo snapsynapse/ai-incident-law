@@ -625,7 +625,10 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-009",
       "matter_type": "regulatory enforcement / federal lawsuit",
       "filing_status": "settled"
@@ -919,15 +922,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2023-013-proceeding.json",
       "id": "aiel-2023-013-proceeding",
       "title": "FTC v. Rite Aid facial-recognition enforcement",
-      "filed_date": "2023-12-19",
-      "filing_date_source": "2023-12-19",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-federal-trade-commission.json"
       ],
@@ -960,11 +962,15 @@
       "evidence_type": "official statement",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-013",
       "matter_type": "regulatory enforcement",
-      "filing_status": "settled"
+      "filing_status": "settled",
+      "procedural_stage": "consent modification of FTC order"
     },
     {
       "@context": [
@@ -1239,7 +1245,7 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ],
       "ai_incident_law_record_id": "AIEL-2024-017",
@@ -1309,7 +1315,7 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ],
       "ai_incident_law_record_id": "AIEL-2024-017",
@@ -1378,7 +1384,7 @@
       "projection_basis": "legacy-record-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
       ],
       "ai_incident_law_record_id": "AIEL-2025-018",
       "matter_type": "federal class / collective action",
@@ -1470,15 +1476,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-021-proceeding.json",
       "id": "aiel-2026-021-proceeding",
       "title": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
-      "filed_date": "2026-05-27",
-      "filing_date_source": "2026-05-27",
       "heardBy": [
         "https://aiincidentlaw.org/authority/supreme-court-of-oklahoma.json"
       ],
@@ -1512,11 +1517,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-021",
       "matter_type": "attorney disciplinary order",
       "filing_status": "sanctioned",
+      "procedural_stage": "trial",
       "neutral_citation": "2026 OK 37"
     },
     {

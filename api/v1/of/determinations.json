@@ -540,19 +540,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2023-009-allegation.json"
       ],
       "disposition": "settled",
-      "issued_date": "2023-09-11",
+      "summary": "Judge Pamela K. Chen of the Eastern District of New York entered a consent decree settling the EEOC suit against all three companies. The decree records their denial of discrimination.",
+      "issued_date": "2023-09-08",
       "remedy": {
         "status": "settled",
-        "notes": "EEOC announced $365,000 settlement and remedial measures."
+        "notes": "The defendants had to pay $365,000 to the claims administrator within 21 days of the effective date. A company resuming U.S. tutor recruitment must submit the email text to the EEOC for approval at least 56 days before resumption, email affected applicants notice and an invitation to reapply at least 21 days beforehand and interview those who reapply."
       },
-      "notes": "EEOC announced $365,000 settlement and remedial measures.",
-      "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
-      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
-      "evidence_type": "official statement",
+      "source": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/160671.pdf",
+      "source_locator": "E.D.N.Y., EEOC v. iTutorGroup, Inc. et al., consent decree, September 8, 2023, recitals, section 301(A–B, I–J) and signature block.",
+      "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-009",
       "anchors": [
         "https://everyailaw.com/obligation-category/bias-prevention.json"
@@ -777,18 +780,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2023-013-allegation.json"
       ],
       "disposition": "settled",
+      "summary": "The FTC recorded that a federal stipulated order resolved the complaint. With Rite Aid’s consent, the Commission reopened its 2010 proceeding and modified the earlier order. This was a consent resolution, not a finding that the alleged matches occurred.",
+      "issued_date": "2024-03-05",
       "remedy": {
         "status": "settled",
-        "notes": "FTC announced five-year facial-recognition ban and algorithmic fairness/monitoring requirements."
+        "notes": "The Commission reopened C-4308 and modified its 2010 order through a new decision and order with Rite Aid’s consent. The separate federal injunction was entered by the Eastern District of Pennsylvania."
       },
-      "notes": "FTC announced five-year facial-recognition ban and algorithmic fairness/monitoring requirements.",
-      "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
-      "source_locator": "FTC v. Rite Aid facial-recognition enforcement",
-      "evidence_type": "official statement",
+      "source": "https://ftc.gov/system/files/ftc_gov/pdf/c4308riteaidorderreopeningproceedings.pdf",
+      "source_locator": "FTC Docket C-4308, March 5, 2024, pages 1–2, reopening and modification of the 2010 order",
+      "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-013",
       "anchors": [
         "https://everyailaw.com/obligation-category/bias-prevention.json"
@@ -1022,19 +1029,23 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-021-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The Oklahoma Supreme Court concluded that presenting false AI-generated citations constituted professional misconduct warranting reciprocal discipline.",
+      "issued_date": "2026-05-27",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Public reprimand (reciprocal; also reprimanded/censured in TX, TN, AL federal court). ChatGPT named and admitted by respondent. Underlying Johnson v. Dunn sanctions order, ECF No. 204, filed 2025-07-23, independently verified against the RECAP PDF."
+        "notes": "The Oklahoma Supreme Court publicly reprimanded Matthew Brett Reeves."
       },
-      "notes": "Public reprimand (reciprocal; also reprimanded/censured in TX, TN, AL federal court). ChatGPT named and admitted by respondent. Underlying Johnson v. Dunn sanctions order, ECF No. 204, filed 2025-07-23, independently verified against the RECAP PDF.",
       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
       "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
       "source_citation": "2026 OK 37",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-021",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"

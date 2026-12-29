@@ -556,25 +556,25 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2023-009",
-          "error_title": "Automated tutor-application screen rejected older applicants",
+          "error_title": "EEOC alleged iTutorGroup automatically rejected older tutor applicants",
           "ai_system_name": "iTutorGroup application screening software",
-          "deployer": "iTutorGroup, Inc. and affiliates",
+          "deployer": "iTutorGroup, Inc., Shanghai Ping’An Intelligent Education Technology Co., Ltd. and Tutor Group Limited",
           "domain": "employment",
           "error_type": "discriminatory output",
-          "error_description": "Application software automatically rejected female applicants age 55 or older and male applicants age 60 or older. The EEOC alleged the screening logic unlawfully denied older applicants an employment opportunity.",
-          "canonical_source_conflicted": "Age Discrimination in Employment Act",
-          "mitigation_gap": "No pre-deployment age-discrimination audit or human override prevented hard-coded age thresholds from eliminating qualified applicants.",
-          "reliance_or_harm": "More than 200 applicants were allegedly rejected; company settled with EEOC for $365,000 and injunctive relief.",
+          "error_description": "The EEOC alleged automatic age-based screening of U.S. tutor applicants. Its September 11, 2023 announcement describes the settlement. The three companies denied discrimination.",
+          "canonical_source_conflicted": "The EEOC alleged that screening applicants out based on age violated the Age Discrimination in Employment Act.",
+          "mitigation_gap": "The EEOC challenged the automatic age thresholds. Its announcement does not establish whether audits or overrides were available.",
+          "reliance_or_harm": "The EEOC alleged more than 200 qualified U.S. applicants were rejected because of age. The decree covers eligible applicants allegedly rejected in March and April 2020.",
           "public_matter_type": "regulatory enforcement / federal lawsuit",
           "public_matter_name": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
           "filing_status": "settled",
-          "jurisdiction": "EEOC; U.S. District Court, Eastern District of New York",
+          "jurisdiction": "U.S. District Court, Eastern District of New York",
           "filing_date": "2022-05-05",
-          "error_date": "2020-03",
+          "error_date": "2020",
           "public_record_link": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
           "secondary_source_links": "https://seyfarth.com/news-insights/eeocs-settlement-challenging-simple-algorithm-provides-warning-for-employers-using-artificial-intelligence.html",
           "confidence_score": "high",
-          "notes_on_resolution": "EEOC announced $365,000 settlement and remedial measures.",
+          "notes_on_resolution": "The court entered the decree on September 8, 2023. The EEOC announced it on September 11. The settlement does not adjudicate liability.",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/bias-prevention.json"
           ],
@@ -601,7 +601,8 @@ window.AIEL_DATA = {
                 ],
                 "determination_ids": [
                   "aiel-2023-009-determination"
-                ]
+                ],
+                "filed_date": "2022-05-05"
               }
             ],
             "determinations": [
@@ -610,8 +611,11 @@ window.AIEL_DATA = {
                 "issued_by": [
                   "u-s-district-court-eastern-district-of-new-york"
                 ],
-                "issued_date": "2023-09-11",
-                "disposition": "settled"
+                "issued_date": "2023-09-08",
+                "disposition": "settled",
+                "decides": [
+                  "aiel-2023-009-allegation"
+                ]
               }
             ],
             "retired_identifiers": [
@@ -622,7 +626,15 @@ window.AIEL_DATA = {
                 "reason": "Retired composite identifier that conflated the enforcing agency with the court hearing the case."
               }
             ]
-          }
+          },
+          "allegation_speaker": "U.S. Equal Employment Opportunity Commission",
+          "allegation_summary": "The EEOC alleged that iTutorGroup’s software automatically rejected female applicants aged 55 or older and male applicants aged 60 or older, excluding more than 200 qualified U.S. applicants because of age.",
+          "allegation_source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+          "allegation_locator": "EEOC, iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit, September 11, 2023, opening paragraphs.",
+          "determination_source": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/160671.pdf",
+          "determination_locator": "E.D.N.Y., EEOC v. iTutorGroup, Inc. et al., consent decree, September 8, 2023, recitals, section 301(A–B, I–J) and signature block.",
+          "determination_summary": "Judge Pamela K. Chen of the Eastern District of New York entered a consent decree settling the EEOC suit against all three companies. The decree records their denial of discrimination.",
+          "remedy_summary": "The defendants had to pay $365,000 to the claims administrator within 21 days of the effective date. A company resuming U.S. tutor recruitment must submit the email text to the EEOC for approval at least 56 days before resumption, email affected applicants notice and an invitation to reapply at least 21 days beforehand and interview those who reapply."
         },
         {
           "error_id": "AIEL-2024-010",
@@ -869,15 +881,15 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2023-013",
-          "error_title": "Rite Aid facial-recognition system generated false shoplifting matches",
+          "error_title": "FTC alleges false facial recognition alerts at Rite Aid stores",
           "ai_system_name": "Rite Aid facial-recognition surveillance system",
           "deployer": "Rite Aid",
           "domain": "retail / consumer protection",
           "error_type": "false match",
-          "error_description": "FTC alleged Rite Aid deployed facial recognition in stores and generated false-positive matches that disproportionately affected certain consumers, including people of color. Employees allegedly acted on false alerts by surveilling, searching, removing, or reporting customers.",
+          "error_description": "The FTC alleged that Rite Aid used facial recognition from 2012 to 2020 without reasonable safeguards. It attributed wrongful accusations and disproportionate harm to people of color to Rite Aid’s conduct.",
           "canonical_source_conflicted": "Accurate identity evidence and consumer-protection obligations",
-          "mitigation_gap": "Insufficient testing, monitoring, bias controls, employee training, and consumer notice before acting on face-recognition alerts.",
-          "reliance_or_harm": "Consumers were allegedly wrongly accused, embarrassed, or subjected to law-enforcement contact; FTC order banned Rite Aid from using facial recognition for five years.",
+          "mitigation_gap": "The FTC alleged inadequate testing, monitoring, training and consumer notice.",
+          "reliance_or_harm": "The FTC alleged that false alerts led to customer embarrassment and harassment and sometimes police involvement.",
           "public_matter_type": "regulatory enforcement",
           "public_matter_name": "FTC v. Rite Aid facial-recognition enforcement",
           "filing_status": "settled",
@@ -885,9 +897,9 @@ window.AIEL_DATA = {
           "filing_date": "2023-12-19",
           "error_date": "2012-2020",
           "public_record_link": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
-          "secondary_source_links": "",
+          "secondary_source_links": "https://ftc.gov/system/files/ftc_gov/pdf/c4308riteaidorderreopeningproceedings.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "FTC announced five-year facial-recognition ban and algorithmic fairness/monitoring requirements.",
+          "notes_on_resolution": "The December 19, 2023 announcement described a proposed five-year facial recognition surveillance ban subject to bankruptcy and district court approval and modification of the 2010 order. The Commission’s March 5, 2024 decision reports that the federal district court entered a stipulated order on February 26. The Commission’s own action was the reopening and modification of C-4308.",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/bias-prevention.json"
           ],
@@ -895,7 +907,43 @@ window.AIEL_DATA = {
           "source_quality": "official statement",
           "research_status": "included",
           "last_verified_date": "2026-04-22",
-          "needs_review": "no"
+          "needs_review": "no",
+          "allegation_speaker": "Federal Trade Commission",
+          "allegation_summary": "The FTC alleged that false facial recognition alerts led Rite Aid employees to follow, search or eject customers or call police and that Rite Aid’s actions disproportionately harmed people of color.",
+          "allegation_locator": "FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+          "allegation_source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
+          "determination_summary": "The FTC recorded that a federal stipulated order resolved the complaint. With Rite Aid’s consent, the Commission reopened its 2010 proceeding and modified the earlier order. This was a consent resolution, not a finding that the alleged matches occurred.",
+          "remedy_summary": "The Commission reopened C-4308 and modified its 2010 order through a new decision and order with Rite Aid’s consent. The separate federal injunction was entered by the Eastern District of Pennsylvania.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2023-013-proceeding",
+                "heard_by": [
+                  "u-s-federal-trade-commission"
+                ],
+                "determination_ids": [
+                  "aiel-2023-013-determination"
+                ],
+                "procedural_stage": "consent modification of FTC order",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2023-013-determination",
+                "issued_by": [
+                  "u-s-federal-trade-commission"
+                ],
+                "issued_date": "2024-03-05",
+                "disposition": "settled",
+                "decides": [
+                  "aiel-2023-013-allegation"
+                ]
+              }
+            ]
+          },
+          "determination_source": "https://ftc.gov/system/files/ftc_gov/pdf/c4308riteaidorderreopeningproceedings.pdf",
+          "determination_locator": "FTC Docket C-4308, March 5, 2024, pages 1–2, reopening and modification of the 2010 order"
         },
         {
           "error_id": "AIEL-2024-014",
@@ -1111,16 +1159,15 @@ window.AIEL_DATA = {
           "deployer": "EssilorLuxottica / Macy's loss-prevention personnel and Houston police",
           "domain": "retail / criminal justice",
           "error_type": "false match",
-          "error_description": "A private retail loss-prevention workflow allegedly matched robbery footage to old mugshots of Harvey Murphy and communicated certainty to police. Murphy alleged the match and lineup process caused his arrest despite not being the robber.",
+          "error_description": "Murphy alleged he was in California during the January 22, 2022 Houston robbery. He said an erroneous facial comparison and a subsequent photo lineup led to a warrant and his later arrest while renewing his driver’s license.",
           "canonical_source_conflicted": "Actual suspect identity and reliable biometric-comparison standards",
-          "mitigation_gap": "Private FRT comparison lacked qualified-examiner controls; old photographs and employee pre-briefing allegedly contaminated the identification process; police allegedly did not independently investigate.",
+          "mitigation_gap": "Murphy challenged reliance on unclear footage and decades-old images and alleged that a witness was primed before the lineup.",
           "reliance_or_harm": "Murphy was detained and alleges severe jailhouse harm; civil case seeks damages.",
           "public_matter_type": "state civil lawsuit",
           "public_matter_name": "Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265",
           "filing_status": "pending",
           "jurisdiction": "Harris County, Texas state court; remanded from S.D. Tex.",
           "filing_date": "2024-01-18",
-          "error_date": "2022-10",
           "public_record_link": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-1.pdf",
           "secondary_source_links": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-0.pdf; https://regmedia.co.uk/2024/01/23/harvey_eugene_murphy_jr_lawsuit.pdf; https://dockets.justia.com/docket/texas/txsdce/4:2024cv00801/1952110; https://cbsnews.com/news/facial-recognition-mistaken-identity-sunglass-hut-robber-harvey-eugene-murphy-suing-after-sexually-assaulted-jail/",
           "confidence_score": "high",
@@ -1176,34 +1223,41 @@ window.AIEL_DATA = {
                 "reason": "Retired composite identifier that conflated the state proceeding with the federal removal stage."
               }
             ]
-          }
+          },
+          "allegation_speaker": "Harvey Eugene Murphy Jr.",
+          "allegation_summary": "Murphy alleged that EssilorLuxottica and Macy’s used facial recognition to compare unclear robbery footage with his 1980s mugshots, told Houston police they were certain he was the robber and caused his wrongful arrest.",
+          "allegation_locator": "Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
+          "allegation_source": "https://regmedia.co.uk/2024/01/23/harvey_eugene_murphy_jr_lawsuit.pdf"
         },
         {
           "error_id": "AIEL-2025-018",
           "error_title": "Workday applicant-screening tools allegedly rejected older applicants at scale",
-          "ai_system_name": "Workday HiredScore / Candidate Skills Match tools",
+          "ai_system_name": "Workday applicant recommendation system (briefing discussed Candidate Skills Match and Workday Assessment Connector)",
           "deployer": "Workday, Inc. as HR software vendor",
           "domain": "employment",
           "error_type": "discriminatory output",
-          "error_description": "Plaintiff alleges Workday's AI screening tools caused discriminatory job-application rejections based on age, race, and disability-related factors. The case is included as a vendor-liability candidate because the public record identifies AI screening and a court allowed key claims to proceed, but discrete error rows may need to be split by plaintiff or application event.",
-          "canonical_source_conflicted": "ADEA, Title VII, ADA, FEHA, and employer-specific applicant records",
-          "mitigation_gap": "Alleged lack of disparate-impact audit, biased training/preferences, and absence of meaningful human review before rejection.",
-          "reliance_or_harm": "Plaintiff alleges repeated job rejections through Workday systems; ADEA collective certification was reported.",
+          "error_description": "Derek Mobley alleged discrimination against applicants based on race, age and disability. Four other applicants over forty alleged age discrimination after repeated rejections. The court granted preliminary collective certification on the age discrimination claim only.",
+          "canonical_source_conflicted": "The court described claims of discriminatory screening and addressed preliminary collective certification under the Age Discrimination in Employment Act.",
+          "mitigation_gap": "The applicants challenged the use of automated scoring and screening. The order did not determine liability for a particular recommendation or rejection.",
+          "reliance_or_harm": "The applicants alleged repeated rejections. Preliminary collective certification permitted notice and an opportunity to opt in on the age claim.",
           "public_matter_type": "federal class / collective action",
           "public_matter_name": "Mobley v. Workday, Inc., No. 3:23-cv-00770",
           "filing_status": "pending",
           "jurisdiction": "U.S. District Court, Northern District of California",
           "filing_date": "2023-02-21",
-          "error_date": "2018-2023",
           "public_record_link": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
           "secondary_source_links": "https://clearinghouse.net/case/44074/; https://fisherphillips.com/en/insights/insights/discrimination-lawsuit-over-workdays-ai-hiring-tools-can-proceed-as-class-action-6-things; https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-25.pdf",
           "confidence_score": "medium",
-          "notes_on_resolution": "Included with review flag because the public case is broader than a single bounded error event. In a discovery order filed November 3, 2026 (ECF 445), the court denied Workday’s motion for a protective order to defer discovery. It denied the request to postpone a deposition as moot. The order does not decide class certification or liability.",
+          "notes_on_resolution": "Retain the review flag pending a possible split by applicant or application event. ECF 128 granted preliminary collective certification on age only. Separately, after the edition cutoff, the November 3, 2026 discovery order (ECF 445) denied Workday’s motion to defer discovery and denied a deposition postponement request as moot. Neither order established liability.",
           "tags": "internal-use-but-public-consequence; employment; discrimination-claim; decision-support; needs-event-splitting",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-04-22",
-          "needs_review": "yes"
+          "needs_review": "yes",
+          "allegation_speaker": "Derek Mobley and four other applicants over forty",
+          "allegation_summary": "Mobley alleged that Workday’s applicant recommendation system discriminated based on race, age and disability. Four other applicants over forty attributed repeated rejections to age discrimination.",
+          "allegation_source": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
+          "allegation_locator": "Mobley v. Workday, Inc., No. 3:23-cv-00770, ECF 128, May 16, 2025, pages 1–2 and 4"
         },
         {
           "error_id": "AIEL-2026-019",
@@ -1289,13 +1343,13 @@ window.AIEL_DATA = {
           "error_id": "AIEL-2026-021",
           "error_title": "Oklahoma attorney publicly reprimanded for ChatGPT-fabricated citations",
           "ai_system_name": "ChatGPT",
-          "deployer": "Attorney respondent (Oklahoma bar disciplinary proceeding)",
+          "deployer": "Matthew Brett Reeves (Oklahoma disciplinary respondent)",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "In reciprocal attorney discipline, the Oklahoma Supreme Court publicly reprimanded attorney Matthew Brett Reeves (2026 OK 37, decided 2026-05-27) for filing five fabricated citations across two motions in the underlying federal matter Johnson v. Dunn, No. 2:21-cv-1701-AMM (N.D. Ala.). Reeves admitted the citations were \"hallucinated by ChatGPT\" and that he failed to verify them, violating his firm’s AI policy. The OBA noted this is the first reported Oklahoma attorney-discipline case involving AI-fabricated citations.",
-          "canonical_source_conflicted": "Genuine case law and the duty of candor to the tribunal",
-          "mitigation_gap": "No verification of AI-generated citations against a real reporter before filing.",
-          "reliance_or_harm": "Fabricated authorities submitted to a court; attorney received a public reprimand.",
+          "error_description": "Reeves reported adding five citations obtained from ChatGPT while revising two motions drafted by another attorney and failing to verify them. The response in Johnson v. Dunn was filed jointly. Reeves contested aspects of the Tennessee and Alabama discipline but did not contest consideration of the Texas reprimand. The Oklahoma Bar Association characterized this as the first reported Oklahoma discipline case involving unverified, fabricated AI citations.",
+          "canonical_source_conflicted": "The Oklahoma court applied ORPC 1.3, 3.2, 3.3 and 8.4(d) and RGDP 1.3. Its ruling is separate from the federal sanctions order.",
+          "mitigation_gap": "Reeves added citations without checking them against the original decisions.",
+          "reliance_or_harm": "The Oklahoma Supreme Court publicly reprimanded Matthew Brett Reeves.",
           "public_matter_type": "attorney disciplinary order",
           "public_matter_name": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
           "filing_status": "sanctioned",
@@ -1305,7 +1359,7 @@ window.AIEL_DATA = {
           "public_record_link": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
           "secondary_source_links": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.179677/gov.uscourts.alnd.179677.204.0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "Public reprimand (reciprocal; also reprimanded/censured in TX, TN, AL federal court). ChatGPT named and admitted by respondent. Underlying Johnson v. Dunn sanctions order, ECF No. 204, filed 2025-07-23, independently verified against the RECAP PDF.",
+          "notes_on_resolution": "Oklahoma’s May 27, 2026 reciprocal public reprimand is separate from the July 23, 2025 federal sanctions in Johnson v. Dunn (ECF 204) and discipline in Texas, Tennessee and Alabama.",
           "tags": "hallucinated-citations; attorney-discipline; chatgpt; reciprocal-discipline; legal-services; sanctions",
           "source_quality": "primary record",
           "research_status": "included",
@@ -1314,7 +1368,41 @@ window.AIEL_DATA = {
           "neutral_citation": "2026 OK 37",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "Oklahoma Bar Association",
+          "allegation_summary": "The Oklahoma Bar Association alleged professional misconduct over five unchecked ChatGPT citations in two filings and requested reciprocal public reprimand of Matthew Brett Reeves.",
+          "allegation_source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
+          "allegation_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37, 2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-021-proceeding",
+                "heard_by": [
+                  "supreme-court-of-oklahoma"
+                ],
+                "determination_ids": [
+                  "aiel-2026-021-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-021-determination",
+                "issued_by": [
+                  "supreme-court-of-oklahoma"
+                ],
+                "issued_date": "2026-05-27",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-021-allegation"
+                ]
+              }
+            ]
+          },
+          "determination_summary": "The Oklahoma Supreme Court concluded that presenting false AI-generated citations constituted professional misconduct warranting reciprocal discipline.",
+          "remedy_summary": "The Oklahoma Supreme Court publicly reprimanded Matthew Brett Reeves."
         },
         {
           "error_id": "AIEL-2026-022",
@@ -4851,7 +4939,10 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2023-009": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     "AIEL-2024-010": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -4866,7 +4957,10 @@ window.AIEL_DATA = {
       "admission_status": "legacy-unreviewed"
     },
     "AIEL-2023-013": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ]
     },
     "AIEL-2024-014": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -4893,14 +4987,14 @@ window.AIEL_DATA = {
     "AIEL-2024-017": {
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
     "AIEL-2025-018": {
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
       ]
     },
     "AIEL-2026-019": {
@@ -4913,7 +5007,10 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-021": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ]
     },
     "AIEL-2026-022": {
       "admission_status": "source-consistency-reviewed-changes",

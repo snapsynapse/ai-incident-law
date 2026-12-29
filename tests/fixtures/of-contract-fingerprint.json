@@ -8,10 +8,10 @@
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 50,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 45,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 29,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 236
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 55,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 47,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 27,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 231
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 21,
-        "populated": 50,
-        "present": 50
+        "missing": 16,
+        "populated": 55,
+        "present": 55
       },
       "allegation_source": {
-        "missing": 21,
-        "populated": 50,
-        "present": 50
+        "missing": 16,
+        "populated": 55,
+        "present": 55
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 50,
-        "populated": 21,
-        "present": 21
+        "missing": 55,
+        "populated": 16,
+        "present": 16
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 50,
-        "populated": 21,
-        "present": 21
+        "missing": 55,
+        "populated": 16,
+        "present": 16
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 13,
-        "populated": 58,
-        "present": 58
+        "missing": 10,
+        "populated": 61,
+        "present": 61
       },
       "summary": {
-        "missing": 21,
-        "populated": 50,
-        "present": 50
+        "missing": 16,
+        "populated": 55,
+        "present": 55
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 14,
-        "populated": 48,
-        "present": 48
+        "missing": 11,
+        "populated": 51,
+        "present": 51
       },
       "territorial_scope": {
         "missing": 3,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 15,
-        "populated": 53,
-        "present": 53
+        "missing": 13,
+        "populated": 55,
+        "present": 55
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 49,
-        "populated": 19,
-        "present": 19
+        "missing": 52,
+        "populated": 16,
+        "present": 16
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 13,
-        "populated": 55,
-        "present": 55
+        "missing": 10,
+        "populated": 58,
+        "present": 58
       },
       "summary": {
-        "missing": 19,
-        "populated": 49,
-        "present": 49
+        "missing": 16,
+        "populated": 52,
+        "present": 52
       },
       "verified": {
         "missing": 5,
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 13,
-        "populated": 58,
-        "present": 58
+        "missing": 10,
+        "populated": 61,
+        "present": 61
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 44,
-        "populated": 29,
-        "present": 29
+        "missing": 46,
+        "populated": 27,
+        "present": 27
       },
       "filing_date_source": {
-        "missing": 43,
-        "populated": 30,
-        "present": 30
+        "missing": 45,
+        "populated": 28,
+        "present": 28
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 28,
-        "populated": 45,
-        "present": 45
+        "missing": 26,
+        "populated": 47,
+        "present": 47
       },
       "projection_basis": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 14,
-        "populated": 59,
-        "present": 59
+        "missing": 11,
+        "populated": 62,
+        "present": 62
       },
       "territorial_scope": {
         "missing": 3,
@@ -4021,9 +4021,9 @@
         "present": 12
       },
       "source_review_unresolved": {
-        "missing": 11,
-        "populated": 4,
-        "present": 4
+        "missing": 10,
+        "populated": 5,
+        "present": 5
       },
       "verified": {
         "missing": 3,
@@ -4101,13 +4101,13 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2023-009-determination.json": {
       "remedy": {
-        "notes": "EEOC announced $365,000 settlement and remedial measures.",
+        "notes": "The defendants had to pay $365,000 to the claims administrator within 21 days of the effective date. A company resuming U.S. tutor recruitment must submit the email text to the EEOC for approval at least 56 days before resumption, email affected applicants notice and an invitation to reapply at least 21 days beforehand and interview those who reapply.",
         "status": "settled"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2023-013-determination.json": {
       "remedy": {
-        "notes": "FTC announced five-year facial-recognition ban and algorithmic fairness/monitoring requirements.",
+        "notes": "The Commission reopened C-4308 and modified its 2010 order through a new decision and order with Rite Aid’s consent. The separate federal injunction was entered by the Eastern District of Pennsylvania.",
         "status": "settled"
       }
     },
@@ -4181,7 +4181,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-021-determination.json": {
       "remedy": {
-        "notes": "Public reprimand (reciprocal; also reprimanded/censured in TX, TN, AL federal court). ChatGPT named and admitted by respondent. Underlying Johnson v. Dunn sanctions order, ECF No. 204, filed 2025-07-23, independently verified against the RECAP PDF.",
+        "notes": "The Oklahoma Supreme Court publicly reprimanded Matthew Brett Reeves.",
         "status": "sanctioned"
       }
     },
@@ -4524,22 +4524,28 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2023-009-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Age Discrimination in Employment Act",
+      "canonical_source_conflicted": "The EEOC alleged that screening applicants out based on age violated the Age Discrimination in Employment Act.",
       "evidence_type": "official statement",
       "projection_basis": "native-record-projection",
       "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
-      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565"
+      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2023-013-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Accurate identity evidence and consumer-protection obligations",
       "evidence_type": "official statement",
       "projection_basis": "native-record-projection",
       "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
-      "source_locator": "FTC v. Rite Aid facial-recognition enforcement"
+      "source_locator": "FTC v. Rite Aid facial-recognition enforcement",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2024-001-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -4632,7 +4638,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-1.pdf",
       "source_locator": "Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -4690,13 +4696,13 @@
     "https://aiincidentlaw.org/allegation/aiel-2025-018-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "ADEA, Title VII, ADA, FEHA, and employer-specific applicant records",
+      "canonical_source_conflicted": "The court described claims of discriminatory screening and addressed preliminary collective certification under the Age Discrimination in Employment Act.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
       "source_locator": "Mobley v. Workday, Inc., No. 3:23-cv-00770",
       "source_review_unresolved": [
-        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-005-allegation.json": {
@@ -4732,14 +4738,17 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-021-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Genuine case law and the duty of candor to the tribunal",
+      "canonical_source_conflicted": "The Oklahoma court applied ORPC 1.3, 3.2, 3.3 and 8.4(d) and RGDP 1.3. Its ruling is separate from the federal sanctions order.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
       "source_citation": "2026 OK 37",
-      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37"
+      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-022-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5514,12 +5523,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/eeoc-u-s-district-court-eastern-district-of-new-york.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "curated-retirement",
       "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
-      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565"
+      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     "https://aiincidentlaw.org/authority/harris-county-125th-judicial-district-court.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5529,7 +5541,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-1.pdf",
       "source_locator": "Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -5541,7 +5553,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-1.pdf",
       "source_locator": "Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -5621,13 +5633,16 @@
       "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
     },
     "https://aiincidentlaw.org/authority/supreme-court-of-oklahoma.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
       "source_citation": "2026 OK 37",
-      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37"
+      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-bankruptcy-court-southern-district-of-texas.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5869,12 +5884,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-new-york.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "curated-legal-graph",
       "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
-      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565"
+      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-pennsylvania.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6033,7 +6051,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-1.pdf",
       "source_locator": "Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -6079,12 +6097,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-federal-trade-commission.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
-      "source_locator": "FTC v. Rite Aid facial-recognition enforcement"
+      "source_locator": "FTC v. Rite Aid facial-recognition enforcement",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-government-accountability-office.json": {
       "admission_status": "legacy-unreviewed",
@@ -6135,20 +6156,26 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2023-009-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "evidence_type": "official statement",
+      "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
-      "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
-      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565"
+      "source": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/160671.pdf",
+      "source_locator": "E.D.N.Y., EEOC v. iTutorGroup, Inc. et al., consent decree, September 8, 2023, recitals, section 301(A–B, I–J) and signature block.",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2023-013-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "evidence_type": "official statement",
-      "projection_basis": "legacy-filing-status-inference",
-      "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
-      "source_locator": "FTC v. Rite Aid facial-recognition enforcement"
+      "evidence_type": "primary record",
+      "projection_basis": "curated-legal-graph",
+      "source": "https://ftc.gov/system/files/ftc_gov/pdf/c4308riteaidorderreopeningproceedings.pdf",
+      "source_locator": "FTC Docket C-4308, March 5, 2024, pages 1–2, reopening and modification of the 2010 order",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2024-001-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6304,13 +6331,16 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-021-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
       "source_citation": "2026 OK 37",
-      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37"
+      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-022-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6908,20 +6938,26 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2023-009-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "native-record-projection",
       "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
-      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565"
+      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2023-013-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "native-record-projection",
       "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
-      "source_locator": "FTC v. Rite Aid facial-recognition enforcement"
+      "source_locator": "FTC v. Rite Aid facial-recognition enforcement",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2024-001-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7007,7 +7043,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-1.pdf",
       "source_locator": "Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -7066,7 +7102,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
       "source_locator": "Mobley v. Workday, Inc., No. 3:23-cv-00770",
       "source_review_unresolved": [
-        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-005-deployer.json": {
@@ -7100,13 +7136,16 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-021-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
       "source_citation": "2026 OK 37",
-      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37"
+      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-022-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7707,20 +7746,26 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2023-009-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "curated-legal-graph",
       "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
-      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565"
+      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2023-013-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
-      "source_locator": "FTC v. Rite Aid facial-recognition enforcement"
+      "source_locator": "FTC v. Rite Aid facial-recognition enforcement",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2024-001-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7806,7 +7851,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-1.pdf",
       "source_locator": "Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -7818,7 +7863,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-1.pdf",
       "source_locator": "Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -7877,7 +7922,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
       "source_locator": "Mobley v. Workday, Inc., No. 3:23-cv-00770",
       "source_review_unresolved": [
-        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-005-proceeding.json": {
@@ -7911,13 +7956,16 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-021-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
       "source_citation": "2026 OK 37",
-      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37"
+      "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-022-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",

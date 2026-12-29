@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2023-013-allegation.json"
   ],
   "disposition": "settled",
+  "summary": "The FTC recorded that a federal stipulated order resolved the complaint. With Rite Aid’s consent, the Commission reopened its 2010 proceeding and modified the earlier order. This was a consent resolution, not a finding that the alleged matches occurred.",
+  "issued_date": "2024-03-05",
   "remedy": {
     "status": "settled",
-    "notes": "FTC announced five-year facial-recognition ban and algorithmic fairness/monitoring requirements."
+    "notes": "The Commission reopened C-4308 and modified its 2010 order through a new decision and order with Rite Aid’s consent. The separate federal injunction was entered by the Eastern District of Pennsylvania."
   },
-  "notes": "FTC announced five-year facial-recognition ban and algorithmic fairness/monitoring requirements.",
-  "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
-  "source_locator": "FTC v. Rite Aid facial-recognition enforcement",
-  "evidence_type": "official statement",
+  "source": "https://ftc.gov/system/files/ftc_gov/pdf/c4308riteaidorderreopeningproceedings.pdf",
+  "source_locator": "FTC Docket C-4308, March 5, 2024, pages 1–2, reopening and modification of the 2010 order",
+  "evidence_type": "primary record",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+  ],
   "ai_incident_law_record_id": "AIEL-2023-013",
   "anchors": [
     "https://everyailaw.com/obligation-category/bias-prevention.json"

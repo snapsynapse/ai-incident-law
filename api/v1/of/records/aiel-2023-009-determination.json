@@ -38,19 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2023-009-allegation.json"
   ],
   "disposition": "settled",
-  "issued_date": "2023-09-11",
+  "summary": "Judge Pamela K. Chen of the Eastern District of New York entered a consent decree settling the EEOC suit against all three companies. The decree records their denial of discrimination.",
+  "issued_date": "2023-09-08",
   "remedy": {
     "status": "settled",
-    "notes": "EEOC announced $365,000 settlement and remedial measures."
+    "notes": "The defendants had to pay $365,000 to the claims administrator within 21 days of the effective date. A company resuming U.S. tutor recruitment must submit the email text to the EEOC for approval at least 56 days before resumption, email affected applicants notice and an invitation to reapply at least 21 days beforehand and interview those who reapply."
   },
-  "notes": "EEOC announced $365,000 settlement and remedial measures.",
-  "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
-  "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
-  "evidence_type": "official statement",
+  "source": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/160671.pdf",
+  "source_locator": "E.D.N.Y., EEOC v. iTutorGroup, Inc. et al., consent decree, September 8, 2023, recitals, section 301(A–B, I–J) and signature block.",
+  "evidence_type": "primary record",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "curated-legal-graph",
-  "admission_status": "legacy-unreviewed",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+  ],
   "ai_incident_law_record_id": "AIEL-2023-009",
   "anchors": [
     "https://everyailaw.com/obligation-category/bias-prevention.json"

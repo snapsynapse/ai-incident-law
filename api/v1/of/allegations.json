@@ -469,33 +469,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2023-009-allegation.json",
       "id": "aiel-2023-009-allegation",
-      "text": "Application software automatically rejected female applicants age 55 or older and male applicants age 60 or older. The EEOC alleged the screening logic unlawfully denied older applicants an employment opportunity.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The EEOC alleged that iTutorGroup’s software automatically rejected female applicants aged 55 or older and male applicants aged 60 or older, excluding more than 200 qualified U.S. applicants because of age.",
+      "summary": "The EEOC alleged that iTutorGroup’s software automatically rejected female applicants aged 55 or older and male applicants aged 60 or older, excluding more than 200 qualified U.S. applicants because of age.",
+      "asserted_by": "U.S. Equal Employment Opportunity Commission",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2023-009#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2023-009-deployer.json"
       ],
       "ai_system_name": "iTutorGroup application screening software",
-      "deployer": "iTutorGroup, Inc. and affiliates",
+      "deployer": "iTutorGroup, Inc., Shanghai Ping’An Intelligent Education Technology Co., Ltd. and Tutor Group Limited",
       "domain": "employment",
       "error_type": "discriminatory output",
-      "canonical_source_conflicted": "Age Discrimination in Employment Act",
-      "mitigation_gap": "No pre-deployment age-discrimination audit or human override prevented hard-coded age thresholds from eliminating qualified applicants.",
-      "reliance_or_harm": "More than 200 applicants were allegedly rejected; company settled with EEOC for $365,000 and injunctive relief.",
+      "canonical_source_conflicted": "The EEOC alleged that screening applicants out based on age violated the Age Discrimination in Employment Act.",
       "ai_incident_law_record_id": "AIEL-2023-009",
+      "allegation_source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+      "allegation_locator": "EEOC, iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit, September 11, 2023, opening paragraphs.",
       "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
       "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
       "evidence_type": "official statement",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     {
       "@context": [
@@ -662,14 +671,20 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2023-013-allegation.json",
       "id": "aiel-2023-013-allegation",
-      "text": "FTC alleged Rite Aid deployed facial recognition in stores and generated false-positive matches that disproportionately affected certain consumers, including people of color. Employees allegedly acted on false alerts by surveilling, searching, removing, or reporting customers.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The FTC alleged that false facial recognition alerts led Rite Aid employees to follow, search or eject customers or call police and that Rite Aid’s actions disproportionately harmed people of color.",
+      "summary": "The FTC alleged that false facial recognition alerts led Rite Aid employees to follow, search or eject customers or call police and that Rite Aid’s actions disproportionately harmed people of color.",
+      "asserted_by": "Federal Trade Commission",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2023-013#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2023-013-deployer.json"
@@ -679,16 +694,19 @@
       "domain": "retail / consumer protection",
       "error_type": "false match",
       "canonical_source_conflicted": "Accurate identity evidence and consumer-protection obligations",
-      "mitigation_gap": "Insufficient testing, monitoring, bias controls, employee training, and consumer notice before acting on face-recognition alerts.",
-      "reliance_or_harm": "Consumers were allegedly wrongly accused, embarrassed, or subjected to law-enforcement contact; FTC order banned Rite Aid from using facial recognition for five years.",
       "ai_incident_law_record_id": "AIEL-2023-013",
+      "allegation_source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
+      "allegation_locator": "FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
       "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
       "source_locator": "FTC v. Rite Aid facial-recognition enforcement",
       "evidence_type": "official statement",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ]
     },
     {
       "@context": [
@@ -877,14 +895,20 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2024-017-allegation.json",
       "id": "aiel-2024-017-allegation",
-      "text": "A private retail loss-prevention workflow allegedly matched robbery footage to old mugshots of Harvey Murphy and communicated certainty to police. Murphy alleged the match and lineup process caused his arrest despite not being the robber.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Murphy alleged that EssilorLuxottica and Macy’s used facial recognition to compare unclear robbery footage with his 1980s mugshots, told Houston police they were certain he was the robber and caused his wrongful arrest.",
+      "summary": "Murphy alleged that EssilorLuxottica and Macy’s used facial recognition to compare unclear robbery footage with his 1980s mugshots, told Houston police they were certain he was the robber and caused his wrongful arrest.",
+      "asserted_by": "Harvey Eugene Murphy Jr.",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2024-017#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2024-017-deployer.json"
@@ -894,9 +918,9 @@
       "domain": "retail / criminal justice",
       "error_type": "false match",
       "canonical_source_conflicted": "Actual suspect identity and reliable biometric-comparison standards",
-      "mitigation_gap": "Private FRT comparison lacked qualified-examiner controls; old photographs and employee pre-briefing allegedly contaminated the identification process; police allegedly did not independently investigate.",
-      "reliance_or_harm": "Murphy was detained and alleges severe jailhouse harm; civil case seeks damages.",
       "ai_incident_law_record_id": "AIEL-2024-017",
+      "allegation_source": "https://regmedia.co.uk/2024/01/23/harvey_eugene_murphy_jr_lawsuit.pdf",
+      "allegation_locator": "Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-txsd-4_24-cv-00801/pdf/USCOURTS-txsd-4_24-cv-00801-1.pdf",
       "source_locator": "Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265",
       "evidence_type": "primary record",
@@ -905,7 +929,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -927,26 +951,32 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2025-018-allegation.json",
       "id": "aiel-2025-018-allegation",
-      "text": "Plaintiff alleges Workday's AI screening tools caused discriminatory job-application rejections based on age, race, and disability-related factors. The case is included as a vendor-liability candidate because the public record identifies AI screening and a court allowed key claims to proceed, but discrete error rows may need to be split by plaintiff or application event.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Mobley alleged that Workday’s applicant recommendation system discriminated based on race, age and disability. Four other applicants over forty attributed repeated rejections to age discrimination.",
+      "summary": "Mobley alleged that Workday’s applicant recommendation system discriminated based on race, age and disability. Four other applicants over forty attributed repeated rejections to age discrimination.",
+      "asserted_by": "Derek Mobley and four other applicants over forty",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2025-018#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2025-018-deployer.json"
       ],
-      "ai_system_name": "Workday HiredScore / Candidate Skills Match tools",
+      "ai_system_name": "Workday applicant recommendation system (briefing discussed Candidate Skills Match and Workday Assessment Connector)",
       "deployer": "Workday, Inc. as HR software vendor",
       "domain": "employment",
       "error_type": "discriminatory output",
-      "canonical_source_conflicted": "ADEA, Title VII, ADA, FEHA, and employer-specific applicant records",
-      "mitigation_gap": "Alleged lack of disparate-impact audit, biased training/preferences, and absence of meaningful human review before rejection.",
-      "reliance_or_harm": "Plaintiff alleges repeated job rejections through Workday systems; ADEA collective certification was reported.",
+      "canonical_source_conflicted": "The court described claims of discriminatory screening and addressed preliminary collective certification under the Age Discrimination in Employment Act.",
       "ai_incident_law_record_id": "AIEL-2025-018",
+      "allegation_source": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
+      "allegation_locator": "Mobley v. Workday, Inc., No. 3:23-cv-00770, ECF 128, May 16, 2025, pages 1–2 and 4",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
       "source_locator": "Mobley v. Workday, Inc., No. 3:23-cv-00770",
       "evidence_type": "primary record",
@@ -955,7 +985,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
       ]
     },
     {
@@ -1031,26 +1061,32 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-021-allegation.json",
       "id": "aiel-2026-021-allegation",
-      "text": "In reciprocal attorney discipline, the Oklahoma Supreme Court publicly reprimanded attorney Matthew Brett Reeves (2026 OK 37, decided 2026-05-27) for filing five fabricated citations across two motions in the underlying federal matter Johnson v. Dunn, No. 2:21-cv-1701-AMM (N.D. Ala.). Reeves admitted the citations were \"hallucinated by ChatGPT\" and that he failed to verify them, violating his firm’s AI policy. The OBA noted this is the first reported Oklahoma attorney-discipline case involving AI-fabricated citations.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The Oklahoma Bar Association alleged professional misconduct over five unchecked ChatGPT citations in two filings and requested reciprocal public reprimand of Matthew Brett Reeves.",
+      "summary": "The Oklahoma Bar Association alleged professional misconduct over five unchecked ChatGPT citations in two filings and requested reciprocal public reprimand of Matthew Brett Reeves.",
+      "asserted_by": "Oklahoma Bar Association",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-021#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-021-deployer.json"
       ],
       "ai_system_name": "ChatGPT",
-      "deployer": "Attorney respondent (Oklahoma bar disciplinary proceeding)",
+      "deployer": "Matthew Brett Reeves (Oklahoma disciplinary respondent)",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Genuine case law and the duty of candor to the tribunal",
-      "mitigation_gap": "No verification of AI-generated citations against a real reporter before filing.",
-      "reliance_or_harm": "Fabricated authorities submitted to a court; attorney received a public reprimand.",
+      "canonical_source_conflicted": "The Oklahoma court applied ORPC 1.3, 3.2, 3.3 and 8.4(d) and RGDP 1.3. Its ruling is separate from the federal sanctions order.",
       "ai_incident_law_record_id": "AIEL-2026-021",
+      "allegation_source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
+      "allegation_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37, 2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
       "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
       "source_citation": "2026 OK 37",
@@ -1058,7 +1094,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ]
     },
     {
       "@context": [

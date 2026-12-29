@@ -1342,7 +1342,7 @@
     },
     "included/AIEL-2024-017": {
       "baseline_sha256": "3ca358ccd051bfdfe2fd972b6648b564da2c2790d3b9358303cf711f5c40d2f7",
-      "record_sha256": "305d1fe5c40614c958c735c56e12fb7df63cd3d96b1843a070b03d4fb0e3b83f",
+      "record_sha256": "4f6465b1dd10cb3a5b77772054d7f315f4279b48fe141896557ce43e223287ee",
       "evidence": {
         "media-hosted-state-petition": {
           "path": "data/admission/raw/aiel-2024-017/media-hosted-petition.txt",
@@ -1354,7 +1354,7 @@
           "document_type": "media-hosted pleading copy",
           "source_role": "media-hosted pleading copy",
           "version": "Filed 2024-01-18; media copy retrieved 2026-09-09",
-          "locator": "File stamp, caption, title, and introductory allegations",
+          "locator": "January 18, 2024 file stamp, caption, introduction and paragraphs 7, 9–11 and 21. Refetched copy matched retained SHA-256. Federal ECF 26 page 1 corroborates the core allegation, not every detail.",
           "excerpt": "PLAINTIFF’S ORIGINAL PETITION",
           "identity_excerpts": [
             "HARVEY EUGENE MURPHY JR.",
@@ -1468,19 +1468,121 @@
             "sdtx-dkt-26-memorandum-recommendation",
             "media-hosted-state-petition"
           ]
+        },
+        "field:error_date": {
+          "before_sha256": "0430824ddab8567d8583841d8a15e631724800ec41f10abd7bdbe52754117171",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "media-hosted-state-petition",
+            "sdtx-dkt-26-memorandum-recommendation"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2024-017 error_date only. Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
+            "exceptions": "The federal rulings concerned jurisdiction and did not resolve the facial identification claim.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "7341db6c525c9a2dea0f3155654e7000cdeaac55a0293ece2d131a409e5dd5a0",
+          "after_sha256": "de056b775d9f403af3365da093266e6d813f384a0c62ff64ff5ca12fd7bafb2f",
+          "candidate_content": "Murphy alleged he was in California during the January 22, 2022 Houston robbery. He said an erroneous facial comparison and a subsequent photo lineup led to a warrant and his later arrest while renewing his driver’s license.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "media-hosted-state-petition",
+            "sdtx-dkt-26-memorandum-recommendation"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2024-017 error_description only. Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
+            "exceptions": "The federal rulings concerned jurisdiction and did not resolve the facial identification claim.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "092d3b0b07d6a83b44e5f292d87b4419db66a26eebc55b0668cbeaae3dde76f4",
+          "after_sha256": "e0f5d23f43406f84f67f645d6af1c2fe0fd09fc3ee3b8f2a8204ef8b8d3893d0",
+          "candidate_content": "Murphy challenged reliance on unclear footage and decades-old images and alleged that a witness was primed before the lineup.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "media-hosted-state-petition",
+            "sdtx-dkt-26-memorandum-recommendation"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2024-017 mitigation_gap only. Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
+            "exceptions": "The federal rulings concerned jurisdiction and did not resolve the facial identification claim.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "7491a1fd88dd92362452e349e9fd042b931b57ab223d8398b2db6e3635e6d93f",
+          "candidate_content": "Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
+          "reason": "Attribute the specific predecision challenge to Harvey Eugene Murphy Jr. and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "media-hosted-state-petition"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2024-017 allegation_locator only. Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
+            "exceptions": "The federal rulings concerned jurisdiction and did not resolve the facial identification claim.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "7429f617484f1e9c3136801f10251f392dcf9266d83939231c9e98df23f6aa52",
+          "candidate_content": "https://regmedia.co.uk/2024/01/23/harvey_eugene_murphy_jr_lawsuit.pdf",
+          "reason": "Attribute the specific predecision challenge to Harvey Eugene Murphy Jr. and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "media-hosted-state-petition"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2024-017 allegation_source only. Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
+            "exceptions": "The federal rulings concerned jurisdiction and did not resolve the facial identification claim.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "6fa0ae84acb0d140a2b90a1a0ab1c6a773ab76c5a78fa12e969e7312f65adc48",
+          "candidate_content": "Harvey Eugene Murphy Jr.",
+          "reason": "Attribute the specific predecision challenge to Harvey Eugene Murphy Jr. and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "media-hosted-state-petition"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2024-017 allegation_speaker only. Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
+            "exceptions": "The federal rulings concerned jurisdiction and did not resolve the facial identification claim.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "033a6436175f02fe2a9408ea8fdb3fb60e956ea314601ad77a08ebf06b8c3ea0",
+          "candidate_content": "Murphy alleged that EssilorLuxottica and Macy’s used facial recognition to compare unclear robbery footage with his 1980s mugshots, told Houston police they were certain he was the robber and caused his wrongful arrest.",
+          "reason": "Attribute the specific predecision challenge to Harvey Eugene Murphy Jr. and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "media-hosted-state-petition",
+            "sdtx-dkt-26-memorandum-recommendation"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2024-017 allegation_summary only. Murphy, Harris County petition filed January 18, 2024, introduction and paragraphs 7, 9–11 and 21, corroborated in federal ECF 26, page 1",
+            "exceptions": "The federal rulings concerned jurisdiction and did not resolve the facial identification claim.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
         }
       },
       "unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ],
       "review": {
-        "actor": "claude-code:ai-incident-law session 2026-09-09",
+        "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Source-consistency review of the changed AIEL-2024-017 units against the retained federal remand order and memorandum; the state petition evidence from the prior receipt is retained.",
-        "reviewed_at": "2026-09-10T05:53:02.533Z",
-        "packet_sha256": "22831762b9552b6967f2949a9ce97733ce186c377341a0ed90fe3c16a49cffb7"
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Murphy v. EssilorLuxottica USA Inc. et al., No. 2024-03265.",
+        "reviewed_at": "2026-12-29T06:02:03.192Z",
+        "packet_sha256": "9c0f09a13a84747f15f4ac08a7d7724bf4d2d90c0b68663e35ba0e00ef3f82a5"
       }
     },
     "included/AIEL-2026-020": {
@@ -6773,7 +6875,7 @@
     },
     "included/AIEL-2025-018": {
       "baseline_sha256": "d472a3b76b2275a1b6f43df3fec386b83e0c8aba9e8ddd773e9e3f80ded7a84d",
-      "record_sha256": "c8ad4539b377c281cd3894f8ee21c9c36199f5a3429ee5de90b8f29d97866ec4",
+      "record_sha256": "9cc758fe5124285b3f05d84bbe7ba630775c8d2be429bfc5b7270f3fc4a26839",
       "evidence": {
         "ecf-445": {
           "path": "data/admission/raw/aiel-2025-018/ecf-445.txt",
@@ -6800,6 +6902,28 @@
             "original_path": "data/admission/raw/aiel-2025-018/ecf-445.pdf",
             "original_sha256": "b4e176ffb063d8be4a21e3c635f31679dfc6228a6c22a21e24ad15d8a0043941"
           }
+        },
+        "0180": {
+          "path": "data/admission/raw/aiel-2025-018/0180.txt",
+          "sha256": "efa9b625ea3481cede3c2457749b071b558c55cdf090f18aa6854f273ebd4dc2",
+          "official_url": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
+          "document_id": "ECF 128, May 16, 2025, pages 1–4",
+          "document_title": "Mobley v. Workday, Inc., No. 3:23-cv-00770",
+          "issuing_body": "U.S. District Court, Northern District of California",
+          "document_type": "order",
+          "version": "ECF 128, May 16, 2025, pages 1–4",
+          "locator": "ECF 128, May 16, 2025, pages 1–4",
+          "excerpt": "discriminated against job applicants on the basis of race, age, and disability",
+          "identity_excerpts": [
+            "Case 3:23-cv-00770-RFL           Document 128 Filed 05/16/25            Page 1 of 20       PageID",
+            "#: <pageID>"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2025-018/0180.pdf",
+            "sha256": "cc41b2c96fb4faeeeef2784e9b4c45125ef7ec6a63379ac056c6782f26bc0feb"
+          },
+          "ai_attribution_excerpt": "Workday’s artificial intelligence"
         }
       },
       "units": {
@@ -6819,29 +6943,170 @@
         },
         "field:notes_on_resolution": {
           "before_sha256": "cf58ead51d33f0487f48184992fc3610fd83e83060058140f1112ee2357c4a45",
-          "after_sha256": "85f05f85708d0eb1962a949ae95d4f2605253ef0973389d5849b23f6cf72683f",
-          "candidate_content": "Included with review flag because the public case is broader than a single bounded error event. In a discovery order filed November 3, 2026 (ECF 445), the court denied Workday’s motion for a protective order to defer discovery. It denied the request to postpone a deposition as moot. The order does not decide class certification or liability.",
-          "reason": "Describe the procedural relief decided in ECF 445 and preserve the existing review qualification.",
+          "after_sha256": "195b8fdc8b2bbd339373285484ec768ee2840606c23e643c0a75c2b66f20e983",
+          "candidate_content": "Retain the review flag pending a possible split by applicant or application event. ECF 128 granted preliminary collective certification on age only. Separately, after the edition cutoff, the November 3, 2026 discovery order (ECF 445) denied Workday’s motion to defer discovery and denied a deposition postponement request as moot. Neither order established liability.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
           "qualifications": {
-            "scope": "Add the dated discovery ruling and its official text to the existing matter.",
-            "exceptions": "This discovery order does not decide liability, AI attribution or class certification.",
-            "time": "Filed November 3, 2026. Later orders are outside the scope of this receipt."
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
           },
           "evidence": [
+            "0180",
             "ecf-445"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "f179fdb24410b870fcccb266a52814336567d6cb705c5cfe87342ca2beefec48",
+          "candidate_content": "Derek Mobley and four other applicants over forty",
+          "reason": "Attribute the narrow challenge independently of relief to Derek Mobley and four other applicants over forty.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "8e52b93e554117f55166f37b56a62363c1e2a1b4c35f660d99b3e76fe05397be",
+          "candidate_content": "Mobley alleged that Workday’s applicant recommendation system discriminated based on race, age and disability. Four other applicants over forty attributed repeated rejections to age discrimination.",
+          "reason": "Attribute the narrow challenge independently of relief to Derek Mobley and four other applicants over forty.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "6fcb80cf9dc68d644210819042c76c77b0bf7ded9480faea16ce6251d504b995",
+          "candidate_content": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
+          "reason": "Attribute the narrow challenge independently of relief to Derek Mobley and four other applicants over forty.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "a3484c7acebeede8967bb0019012a9482534bf20643200777bb50c7b6cbfce0f",
+          "candidate_content": "Mobley v. Workday, Inc., No. 3:23-cv-00770, ECF 128, May 16, 2025, pages 1–2 and 4",
+          "reason": "Attribute the narrow challenge independently of relief to Derek Mobley and four other applicants over forty.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "eb408cda11dbeab948eb99da03ccddf2ad677d85f013dfca4903781430cb3992",
+          "after_sha256": "f65339cbe5ab463242f09fa489c4d1ffbfcf437710c16121d40639604f162d4c",
+          "candidate_content": "Workday applicant recommendation system (briefing discussed Candidate Skills Match and Workday Assessment Connector)",
+          "reason": "Keep the supported actor, event and verification scope for ai_system_name distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "37934262ae3871665449e55bad0c2da9a84e72aa2976d9968bfb9b1c83ad2872",
+          "after_sha256": "2d2836087fd6aec5741b84f36617f7763344651efaeb24ae074d55fdbc24aa1e",
+          "candidate_content": "Derek Mobley alleged discrimination against applicants based on race, age and disability. Four other applicants over forty alleged age discrimination after repeated rejections. The court granted preliminary collective certification on the age discrimination claim only.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "088b8119e34f7c4a46cb3f5de44ea3dfd36aa80e44af7e337b89ce19cb13d632",
+          "after_sha256": "469b63f5a9dce4f2b89d1ab1ec8834788d73166ed728c4f3912625de0d997dfb",
+          "candidate_content": "The court described claims of discriminatory screening and addressed preliminary collective certification under the Age Discrimination in Employment Act.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "95652b1c2d9344eb8b2d0625637b0da4692045a1934c41305a37521e4ebda3e9",
+          "after_sha256": "5250b6d0ac30d9b3a3a7fbc6615e9afe2c4811dec5991bc212d8a86537a72429",
+          "candidate_content": "The applicants challenged the use of automated scoring and screening. The order did not determine liability for a particular recommendation or rejection.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "12c01184152d24fc81de9e395ff257aa27de4c59453824fa439aa04b3e20ee49",
+          "after_sha256": "c3b2c6906f038c6a09ddccc15fe77e091b1673e15c6eabbf2ad9d6ee93e69030",
+          "candidate_content": "The applicants alleged repeated rejections. Preliminary collective certification permitted notice and an opportunity to opt in on the age claim.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, pages 1–2 and 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "ba119adf0d262be1c8617d9cbb9e8495ecf85e0ced3c52552189473ca78703bb",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "Remove the unsupported 2018–2023 interval. Application history does not date each challenged decision.",
+          "qualifications": {
+            "scope": "ECF 128, May 16, 2025, page 4",
+            "exceptions": "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0180"
           ]
         }
       },
       "unresolved": [
-        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Add the dated discovery ruling and its official text to the existing matter.",
-        "reviewed_at": "2026-11-22T01:19:21.897Z",
-        "packet_sha256": "e7593b6f4718083501c6759eb2ae0171c6bd1f787d4dcdb7723e035254d0b371"
+        "scope": "AIEL-2025-018 changed fields only. ECF 128, May 16, 2025, pages 1–2 and 4",
+        "reviewed_at": "2026-12-29T05:56:47Z",
+        "packet_sha256": "a022db82ca8185b814c98215d26dc089b98d3b570702c9b3d3d578d1f662b289"
       }
     },
     "included/AIEL-2026-022": {
@@ -19982,6 +20247,934 @@
         "scope": "AIEL-2026-068 changed fields only. Doc. 179, August 24, 2026, pages 1–3 and 5 (Doc. 163)",
         "reviewed_at": "2026-12-29T05:55:27Z",
         "packet_sha256": "7e12d35b1c81d3f32e98349be00b209295f6aa0a8f7b87c0819c7da4b13aff98"
+      }
+    },
+    "included/AIEL-2023-009": {
+      "baseline_sha256": "896a4c84470e3877671298883a1010b74291696615bcdf8d7134755a8696e4f0",
+      "record_sha256": "feea2f7f2b2ced2edc898777b555d47c3c3b123263d4404359b8514d7016709d",
+      "evidence": {
+        "announcement": {
+          "path": "data/admission/raw/aiel-2023-009/announcement.txt",
+          "official_url": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+          "sha256": "3a86a46c698bba7136c94881f2eb2c6e056487c8199967e380c38473aa860708",
+          "document_id": "EEOC 1:22-cv-02565",
+          "document_title": "iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit",
+          "issuing_body": "U.S. Equal Employment Opportunity Commission",
+          "document_type": "agency statement",
+          "version": "September 11, 2023, selected paragraphs.",
+          "locator": "EEOC, iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit, September 11, 2023, opening paragraphs.",
+          "excerpt": "automatically reject female applicants aged 55 or older and male applicants aged 60 or older",
+          "identity_excerpts": [
+            "iTutorGroup",
+            "1:22-cv-02565"
+          ],
+          "ai_attribution_excerpt": "programmed their tutor application software",
+          "acquisition": "retained_snapshot",
+          "provenance_note": "Selected lines extracted from the issuing agency’s public HTML. Original HTML SHA-256 8dcb0fb3e119f4f5928a7f5b5a7d122eef2df2bbb4523acd96f9f0025de43360."
+        },
+        "decree": {
+          "path": "data/admission/raw/aiel-2023-009/decree-extract.txt",
+          "official_url": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/160671.pdf",
+          "sha256": "40f3c6e0591e0d6e76c4db99d11ebf1fac32f62f27d16f0989336971535ebaea",
+          "document_id": "1:22-cv-02565, consent decree",
+          "document_title": "EEOC v. iTutorGroup, Inc. et al., Consent Decree",
+          "issuing_body": "U.S. District Court, Eastern District of New York",
+          "document_type": "consent decree",
+          "version": "September 8, 2023, as reproduced by the Civil Rights Litigation Clearinghouse.",
+          "locator": "E.D.N.Y., EEOC v. iTutorGroup, Inc. et al., consent decree, September 8, 2023, recitals, section 301(A–B, I–J) and signature block.",
+          "excerpt": "SO ORDERED this 8th day of September, 2023.",
+          "identity_excerpts": [
+            "ITUTORGROUP, INC.",
+            "Hon. Pamela K. Chen"
+          ],
+          "provenance_note": "Selected text from the reproduced order, not a court-hosted docket PDF. Original reproduction SHA-256 35f0f236dc7bb21a32b748f4c8346378dd6b8a79d3681c76fc68425da1c14db2.",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "units": {
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "f8399ad9772b56bc3544989cedc06956b1bb2c0223958c6af72aa5074a6a22a3",
+          "candidate_content": "EEOC, iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit, September 11, 2023, opening paragraphs.",
+          "reason": "Attribute the automatic screening claim to the agency.",
+          "qualifications": {
+            "scope": "iTutorGroup allegation_locator only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "591170b794131a92af5f8411f7ad60a6a739994c60ceffb156c8d0f4c3b01db5",
+          "candidate_content": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+          "reason": "Attribute the automatic screening claim to the agency.",
+          "qualifications": {
+            "scope": "iTutorGroup allegation_source only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "5fc4bafebf0ad826f4cd828a8a074641d106af0d31cd49508ae09abe78f2f6e3",
+          "candidate_content": "U.S. Equal Employment Opportunity Commission",
+          "reason": "Attribute the automatic screening claim to the agency.",
+          "qualifications": {
+            "scope": "iTutorGroup allegation_speaker only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "18ad4ef07fcb4fb0427da33735ff0940e2ef234799066727fc6d6bd1e4cdc647",
+          "candidate_content": "The EEOC alleged that iTutorGroup’s software automatically rejected female applicants aged 55 or older and male applicants aged 60 or older, excluding more than 200 qualified U.S. applicants because of age.",
+          "reason": "Attribute the automatic screening claim to the agency.",
+          "qualifications": {
+            "scope": "iTutorGroup allegation_summary only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "21ecd676a70c24ab6404022b6c6aff6c2179a3c8e51aa80818144f50457ac742",
+          "after_sha256": "473f8b80730fdb03a77ade203aa6d830b65802bf807c56e21d734419a33be42f",
+          "candidate_content": "The EEOC alleged that screening applicants out based on age violated the Age Discrimination in Employment Act.",
+          "reason": "Attribute the automatic screening claim to the agency.",
+          "qualifications": {
+            "scope": "iTutorGroup canonical_source_conflicted only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "85a4b2479e8078ea3815264508036abf7df483a9d85e1c32c65bd925c842ff00",
+          "after_sha256": "60b7fb721f469f767b10d98ccccc6d2315a0aca572ab5783415921056661690f",
+          "candidate_content": "iTutorGroup, Inc., Shanghai Ping’An Intelligent Education Technology Co., Ltd. and Tutor Group Limited",
+          "reason": "The government reports allegations separately from the companies’ denial and settlement.",
+          "qualifications": {
+            "scope": "iTutorGroup deployer only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement",
+            "decree"
+          ]
+        },
+        "field:determination_locator": {
+          "before_sha256": null,
+          "after_sha256": "b72a766c5c61653149dc8e5876501053d4d5dd2b05a1231e44673a43073096cf",
+          "candidate_content": "E.D.N.Y., EEOC v. iTutorGroup, Inc. et al., consent decree, September 8, 2023, recitals, section 301(A–B, I–J) and signature block.",
+          "reason": "The decree gives filing and issuance dates, court and conditional duties.",
+          "qualifications": {
+            "scope": "iTutorGroup determination_locator only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "decree"
+          ]
+        },
+        "field:determination_source": {
+          "before_sha256": null,
+          "after_sha256": "0394e253144622483ce3a30a5e60e29376092bca536f03c4a1c7ddcfdc6bbc6e",
+          "candidate_content": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/160671.pdf",
+          "reason": "The decree gives filing and issuance dates, court and conditional duties.",
+          "qualifications": {
+            "scope": "iTutorGroup determination_source only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "decree"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "ccf4831151d87a4afc718f8035f2066af1e4aa769d5e1644a0146c194ef4f712",
+          "candidate_content": "Judge Pamela K. Chen of the Eastern District of New York entered a consent decree settling the EEOC suit against all three companies. The decree records their denial of discrimination.",
+          "reason": "The decree gives filing and issuance dates, court and conditional duties.",
+          "qualifications": {
+            "scope": "iTutorGroup determination_summary only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "decree"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "890fb8a02d7bf405fb6ead58f21bca03febe368274f09abd06ed9cbd904043f9",
+          "after_sha256": "4ed3b4373548b088ea1cb92139299f068921ec8a6b40d35e36885e7544b10fa1",
+          "candidate_content": "2020",
+          "reason": "The decree gives filing and issuance dates, court and conditional duties.",
+          "qualifications": {
+            "scope": "iTutorGroup error_date only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "decree"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "2a49448f48cf7983460e11f682e1831b8ee9726fb4bb85c9a7542864b8171199",
+          "after_sha256": "f525596e4d68e63b5be64a765e69ecc48e96e087227dc31aeb875dbf9d5bc11c",
+          "candidate_content": "The EEOC alleged automatic age-based screening of U.S. tutor applicants. Its September 11, 2023 announcement describes the settlement. The three companies denied discrimination.",
+          "reason": "The government reports allegations separately from the companies’ denial and settlement.",
+          "qualifications": {
+            "scope": "iTutorGroup error_description only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement",
+            "decree"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "da7d2b0bb42e7e993f64c6096a96e67d25ff988c22f5840cedc444c0ebfb92a1",
+          "after_sha256": "51b9ecd525683cc3fb3beba9cad281a9ae496564d24b883fb465ac8b562be45a",
+          "candidate_content": "EEOC alleged iTutorGroup automatically rejected older tutor applicants",
+          "reason": "Attribute the automatic screening claim to the agency.",
+          "qualifications": {
+            "scope": "iTutorGroup error_title only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement"
+          ]
+        },
+        "field:jurisdiction": {
+          "before_sha256": "a0a833a0888e395164f29c21a2fa46071e9a98190b09bbc60b87ef7ee71128ff",
+          "after_sha256": "c8d3dc37cb7b000732ea651a52e04123aba91b59f70e5270b09e80c739e59092",
+          "candidate_content": "U.S. District Court, Eastern District of New York",
+          "reason": "The decree gives filing and issuance dates, court and conditional duties.",
+          "qualifications": {
+            "scope": "iTutorGroup jurisdiction only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "decree"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": "9aadfe6c7aacb91163bfee77d11d7a4e87455ab288ff53c59a37ce4a83ba09c3",
+          "after_sha256": "5701bd5b8c65a5b45b877ae79289daf6c0aa430081f300e43d8ca51eb5c7e5ea",
+          "candidate_content": {
+            "authorities": [
+              {
+                "id": "u-s-district-court-eastern-district-of-new-york",
+                "name": "U.S. District Court, Eastern District of New York",
+                "territorial_scope": [
+                  "us-ny"
+                ]
+              }
+            ],
+            "proceedings": [
+              {
+                "id": "aiel-2023-009-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-new-york"
+                ],
+                "determination_ids": [
+                  "aiel-2023-009-determination"
+                ],
+                "filed_date": "2022-05-05"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2023-009-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-new-york"
+                ],
+                "issued_date": "2023-09-08",
+                "disposition": "settled",
+                "decides": [
+                  "aiel-2023-009-allegation"
+                ]
+              }
+            ],
+            "retired_identifiers": [
+              {
+                "kind": "authority",
+                "id": "eeoc-u-s-district-court-eastern-district-of-new-york",
+                "former_type": "of:Authority",
+                "reason": "Retired composite identifier that conflated the enforcing agency with the court hearing the case."
+              }
+            ]
+          },
+          "reason": "The decree gives filing and issuance dates, court and conditional duties.",
+          "qualifications": {
+            "scope": "iTutorGroup legal_graph only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "decree"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "2fd14e3c4c02a7fe36ebd2b49e7d46b4296de8fa659ecd4f802e5e4c03471258",
+          "after_sha256": "57ddb6c7064189eb451b748d345bbf73e85b8b7716bd98502a92f980bc7e1d99",
+          "candidate_content": "The EEOC challenged the automatic age thresholds. Its announcement does not establish whether audits or overrides were available.",
+          "reason": "Attribute the automatic screening claim to the agency.",
+          "qualifications": {
+            "scope": "iTutorGroup mitigation_gap only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "4838ff2c7a206aaa82d397829d91b20b93e1ef03646a7c139e40f52d15d0bd36",
+          "after_sha256": "c24b68fa8ab520153350cbaa75e4d7eb0e1bf820a40745bf7ac5c20015ae330a",
+          "candidate_content": "The court entered the decree on September 8, 2023. The EEOC announced it on September 11. The settlement does not adjudicate liability.",
+          "reason": "The government reports allegations separately from the companies’ denial and settlement.",
+          "qualifications": {
+            "scope": "iTutorGroup notes_on_resolution only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement",
+            "decree"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "50284bbd5807ad54e0b86881e2be88c69204f5bd9c8bebdefe97a5423a9d12d8",
+          "after_sha256": "7e6d83cb863804273031d264c524a30456874be98f5fdf8a31e39929f59c6a37",
+          "candidate_content": "The EEOC alleged more than 200 qualified U.S. applicants were rejected because of age. The decree covers eligible applicants allegedly rejected in March and April 2020.",
+          "reason": "The government reports allegations separately from the companies’ denial and settlement.",
+          "qualifications": {
+            "scope": "iTutorGroup reliance_or_harm only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "announcement",
+            "decree"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "5ea0387e3cb2ea67877973384c1dbf3c621d0336ebbca9fae519a905b22da332",
+          "candidate_content": "The defendants had to pay $365,000 to the claims administrator within 21 days of the effective date. A company resuming U.S. tutor recruitment must submit the email text to the EEOC for approval at least 56 days before resumption, email affected applicants notice and an invitation to reapply at least 21 days beforehand and interview those who reapply.",
+          "reason": "The decree gives filing and issuance dates, court and conditional duties.",
+          "qualifications": {
+            "scope": "iTutorGroup remedy_summary only.",
+            "exceptions": "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image.",
+            "time": "March and April 2020 claims, May 2022 filing and September 2023 decree and announcement."
+          },
+          "evidence": [
+            "decree"
+          ]
+        }
+      },
+      "unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "EEOC allegation versus court decree. Distinguish the three defendants from the agency and the issuing court.",
+        "reviewed_at": "2026-12-29T06:00:24.503Z",
+        "packet_sha256": "16725a76f7909d14410fa9d4d68e774c38d00099122ba48f1e9a87db6741a383"
+      }
+    },
+    "included/AIEL-2023-013": {
+      "units": {
+        "field:error_description": {
+          "before_sha256": "8e6be153bbe7546c89cda5b2a1686b16e932f15a6b25a37f5edd7ef6c5b95e72",
+          "after_sha256": "e18ae9815607e47fbb4bae533524c5bd854ee2b219f2451fa5adc8938256e78f",
+          "candidate_content": "The FTC alleged that Rite Aid used facial recognition from 2012 to 2020 without reasonable safeguards. It attributed wrongful accusations and disproportionate harm to people of color to Rite Aid’s conduct.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "announcement"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 error_description only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_title": {
+          "before_sha256": "92fd54af6dc9f7069762a535de4a9b44e18eb388116ce99576aa735998ad2b9c",
+          "after_sha256": "5627aa38236872c86c7c50cfc76f9110cc3e7f441ffda665ff4f10046e628d4d",
+          "candidate_content": "FTC alleges false facial recognition alerts at Rite Aid stores",
+          "reason": "Align error_title with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "announcement"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 error_title only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "10705de2a19c10819c5130907c20245364031cee3e628bf263d8ddb7912dfa09",
+          "after_sha256": "ea72cbfe097918cf72905480655dd969ae7ecc0158491dc09134937dbe8d363c",
+          "candidate_content": "The FTC alleged inadequate testing, monitoring, training and consumer notice.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "announcement"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 mitigation_gap only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "6fd271ea43b63c851eafb0d4c0265ca24fa33f89163b179f091c9d858d21e3d2",
+          "after_sha256": "6b889225dd1061d9eb33361fa71f1b9dc2c4a3a4851ea5a91970e16e0792356c",
+          "candidate_content": "The December 19, 2023 announcement described a proposed five-year facial recognition surveillance ban subject to bankruptcy and district court approval and modification of the 2010 order. The Commission’s March 5, 2024 decision reports that the federal district court entered a stipulated order on February 26. The Commission’s own action was the reopening and modification of C-4308.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "announcement",
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 notes_on_resolution only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "be593965458b38dba1e61903c2207fb006de6df97daee3b348de436aca8cd6e5",
+          "after_sha256": "d2b89f4e6040fad70b577cd024ca5ee48d5cad1215d3283f266730d94d40f31f",
+          "candidate_content": "The FTC alleged that false alerts led to customer embarrassment and harassment and sometimes police involvement.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "announcement"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 reliance_or_harm only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:secondary_source_links": {
+          "before_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "after_sha256": "d7e77891969e0c1cd30aa0bf2733dd0bcdf6b797ea781f44cae3f9d6cb8ec79a",
+          "candidate_content": "https://ftc.gov/system/files/ftc_gov/pdf/c4308riteaidorderreopeningproceedings.pdf",
+          "reason": "Align secondary_source_links with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 secondary_source_links only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "c8e8a18bc84bbfaaefaad804a109ee75cade904122e186bcd9e3d7ad22a8dfd9",
+          "candidate_content": "FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+          "reason": "Attribute the specific predecision challenge to Federal Trade Commission and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "announcement"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 allegation_locator only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "25a77be171cdcf41689b95492d1aa41c5aff31aeb3fb9597df2b4c1262942e10",
+          "candidate_content": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
+          "reason": "Attribute the specific predecision challenge to Federal Trade Commission and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "announcement"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 allegation_source only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "586bc8a1fcf599921ce2016f666580344da321cf4b728704ba491a06d1acccbb",
+          "candidate_content": "Federal Trade Commission",
+          "reason": "Attribute the specific predecision challenge to Federal Trade Commission and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "announcement"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 allegation_speaker only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "e94468006e8adaeca1304a29c7b8e6e381ee6fb882d6a462c3ded55335b99c6f",
+          "candidate_content": "The FTC alleged that false facial recognition alerts led Rite Aid employees to follow, search or eject customers or call police and that Rite Aid’s actions disproportionately harmed people of color.",
+          "reason": "Attribute the specific predecision challenge to Federal Trade Commission and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "announcement"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 allegation_summary only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_locator": {
+          "before_sha256": null,
+          "after_sha256": "8e9329916c23b213adc60b730800fab1ade968117453204f277da88046bb901a",
+          "candidate_content": "FTC Docket C-4308, March 5, 2024, pages 1–2, reopening and modification of the 2010 order",
+          "reason": "Align determination_locator with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 determination_locator only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_source": {
+          "before_sha256": null,
+          "after_sha256": "d7e77891969e0c1cd30aa0bf2733dd0bcdf6b797ea781f44cae3f9d6cb8ec79a",
+          "candidate_content": "https://ftc.gov/system/files/ftc_gov/pdf/c4308riteaidorderreopeningproceedings.pdf",
+          "reason": "Align determination_source with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 determination_source only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "7564f6d658c8914cd10de73c223fe373856859d1f1f94bf0c0641147fc6f1e06",
+          "candidate_content": "The FTC recorded that a federal stipulated order resolved the complaint. With Rite Aid’s consent, the Commission reopened its 2010 proceeding and modified the earlier order. This was a consent resolution, not a finding that the alleged matches occurred.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 determination_summary only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "98c78638c5d7a9f95ede64f49bc1e920dc1c81f50ac855d2dfbc5041ec823964",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2023-013-proceeding",
+                "heard_by": [
+                  "u-s-federal-trade-commission"
+                ],
+                "determination_ids": [
+                  "aiel-2023-013-determination"
+                ],
+                "procedural_stage": "consent modification of FTC order",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2023-013-determination",
+                "issued_by": [
+                  "u-s-federal-trade-commission"
+                ],
+                "issued_date": "2024-03-05",
+                "disposition": "settled",
+                "decides": [
+                  "aiel-2023-013-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 legal_graph only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "c1445d4d9adf6aa38bd8dd5a6370c13baccbfb5cbd883880c3e4ae7cf9960d01",
+          "candidate_content": "The Commission reopened C-4308 and modified its 2010 order through a new decision and order with Rite Aid’s consent. The separate federal injunction was entered by the Eastern District of Pennsylvania.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2023-013 remedy_summary only. FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
+            "exceptions": "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "announcement": {
+          "path": "data/admission/raw/aiel-2023-013/announcement.txt",
+          "sha256": "cfd9c086e1aa4dba8794c7c653217a77ef09e9c20445e3dae2698d411e9a209b",
+          "official_url": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
+          "document_id": "Federal Trade Commission, December 19, 2023",
+          "document_title": "FTC v. Rite Aid facial-recognition enforcement",
+          "document_type": "official statement",
+          "issuing_body": "U.S. Federal Trade Commission",
+          "version": "Indexed December 19, 2023 FTC announcement. Direct access returned 403.",
+          "locator": "Complaint summary and Commission vote.",
+          "excerpt": "disproportionately impacted people of color",
+          "identity_excerpts": [
+            "Federal Trade Commission",
+            "December 19, 2023"
+          ],
+          "ai_attribution_excerpt": "artificial intelligence-based facial recognition technology",
+          "acquisition": "retained_snapshot"
+        },
+        "order": {
+          "path": "data/admission/raw/aiel-2023-013/order.txt",
+          "sha256": "b9f84bae3696e83845450cb61a18ed251033de138a3eb8b09f875413dfc01634",
+          "official_url": "https://ftc.gov/system/files/ftc_gov/pdf/c4308riteaidorderreopeningproceedings.pdf",
+          "document_id": "DOCKET NO. C-4308, ISSUED: March 5, 2024",
+          "document_title": "In the Matter of Rite Aid Corporation, C-4308",
+          "document_type": "agency order",
+          "issuing_body": "U.S. Federal Trade Commission",
+          "version": "Indexed March 5, 2024 FTC decision. Direct access returned 403.",
+          "locator": "Decision pages 1–2, federal resolution, consent and operative paragraphs.",
+          "excerpt": "modifies the 2010 Order",
+          "identity_excerpts": [
+            "DOCKET NO. C-4308",
+            "ISSUED: March 5, 2024"
+          ],
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ],
+      "baseline_sha256": "73c463b3233cd29ffaf7f862ba3a683ce557f935ee9e741487305174aca74137",
+      "record_sha256": "5f1a4c9dc739b5717d60675cd5c12df8fc38414f16c5788b6f55af821e676634",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in FTC v. Rite Aid facial-recognition enforcement.",
+        "reviewed_at": "2026-12-29T06:02:03.183Z",
+        "packet_sha256": "5659a3b877a9cba512d0e36239c954aa6fde3443bae1408d6beb384482f7daca"
+      }
+    },
+    "included/AIEL-2026-021": {
+      "evidence": {
+        "0210": {
+          "path": "data/admission/raw/aiel-2026-021/0210.txt",
+          "sha256": "817ac71543a17aa415af9ba356b0660aa842f030180aa83374388c5c74c8bb76",
+          "official_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
+          "document_id": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+          "document_title": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
+          "issuing_body": "Supreme Court of Oklahoma",
+          "document_type": "disciplinary order",
+          "version": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+          "locator": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+          "excerpt": "The OBA recommendation for reciprocal discipline",
+          "identity_excerpts": [
+            "2026 OK 37",
+            "Matthew Brett Reeves, Respondent."
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-021/0210.html",
+            "sha256": "2950cd49549a7c482093789520ae636627c4d6881e513217f256e895d01e5491"
+          },
+          "ai_attribution_excerpt": "known as ChatGPT to obtain five citations"
+        },
+        "0211": {
+          "path": "data/admission/raw/aiel-2026-021/0211.txt",
+          "sha256": "646a402a6b659665e0e803821e6b670a3c2dc95bcb415ebed36c54f382807813",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.179677/gov.uscourts.alnd.179677.204.0.pdf",
+          "document_id": "Johnson v. Dunn, ECF 204, July 23, 2025, page 7",
+          "document_title": "Johnson v. Dunn, ECF 204",
+          "issuing_body": "U.S. District Court, Northern District of Alabama",
+          "document_type": "order",
+          "version": "Johnson v. Dunn, ECF 204, July 23, 2025, page 7",
+          "locator": "Johnson v. Dunn, ECF 204, July 23, 2025, page 7",
+          "excerpt": "Mr. Lunsford, Mr. Reeves, Mr. Cranford, and Mr. Chism filed",
+          "identity_excerpts": [
+            "Case 2:21-cv-01701-AMM     Document 204      Filed 07/23/25   Page 1 of 51            FILED",
+            "2025 Jul-23 PM 03:03"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-021/0211.pdf",
+            "sha256": "ab08aa572489f0efb313d64efbfb799715392e086bf8747cbe305e6286b023f2"
+          },
+          "ai_attribution_excerpt": "Matt Reeves used ChatGPT"
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "9452088b2fd7dcd73cc491935fea357c95f7cb8a9629ce1a067a570ffe94293a",
+          "candidate_content": "Oklahoma Bar Association",
+          "reason": "Attribute the narrow challenge independently of relief to Oklahoma Bar Association.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "8225ef193136cf90f473dedecf641f5e351f296711e5f4ff6a5eb6c2652e4e90",
+          "candidate_content": "The Oklahoma Bar Association alleged professional misconduct over five unchecked ChatGPT citations in two filings and requested reciprocal public reprimand of Matthew Brett Reeves.",
+          "reason": "Attribute the narrow challenge independently of relief to Oklahoma Bar Association.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "7a7d23e689f198dc6b1ce2bb9fa8a472621a80a5ebb7f45c65bde9bb049ccb77",
+          "candidate_content": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
+          "reason": "Attribute the narrow challenge independently of relief to Oklahoma Bar Association.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "5b1133ad8c51a0b59d2b4133513c450312439481b697f152217e438e9002f0c8",
+          "candidate_content": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37, 2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+          "reason": "Attribute the narrow challenge independently of relief to Oklahoma Bar Association.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "2ddfb0942b8c85650c5cae6bfde90c9abe255b9ce1a1341784576e688bd39038",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-021-proceeding",
+                "heard_by": [
+                  "supreme-court-of-oklahoma"
+                ],
+                "determination_ids": [
+                  "aiel-2026-021-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-021-determination",
+                "issued_by": [
+                  "supreme-court-of-oklahoma"
+                ],
+                "issued_date": "2026-05-27",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-021-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210",
+            "0211"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "37c0459f6f00d69111840ba7cbd278b8e328e732fbc3118e8493a99a03704b47",
+          "after_sha256": "0abcf2e018a0044315a6f4f844bc4fea7fab02987d0a34ed6997af200ddf9d9f",
+          "candidate_content": "Matthew Brett Reeves (Oklahoma disciplinary respondent)",
+          "reason": "Keep the supported actor, event and verification scope for deployer distinct from the disposition.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210",
+            "0211"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "0fdfb9878abd5441bb8252d77a65de20a2d40fd8eb5dd17e0cc03ce2f130635b",
+          "after_sha256": "b4e470257dc267798745805ce0ff6584c9c89f12396cd27db22883d78dd58a27",
+          "candidate_content": "Reeves reported adding five citations obtained from ChatGPT while revising two motions drafted by another attorney and failing to verify them. The response in Johnson v. Dunn was filed jointly. Reeves contested aspects of the Tennessee and Alabama discipline but did not contest consideration of the Texas reprimand. The Oklahoma Bar Association characterized this as the first reported Oklahoma discipline case involving unverified, fabricated AI citations.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210",
+            "0211"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "910ec61d57838c84f8bec51108b811674b3da6b9ac2abfa2c771c07737d8b4b5",
+          "after_sha256": "8eede91d958c9e1ed57963317bae03f0f84bc7e12b91aaa34802be1632372fe1",
+          "candidate_content": "The Oklahoma court applied ORPC 1.3, 3.2, 3.3 and 8.4(d) and RGDP 1.3. Its ruling is separate from the federal sanctions order.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210",
+            "0211"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "ba25b449c236da9e7156b439d29d7a61f334111247eb1926f0b4ae8dad40704d",
+          "after_sha256": "5bafdfd7814b5aa9102d7232764bc469f87cc5d6116057b7feb1fb58fae9be36",
+          "candidate_content": "Reeves added citations without checking them against the original decisions.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210",
+            "0211"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "66a95ae4acffa556eb3c43dbb620cebe491e82ac6fd968c26f1b970e0a18664d",
+          "candidate_content": "The Oklahoma Supreme Court concluded that presenting false AI-generated citations constituted professional misconduct warranting reciprocal discipline.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210",
+            "0211"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "5d64b4c5e0351299d381cab69eb02256290cdb2438bb3bb2c5e880152fb88c9f",
+          "candidate_content": "The Oklahoma Supreme Court publicly reprimanded Matthew Brett Reeves.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210",
+            "0211"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "264fb5ebd81b5a1c19324c9bfe9feccaa8eb8dd6a65cab6b1cb4345ae50d55f5",
+          "after_sha256": "0908bf90e8dd53291b71e6d3dc54d6f1623c28c3b5e90088dcf13f28f9495f6f",
+          "candidate_content": "Oklahoma’s May 27, 2026 reciprocal public reprimand is separate from the July 23, 2025 federal sanctions in Johnson v. Dunn (ECF 204) and discipline in Texas, Tennessee and Alabama.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210",
+            "0211"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "92a9066fe11274cacebdba82f9471a56db337063ca80bd2cc11554543575df0f",
+          "after_sha256": "5d64b4c5e0351299d381cab69eb02256290cdb2438bb3bb2c5e880152fb88c9f",
+          "candidate_content": "The Oklahoma Supreme Court publicly reprimanded Matthew Brett Reeves.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+            "exceptions": "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0210",
+            "0211"
+          ]
+        }
+      },
+      "unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ],
+      "baseline_sha256": "40021997f6c82d074b9330a0cc8ba41c4fd5fa4fe1cd33741748ea7625cb955d",
+      "record_sha256": "846cb94d4f29e070341a4b468e563c5252a9039a45cdb69742c1bf811c75100b",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-021 changed fields only. 2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
+        "reviewed_at": "2026-12-29T05:56:48Z",
+        "packet_sha256": "6738c522c7eea3ebd0d3e0d92a1ab4c796938f1207cc9d16681060cfa8966370"
       }
     }
   }

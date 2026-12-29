@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2023-013-proceeding.json",
   "id": "aiel-2023-013-proceeding",
   "title": "FTC v. Rite Aid facial-recognition enforcement",
-  "filed_date": "2023-12-19",
-  "filing_date_source": "2023-12-19",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-federal-trade-commission.json"
   ],
@@ -58,9 +57,13 @@
   "evidence_type": "official statement",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+  ],
   "ai_incident_law_record_id": "AIEL-2023-013",
   "matter_type": "regulatory enforcement",
-  "filing_status": "settled"
+  "filing_status": "settled",
+  "procedural_stage": "consent modification of FTC order"
 }

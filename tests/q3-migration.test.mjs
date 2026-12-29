@@ -133,7 +133,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "AIEL-2023-002", "AIEL-2026-005", "AIEL-2025-007", "AIEL-2026-028", "AIEL-2026-037",
     "AIEL-2026-026", "AIEL-2026-038", "AIEL-2026-051", "AIEL-2026-055", "AIEL-2026-059",
     "AIEL-2026-050", "AIEL-2026-053", "AIEL-2026-056", "AIEL-2026-061", "AIEL-2026-062",
-    "AIEL-2026-029", "AIEL-2026-043", "AIEL-2026-044", "AIEL-2026-066", "AIEL-2026-068"
+    "AIEL-2026-029", "AIEL-2026-043", "AIEL-2026-044", "AIEL-2026-066", "AIEL-2026-068",
+    "AIEL-2023-009", "AIEL-2023-013", "AIEL-2024-017", "AIEL-2025-018", "AIEL-2026-021"
   ];
   for (const id of corrections) {
     const key = "included/" + id;
@@ -173,6 +174,14 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
         ...JSON.parse(JSON.stringify(priorRow)),
         source_locator: "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
         source_review_unresolved: receipts.records["included/AIEL-2024-008"].unresolved
+      });
+    } else if (["eeoc-u-s-district-court-eastern-district-of-new-york",
+                "harris-county-texas-state-court-remanded-from-s-d-tex"].includes(row.id)) {
+      assert.equal(priorRow["@type"], "of:Tombstone");
+      assert.deepEqual(row, {
+        ...JSON.parse(JSON.stringify(priorRow)),
+        admission_status: "source-consistency-reviewed-changes",
+        source_review_unresolved: receipts.records["included/" + priorRow.ai_incident_law_record_id].unresolved
       });
     } else if (row.id === "u-s-district-court-district-of-massachusetts-doj-hud") {
       // Louis retains the retired composite authority. Only the receipt limits change.
@@ -227,6 +236,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "506ce3215d748f3ae11d740876c01fa3fda20ce7c93746e7a480e46b4fa76bdb",
     // Batch 9 at 75ab470.
     "4847d49389cb00f8b3efb36bbba8882bc6f191f0e760a8079b9e7e6191fac6c0",
+    // Batch 10 at 09329ab.
+    "4d9155d18192a0b48d24be6fad21e8c1ab3118bc0c66fc7b76bee0d94921d11c",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)

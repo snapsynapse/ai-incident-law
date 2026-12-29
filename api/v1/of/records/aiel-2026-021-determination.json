@@ -38,19 +38,23 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-021-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The Oklahoma Supreme Court concluded that presenting false AI-generated citations constituted professional misconduct warranting reciprocal discipline.",
+  "issued_date": "2026-05-27",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Public reprimand (reciprocal; also reprimanded/censured in TX, TN, AL federal court). ChatGPT named and admitted by respondent. Underlying Johnson v. Dunn sanctions order, ECF No. 204, filed 2025-07-23, independently verified against the RECAP PDF."
+    "notes": "The Oklahoma Supreme Court publicly reprimanded Matthew Brett Reeves."
   },
-  "notes": "Public reprimand (reciprocal; also reprimanded/censured in TX, TN, AL federal court). ChatGPT named and admitted by respondent. Underlying Johnson v. Dunn sanctions order, ECF No. 204, filed 2025-07-23, independently verified against the RECAP PDF.",
   "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
   "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
   "source_citation": "2026 OK 37",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-021",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

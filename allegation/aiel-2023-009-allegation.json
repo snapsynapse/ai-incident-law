@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2023-009-allegation.json",
   "id": "aiel-2023-009-allegation",
-  "text": "Application software automatically rejected female applicants age 55 or older and male applicants age 60 or older. The EEOC alleged the screening logic unlawfully denied older applicants an employment opportunity.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The EEOC alleged that iTutorGroup’s software automatically rejected female applicants aged 55 or older and male applicants aged 60 or older, excluding more than 200 qualified U.S. applicants because of age.",
+  "summary": "The EEOC alleged that iTutorGroup’s software automatically rejected female applicants aged 55 or older and male applicants aged 60 or older, excluding more than 200 qualified U.S. applicants because of age.",
+  "asserted_by": "U.S. Equal Employment Opportunity Commission",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2023-009#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2023-009-deployer.json"
   ],
   "ai_system_name": "iTutorGroup application screening software",
-  "deployer": "iTutorGroup, Inc. and affiliates",
+  "deployer": "iTutorGroup, Inc., Shanghai Ping’An Intelligent Education Technology Co., Ltd. and Tutor Group Limited",
   "domain": "employment",
   "error_type": "discriminatory output",
-  "canonical_source_conflicted": "Age Discrimination in Employment Act",
-  "mitigation_gap": "No pre-deployment age-discrimination audit or human override prevented hard-coded age thresholds from eliminating qualified applicants.",
-  "reliance_or_harm": "More than 200 applicants were allegedly rejected; company settled with EEOC for $365,000 and injunctive relief.",
+  "canonical_source_conflicted": "The EEOC alleged that screening applicants out based on age violated the Age Discrimination in Employment Act.",
   "ai_incident_law_record_id": "AIEL-2023-009",
+  "allegation_source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+  "allegation_locator": "EEOC, iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit, September 11, 2023, opening paragraphs.",
   "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
   "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
   "evidence_type": "official statement",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+  ]
 }
