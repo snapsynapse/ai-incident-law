@@ -1494,9 +1494,9 @@ window.AIEL_DATA = {
           "deployer": "Steven N. Howe (court-appointed appellate counsel)",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "In a published per curiam opinion, the Sixth Circuit found that attorney Steven N. Howe used Westlaw CoCounsel to draft appellate briefs and filed them without verifying the authorities. The briefs contained three fabricated quotations attributed to real cases and misrepresented the holdings of United States v. Washington and United States v. Anthony. Howe admitted the AI-generated errors.",
+          "error_description": "In a published per curiam opinion, the Sixth Circuit found that attorney Steven N. Howe used Westlaw CoCounsel to draft appellate briefs and filed them without adequately verifying the authorities. The briefs contained three fabricated quotations attributed to real cases and misrepresented the holdings of United States v. Washington and United States v. Anthony. Howe admitted the AI-generated errors.",
           "canonical_source_conflicted": "Genuine holdings of the cited authorities and the duty of candor to the tribunal",
-          "mitigation_gap": "Relied on non-attorney \"staff\" to supervise AI output; no verification of citations before filing.",
+          "mitigation_gap": "The court found that Howe relied on staff to supervise AI-generated work and inadequately verified the citations before filing.",
           "reliance_or_harm": "False quotations and misleading legal arguments submitted in a criminal appeal; judicial resources expended; indigent defendant’s appeal delayed.",
           "public_matter_type": "appellate opinion / attorney sanction",
           "public_matter_name": "United States v. Farris, No. 25-5623 (6th Cir.)",
@@ -3213,25 +3213,25 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-054",
-          "error_title": "Georgia Supreme Court sanctions prosecutor whose AI-drafted proposed order put fake citations into a judge’s ruling",
+          "error_title": "Georgia Supreme Court sanctions prosecutor over citation errors in briefs and a proposed order",
           "ai_system_name": "Unnamed generative AI (admitted by counsel)",
           "deployer": "Assistant District Attorney Deborah L. Leslie, Clayton County District Attorney’s Office",
           "domain": "criminal justice",
           "error_type": "hallucinated authority",
-          "error_description": "An assistant district attorney used artificial-intelligence software to draft the State’s briefs opposing a motion for new trial, a proposed order for the trial court, and the State’s appellate brief, without independently verifying the citations it produced. The trial court signed the proposed order largely as submitted, so the fabricated authority entered a judge’s signed ruling. The Supreme Court of Georgia identified at least nine defective citations in that order, twelve further cases the prosecutor herself later identified in her trial-court briefing, and nine authorities withdrawn from the State’s appellate brief.",
+          "error_description": "Assistant District Attorney Deborah Leslie acknowledged using AI-assisted legal research to prepare the State’s briefs opposing a new trial and its proposed order denying that motion. She included some AI-generated citations without independently verifying them. Leslie said the trial court revised her draft. The Supreme Court of Georgia found that the order denying a new trial was largely prepared by Leslie and contained fictitious or misattributed citations. The Supreme Court of Georgia initially flagged nine citations in the trial court’s order. Leslie listed twelve problematic citations across the State’s trial-court briefs, including a repeated citation. Some authorities appeared in both the briefs and the order. Leslie separately withdrew reliance on nine authorities cited in the State’s appellate brief.",
           "canonical_source_conflicted": "Non-existent and misattributed Georgia authorities, including a cited decision the Court found appears not to exist at all; Ga. Sup. Ct. R. 7; OCGA 15-1-3(4)",
-          "mitigation_gap": "The prosecutor did not verify AI-generated citations before filing, and the reviewing court signed a proposed order without independent checking — two verification failures compounding, with the second laundering the first into a judicial act.",
-          "reliance_or_harm": "Prosecutor and the Clayton County district attorney’s office admonished; the prosecutor’s privilege to practise before the Supreme Court of Georgia suspended for six months, reinstatement conditioned on 12 hours of continuing legal education beyond normal requirements covering ethics, brief writing, and the proper use of artificial-intelligence software; the trial court’s order denying a new trial vacated and the case remanded for a new order free of fabricated citations.",
+          "mitigation_gap": "Leslie did not independently verify some AI-generated citations. Citation errors remained in the trial court’s final order.",
+          "reliance_or_harm": "The court admonished Leslie and the Clayton County District Attorney’s Office. The Supreme Court of Georgia suspended Leslie’s privilege to practice before it for six months. The court required her to complete and certify 12 hours of continuing legal education beyond the usual requirements, covering ethics, brief writing and proper use of AI software in the legal system. Once the suspension expired and she completed the coursework, she was required to demonstrate compliance in a petition for reinstatement. The Supreme Court of Georgia vacated the order denying Payne’s motion for a new trial. It directed the trial court to prepare and issue a new order on that motion without fictitious or misattributed citations. Neither party’s counsel could prepare the new order.",
           "public_matter_type": "sanctions order (appellate, published opinion)",
           "public_matter_name": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
           "filing_status": "sanctioned",
           "jurisdiction": "Supreme Court of Georgia",
           "filing_date": "2026-05-05",
-          "error_date": "2026",
+          "error_date": "2025",
           "public_record_link": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
           "secondary_source_links": "",
           "confidence_score": "high",
-          "notes_on_resolution": "The fabricated citations sat in the trial court’s own signed order, but the opinion states that order was largely prepared by the prosecutor as a proposed order, and the AI use is entirely prosecutor-side; the trial judge was neither sanctioned nor found to have used AI. Recorded here as prosecutor-side conduct that contaminated an adjudicative document, not as adjudicator-side AI use. No product named — the opinion says only “artificial intelligence software”. Footnote 4 preserves separate State Bar and Judicial Qualifications Commission proceedings, so a later disciplinary phase is possible. Two justices concurred in part and dissented in part, objecting only to admonishing the district attorney’s office. Official caption spells the appellant “Hannah Renea Payne”. URL note: the bare domain gasupreme.us fails TLS with a certificate hostname mismatch, so this link must retain the www host — see WWW_REQUIRED_HOSTS in scripts/url-policy.mjs.",
+          "notes_on_resolution": "The opinion dates the inquiry March 20, 2026, but later refers to March 20, 2025. The appellant’s March 27 motion identifies 2026. The original directive remains unverified. Withdrawal of appellate authorities does not establish AI drafting of the appellate brief. The court ordered a new ruling on the motion, without granting a new trial. Footnote 4 preserves separate disciplinary proceedings without establishing that any occurred. Two justices dissented in part over admonishing the elected district attorney. Reinstatement is unverified.",
           "tags": "hallucinated-citations; prosecutor; admitted-ai; unnamed-ai; proposed-order-contamination; order-vacated; suspension; criminal-justice",
           "source_quality": "primary record",
           "research_status": "included",
@@ -5181,7 +5181,10 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-023": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "AIEL-2026-024": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5368,7 +5371,10 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-054": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "AIEL-2026-055": {
       "admission_status": "source-consistency-reviewed-changes",

@@ -24,7 +24,7 @@ const baseline = {
   "dates": "cabafbdd60ffc71d038adc431f15354c4639c1298c668ff6cc96b71f9d9141e2",
   "anchors": "273546d3f03c62c0a10602e9b737666de5898d96e665b04e790f5b7e121377ac",
   "stages": "4aa3461741ece59b4a2cc668c8bb582ea9afd0242d59ef32abe01849540276fc",
-  "claims": "82f3615feb078d8fa5c01db1804f5856534576216c1b254a4ec806d9c28ba65c"
+  "claims": "9864daf9aaa72ed5bd80866f5f1a300433bfea553e8b6632d612eaefbaff9df4"
 };
 
 function snapshots(data, graph) {

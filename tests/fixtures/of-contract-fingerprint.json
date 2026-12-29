@@ -3474,9 +3474,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 67,
-        "present": 67
+        "missing": 2,
+        "populated": 69,
+        "present": 69
       },
       "summary": {
         "missing": 10,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 58,
-        "present": 58
+        "missing": 2,
+        "populated": 60,
+        "present": 60
       },
       "territorial_scope": {
         "missing": 3,
@@ -3698,9 +3698,9 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 64,
-        "present": 64
+        "missing": 2,
+        "populated": 66,
+        "present": 66
       },
       "summary": {
         "missing": 11,
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 67,
-        "present": 67
+        "missing": 2,
+        "populated": 69,
+        "present": 69
       },
       "verified": {
         "missing": 5,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 4,
-        "populated": 69,
-        "present": 69
+        "missing": 2,
+        "populated": 71,
+        "present": 71
       },
       "territorial_scope": {
         "missing": 3,
@@ -4373,7 +4373,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-054-determination.json": {
       "remedy": {
-        "notes": "The fabricated citations sat in the trial court’s own signed order, but the opinion states that order was largely prepared by the prosecutor as a proposed order, and the AI use is entirely prosecutor-side; the trial judge was neither sanctioned nor found to have used AI. Recorded here as prosecutor-side conduct that contaminated an adjudicative document, not as adjudicator-side AI use. No product named — the opinion says only “artificial intelligence software”. Footnote 4 preserves separate State Bar and Judicial Qualifications Commission proceedings, so a later disciplinary phase is possible. Two justices concurred in part and dissented in part, objecting only to admonishing the district attorney’s office. Official caption spells the appellant “Hannah Renea Payne”. URL note: the bare domain gasupreme.us fails TLS with a certificate hostname mismatch, so this link must retain the www host — see WWW_REQUIRED_HOSTS in scripts/url-policy.mjs.",
+        "notes": "The opinion dates the inquiry March 20, 2026, but later refers to March 20, 2025. The appellant’s March 27 motion identifies 2026. The original directive remains unverified. Withdrawal of appellate authorities does not establish AI drafting of the appellate brief. The court ordered a new ruling on the motion, without granting a new trial. Footnote 4 preserves separate disciplinary proceedings without establishing that any occurred. Two justices dissented in part over admonishing the elected district attorney. Reinstatement is unverified.",
         "status": "sanctioned"
       }
     },
@@ -4771,13 +4771,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-023-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Genuine holdings of the cited authorities and the duty of candor to the tribunal",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-024-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5145,13 +5148,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-054-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Non-existent and misattributed Georgia authorities, including a cited decision the Court found appears not to exist at all; Ga. Sup. Ct. R. 7; OCGA 15-1-3(4)",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-055-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5664,12 +5670,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/supreme-court-of-georgia.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/authority/supreme-court-of-oklahoma.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5749,12 +5758,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-sixth-circuit.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-tenth-circuit.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6410,12 +6422,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-023-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-filing-status-inference",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-024-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6754,12 +6769,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-054-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-filing-status-inference",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-055-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7234,12 +7252,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-023-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-024-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7573,12 +7594,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-054-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-055-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8076,12 +8100,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-023-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-record-inference",
       "source": "https://www.opn.ca6.uscourts.gov/opinions.pdf/26a0105p-06.pdf",
-      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
+      "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-024-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8420,12 +8447,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-054-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-record-inference",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
-      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
+      "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-055-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",

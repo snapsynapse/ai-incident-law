@@ -63,7 +63,7 @@ test("Mata has a working human category route and keeps its machine identifier",
 
 test("legacy review is distinct from inclusion, a review flag and historical dates", () => {
   const { element } = browser();
-  element("searchInput").emit("input", "AIEL-2026-023");
+  element("searchInput").emit("input", "AIEL-2026-031");
   const card = element("cardsView").innerHTML;
   assert.match(card, />Included<\/span>/);
   assert.match(card, /Not flagged/);

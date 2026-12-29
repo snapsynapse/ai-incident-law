@@ -1174,7 +1174,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The February 23 order is only partly quoted. No distinct prior allegation or speaker is accepted."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-023",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2997,16 +3000,19 @@
       "disposition": "confirmed",
       "remedy": {
         "status": "sanctioned",
-        "notes": "The fabricated citations sat in the trial court’s own signed order, but the opinion states that order was largely prepared by the prosecutor as a proposed order, and the AI use is entirely prosecutor-side; the trial judge was neither sanctioned nor found to have used AI. Recorded here as prosecutor-side conduct that contaminated an adjudicative document, not as adjudicator-side AI use. No product named — the opinion says only “artificial intelligence software”. Footnote 4 preserves separate State Bar and Judicial Qualifications Commission proceedings, so a later disciplinary phase is possible. Two justices concurred in part and dissented in part, objecting only to admonishing the district attorney’s office. Official caption spells the appellant “Hannah Renea Payne”. URL note: the bare domain gasupreme.us fails TLS with a certificate hostname mismatch, so this link must retain the www host — see WWW_REQUIRED_HOSTS in scripts/url-policy.mjs."
+        "notes": "The opinion dates the inquiry March 20, 2026, but later refers to March 20, 2025. The appellant’s March 27 motion identifies 2026. The original directive remains unverified. Withdrawal of appellate authorities does not establish AI drafting of the appellate brief. The court ordered a new ruling on the motion, without granting a new trial. Footnote 4 preserves separate disciplinary proceedings without establishing that any occurred. Two justices dissented in part over admonishing the elected district attorney. Reinstatement is unverified."
       },
-      "notes": "The fabricated citations sat in the trial court’s own signed order, but the opinion states that order was largely prepared by the prosecutor as a proposed order, and the AI use is entirely prosecutor-side; the trial judge was neither sanctioned nor found to have used AI. Recorded here as prosecutor-side conduct that contaminated an adjudicative document, not as adjudicator-side AI use. No product named — the opinion says only “artificial intelligence software”. Footnote 4 preserves separate State Bar and Judicial Qualifications Commission proceedings, so a later disciplinary phase is possible. Two justices concurred in part and dissented in part, objecting only to admonishing the district attorney’s office. Official caption spells the appellant “Hannah Renea Payne”. URL note: the bare domain gasupreme.us fails TLS with a certificate hostname mismatch, so this link must retain the www host — see WWW_REQUIRED_HOSTS in scripts/url-policy.mjs.",
+      "notes": "The opinion dates the inquiry March 20, 2026, but later refers to March 20, 2025. The appellant’s March 27 motion identifies 2026. The original directive remains unverified. Withdrawal of appellate authorities does not establish AI drafting of the appellate brief. The court ordered a new ruling on the motion, without granting a new trial. Footnote 4 preserves separate disciplinary proceedings without establishing that any occurred. Two justices dissented in part over admonishing the elected district attorney. Reinstatement is unverified.",
       "source": "https://www.gasupreme.us/wp-content/uploads/2026/05/s26a0459.pdf",
       "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The original inquiry and a distinct charge against counsel remain unavailable. The slip caption uses Renee while the indexed matter name uses Renea. No independent finding about trial court checks, appellate AI use, service, compliance or reinstatement."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-054",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
