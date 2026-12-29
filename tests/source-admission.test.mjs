@@ -774,3 +774,35 @@ test("a claim and a ruling require evidence bound to their own fields", async ()
     await rm(f.root, { recursive: true, force: true });
   }
 });
+
+test("each finding and remedy must cite the ruling, even in a packet with multiple orders", async () => {
+  const f = await fixture();
+  try {
+    const after = dataOf(record({
+      determination_summary: "The tribunal found a citation defect.",
+      remedy_summary: "The tribunal imposed a sanction."
+    }));
+    const receipt = receiptFor({ before: f.before, after, source: f.source });
+    const check = () => {
+      receipt.review.packet_sha256 = packetDigest(receipt);
+      return validateAdmission({
+        data: after, legacy: f.legacy, root: f.root,
+        admissions: { version: 1, records: { "included/AIEL-TEST-001": receipt } }
+      });
+    };
+    assert.equal(check().status, "passed");
+    receipt.evidence.other = {
+      ...receipt.evidence.primary, official_url: "https://agency.example/decisions/43"
+    };
+    for (const name of ["determination_summary", "remedy_summary"]) {
+      const unit = receipt.units["field:" + name];
+      unit.evidence = ["other"];
+      assert.match(check().errors.join("\n"), /own adjudicative evidence/);
+      unit.evidence = ["primary", "other"];
+      assert.equal(check().status, "passed");
+      unit.evidence = ["primary"];
+    }
+  } finally {
+    await rm(f.root, { recursive: true, force: true });
+  }
+});

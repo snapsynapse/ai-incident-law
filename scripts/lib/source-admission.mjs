@@ -341,10 +341,15 @@ export function validateAdmission({ data, legacy, admissions, root, priorAdmissi
           name + " must bind the cited allegation source");
       }
     }
-    const finding = receipt.units["field:determination_summary"];
-    if (finding && currentRecord.determination_summary !== undefined) {
-      requireValue(finding.evidence.some(id => ADJUDICATIVE_DOCUMENT.test(receipt.evidence[id].document_type)),
-        "Determination summary requires its own adjudicative evidence");
+    for (const name of ["determination_summary", "remedy_summary"]) {
+      const unit = receipt.units["field:" + name];
+      if (unit && currentRecord[name] !== undefined) {
+        requireValue(unit.evidence.some(id => {
+          const evidence = receipt.evidence[id];
+          return evidence.official_url === currentRecord.public_record_link
+            && ADJUDICATIVE_DOCUMENT.test(evidence.document_type);
+        }), name + " requires its own adjudicative evidence matching public_record_link");
+      }
     }
     if (changed.includes("field:public_record_link")) {
       requireValue(
