@@ -99,10 +99,16 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.ok(changes.every(c => c.new_targets.length === 0));
   assert.deepEqual(relationshipChanges(withdrawal, before), [], "no new edges");
 
-  // Derive the remedy narrative and five source qualifications from admitted inputs.
+  // The first Campos correction predates the later claim and remedy review.
+  // Derive that historical result from the exact pre-pilot packet.
+  const pilotBase = "e864dde413275110680644ffe2e77631e40f8b89";
+  const original = file => JSON.parse(execFileSync("git", ["show", pilotBase + ":" + file],
+    { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
+  const oldRecords = original("data/data.json").datasets.included.records;
+  const oldReceipts = original("data/admission/receipts.json").records;
   const [data, receipts] = loadInputs();
-  const campos = data.datasets.included.records.find(row => row.error_id === "AIEL-2026-032");
-  const limits = receipts.records["included/AIEL-2026-032"].unresolved;
+  const campos = oldRecords.find(row => row.error_id === "AIEL-2026-032");
+  const limits = oldReceipts["included/AIEL-2026-032"].unresolved;
   const corrected = structuredClone(withdrawal);
   const decision = "https://aiincidentlaw.org/determination/aiel-2026-032-determination.json";
   corrected.nested_semantics[decision].remedy.notes = campos.notes_on_resolution;
@@ -114,17 +120,13 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   corrected.naming_profile_version = "2.0.1";
   // Replay the Campos-only result independently of the later citation corrections.
   // Restore only named owner corrections from pre-pilot main. Other drift must still fail.
-  const pilotBase = "e864dde413275110680644ffe2e77631e40f8b89";
-  const original = file => JSON.parse(execFileSync("git", ["show", pilotBase + ":" + file],
-    { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
-  const oldRecords = original("data/data.json").datasets.included.records;
-  const oldReceipts = original("data/admission/receipts.json").records;
   const replay = structuredClone(data);
   const replayReceipts = structuredClone(receipts);
   const corrections = [
     "AIEL-2024-003", "AIEL-2026-042", "AIEL-2026-072", "AIEL-2026-073",
     "AIEL-2024-001", "AIEL-2025-006", "AIEL-2026-027", "AIEL-2026-030", "AIEL-2026-052",
-    "AIEL-2026-034", "AIEL-2026-040", "AIEL-2026-049", "AIEL-2026-070", "AIEL-2026-071"
+    "AIEL-2026-034", "AIEL-2026-040", "AIEL-2026-049", "AIEL-2026-070", "AIEL-2026-071",
+    "AIEL-2025-004", "AIEL-2024-008", "AIEL-2026-032", "AIEL-2026-035", "AIEL-2026-047"
   ];
   for (const id of corrections) {
     const key = "included/" + id;
@@ -148,11 +150,24 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const relocated = new Map([
     ["california-court-of-appeal-first-appellate-district", ["AIEL-2026-052", "https://courts.ca.gov/opinions/archive/A174647.PDF"]]
   ]);
+  // Both the live federal court and the retired composite notice inherit
+  // the source locator. Keep the notice retired and its historical reason intact.
+  const neusom = new Set([
+    "u-s-district-court-middle-district-of-florida",
+    "u-s-district-court-middle-district-of-florida-florida-supreme-court"
+  ]);
   const priorRows = new Map(Object.values(prePilot).flat().map(row => [row["@id"], row]));
   for (const row of records) {
     const priorRow = priorRows.get(row["@id"]);
     assert.ok(priorRow, row["@id"]);
-    if (row["@type"] === "of:Authority" && correctedSources.has(priorRow.source)) {
+    if (neusom.delete(row.id)) {
+      assert.equal(priorRow.source_locator, "In re Thomas Grant Neusom / The Florida Bar v. Neusom");
+      assert.deepEqual(row, {
+        ...JSON.parse(JSON.stringify(priorRow)),
+        source_locator: "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
+        source_review_unresolved: receipts.records["included/AIEL-2024-008"].unresolved
+      });
+    } else if (row["@type"] === "of:Authority" && correctedSources.has(priorRow.source)) {
       // A shared court can inherit receipt metadata but no change of identity or scope.
       const { admission_status, source_review_unresolved, ...identity } = row;
       const { admission_status: oldStatus, source_review_unresolved: oldQuestions, ...oldIdentity } = priorRow;
@@ -168,6 +183,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
       assert.deepEqual(row, JSON.parse(JSON.stringify(priorRow)));
     }
   }
+  assert.equal(neusom.size, 0);
   assert.equal(relocated.size, 0);
   const checked = await checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: published });
   const base = process.env.SOURCE_ADMISSION_BASE || "HEAD";
@@ -182,6 +198,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "290258a68438b48b05131deefc1c0c8bd3121d1d4b5641478be4c91bdd67f594",
     // Five approved claim corrections at 0d463c2.
     "85728df02360623c9e8d19be338786edf91bd8799cb1aeacaa5a7f421531b70a",
+    // Four bounded wording changes and the Tiekert claim at 4acc850.
+    "3197727cf3f0508aef272db0c09eab64a764e4d35c135e196ddd5a33987f1222",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)

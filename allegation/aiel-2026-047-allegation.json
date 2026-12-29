@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-047-allegation.json",
   "id": "aiel-2026-047-allegation",
-  "text": "Attorney Sandeep Seth admitted using ChatGPT \"as a shortcut\" to find case law and submitted fabricated and misrepresented citations in a patent infringement matter without independent verification. The court found all five Lexos attorneys violated Rule 11(b). Seth was fined $5,000 and had his pro hac vice admission revoked; three co-counsel were fined $3,000, $3,000, and $1,000 respectively for failure to verify their co-counsel's work.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Overstock identified citation errors in Lexos’s opposition (Doc. 194) to Overstock’s motion to exclude Dr. Russ’s testimony.",
+  "summary": "Overstock identified citation errors in Lexos’s opposition (Doc. 194) to Overstock’s motion to exclude Dr. Russ’s testimony.",
+  "asserted_by": "Overstock.com, Inc.",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-047#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-047-deployer.json"
   ],
-  "ai_system_name": "ChatGPT (named; admitted)",
-  "deployer": "Sandeep Seth (drafting attorney); Kenneth P. Kula; Eric W. Joe; David R. Cooper (co-counsel)",
+  "ai_system_name": "ChatGPT (reported by Sandeep Seth for legal research)",
+  "deployer": "Counsel for Lexos: Sandeep Seth (primary drafter and reported ChatGPT user), Kenneth P. Kula and Christopher M. Joe (authorized signatures), Michael W. Doell (limited edits and signature) and David R. Cooper (local counsel, signed and filed)",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Non-existent Tenth and Federal Circuit patent cases; Fed. R. Civ. P. 11(b)",
-  "mitigation_gap": "Lead drafter used ChatGPT as research shortcut and admitted not verifying citations; four co-counsel signed filings without checking a co-counsel's citations.",
-  "reliance_or_harm": "$12,000 total Rule 11 sanctions across four attorneys; Seth's pro hac vice admission revoked and required to self-report to his bar.",
+  "canonical_source_conflicted": "The court found that Hockett v. City of Topeka as cited and its purported quotation did not exist. It traced language attributed to Rodriguez-Felix to Daubert.",
   "ai_incident_law_record_id": "AIEL-2026-047",
+  "allegation_source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
+  "allegation_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR-ADM, ECF 218, February 2, 2026, pages 4 and 11, note 54, reporting Doc. 200 at 6 and note 1 and Doc. 200-1",
   "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
   "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
   "evidence_type": "primary record",
@@ -44,6 +50,7 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+    "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+    "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
   ]
 }

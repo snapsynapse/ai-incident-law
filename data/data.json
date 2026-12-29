@@ -205,23 +205,23 @@
           "error_id": "AIEL-2025-004",
           "error_title": "Eight fabricated citations in Wadsworth motions in limine",
           "ai_system_name": "MX2.law",
-          "deployer": "Morgan & Morgan attorneys",
+          "deployer": "Plaintiffs’ counsel Rudwin Ayala (drafter and MX2.law user) and T. Michael Morgan (supervisor), both of Morgan & Morgan, and Taly Goody (local counsel at a separate firm)",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "The plaintiffs’ lawyers filed motions in limine citing nine cases, eight of which did not exist. The court recounted that Rudwin Ayala uploaded his draft to MX2.law to add case law and failed to verify the resulting citations. The court described the site as apparently an in-house Morgan & Morgan database and credited counsel’s account of the platform used.",
-          "canonical_source_conflicted": "Actual case law and court record",
-          "mitigation_gap": "AI-generated legal citations were not verified against source materials before filing.",
-          "reliance_or_harm": "The plaintiffs withdrew the motions. The court sanctioned the three signing attorneys and declined to order their firms to show cause at that time.",
+          "error_description": "On January 22, 2025, plaintiffs’ counsel filed motions in limine with eight nonexistent cases among nine cited. Rudwin Ayala drafted the motions and reported uploading his draft to MX2.law to add case law. The court credited that account and described the platform as apparently internal to Morgan & Morgan. Defendants’ ChatGPT screenshot did not establish which platform Ayala used. Plaintiffs withdrew the motions on February 7. On February 10, the attorneys acknowledged that an AI platform had generated the nonexistent cases.",
+          "canonical_source_conflicted": "The District of Wyoming found that eight of the nine cases cited in plaintiffs’ motions in limine (ECF 141) did not exist.",
+          "mitigation_gap": "Ayala did not verify the generated citations. The motions bore all three electronic signatures, but Morgan and Goody had not reviewed the motions before filing. Goody did not draft them.",
+          "reliance_or_harm": "Plaintiffs withdrew the motions. The court imposed separate penalties on the three lawyers and removed only Ayala. It declined to order the firms to show cause at that time.",
           "public_matter_type": "sanctions order",
           "public_matter_name": "Wadsworth v. Walmart Inc.",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, District of Wyoming",
           "filing_date": "2025",
-          "error_date": "2025",
+          "error_date": "2025-01-22",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
           "secondary_source_links": "https://news.bloomberglaw.com/litigation/morgan-morgan-lawyers-fined-for-hallucinated-ai-citations; https://abajournal.com/news/article/no-42-law-firm-by-headcount-could-face-sanctions-over-fake-case-citations-generated-by-chatgpt",
           "confidence_score": "medium",
-          "notes_on_resolution": "On February 24, 2025, the court revoked Rudwin Ayala’s pro hac vice admission, removed him as counsel and ordered him to pay $3,000 to the court registry. It ordered T. Michael Morgan and Taly Goody to pay $1,000 each. The retained document is the signed ECF 181 order.",
+          "notes_on_resolution": "The signed February 24, 2025 order imposed individual registry penalties due within 14 days. Rudwin Ayala owed $3,000 and lost his pro hac vice admission and place as counsel. T. Michael Morgan and Taly Goody each owed $1,000. The court declined to order either firm to show cause at that time.",
           "tags": "document-generation; legal-hallucination; sanctions-order",
           "source_quality": "primary record",
           "research_status": "included",
@@ -229,7 +229,42 @@
           "needs_review": "yes",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "counsel_role": "joint counsel",
+          "allegation_speaker": "Walmart Inc. and Jetson Electric Bikes, LLC, through counsel",
+          "allegation_summary": "In their January 29, 2025 response, defendants suggested that AI might explain the miscited cases in plaintiffs’ January 22 motions in limine.",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
+          "allegation_locator": "Wadsworth v. Walmart Inc., No. 2:23-cv-00118-KHR (D. Wyo.), ECF 181, February 24, 2025, pages 3–5, notes 3 and 4, recounting ECF 150.",
+          "determination_summary": "The District of Wyoming found that eight of the nine cited cases did not exist and that Ayala, Morgan and Goody violated Rule 11(b)(2) by failing to conduct a reasonable inquiry.",
+          "remedy_summary": "The court ordered Ayala to pay $3,000, Morgan $1,000 and Goody $1,000 into the court registry, each within 14 days of the order. It revoked only Ayala’s pro hac vice admission and removed him as counsel.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2025-004-proceeding",
+                "heard_by": [
+                  "u-s-district-court-district-of-wyoming"
+                ],
+                "determination_ids": [
+                  "aiel-2025-004-determination"
+                ],
+                "filed_date": null,
+                "procedural_stage": "motions in limine"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2025-004-determination",
+                "issued_by": [
+                  "u-s-district-court-district-of-wyoming"
+                ],
+                "issued_date": "2025-02-24",
+                "decides": [
+                  "aiel-2025-004-allegation"
+                ],
+                "disposition": "confirmed"
+              }
+            ]
+          }
         },
         {
           "error_id": "AIEL-2026-005",
@@ -358,25 +393,25 @@
         },
         {
           "error_id": "AIEL-2024-008",
-          "error_title": "Fabricated citations and other misconduct contributed to attorney discipline",
+          "error_title": "Federal court suspends Neusom for multiple violations including fabricated authorities",
           "ai_system_name": "Unspecified AI (raised in the record; attribution not determined)",
           "deployer": "Thomas Grant Neusom",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "The federal Grievance Committee found inaccurate citations and fabricated authorities in Neusom's filings. Its report recounts counsel saying he may have used artificial intelligence and could not check the excerpts and citations. The March 8, 2024 federal Opinion and Order adopted and incorporated the committee report and imposed discipline for multiple misconduct findings. AI attribution remains undetermined.",
-          "canonical_source_conflicted": "Actual case law and federal court filing obligations",
-          "mitigation_gap": "No citation verification; failure to correct when challenged; broader noncompliance with court and bar processes.",
-          "reliance_or_harm": "The March 8, 2024 order imposed a one-year suspension from the Bar of the U.S. District Court for the Middle District of Florida, beginning thirty days after the order, prohibited new cases until reinstatement, and set reinstatement conditions. The retained federal documents do not establish a separate Florida Supreme Court disposition or later state disciplinary outcome.",
+          "error_description": "Opposing counsel Nabil Joseph challenged authorities in Thomas Grant Neusom’s filings for Clark Pear LLC. Neusom told the federal Grievance Committee he may have used AI and was unable to check the excerpts and citations. The committee identified inaccurate and fabricated authorities. The federal court adopted its report and disciplined Neusom for multiple violations. AI attribution remains undetermined.",
+          "canonical_source_conflicted": "The committee found that Trilogy Communications concerned patent infringement, not the claimed contract holding. It could not locate Southern Specialties, Inc. v. Pulido Produce, Inc.",
+          "mitigation_gap": "Neusom reported being unable to check the excerpts and citations. The committee found that he failed to exercise reasonable diligence and did not substantiate the authorities when challenged.",
+          "reliance_or_harm": "The Middle District of Florida suspended Neusom from its bar for multiple violations. Its immediate restriction on new cases differed from the later start of the one-year suspension.",
           "public_matter_type": "disciplinary matter",
-          "public_matter_name": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+          "public_matter_name": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
           "filing_status": "resolved",
-          "jurisdiction": "U.S. District Court, Middle District of Florida; Florida Supreme Court",
+          "jurisdiction": "U.S. District Court, Middle District of Florida",
           "filing_date": "2024-03-08",
           "error_date": "2023",
           "public_record_link": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
           "secondary_source_links": "https://lawnext.com/wp-content/uploads/2024/03/M.D.-Fla.-24-mc-00002-dckt-000003_000-filed-2024-02-01.pdf; https://jcorsmeier.wordpress.com/2024/03/20/florida-middle-district-federal-judge-suspends-florida-lawyer-for-filing-false-cases-created-by-artificial-intelligence/",
           "confidence_score": "medium",
-          "notes_on_resolution": "The Grievance Committee reported that counsel said he \"may have used artificial intelligence to draft the filing(s)\". The March 8, 2024 federal Opinion and Order adopted and incorporated that report, found multiple forms of misconduct, imposed federal-bar suspension and conditions, and directed service on the Florida Bar. AI attribution was not determined; the cited sources do not establish that AI caused the fabricated authorities. The federal documents do not establish a separate Florida Supreme Court disposition, later state disciplinary outcome, or current reinstatement/compliance status.",
+          "notes_on_resolution": "The March 8, 2024 Opinion and Order adopted the federal Grievance Committee’s report. The court imposed federal discipline for multiple violations and directed service on The Florida Bar. Service does not establish any separate state disciplinary outcome. The order does not establish AI causation or subsequent compliance.",
           "tags": "fabricated-citations; professional-discipline; attribution-not-determined; public-record-confirmed",
           "source_quality": "primary record",
           "research_status": "included",
@@ -407,7 +442,8 @@
                 "determination_ids": [
                   "aiel-2024-008-determination"
                 ],
-                "procedural_stage": "federal-discipline"
+                "procedural_stage": "federal-discipline",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -417,7 +453,10 @@
                   "u-s-district-court-middle-district-of-florida"
                 ],
                 "issued_date": "2024-03-08",
-                "disposition": "confirmed"
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2024-008-allegation"
+                ]
               }
             ],
             "retired_identifiers": [
@@ -428,7 +467,14 @@
                 "reason": "Retired composite identifier that conflated separate federal and state courts."
               }
             ]
-          }
+          },
+          "counsel_role": "plaintiff counsel",
+          "allegation_summary": "Nabil Joseph, opposing counsel in Clark Pear LLC v. MVP Realty Associates LLC, reported that Neusom’s filings cited nonexistent cases or misrepresented the holdings of cited cases.",
+          "allegation_speaker": "Nabil Joseph, opposing counsel for MVP Realty Associates LLC",
+          "allegation_source": "https://lawnext.com/wp-content/uploads/2024/03/M.D.-Fla.-24-mc-00002-dckt-000003_000-filed-2024-02-01.pdf",
+          "allegation_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.), adopted Grievance Committee report, Doc. 3, February 1, 2024, pages 6–7, interview of Nabil Joseph.",
+          "determination_summary": "The Middle District of Florida adopted the committee report identifying fabricated authorities and misrepresented case law. The court found multiple professional conduct violations by clear and convincing evidence.",
+          "remedy_summary": "The court prohibited Neusom from taking new cases in the Middle District of Florida immediately until reinstatement. His one-year suspension from that court’s bar began 30 days after the order. Before petitioning for reinstatement, he had to complete the prescribed professionalism workshop, two CLE programs and counseling during suspension, pay outstanding sanctions, fees and costs, complete required remediation and reporting, reread the professional conduct and local rules and certify that in writing. He had to report completion to the court by the end of the suspension."
         },
         {
           "error_id": "AIEL-2023-009",
@@ -1483,7 +1529,6 @@
           "filing_status": "sanctioned",
           "jurisdiction": "California Court of Appeal, Fourth Appellate District, Division One",
           "filing_date": "2026-03-05",
-          "error_date": "2026",
           "public_record_link": "https://courts.ca.gov/opinions/archive/D085584.PDF",
           "secondary_source_links": "https://cases.justia.com/california/court-of-appeal/2026-d085584m.pdf",
           "confidence_score": "medium",
@@ -1495,7 +1540,42 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "counsel_role": "respondent counsel",
+          "allegation_speaker": "Joan Pablo Torres Campos",
+          "allegation_summary": "In his second motion to reinstate the appeal, Torres argued that the Twigg and Teegarden cases cited in the family court order and in Munoz’s opposition to his first motion did not exist.",
+          "allegation_locator": "D085584, opinion filed March 5, 2026, page 5, Court of Appeal Proceedings, second motion to reinstate the appeal",
+          "determination_summary": "The court found that Bonar cited fictitious authority without verification in opposing reinstatement. She persisted in defending Twigg and supplied fabricated citation details after the first opposition was challenged.",
+          "remedy_summary": "Bonar must pay $5,000 to the appellate court clerk within 30 days after the remittitur issues. Upon issuance, the clerk must send the opinion to the State Bar of California. Bonar must also report the sanction personally to the State Bar.",
+          "allegation_source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-032-proceeding",
+                "heard_by": [
+                  "california-court-of-appeal-fourth-appellate-district-division-one"
+                ],
+                "determination_ids": [
+                  "aiel-2026-032-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-032-determination",
+                "issued_by": [
+                  "california-court-of-appeal-fourth-appellate-district-division-one"
+                ],
+                "issued_date": "2026-03-05",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-032-allegation"
+                ]
+              }
+            ]
+          }
         },
         {
           "error_id": "AIEL-2026-033",
@@ -1559,26 +1639,26 @@
         },
         {
           "error_id": "AIEL-2026-035",
-          "error_title": "Ohio appellate attorney sanctioned $2,000 for ChatGPT-fabricated quotes, continues AI use post-hearing",
-          "ai_system_name": "ChatGPT (named; admitted)",
-          "deployer": "Respondent attorney (Ohio appellate counsel; name not stated in order)",
+          "error_title": "Ohio appellate court sanctions William B. Norman over fabricated prosecutor quotations and credits the full $2,000 fine",
+          "ai_system_name": "ChatGPT (paralegal use acknowledged by Norman)",
+          "deployer": "William B. Norman (counsel for Malikhi Jermaine Coleman)",
           "domain": "legal services",
-          "error_type": "hallucinated authority",
-          "error_description": "The Ohio Court of Appeals, Eleventh Appellate District, sanctioned an attorney after a non-attorney paralegal used ChatGPT to generate fabricated quotations that the attorney submitted in a criminal appeal. The attorney admitted the AI use and the court found the conduct sanctionable; it also noted the attorney had continued using ChatGPT after the sanctions hearing. Aggravating: a subsequent October 2025 filing visibly contained a ChatGPT prompt.",
-          "canonical_source_conflicted": "Non-existent judicial quotations attributed to real Ohio judges; Ohio Rules of Professional Conduct",
-          "mitigation_gap": "Attorney failed to review paralegal's ChatGPT output before submission; continued AI use after sanctions hearing.",
-          "reliance_or_harm": "$2,000 monetary fine (credit for $2,000 already paid to Ashtabula County Prosecutor); referral to Ohio Office of Disciplinary Counsel; removal as counsel; application to reopen stricken; two-year order to serve judgment on falsely-implicated judges.",
+          "error_type": "fabricated quotations",
+          "error_description": "William B. Norman filed a May 19, 2025 application to reopen Coleman’s appeal. Norman said his paralegal submitted the draft to ChatGPT and he reviewed the application but missed fabricated quotations attributed to the trial prosecutor. The court found he failed to check those quotations against the transcript. The court also noted a ChatGPT prompt in an October 2025 filing in State v. Saker. Norman said he accidentally filed that draft, withdrew it and filed a replacement.",
+          "canonical_source_conflicted": "The trial transcript contained neither of the disputed statements attributed to the prosecutor during closing argument. The cited page 559 was the reporter’s signature page.",
+          "mitigation_gap": "Norman acknowledged inadequate supervision. His review did not include independent verification of the prosecutor quotations against the trial transcript.",
+          "reliance_or_harm": "The prosecution spent time checking statements the prosecutor had not made. The court struck the application and removed Norman from the representation.",
           "public_matter_type": "sanctions order (appellate)",
           "public_matter_name": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
           "filing_status": "sanctioned",
           "jurisdiction": "Court of Appeals of Ohio, Eleventh Appellate District",
           "filing_date": "2026-03-20",
-          "error_date": "2026",
+          "error_date": "2025-05-19",
           "public_record_link": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
           "secondary_source_links": "https://supremecourt.ohio.gov/rod/docs/pdf/0/2026/2026-Ohio-2745.pdf; https://supremecourt.ohio.gov/docs/Clerk/calendar/OArgCalendar.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "The Eleventh District struck the May 19, 2025 application to reopen, removed counsel, made a disciplinary referral and credited the full $2,000 already paid against its $2,000 fine. The Supreme Court of Ohio accepted review on July 21, 2026 (No. 2026-0547). Its calendar lists the case for the January 27, 2027 oral argument session.",
-          "tags": "hallucinated-citations; attorney-discipline; admitted-ai; chatgpt; criminal-appeal; legal-services",
+          "notes_on_resolution": "The Eleventh District struck the application and removed Norman. The $2,000 already paid to the Ashtabula County Prosecutor’s Office fully offset the $2,000 fine. Separately, the Supreme Court of Ohio accepted review on July 21, 2026 (No. 2026-0547).",
+          "tags": "fabricated-quotations; attorney-discipline; admitted-ai; chatgpt; criminal-appeal; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-07-24",
@@ -1586,7 +1666,42 @@
           "neutral_citation": "2026-Ohio-965",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "counsel_role": "defense counsel",
+          "allegation_speaker": "State of Ohio",
+          "allegation_summary": "Ohio alleged that Norman’s May 19, 2025 application to reopen Coleman’s appeal falsely attributed quotations to the trial prosecutor that did not appear in the record.",
+          "allegation_locator": "State v. Coleman, 2026-Ohio-965, paragraphs 2–3, May 23, 2025 reply and separate motion for sanctions",
+          "determination_summary": "The court found that the prosecutor quotations were fabricated by ChatGPT after Norman’s paralegal uploaded the draft and that Norman filed them without independently checking the trial transcript.",
+          "remedy_summary": "The court imposed a $2,000 fine with full credit for the $2,000 already paid to the prosecutor’s office. It referred Norman’s conduct to Ohio disciplinary counsel for investigation, directing the court administrator to email the judgment with the referral upon filing. It struck the application and removed Norman from this case and related proceedings. Coleman may file a new application within 90 days of filing of the judgment. Within 14 days of that filing, Norman must serve Coleman with the order, explain his misconduct and removal in plain writing, explain the options of new counsel or self-representation and give state and county public defender contacts. Proof is due within seven days of service and communication. For two years from judgment, Norman must serve the presiding or administrative judge of every court where he undertakes representation within 14 days of his first filing there and file proof within seven days of service. For two years, every Ohio court filing must include his signed certification of verified authorities, quotations and facts, disclosure of generative AI drafting assistance and independent verification of its output where used, and personal review of the entire filing. Within 150 days of filing of the judgment, Norman must complete at least six additional CLE hours on AI ethics, professional responsibility, supervision, candor and verification, with proof within seven days of completion. Within 30 days of filing of the judgment, he must deliver four written apologies to the trial prosecutor, trial judge, trial attorney and prior appellate counsel, acknowledging false AI-generated statements or accusations filed without verification. Each letter must include the judgment. Copies and proof of delivery are due within seven days of sending.",
+          "allegation_source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-035-proceeding",
+                "heard_by": [
+                  "court-of-appeals-of-ohio-eleventh-appellate-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-035-determination"
+                ],
+                "procedural_stage": "application to reopen appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-035-determination",
+                "issued_by": [
+                  "court-of-appeals-of-ohio-eleventh-appellate-district"
+                ],
+                "issued_date": "2026-03-20",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-035-allegation"
+                ]
+              }
+            ]
+          }
         },
         {
           "error_id": "AIEL-2026-036",
@@ -1925,25 +2040,25 @@
         },
         {
           "error_id": "AIEL-2026-047",
-          "error_title": "D. Kansas admonishes five lawyers and fines four a total of $12,000 over ChatGPT-fabricated citations",
-          "ai_system_name": "ChatGPT (named; admitted)",
-          "deployer": "Sandeep Seth (drafting attorney); Kenneth P. Kula; Eric W. Joe; David R. Cooper (co-counsel)",
+          "error_title": "Kansas federal court admonishes five Lexos lawyers and fines four a total of $12,000 over defective citations",
+          "ai_system_name": "ChatGPT (reported by Sandeep Seth for legal research)",
+          "deployer": "Counsel for Lexos: Sandeep Seth (primary drafter and reported ChatGPT user), Kenneth P. Kula and Christopher M. Joe (authorized signatures), Michael W. Doell (limited edits and signature) and David R. Cooper (local counsel, signed and filed)",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Attorney Sandeep Seth admitted using ChatGPT \"as a shortcut\" to find case law and submitted fabricated and misrepresented citations in a patent infringement matter without independent verification. The court found all five Lexos attorneys violated Rule 11(b). Seth was fined $5,000 and had his pro hac vice admission revoked; three co-counsel were fined $3,000, $3,000, and $1,000 respectively for failure to verify their co-counsel's work.",
-          "canonical_source_conflicted": "Non-existent Tenth and Federal Circuit patent cases; Fed. R. Civ. P. 11(b)",
-          "mitigation_gap": "Lead drafter used ChatGPT as research shortcut and admitted not verifying citations; four co-counsel signed filings without checking a co-counsel's citations.",
-          "reliance_or_harm": "$12,000 total Rule 11 sanctions across four attorneys; Seth's pro hac vice admission revoked and required to self-report to his bar.",
+          "error_description": "Overstock challenged citation errors in Lexos’s opposition to excluding Dr. Russ’s testimony (Doc. 194). Sandeep Seth acknowledged using ChatGPT for research without independently checking the results. The court found nonexistent and misrepresented authority in the opposition. A separate response to the summary-judgment motion (Doc. 193) repeated some of the errors.",
+          "canonical_source_conflicted": "The court found that Hockett v. City of Topeka as cited and its purported quotation did not exist. It traced language attributed to Rodriguez-Felix to Daubert.",
+          "mitigation_gap": "Seth did not verify the generated authorities before submission. Joe and Kula authorized signatures without reading the briefs. Doell made limited edits to the Russ opposition and signed without adequately checking the law. Cooper read the briefs and filed them without checking the citations.",
+          "reliance_or_harm": "The court found prejudice to Overstock and wasted judicial resources. It struck Doc. 194 in December 2025 and allowed a narrower correction removing the defective material. Lexos filed the correction on December 19.",
           "public_matter_type": "sanctions order (Rule 11)",
           "public_matter_name": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, District of Kansas",
           "filing_date": "2026-02-02",
-          "error_date": "2025",
+          "error_date": "2025-07-07",
           "public_record_link": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
           "secondary_source_links": "https://storage.courtlistener.com/recap/gov.uscourts.ksd.142916/gov.uscourts.ksd.142916.218.0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "The court publicly admonished all five attorneys under Rule 11(b). It fined Seth $5,000, Kula and Joe $3,000 each, and Cooper $1,000. It revoked Seth’s pro hac vice admission and released Doell from further sanctions.",
+          "notes_on_resolution": "The February 2 order publicly admonished five lawyers and imposed four fines totaling $12,000 across both filings. It released Doell from further sanctions. Separately, it struck specified material from Doc. 193. The strike of Doc. 194 had already occurred in December 2025.",
           "tags": "hallucinated-citations; attorney-discipline; admitted-ai; chatgpt; patent; multi-attorney; pro-hac-vice; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -1951,7 +2066,42 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "counsel_role": "joint counsel",
+          "allegation_speaker": "Overstock.com, Inc.",
+          "allegation_summary": "Overstock identified citation errors in Lexos’s opposition (Doc. 194) to Overstock’s motion to exclude Dr. Russ’s testimony.",
+          "allegation_source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
+          "allegation_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR-ADM, ECF 218, February 2, 2026, pages 4 and 11, note 54, reporting Doc. 200 at 6 and note 1 and Doc. 200-1",
+          "determination_summary": "The court found that Doc. 194 contained nonexistent quotations, defective citations and misrepresentations of authority. All five Lexos lawyers violated Rule 11(b) by signing or allowing their names on the filings without reasonable inquiry.",
+          "remedy_summary": "For the two filings together, the court publicly admonished Seth, Kula, Joe, Cooper and Doell and released Doell from further sanctions. It fined Seth $5,000, Kula and Joe $3,000 each and Cooper $1,000, payable to the court registry within 14 days of the order. It revoked Seth’s pro hac vice admission to that court and required him to self-report by providing the order to the state disciplinary authorities where he was licensed. Seth and Joe each had to file a certificate by February 28, 2026 specifying their respective firms’ procedures for ensuring accurate legal authority in future filings.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-047-proceeding",
+                "heard_by": [
+                  "u-s-district-court-district-of-kansas"
+                ],
+                "determination_ids": [
+                  "aiel-2026-047-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-047-determination",
+                "issued_by": [
+                  "u-s-district-court-district-of-kansas"
+                ],
+                "issued_date": "2026-02-02",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-047-allegation"
+                ]
+              }
+            ]
+          }
         },
         {
           "error_id": "AIEL-2026-048",

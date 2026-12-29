@@ -1,17 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "counsel": 8,
-      "deployer": 63
+      "counsel": 13,
+      "deployer": 58
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 10,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 20,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 54,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 276
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 15,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 24,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 50,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 271
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 61,
-        "populated": 10,
-        "present": 10
+        "missing": 56,
+        "populated": 15,
+        "present": 15
       },
       "allegation_source": {
-        "missing": 61,
-        "populated": 10,
-        "present": 10
+        "missing": 56,
+        "populated": 15,
+        "present": 15
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 10,
-        "populated": 61,
-        "present": 61
+        "missing": 15,
+        "populated": 56,
+        "present": 56
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 10,
-        "populated": 61,
-        "present": 61
+        "missing": 15,
+        "populated": 56,
+        "present": 56
       },
       "source": {
         "missing": 0,
@@ -3479,9 +3479,9 @@
         "present": 30
       },
       "summary": {
-        "missing": 61,
-        "populated": 10,
-        "present": 10
+        "missing": 56,
+        "populated": 15,
+        "present": 15
       },
       "text": {
         "missing": 0,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 50,
-        "populated": 18,
-        "present": 18
+        "missing": 46,
+        "populated": 22,
+        "present": 22
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 10,
-        "populated": 58,
-        "present": 58
+        "missing": 15,
+        "populated": 53,
+        "present": 53
       },
       "projection_basis": {
         "missing": 0,
@@ -3703,9 +3703,9 @@
         "present": 27
       },
       "summary": {
-        "missing": 58,
-        "populated": 10,
-        "present": 10
+        "missing": 53,
+        "populated": 15,
+        "present": 15
       },
       "verified": {
         "missing": 5,
@@ -3755,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 49,
+        "explicit_unknown": 46,
         "missing": 0,
-        "populated": 22,
+        "populated": 25,
         "present": 71
       },
       "projection_basis": {
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 17,
-        "populated": 56,
-        "present": 56
+        "missing": 21,
+        "populated": 52,
+        "present": 52
       },
       "filing_date_source": {
-        "missing": 11,
-        "populated": 62,
-        "present": 62
+        "missing": 16,
+        "populated": 57,
+        "present": 57
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 53,
-        "populated": 20,
-        "present": 20
+        "missing": 49,
+        "populated": 24,
+        "present": 24
       },
       "projection_basis": {
         "missing": 0,
@@ -4125,7 +4125,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2024-008-determination.json": {
       "remedy": {
-        "notes": "The Grievance Committee reported that counsel said he \"may have used artificial intelligence to draft the filing(s)\". The March 8, 2024 federal Opinion and Order adopted and incorporated that report, found multiple forms of misconduct, imposed federal-bar suspension and conditions, and directed service on the Florida Bar. AI attribution was not determined; the cited sources do not establish that AI caused the fabricated authorities. The federal documents do not establish a separate Florida Supreme Court disposition, later state disciplinary outcome, or current reinstatement/compliance status.",
+        "notes": "The court prohibited Neusom from taking new cases in the Middle District of Florida immediately until reinstatement. His one-year suspension from that court’s bar began 30 days after the order. Before petitioning for reinstatement, he had to complete the prescribed professionalism workshop, two CLE programs and counseling during suspension, pay outstanding sanctions, fees and costs, complete required remediation and reporting, reread the professional conduct and local rules and certify that in writing. He had to report completion to the court by the end of the suspension.",
         "status": "resolved"
       }
     },
@@ -4149,7 +4149,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2025-004-determination.json": {
       "remedy": {
-        "notes": "On February 24, 2025, the court revoked Rudwin Ayala’s pro hac vice admission, removed him as counsel and ordered him to pay $3,000 to the court registry. It ordered T. Michael Morgan and Taly Goody to pay $1,000 each. The retained document is the signed ECF 181 order.",
+        "notes": "The court ordered Ayala to pay $3,000, Morgan $1,000 and Goody $1,000 into the court registry, each within 14 days of the order. It revoked only Ayala’s pro hac vice admission and removed him as counsel.",
         "status": "sanctioned"
       }
     },
@@ -4245,7 +4245,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-032-determination.json": {
       "remedy": {
-        "notes": "On March 5, 2026, the court affirmed the order and directed Bonar to pay $5,000 to the court clerk within 30 days after the remittitur issues. The opinion describes Teegarden as “apparently generated by AI” and records Bonar’s concession that the additional Twigg information “may have” come from her use of AI tools. The March 13 modification expanded footnote 3 on verifying citations in proposed orders and left the judgment unchanged.",
+        "notes": "Bonar must pay $5,000 to the appellate court clerk within 30 days after the remittitur issues. Upon issuance, the clerk must send the opinion to the State Bar of California. Bonar must also report the sanction personally to the State Bar.",
         "status": "sanctioned"
       }
     },
@@ -4263,7 +4263,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-035-determination.json": {
       "remedy": {
-        "notes": "The Eleventh District struck the May 19, 2025 application to reopen, removed counsel, made a disciplinary referral and credited the full $2,000 already paid against its $2,000 fine. The Supreme Court of Ohio accepted review on July 21, 2026 (No. 2026-0547). Its calendar lists the case for the January 27, 2027 oral argument session.",
+        "notes": "The court imposed a $2,000 fine with full credit for the $2,000 already paid to the prosecutor’s office. It referred Norman’s conduct to Ohio disciplinary counsel for investigation, directing the court administrator to email the judgment with the referral upon filing. It struck the application and removed Norman from this case and related proceedings. Coleman may file a new application within 90 days of filing of the judgment. Within 14 days of that filing, Norman must serve Coleman with the order, explain his misconduct and removal in plain writing, explain the options of new counsel or self-representation and give state and county public defender contacts. Proof is due within seven days of service and communication. For two years from judgment, Norman must serve the presiding or administrative judge of every court where he undertakes representation within 14 days of his first filing there and file proof within seven days of service. For two years, every Ohio court filing must include his signed certification of verified authorities, quotations and facts, disclosure of generative AI drafting assistance and independent verification of its output where used, and personal review of the entire filing. Within 150 days of filing of the judgment, Norman must complete at least six additional CLE hours on AI ethics, professional responsibility, supervision, candor and verification, with proof within seven days of completion. Within 30 days of filing of the judgment, he must deliver four written apologies to the trial prosecutor, trial judge, trial attorney and prior appellate counsel, acknowledging false AI-generated statements or accusations filed without verification. Each letter must include the judgment. Copies and proof of delivery are due within seven days of sending.",
         "status": "sanctioned"
       }
     },
@@ -4329,7 +4329,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-047-determination.json": {
       "remedy": {
-        "notes": "The court publicly admonished all five attorneys under Rule 11(b). It fined Seth $5,000, Kula and Joe $3,000 each, and Cooper $1,000. It revoked Seth’s pro hac vice admission and released Doell from further sanctions.",
+        "notes": "For the two filings together, the court publicly admonished Seth, Kula, Joe, Cooper and Doell and released Doell from further sanctions. It fined Seth $5,000, Kula and Joe $3,000 each and Cooper $1,000, payable to the court registry within 14 days of the order. It revoked Seth’s pro hac vice admission to that court and required him to self-report by providing the order to the state disciplinary authorities where he was licensed. Seth and Joe each had to file a certificate by February 28, 2026 specifying their respective firms’ procedures for ensuring accurate legal authority in future filings.",
         "status": "sanctioned"
       }
     },
@@ -4567,16 +4567,16 @@
     "https://aiincidentlaw.org/allegation/aiel-2024-008-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Actual case law and federal court filing obligations",
+      "canonical_source_conflicted": "The committee found that Trilogy Communications concerned patent infringement, not the claimed contract holding. It could not locate Southern Specialties, Inc. v. Pulido Produce, Inc.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2024-010-allegation.json": {
@@ -4634,13 +4634,13 @@
     "https://aiincidentlaw.org/allegation/aiel-2025-004-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Actual case law and court record",
+      "canonical_source_conflicted": "The District of Wyoming found that eight of the nine cases cited in plaintiffs’ motions in limine (ECF 141) did not exist.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
       "source_locator": "Wadsworth v. Walmart Inc.",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2025-006-allegation.json": {
@@ -4842,7 +4842,7 @@
       "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
       "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ]
@@ -4871,14 +4871,14 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-035-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Non-existent judicial quotations attributed to real Ohio judges; Ohio Rules of Professional Conduct",
+      "canonical_source_conflicted": "The trial transcript contained neither of the disputed statements attributed to the prosecutor during closing argument. The cited page 559 was the reporter’s signature page.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
       "source_citation": "2026-Ohio-965",
       "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-036-allegation.json": {
@@ -4994,13 +4994,14 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-047-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Non-existent Tenth and Federal Circuit patent cases; Fed. R. Civ. P. 11(b)",
+      "canonical_source_conflicted": "The court found that Hockett v. City of Topeka as cited and its purported quotation did not exist. It traced language attributed to Rodriguez-Felix to Daubert.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
       "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-048-allegation.json": {
@@ -5353,7 +5354,7 @@
       "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
       "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ]
@@ -5386,7 +5387,7 @@
       "source_citation": "2026-Ohio-965",
       "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ]
     },
     "https://aiincidentlaw.org/authority/district-court-of-appeal-of-florida-second-district.json": {
@@ -5647,7 +5648,8 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
       "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-massachusetts-doj-hud.json": {
@@ -5714,7 +5716,7 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
       "source_locator": "Wadsworth v. Walmart Inc.",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-louisiana.json": {
@@ -5761,12 +5763,12 @@
       "evidence_type": "primary record",
       "projection_basis": "curated-retirement",
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-middle-district-of-florida.json": {
@@ -5775,12 +5777,12 @@
       "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-alabama.json": {
@@ -6017,12 +6019,12 @@
       "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2024-010-determination.json": {
@@ -6065,11 +6067,11 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
       "source_locator": "Wadsworth v. Walmart Inc.",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2025-006-determination.json": {
@@ -6238,11 +6240,11 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
       "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ]
@@ -6270,12 +6272,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
       "source_citation": "2026-Ohio-965",
       "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-036-determination.json": {
@@ -6382,11 +6384,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
       "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-048-determination.json": {
@@ -6701,12 +6704,12 @@
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2024-010-deployer.json": {
@@ -6765,7 +6768,7 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
       "source_locator": "Wadsworth v. Walmart Inc.",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2025-006-deployer.json": {
@@ -6949,7 +6952,7 @@
       "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
       "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ]
@@ -6982,7 +6985,7 @@
       "source_citation": "2026-Ohio-965",
       "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-036-deployer.json": {
@@ -7088,7 +7091,8 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
       "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-048-deployer.json": {
@@ -7411,12 +7415,12 @@
       "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2024-010-proceeding.json": {
@@ -7483,11 +7487,11 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
       "source_locator": "Wadsworth v. Walmart Inc.",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2025-006-proceeding.json": {
@@ -7667,11 +7671,11 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
       "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ]
@@ -7699,12 +7703,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
       "source_citation": "2026-Ohio-965",
       "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-036-proceeding.json": {
@@ -7811,11 +7815,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
       "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-048-proceeding.json": {

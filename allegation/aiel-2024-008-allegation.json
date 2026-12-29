@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2024-008-allegation.json",
   "id": "aiel-2024-008-allegation",
-  "text": "The federal Grievance Committee found inaccurate citations and fabricated authorities in Neusom's filings. Its report recounts counsel saying he may have used artificial intelligence and could not check the excerpts and citations. The March 8, 2024 federal Opinion and Order adopted and incorporated the committee report and imposed discipline for multiple misconduct findings. AI attribution remains undetermined.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Nabil Joseph, opposing counsel in Clark Pear LLC v. MVP Realty Associates LLC, reported that Neusom’s filings cited nonexistent cases or misrepresented the holdings of cited cases.",
+  "summary": "Nabil Joseph, opposing counsel in Clark Pear LLC v. MVP Realty Associates LLC, reported that Neusom’s filings cited nonexistent cases or misrepresented the holdings of cited cases.",
+  "asserted_by": "Nabil Joseph, opposing counsel for MVP Realty Associates LLC",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2024-008#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2024-008-deployer.json"
@@ -32,21 +38,21 @@
   "deployer": "Thomas Grant Neusom",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Actual case law and federal court filing obligations",
-  "mitigation_gap": "No citation verification; failure to correct when challenged; broader noncompliance with court and bar processes.",
-  "reliance_or_harm": "The March 8, 2024 order imposed a one-year suspension from the Bar of the U.S. District Court for the Middle District of Florida, beginning thirty days after the order, prohibited new cases until reinstatement, and set reinstatement conditions. The retained federal documents do not establish a separate Florida Supreme Court disposition or later state disciplinary outcome.",
+  "canonical_source_conflicted": "The committee found that Trilogy Communications concerned patent infringement, not the claimed contract holding. It could not locate Southern Specialties, Inc. v. Pulido Produce, Inc.",
   "ai_incident_law_record_id": "AIEL-2024-008",
+  "allegation_source": "https://lawnext.com/wp-content/uploads/2024/03/M.D.-Fla.-24-mc-00002-dckt-000003_000-filed-2024-02-01.pdf",
+  "allegation_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.), adopted Grievance Committee report, Doc. 3, February 1, 2024, pages 6–7, interview of Nabil Joseph.",
   "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-  "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+  "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
   "evidence_type": "primary record",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-    "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-    "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-    "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+    "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+    "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+    "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+    "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
   ]
 }

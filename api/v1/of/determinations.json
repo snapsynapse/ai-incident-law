@@ -227,20 +227,21 @@
         "https://aiincidentlaw.org/allegation/aiel-2025-004-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The District of Wyoming found that eight of the nine cited cases did not exist and that Ayala, Morgan and Goody violated Rule 11(b)(2) by failing to conduct a reasonable inquiry.",
+      "issued_date": "2025-02-24",
       "remedy": {
         "status": "sanctioned",
-        "notes": "On February 24, 2025, the court revoked Rudwin Ayala’s pro hac vice admission, removed him as counsel and ordered him to pay $3,000 to the court registry. It ordered T. Michael Morgan and Taly Goody to pay $1,000 each. The retained document is the signed ECF 181 order."
+        "notes": "The court ordered Ayala to pay $3,000, Morgan $1,000 and Goody $1,000 into the court registry, each within 14 days of the order. It revoked only Ayala’s pro hac vice admission and removed him as counsel."
       },
-      "notes": "On February 24, 2025, the court revoked Rudwin Ayala’s pro hac vice admission, removed him as counsel and ordered him to pay $3,000 to the court registry. It ordered T. Michael Morgan and Taly Goody to pay $1,000 each. The retained document is the signed ECF 181 order.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
       "source_locator": "Wadsworth v. Walmart Inc.",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ],
       "ai_incident_law_record_id": "AIEL-2025-004",
       "anchors": [
@@ -464,24 +465,24 @@
         "https://aiincidentlaw.org/allegation/aiel-2024-008-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The Middle District of Florida adopted the committee report identifying fabricated authorities and misrepresented case law. The court found multiple professional conduct violations by clear and convincing evidence.",
       "issued_date": "2024-03-08",
       "remedy": {
         "status": "resolved",
-        "notes": "The Grievance Committee reported that counsel said he \"may have used artificial intelligence to draft the filing(s)\". The March 8, 2024 federal Opinion and Order adopted and incorporated that report, found multiple forms of misconduct, imposed federal-bar suspension and conditions, and directed service on the Florida Bar. AI attribution was not determined; the cited sources do not establish that AI caused the fabricated authorities. The federal documents do not establish a separate Florida Supreme Court disposition, later state disciplinary outcome, or current reinstatement/compliance status."
+        "notes": "The court prohibited Neusom from taking new cases in the Middle District of Florida immediately until reinstatement. His one-year suspension from that court’s bar began 30 days after the order. Before petitioning for reinstatement, he had to complete the prescribed professionalism workshop, two CLE programs and counseling during suspension, pay outstanding sanctions, fees and costs, complete required remediation and reporting, reread the professional conduct and local rules and certify that in writing. He had to report completion to the court by the end of the suspension."
       },
-      "notes": "The Grievance Committee reported that counsel said he \"may have used artificial intelligence to draft the filing(s)\". The March 8, 2024 federal Opinion and Order adopted and incorporated that report, found multiple forms of misconduct, imposed federal-bar suspension and conditions, and directed service on the Florida Bar. AI attribution was not determined; the cited sources do not establish that AI caused the fabricated authorities. The federal documents do not establish a separate Florida Supreme Court disposition, later state disciplinary outcome, or current reinstatement/compliance status.",
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ],
       "ai_incident_law_record_id": "AIEL-2024-008",
       "anchors": [
@@ -1652,20 +1653,21 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-032-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Bonar cited fictitious authority without verification in opposing reinstatement. She persisted in defending Twigg and supplied fabricated citation details after the first opposition was challenged.",
+      "issued_date": "2026-03-05",
       "remedy": {
         "status": "sanctioned",
-        "notes": "On March 5, 2026, the court affirmed the order and directed Bonar to pay $5,000 to the court clerk within 30 days after the remittitur issues. The opinion describes Teegarden as “apparently generated by AI” and records Bonar’s concession that the additional Twigg information “may have” come from her use of AI tools. The March 13 modification expanded footnote 3 on verifying citations in proposed orders and left the judgment unchanged."
+        "notes": "Bonar must pay $5,000 to the appellate court clerk within 30 days after the remittitur issues. Upon issuance, the clerk must send the opinion to the State Bar of California. Bonar must also report the sanction personally to the State Bar."
       },
-      "notes": "On March 5, 2026, the court affirmed the order and directed Bonar to pay $5,000 to the court clerk within 30 days after the remittitur issues. The opinion describes Teegarden as “apparently generated by AI” and records Bonar’s concession that the additional Twigg information “may have” come from her use of AI tools. The March 13 modification expanded footnote 3 on verifying citations in proposed orders and left the judgment unchanged.",
       "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
       "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ],
@@ -1831,21 +1833,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-035-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that the prosecutor quotations were fabricated by ChatGPT after Norman’s paralegal uploaded the draft and that Norman filed them without independently checking the trial transcript.",
+      "issued_date": "2026-03-20",
       "remedy": {
         "status": "sanctioned",
-        "notes": "The Eleventh District struck the May 19, 2025 application to reopen, removed counsel, made a disciplinary referral and credited the full $2,000 already paid against its $2,000 fine. The Supreme Court of Ohio accepted review on July 21, 2026 (No. 2026-0547). Its calendar lists the case for the January 27, 2027 oral argument session."
+        "notes": "The court imposed a $2,000 fine with full credit for the $2,000 already paid to the prosecutor’s office. It referred Norman’s conduct to Ohio disciplinary counsel for investigation, directing the court administrator to email the judgment with the referral upon filing. It struck the application and removed Norman from this case and related proceedings. Coleman may file a new application within 90 days of filing of the judgment. Within 14 days of that filing, Norman must serve Coleman with the order, explain his misconduct and removal in plain writing, explain the options of new counsel or self-representation and give state and county public defender contacts. Proof is due within seven days of service and communication. For two years from judgment, Norman must serve the presiding or administrative judge of every court where he undertakes representation within 14 days of his first filing there and file proof within seven days of service. For two years, every Ohio court filing must include his signed certification of verified authorities, quotations and facts, disclosure of generative AI drafting assistance and independent verification of its output where used, and personal review of the entire filing. Within 150 days of filing of the judgment, Norman must complete at least six additional CLE hours on AI ethics, professional responsibility, supervision, candor and verification, with proof within seven days of completion. Within 30 days of filing of the judgment, he must deliver four written apologies to the trial prosecutor, trial judge, trial attorney and prior appellate counsel, acknowledging false AI-generated statements or accusations filed without verification. Each letter must include the judgment. Copies and proof of delivery are due within seven days of sending."
       },
-      "notes": "The Eleventh District struck the May 19, 2025 application to reopen, removed counsel, made a disciplinary referral and credited the full $2,000 already paid against its $2,000 fine. The Supreme Court of Ohio accepted review on July 21, 2026 (No. 2026-0547). Its calendar lists the case for the January 27, 2027 oral argument session.",
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
       "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
       "source_citation": "2026-Ohio-965",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ],
       "ai_incident_law_record_id": "AIEL-2026-035",
       "anchors": [
@@ -2479,20 +2482,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-047-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Doc. 194 contained nonexistent quotations, defective citations and misrepresentations of authority. All five Lexos lawyers violated Rule 11(b) by signing or allowing their names on the filings without reasonable inquiry.",
+      "issued_date": "2026-02-02",
       "remedy": {
         "status": "sanctioned",
-        "notes": "The court publicly admonished all five attorneys under Rule 11(b). It fined Seth $5,000, Kula and Joe $3,000 each, and Cooper $1,000. It revoked Seth’s pro hac vice admission and released Doell from further sanctions."
+        "notes": "For the two filings together, the court publicly admonished Seth, Kula, Joe, Cooper and Doell and released Doell from further sanctions. It fined Seth $5,000, Kula and Joe $3,000 each and Cooper $1,000, payable to the court registry within 14 days of the order. It revoked Seth’s pro hac vice admission to that court and required him to self-report by providing the order to the state disciplinary authorities where he was licensed. Seth and Joe each had to file a certificate by February 28, 2026 specifying their respective firms’ procedures for ensuring accurate legal authority in future filings."
       },
-      "notes": "The court publicly admonished all five attorneys under Rule 11(b). It fined Seth $5,000, Kula and Joe $3,000 each, and Cooper $1,000. It revoked Seth’s pro hac vice admission and released Doell from further sanctions.",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
       "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ],
       "ai_incident_law_record_id": "AIEL-2026-047",
       "anchors": [

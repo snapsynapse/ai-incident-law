@@ -147,10 +147,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2025-004-deployer.json",
       "id": "aiel-2025-004-deployer",
-      "name": "Morgan & Morgan attorneys",
+      "name": "Plaintiffs’ counsel Rudwin Ayala (drafter and MX2.law user) and T. Michael Morgan (supervisor), both of Morgan & Morgan, and Taly Goody (local counsel at a separate firm)",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
       "source_locator": "Wadsworth v. Walmart Inc.",
@@ -160,7 +160,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ]
     },
     {
@@ -304,22 +304,22 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2024-008-deployer.json",
       "id": "aiel-2024-008-deployer",
       "name": "Thomas Grant Neusom",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ]
     },
     {
@@ -1201,9 +1201,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-032-deployer.json",
       "id": "aiel-2026-032-deployer",
       "name": "Roxanne Chung Bonar (appellate counsel)",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
       "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
@@ -1213,7 +1213,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ]
@@ -1319,10 +1319,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-035-deployer.json",
       "id": "aiel-2026-035-deployer",
-      "name": "Respondent attorney (Ohio appellate counsel; name not stated in order)",
-      "party_kind": "unknown",
+      "name": "William B. Norman (counsel for Malikhi Jermaine Coleman)",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
       "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
@@ -1333,7 +1333,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ]
     },
     {
@@ -1745,10 +1745,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-047-deployer.json",
       "id": "aiel-2026-047-deployer",
-      "name": "Sandeep Seth (drafting attorney); Kenneth P. Kula; Eric W. Joe; David R. Cooper (co-counsel)",
+      "name": "Counsel for Lexos: Sandeep Seth (primary drafter and reported ChatGPT user), Kenneth P. Kula and Christopher M. Joe (authorized signatures), Michael W. Doell (limited edits and signature) and David R. Cooper (local counsel, signed and filed)",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
       "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
@@ -1758,7 +1758,8 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ]
     },
     {

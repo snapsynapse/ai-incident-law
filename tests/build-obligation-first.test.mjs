@@ -395,6 +395,16 @@ test("BYU keeps individual acts distinct and Cole separates citation locations f
 
 test("approved claims keep attributed allegations separate from decisions and remedies", async () => {
   const expected = [
+    ["2025-004", "Walmart Inc. and Jetson Electric Bikes, LLC, through counsel",
+      /suggested that AI might/, "2025-02-24", /Ayala.*3,000.*Morgan.*1,000.*Goody.*1,000.*14 days.*only Ayala/],
+    ["2024-008", "Nabil Joseph, opposing counsel for MVP Realty Associates LLC",
+      /nonexistent cases or misrepresented/, "2024-03-08", /immediately until reinstatement.*30 days.*petitioning/],
+    ["2026-032", "Joan Pablo Torres Campos", /second motion.*Twigg and Teegarden/,
+      "2026-03-05", /5,000.*30 days after the remittitur issues.*clerk.*Bonar must also report/],
+    ["2026-035", "State of Ohio", /May 19, 2025.*prosecutor/, "2026-03-20",
+      /full credit.*presiding or administrative judge.*150 days.*four written apologies.*seven days of sending/],
+    ["2026-047", "Overstock.com, Inc.", /Doc\. 194/, "2026-02-02",
+      /Doell from further sanctions.*5,000.*3,000 each.*1,000.*14 days.*February 28, 2026/],
     ["2024-001", "Jake Moffatt", /90 days of ticket issuance/, "2024-02-14", /812\.02/],
     ["2025-006", "U.S. Army Corps of Engineers", /appeared to rely on AI/, "2025-10-23", /denied Huffman leave/],
     ["2026-027", "Bruce Stewart", /opening brief/, "2026-04-24", /double.*costs.*Rule 25A.*State Bar/],
@@ -453,6 +463,30 @@ test("bounded wording corrections preserve the distinction between corrected des
       }
     } else {
       assert.match(claim.text, /Judge Glickman said it was unknown whether Hall also used the tool to draft the brief\.$/);
+    }
+  }
+});
+
+test("Batch 3 proceedings use the reviewed court, counsel and ruling rather than filing status", async () => {
+  for (const [id, kind] of [
+    ["2025-004", "unknown"], ["2024-008", "person"], ["2026-032", "person"],
+    ["2026-035", "person"], ["2026-047", "unknown"]
+  ]) {
+    const read = async (type, suffix = type) => JSON.parse(await readFile(
+      path.join(ROOT, type, "aiel-" + id + "-" + suffix + ".json"), "utf8"));
+    const party = await read("party", "deployer");
+    const proceeding = await read("proceeding");
+    const ruling = await read("determination");
+    assert.deepEqual(party.roles, ["counsel"]);
+    assert.equal(party.party_kind, kind);
+    assert.deepEqual(proceeding.parties, [party["@id"]]);
+    assert.equal(proceeding.projection_basis, "curated-legal-graph");
+    assert.deepEqual(proceeding.heardBy, ruling.issuedBy);
+    assert.equal(ruling.disposition, "confirmed");
+    if (id === "2026-047") {
+      assert.match(party.name, /Christopher M\. Joe/);
+      assert.match(party.name, /Michael W\. Doell/);
+      assert.doesNotMatch(party.name, /Eric W\. Joe/);
     }
   }
 });

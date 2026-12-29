@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-047-proceeding.json",
   "id": "aiel-2026-047-proceeding",
   "title": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
-  "filed_date": "2026-02-02",
-  "filing_date_source": "2026-02-02",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-kansas.json"
   ],
@@ -58,12 +57,14 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
+  "projection_basis": "curated-legal-graph",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+    "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+    "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
   ],
   "ai_incident_law_record_id": "AIEL-2026-047",
   "matter_type": "sanctions order (Rule 11)",
-  "filing_status": "sanctioned"
+  "filing_status": "sanctioned",
+  "procedural_stage": "trial"
 }

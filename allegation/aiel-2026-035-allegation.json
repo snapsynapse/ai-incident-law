@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-035-allegation.json",
   "id": "aiel-2026-035-allegation",
-  "text": "The Ohio Court of Appeals, Eleventh Appellate District, sanctioned an attorney after a non-attorney paralegal used ChatGPT to generate fabricated quotations that the attorney submitted in a criminal appeal. The attorney admitted the AI use and the court found the conduct sanctionable; it also noted the attorney had continued using ChatGPT after the sanctions hearing. Aggravating: a subsequent October 2025 filing visibly contained a ChatGPT prompt.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Ohio alleged that Norman’s May 19, 2025 application to reopen Coleman’s appeal falsely attributed quotations to the trial prosecutor that did not appear in the record.",
+  "summary": "Ohio alleged that Norman’s May 19, 2025 application to reopen Coleman’s appeal falsely attributed quotations to the trial prosecutor that did not appear in the record.",
+  "asserted_by": "State of Ohio",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-035#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-035-deployer.json"
   ],
-  "ai_system_name": "ChatGPT (named; admitted)",
-  "deployer": "Respondent attorney (Ohio appellate counsel; name not stated in order)",
+  "ai_system_name": "ChatGPT (paralegal use acknowledged by Norman)",
+  "deployer": "William B. Norman (counsel for Malikhi Jermaine Coleman)",
   "domain": "legal services",
-  "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Non-existent judicial quotations attributed to real Ohio judges; Ohio Rules of Professional Conduct",
-  "mitigation_gap": "Attorney failed to review paralegal's ChatGPT output before submission; continued AI use after sanctions hearing.",
-  "reliance_or_harm": "$2,000 monetary fine (credit for $2,000 already paid to Ashtabula County Prosecutor); referral to Ohio Office of Disciplinary Counsel; removal as counsel; application to reopen stricken; two-year order to serve judgment on falsely-implicated judges.",
+  "error_type": "fabricated quotations",
+  "canonical_source_conflicted": "The trial transcript contained neither of the disputed statements attributed to the prosecutor during closing argument. The cited page 559 was the reporter’s signature page.",
   "ai_incident_law_record_id": "AIEL-2026-035",
+  "allegation_source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
+  "allegation_locator": "State v. Coleman, 2026-Ohio-965, paragraphs 2–3, May 23, 2025 reply and separate motion for sanctions",
   "source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
   "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
   "source_citation": "2026-Ohio-965",
@@ -45,6 +51,6 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+    "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
   ]
 }

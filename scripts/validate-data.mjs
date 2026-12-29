@@ -37,7 +37,7 @@ function validateClaim(record, datasetKey, id) {
     if (datasetKey !== "included") addIssue(`${id} requires an included record for a curated claim`);
   }
   if (Object.hasOwn(record, "counsel_role") && (!record.deployer ||
-      !["appellant counsel", "plaintiff counsel", "joint counsel"].includes(record.counsel_role))) {
+      !["appellant counsel", "plaintiff counsel", "respondent counsel", "defense counsel", "joint counsel"].includes(record.counsel_role))) {
     addIssue(`${id} needs named counsel and a supported counsel_role`);
   }
   const rulingFields = ["determination_summary", "remedy_summary"];
