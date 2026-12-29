@@ -22750,6 +22750,359 @@
         "reviewed_at": "2026-12-29T06:00:16Z",
         "packet_sha256": "d4ce992651eb94a8a54e77f7b2f41e2700d8a6d1a71cf748c490f25f1a7979b7"
       }
+    },
+    "included/AIEL-2022-011": {
+      "evidence": {
+        "0110": {
+          "path": "data/admission/raw/aiel-2022-011/announcement-extract.txt",
+          "sha256": "e9735ec27f45153f3e635734b38ec80754b7819411190ac3eee149beef9d5f37",
+          "official_url": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
+          "document_id": "Michigan Attorney General, October 20, 2022",
+          "document_title": "State of Michigan Announces Settlement of Civil Rights Class Action Alleging False Accusations of Unemployment Fraud",
+          "issuing_body": "Michigan Department of Attorney General",
+          "document_type": "official statement",
+          "version": "October 20, 2022 announcement, partial indexed extract and paraphrase. No direct retrieval or byte comparison claimed.",
+          "locator": "Opening, 2015 litigation history and closing paragraph",
+          "excerpt": "automated system known as MIDAS to falsely accuse thousands",
+          "identity_excerpts": [
+            "October 20, 2022",
+            "Bauserman v. Unemployment Insurance Agency"
+          ],
+          "acquisition": "retained_snapshot",
+          "ai_attribution_excerpt": "automated system known as MIDAS"
+        },
+        "0111": {
+          "path": "data/admission/raw/aiel-2022-011/0111.txt",
+          "sha256": "613be1e7609c5917bf828dfd947de3888a029d280f94bbb312105a2484a5f41a",
+          "official_url": "https://courts.michigan.gov/4a1c19/siteassets/case-documents/opinions-orders/msc-term-opinions-%28manually-curated%29/21-22/bauserman-op.pdf",
+          "document_id": "Michigan Supreme Court No. 160813, July 26, 2022, majority opinion pp. 1–4 and conclusion",
+          "document_title": "Bauserman v. Unemployment Insurance Agency",
+          "issuing_body": "Michigan Supreme Court",
+          "document_type": "judgment",
+          "version": "Michigan Supreme Court No. 160813, July 26, 2022, majority opinion pp. 1–4 and conclusion",
+          "locator": "Michigan Supreme Court No. 160813, July 26, 2022, majority opinion pp. 1–4 and conclusion",
+          "excerpt": "cognizable constitutional-tort claim for which they may recover money damages",
+          "identity_excerpts": [
+            "No. 160813",
+            "FILED July 26, 2022"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2022-011/0111.pdf",
+            "sha256": "88d3e7a7b07671c837bb109e8b3c90df57da71129ffae37f52001924da2f17a5"
+          },
+          "ai_attribution_excerpt": "automated process"
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "f35e80c795b07c73ee663701e6c0756c68790b54b4ae8554ea6edaae3b29596e",
+          "candidate_content": "Plaintiffs in Bauserman v. Unemployment Insurance Agency",
+          "reason": "Attribute the narrow challenge independently of relief to Plaintiffs in Bauserman v. Unemployment Insurance Agency.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "dfe3d6e183d42f93cafa306ac87da88bd0e7ffc9f8c0f81e1e7cdd65bcb2629d",
+          "candidate_content": "Plaintiffs alleged that Michigan’s Unemployment Insurance Agency used MiDAS to falsely accuse thousands of unemployment fraud and take wages, tax refunds and other property without due process.",
+          "reason": "Attribute the narrow challenge independently of relief to Plaintiffs in Bauserman v. Unemployment Insurance Agency.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "0d03b382b64fab3bb0e27c59055db928b920e42cd7ebe85928ec2d06cf172df5",
+          "candidate_content": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
+          "reason": "Attribute the narrow challenge independently of relief to Plaintiffs in Bauserman v. Unemployment Insurance Agency.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "450cc71afd23bd3e3f1f718706626d5a82cab07b62b79df5f8fa597daf324c1c",
+          "candidate_content": "Bauserman v. Unemployment Insurance Agency, Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+          "reason": "Attribute the narrow challenge independently of relief to Plaintiffs in Bauserman v. Unemployment Insurance Agency.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "2427232f59c76453d46c5ce45bf35158624bbe624a8f9d9e0a1a9a20df121e8d",
+          "after_sha256": "5c980f0f36d2db3f52a01033d0a52888ef893bb3f373546ba60ff4a86287d56a",
+          "candidate_content": "Michigan claimants allege false MiDAS fraud accusations and property seizures without due process",
+          "reason": "Keep the supported actor, event and verification scope for error_title distinct from the disposition.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:error_type": {
+          "before_sha256": "ea67dd17277f2b952d514e810bc9236deb7c0acec85a2ce9e00e1deaf098d129",
+          "after_sha256": "17a9193971bbf2c7a5130f0db88c4d1e493d7b17cea707393995b300502b6334",
+          "candidate_content": "alleged false fraud classification",
+          "reason": "Keep the supported actor, event and verification scope for error_type distinct from the disposition.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:filing_status": {
+          "before_sha256": "58442863e380bb48e7935a0013a2f4d460e8ab4d9e6a3a75327034fbc2bc0e4a",
+          "after_sha256": "3882f7552e80a0caad069c5c1be7dbd5347f429bff09d5f389296d5a5161c783",
+          "candidate_content": "Michigan Supreme Court allowed the damages claim to proceed",
+          "reason": "Keep the supported actor, event and verification scope for filing_status distinct from the disposition.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": "e4e3db2fd1fc496475decbcbd381f0a31ddb7abaaf1c8c6bf710b19379e5e043",
+          "after_sha256": "1975f1bf2c184161dcc1ff254b6990eb1042dde07b68a393c170f130b1ccfafb",
+          "candidate_content": {
+            "authorities": [
+              {
+                "id": "michigan-court-of-claims",
+                "name": "Michigan Court of Claims",
+                "territorial_scope": [
+                  "us-mi"
+                ]
+              },
+              {
+                "id": "michigan-supreme-court",
+                "name": "Michigan Supreme Court",
+                "territorial_scope": [
+                  "us-mi"
+                ]
+              }
+            ],
+            "proceedings": [
+              {
+                "id": "aiel-2022-011-court-of-claims-proceeding",
+                "title": "Bauserman v. Unemployment Insurance Agency, Court of Claims No. 15-202-MM",
+                "filed_date": "2015-09-09",
+                "heard_by": [
+                  "michigan-court-of-claims"
+                ],
+                "determination_ids": [],
+                "procedural_stage": "trial"
+              },
+              {
+                "id": "aiel-2022-011-proceeding",
+                "heard_by": [
+                  "michigan-supreme-court"
+                ],
+                "determination_ids": [
+                  "aiel-2022-011-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2022-011-determination",
+                "issued_by": [
+                  "michigan-supreme-court"
+                ],
+                "issued_date": "2022-07-26",
+                "disposition": "partial"
+              }
+            ],
+            "retired_identifiers": [
+              {
+                "kind": "authority",
+                "id": "michigan-court-of-claims-michigan-supreme-court",
+                "former_type": "of:Authority",
+                "reason": "Retired composite identifier that conflated trial and appellate courts."
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "a252841629feaa73d7451d49f2444a8d27d5622d76331a940dda8fdd87795493",
+          "after_sha256": "9ead440054a190ac4a03109a89f2a28b2b9e8fdf1fdffb7648510c2870951f65",
+          "candidate_content": "Plaintiffs challenged fraud determinations and collection actions by Michigan’s Unemployment Insurance Agency, alleging deprivation of property without adequate notice or an opportunity to be heard.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "4e6677be87e2ed551610c843192b9cbf88ba437430652d9b691b30f427c5a673",
+          "after_sha256": "bc46220128da7190d4931b1a88061e0ef7dc6197e39ce88e38abf121b9c05776",
+          "candidate_content": "Plaintiffs alleged inadequate notice and opportunity to contest the agency’s actions. The cited ruling does not establish a systemwide error rate or failure of monitoring.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "cdf0db9d4cd3a22efeebbad685d7eb1f07583c3718c180c57ddb7c3fd1abbb3a",
+          "after_sha256": "276b9a30a8e1b5d747557c81257362b3f1d3c02b19c1fab53d71d34e57ad0dcc",
+          "candidate_content": "Claimants alleged that false fraud determinations led to seizures of wages, tax refunds and other property.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "7bcea8820d2d4a02f743c39612a12ce4015a257ff217f845c9dd5cef1f319693",
+          "after_sha256": "096c3b77e3ce4d6db5f736fda5048d3bed3e1559bca9529cd7804b1318b24e44",
+          "candidate_content": "The Michigan Supreme Court allowed the constitutional damages claim to proceed on July 26, 2022. Separately, Michigan announced a $20 million settlement on October 20, 2022 that still required Court of Claims approval at the time of the announcement.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0110",
+            "0111"
+          ]
+        },
+        "field:determination_source": {
+          "before_sha256": null,
+          "after_sha256": "f5e2eca0acb801f7a037d7d569ab2f51413be09220f1b857a531a2349c584a53",
+          "candidate_content": "https://courts.michigan.gov/4a1c19/siteassets/case-documents/opinions-orders/msc-term-opinions-%28manually-curated%29/21-22/bauserman-op.pdf",
+          "reason": "Keep the supported actor, event and verification scope for determination_source distinct from the disposition.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0111"
+          ]
+        },
+        "field:determination_locator": {
+          "before_sha256": null,
+          "after_sha256": "b1b1a196c882709bf68027aa5c42fa79a4f24065c577e2012be35a867a6b4c4c",
+          "candidate_content": "Michigan Supreme Court, No. 160813, July 26, 2022, majority opinion pages 1–4 and conclusion",
+          "reason": "Keep the supported actor, event and verification scope for determination_locator distinct from the disposition.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0111"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "fe860982aaa0a4530322e85fd6a304e856fba3168a53458e0bcbc17c25fa1178",
+          "candidate_content": "The Michigan Supreme Court held that the plaintiffs stated a constitutional due process claim for which money damages could be recovered and upheld denial of summary disposition to the agency.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0111"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "f1a9c6ed34fbb965b38bd4cc1119b00a696cf95fa6cf3b986988c44fc52a2527",
+          "candidate_content": "The court allowed the damages claim to proceed and remanded to the Court of Claims. It made no award of damages.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+            "exceptions": "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0111"
+          ]
+        }
+      },
+      "unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ],
+      "baseline_sha256": "c7b93d6262ca357d0097e7c33e38c6d9d30e6bed5102b7c91200a7484bfc3e69",
+      "record_sha256": "34f2de4ecf33c8b35815c428e8da5dec29d0b31d65698de2218b75ab74f55f92",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2022-011 changed fields only. Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+        "reviewed_at": "2026-12-29T06:01:10Z",
+        "packet_sha256": "c97616b041c9c745fb7669d9ba3b68b2398da1bd24c0fb207434276983f6b858"
+      }
     }
   }
 }

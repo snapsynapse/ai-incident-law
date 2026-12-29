@@ -145,6 +145,20 @@ test("procedural graph uses distinct Authorities for formerly composite matters"
     "https://aiincidentlaw.org/authority/michigan-supreme-court.json",
   ]);
 
+  const bauserman = determinations.find(r => r.id === "aiel-2022-011-determination");
+  const trial = michiganStages.find(r => r.procedural_stage === "trial");
+  const appeal = michiganStages.find(r => r.procedural_stage === "appeal");
+  assert.equal(trial.filed_date, "2015-09-09");
+  assert.deepEqual(trial.hasDetermination, []);
+  assert.equal(appeal.filed_date, undefined);
+  assert.deepEqual(appeal.hasDetermination, [bauserman["@id"]]);
+  assert.deepEqual(bauserman.issuedBy, ["https://aiincidentlaw.org/authority/michigan-supreme-court.json"]);
+  assert.equal(bauserman.issued_date, "2022-07-26");
+  assert.equal(bauserman.disposition, "partial");
+  assert.equal(new URL(bauserman.source).hostname, "courts.michigan.gov");
+  assert.match(bauserman.remedy.notes, /remanded.*no award of damages/);
+  assert.doesNotMatch(JSON.stringify([bauserman.summary, bauserman.remedy]), /settle|20 million/i);
+
   const neusom = determinations.find(record => record.id === "aiel-2024-008-determination");
   assert.deepEqual(neusom.issuedBy, ["https://aiincidentlaw.org/authority/u-s-district-court-middle-district-of-florida.json"]);
   assert.equal(neusom.issued_date, "2024-03-08");

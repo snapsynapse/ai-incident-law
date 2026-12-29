@@ -8,10 +8,10 @@
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 60,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 61,
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 50,
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 24,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 226
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 225
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 11,
-        "populated": 60,
-        "present": 60
+        "missing": 10,
+        "populated": 61,
+        "present": 61
       },
       "allegation_source": {
-        "missing": 11,
-        "populated": 60,
-        "present": 60
+        "missing": 10,
+        "populated": 61,
+        "present": 61
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 60,
-        "populated": 11,
-        "present": 11
+        "missing": 61,
+        "populated": 10,
+        "present": 10
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 60,
-        "populated": 11,
-        "present": 11
+        "missing": 61,
+        "populated": 10,
+        "present": 10
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 5,
-        "populated": 66,
-        "present": 66
+        "missing": 4,
+        "populated": 67,
+        "present": 67
       },
       "summary": {
-        "missing": 11,
-        "populated": 60,
-        "present": 60
+        "missing": 10,
+        "populated": 61,
+        "present": 61
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 6,
-        "populated": 56,
-        "present": 56
+        "missing": 4,
+        "populated": 58,
+        "present": 58
       },
       "territorial_scope": {
         "missing": 3,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 56,
-        "populated": 12,
-        "present": 12
+        "missing": 57,
+        "populated": 11,
+        "present": 11
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 5,
-        "populated": 63,
-        "present": 63
+        "missing": 4,
+        "populated": 64,
+        "present": 64
       },
       "summary": {
-        "missing": 12,
-        "populated": 56,
-        "present": 56
+        "missing": 11,
+        "populated": 57,
+        "present": 57
       },
       "verified": {
         "missing": 5,
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 5,
-        "populated": 66,
-        "present": 66
+        "missing": 4,
+        "populated": 67,
+        "present": 67
       },
       "verified": {
         "missing": 5,
@@ -3843,9 +3843,9 @@
         "present": 23
       },
       "filing_date_source": {
-        "missing": 49,
-        "populated": 24,
-        "present": 24
+        "missing": 50,
+        "populated": 23,
+        "present": 23
       },
       "filing_status": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 6,
-        "populated": 67,
-        "present": 67
+        "missing": 4,
+        "populated": 69,
+        "present": 69
       },
       "territorial_scope": {
         "missing": 3,
@@ -4021,9 +4021,9 @@
         "present": 12
       },
       "source_review_unresolved": {
-        "missing": 9,
-        "populated": 6,
-        "present": 6
+        "missing": 8,
+        "populated": 7,
+        "present": 7
       },
       "verified": {
         "missing": 3,
@@ -4089,8 +4089,8 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2022-011-determination.json": {
       "remedy": {
-        "notes": "Michigan announced $20 million settlement; Michigan Supreme Court recognized damages availability for the constitutional tort theory.",
-        "status": "settled"
+        "notes": "The court allowed the damages claim to proceed and remanded to the Court of Claims. It made no award of damages.",
+        "status": "Michigan Supreme Court allowed the damages claim to proceed"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2023-002-determination.json": {
@@ -4507,13 +4507,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2022-011-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Unemployment insurance fraud standards and constitutional due-process requirements",
       "evidence_type": "official statement",
       "projection_basis": "native-record-projection",
       "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
-      "source_locator": "Bauserman v. Unemployment Insurance Agency"
+      "source_locator": "Bauserman v. Unemployment Insurance Agency",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2023-002-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5582,28 +5585,37 @@
       ]
     },
     "https://aiincidentlaw.org/authority/michigan-court-of-claims-michigan-supreme-court.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "curated-retirement",
       "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
-      "source_locator": "Bauserman v. Unemployment Insurance Agency"
+      "source_locator": "Bauserman v. Unemployment Insurance Agency",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     "https://aiincidentlaw.org/authority/michigan-court-of-claims.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "curated-legal-graph",
       "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
-      "source_locator": "Bauserman v. Unemployment Insurance Agency"
+      "source_locator": "Bauserman v. Unemployment Insurance Agency",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     "https://aiincidentlaw.org/authority/michigan-supreme-court.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "curated-legal-graph",
       "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
-      "source_locator": "Bauserman v. Unemployment Insurance Agency"
+      "source_locator": "Bauserman v. Unemployment Insurance Agency",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     "https://aiincidentlaw.org/authority/new-york-supreme-court-appellate-division-third-department.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6177,12 +6189,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2022-011-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "evidence_type": "official statement",
+      "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
-      "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
-      "source_locator": "Bauserman v. Unemployment Insurance Agency"
+      "source": "https://courts.michigan.gov/4a1c19/siteassets/case-documents/opinions-orders/msc-term-opinions-%28manually-curated%29/21-22/bauserman-op.pdf",
+      "source_locator": "Michigan Supreme Court, No. 160813, July 26, 2022, majority opinion pages 1–4 and conclusion",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2023-002-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6975,12 +6990,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2022-011-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "native-record-projection",
       "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
-      "source_locator": "Bauserman v. Unemployment Insurance Agency"
+      "source_locator": "Bauserman v. Unemployment Insurance Agency",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2023-002-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7791,20 +7809,26 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2022-011-court-of-claims-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "curated-legal-graph",
       "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
-      "source_locator": "Bauserman v. Unemployment Insurance Agency"
+      "source_locator": "Bauserman v. Unemployment Insurance Agency",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2022-011-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "official statement",
       "projection_basis": "curated-legal-graph",
       "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
-      "source_locator": "Bauserman v. Unemployment Insurance Agency"
+      "source_locator": "Bauserman v. Unemployment Insurance Agency",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2023-002-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",

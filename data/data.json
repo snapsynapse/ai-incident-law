@@ -718,25 +718,25 @@
         },
         {
           "error_id": "AIEL-2022-011",
-          "error_title": "MiDAS automated fraud determinations falsely accused unemployment claimants",
+          "error_title": "Michigan claimants allege false MiDAS fraud accusations and property seizures without due process",
           "ai_system_name": "Michigan Integrated Data Automated System (MiDAS)",
           "deployer": "Michigan Unemployment Insurance Agency",
           "domain": "government services",
-          "error_type": "false fraud classification",
-          "error_description": "MiDAS issued automated unemployment-fraud determinations that were later found overwhelmingly erroneous. Claimants were assessed penalties and collection actions after automated determinations without adequate process.",
+          "error_type": "alleged false fraud classification",
+          "error_description": "Plaintiffs challenged fraud determinations and collection actions by Michigan’s Unemployment Insurance Agency, alleging deprivation of property without adequate notice or an opportunity to be heard.",
           "canonical_source_conflicted": "Unemployment insurance fraud standards and constitutional due-process requirements",
-          "mitigation_gap": "Automated flags lacked meaningful human review and adequate notice/opportunity to contest; error monitoring and escalation failed.",
-          "reliance_or_harm": "Thousands of claimants were wrongfully accused and faced garnishments, penalties, and collection actions; state settled for $20 million.",
+          "mitigation_gap": "Plaintiffs alleged inadequate notice and opportunity to contest the agency’s actions. The cited ruling does not establish a systemwide error rate or failure of monitoring.",
+          "reliance_or_harm": "Claimants alleged that false fraud determinations led to seizures of wages, tax refunds and other property.",
           "public_matter_type": "class action / state constitutional tort",
           "public_matter_name": "Bauserman v. Unemployment Insurance Agency",
-          "filing_status": "settled",
+          "filing_status": "Michigan Supreme Court allowed the damages claim to proceed",
           "jurisdiction": "Michigan Court of Claims; Michigan Supreme Court",
           "filing_date": "2015",
           "error_date": "2013-10",
           "public_record_link": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
           "secondary_source_links": "https://law.justia.com/cases/michigan/supreme-court/2022/160813.html; https://btah.org/case-study/michigan-unemployment-insurance-false-fraud-determinations.html",
           "confidence_score": "high",
-          "notes_on_resolution": "Michigan announced $20 million settlement; Michigan Supreme Court recognized damages availability for the constitutional tort theory.",
+          "notes_on_resolution": "The Michigan Supreme Court allowed the constitutional damages claim to proceed on July 26, 2022. Separately, Michigan announced a $20 million settlement on October 20, 2022 that still required Court of Claims approval at the time of the announcement.",
           "tags": "internal-use-but-public-consequence; government-benefits; eligibility-error; misclassification; public-record-confirmed",
           "source_quality": "official statement",
           "research_status": "included",
@@ -783,7 +783,8 @@
                 "determination_ids": [
                   "aiel-2022-011-determination"
                 ],
-                "procedural_stage": "appeal"
+                "procedural_stage": "appeal",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -804,7 +805,15 @@
                 "reason": "Retired composite identifier that conflated trial and appellate courts."
               }
             ]
-          }
+          },
+          "allegation_speaker": "Plaintiffs in Bauserman v. Unemployment Insurance Agency",
+          "allegation_summary": "Plaintiffs alleged that Michigan’s Unemployment Insurance Agency used MiDAS to falsely accuse thousands of unemployment fraud and take wages, tax refunds and other property without due process.",
+          "allegation_source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
+          "allegation_locator": "Bauserman v. Unemployment Insurance Agency, Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
+          "determination_source": "https://courts.michigan.gov/4a1c19/siteassets/case-documents/opinions-orders/msc-term-opinions-%28manually-curated%29/21-22/bauserman-op.pdf",
+          "determination_locator": "Michigan Supreme Court, No. 160813, July 26, 2022, majority opinion pages 1–4 and conclusion",
+          "determination_summary": "The Michigan Supreme Court held that the plaintiffs stated a constitutional due process claim for which money damages could be recovered and upheld denial of summary disposition to the agency.",
+          "remedy_summary": "The court allowed the damages claim to proceed and remanded to the Court of Claims. It made no award of damages."
         },
         {
           "error_id": "AIEL-2017-012",

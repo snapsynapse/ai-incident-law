@@ -135,7 +135,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "AIEL-2026-050", "AIEL-2026-053", "AIEL-2026-056", "AIEL-2026-061", "AIEL-2026-062",
     "AIEL-2026-029", "AIEL-2026-043", "AIEL-2026-044", "AIEL-2026-066", "AIEL-2026-068",
     "AIEL-2023-009", "AIEL-2023-013", "AIEL-2024-017", "AIEL-2025-018", "AIEL-2026-021",
-    "AIEL-2026-036", "AIEL-2026-048", "AIEL-2026-064", "AIEL-2026-065", "AIEL-2017-012"
+    "AIEL-2026-036", "AIEL-2026-048", "AIEL-2026-064", "AIEL-2026-065", "AIEL-2017-012",
+    "AIEL-2022-011"
   ];
   for (const id of corrections) {
     const key = "included/" + id;
@@ -189,7 +190,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
         source_review_unresolved: receipts.records["included/AIEL-2024-008"].unresolved
       });
     } else if (["eeoc-u-s-district-court-eastern-district-of-new-york",
-                "harris-county-texas-state-court-remanded-from-s-d-tex"].includes(row.id)) {
+                "harris-county-texas-state-court-remanded-from-s-d-tex",
+                "michigan-court-of-claims-michigan-supreme-court"].includes(row.id)) {
       assert.equal(priorRow["@type"], "of:Tombstone");
       assert.deepEqual(row, {
         ...JSON.parse(JSON.stringify(priorRow)),
@@ -254,6 +256,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "4d9155d18192a0b48d24be6fad21e8c1ab3118bc0c66fc7b76bee0d94921d11c",
     // Batch 11 at af43ffb.
     "79e5e56f9628c81599a3e160db49617e132085860f991c7576f109dd00ca6c06",
+    // Batch 12 at 2e22784.
+    "ebd2ba9c64592c80d708c53ec1f86d9276bd1c71163366152999d8982a886bf2",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)
