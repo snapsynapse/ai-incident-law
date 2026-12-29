@@ -1153,33 +1153,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-024-allegation.json",
       "id": "aiel-2026-024-allegation",
-      "text": "A magistrate judge sanctioned supervising attorney Lenden Webb after his firm filed a discovery letter brief containing a nonexistent case (South Pointe Wholesale v. Vilardi) and a misrepresented holding, \"caused in part by use of AI.\" The associate had used Westlaw CoCounsel. Webb was admonished and personally sanctioned for failure to supervise and failure to obey court orders.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+      "summary": "The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+      "asserted_by": "U.S. District Court, Northern District of California",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-024#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-024-deployer.json"
       ],
-      "ai_system_name": "Westlaw CoCounsel",
-      "deployer": "Webb Law Group, APC (Lenden Webb, supervising attorney)",
+      "ai_system_name": "CoCounsel (firm use reported, operator undetermined)",
+      "deployer": "Katherine Cervantes (signer) and Lenden Webb (supervisor), counsel for Hill",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Genuine case law; duties of candor and supervision (Cal. Rules of Prof. Conduct 5.1)",
-      "mitigation_gap": "No supervision of associate’s AI use; firm relied on a vendor representation that CoCounsel could not produce hallucinations.",
-      "reliance_or_harm": "Fake citation submitted to the court; judicial resources expended across multiple show-cause orders.",
+      "canonical_source_conflicted": "The court challenged the nonexistent South Pointe Wholesale citation and the account of the holding in Mir.",
       "ai_incident_law_record_id": "AIEL-2026-024",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
+      "allegation_locator": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK, ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
       "source_locator": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The individual tool operator, underlying case filing date and subsequent compliance remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1199,33 +1208,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-025-allegation.json",
       "id": "aiel-2026-025-allegation",
-      "text": "A district judge sanctioned plaintiff’s counsel Gavril T. Gabriel for citing a fabricated case (\"In re Shubert, 799 F.3d 1124\") three times across summary-judgment oppositions. Gabriel admitted using LexisNexis+ and its drafting feature Protégé. The court found bad faith, compounded by attempts to bury and minimize the misconduct.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+      "summary": "Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+      "asserted_by": "Ogilvie",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-025#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-025-deployer.json"
       ],
       "ai_system_name": "LexisNexis+ (Protégé)",
-      "deployer": "Gavril T. Gabriel (plaintiff’s counsel)",
+      "deployer": "Gavril T. Gabriel, counsel for Chaney",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Genuine case law",
-      "mitigation_gap": "No verification of AI-generated citations; concealment of AI use until ordered to disclose.",
-      "reliance_or_harm": "Fabricated authority cited three times; bad-faith conduct found.",
+      "canonical_source_conflicted": "The court found the cited In re Shubert did not exist. The reporter reference led to the unrelated Cause of Action v. FTC.",
       "ai_incident_law_record_id": "AIEL-2026-025",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
+      "allegation_locator": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx), ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
       "source_locator": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1599,33 +1617,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-033-allegation.json",
       "id": "aiel-2026-033-allegation",
-      "text": "Attorney Kenneth A. Mayeaux used ChatGPT to draft a memorandum in support of a habeas petition and submitted it without verifying the citations. The memorandum contained hallucinated case law. Mayeaux admitted both using ChatGPT and failing to vet the citations before filing. The court sanctioned him $1,000 personally under Fed. R. Civ. P. 11 and 28 U.S.C. § 1927.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The court charged Kenneth Mayeaux with filing unchecked authorities, including incorrect quotations and nonexistent cases, in a temporary restraining order motion and supporting memorandum.",
+      "summary": "The court charged Kenneth Mayeaux with filing unchecked authorities, including incorrect quotations and nonexistent cases, in a temporary restraining order motion and supporting memorandum.",
+      "asserted_by": "U.S. District Court, Western District of Louisiana",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-033#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-033-deployer.json"
       ],
       "ai_system_name": "ChatGPT (named; admitted)",
-      "deployer": "Kenneth A. Mayeaux (Mayeaux & Associates)",
+      "deployer": "Kenneth A. Mayeaux, counsel for petitioner Amjad Mutie Kattom",
       "domain": "legal services",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Genuine federal immigration/habeas caselaw; Fed. R. Civ. P. 11",
-      "mitigation_gap": "Attorney used ChatGPT to draft legal memoranda and filed without any citation verification.",
-      "reliance_or_harm": "$1,000 personal sanction against counsel; false citations submitted in habeas proceedings.",
       "ai_incident_law_record_id": "AIEL-2026-033",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
+      "allegation_locator": "Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
       "source_locator": "Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish payment or the date the underlying case began."
+      ]
     },
     {
       "@context": [
@@ -1938,14 +1965,20 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-041-allegation.json",
       "id": "aiel-2026-041-allegation",
-      "text": "Defense counsel in a wage-and-hour class action admitted using LexisNexis's AI tool to help construct submissions without reviewing them for correctness, resulting in AI-hallucinated citations. The court imposed $1,710 in attorneys' fees (AI-authority-related) and a $1,000 monetary penalty on defense counsel under Rule 37, 28 U.S.C. § 1927, and inherent powers. A separate $46,980 discovery sanction was also imposed on defendants for unrelated witness-declaration misconduct.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "On July 15, 2025, plaintiffs alerted the court to fabricated legal authority in at least two defense submissions, including a July 8 letter about interference with class notice.",
+      "summary": "On July 15, 2025, plaintiffs alerted the court to fabricated legal authority in at least two defense submissions, including a July 8 letter about interference with class notice.",
+      "asserted_by": "Plaintiffs in Chakma v. Sushi Katsuei",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-041#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-041-deployer.json"
@@ -1954,17 +1987,20 @@
       "deployer": "Defense Counsel for Sushi Katsuei (unnamed in opinion)",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Genuine federal employment/wage-and-hour caselaw; court submission standards",
-      "mitigation_gap": "Counsel used LexisNexis AI to draft court submissions without reviewing AI output for accuracy before filing.",
-      "reliance_or_harm": "$1,710 AI-attributable attorneys' fees + $1,000 monetary penalty = $2,710 on defense counsel; fabricated citations submitted in class-action proceedings.",
+      "canonical_source_conflicted": "Rule 23 and OConner did not establish the proposition about hearsay asserted in the July 8 letter.",
       "ai_incident_law_record_id": "AIEL-2026-041",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
+      "allegation_locator": "Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
       "source_locator": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified."
+      ]
     },
     {
       "@context": [
@@ -2185,33 +2221,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-046-allegation.json",
       "id": "aiel-2026-046-allegation",
-      "text": "An unnamed law clerk used Lexis+ AI and LexisNexis Protégé to research a filing, generating at least eight false case citation hallucinations. Supervising attorney Anderson signed the brief without verifying the AI output. The court found both co-counsel violated Rule 11 but imposed the $4,000 monetary sanction only on Anderson, crediting the firm's sworn account of the law clerk's AI tool use without rejecting the LexisNexis attribution.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "According to Anderson, Lifetime Well objected in its opposition to one false citation in IBSpot.com’s November 4, 2025 motion to dismiss. The quoted language was missing from the cited opinion.",
+      "summary": "According to Anderson, Lifetime Well objected in its opposition to one false citation in IBSpot.com’s November 4, 2025 motion to dismiss. The quoted language was missing from the cited opinion.",
+      "asserted_by": "Lifetime Well LLC",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-046#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-046-deployer.json"
       ],
-      "ai_system_name": "Lexis+ AI and LexisNexis Protégé (named; court-found via firm's sworn account)",
-      "deployer": "Attorney Anderson (Anderson and Associates, specially admitted NY co-counsel)",
+      "ai_system_name": "Lexis+ AI and LexisNexis Protégé (research tools reported by Anderson)",
+      "deployer": "Yen-Yi Anderson and Jeffrey J. Goldin (signers for IBSpot.com, research by a law clerk)",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Eight non-existent federal case citations; Fed. R. Civ. P. 11",
-      "mitigation_gap": "Supervising attorney failed to verify AI-generated research before signing and filing; AI detectors flagged the case explanations as 100% AI-generated.",
-      "reliance_or_harm": "$4,000 Rule 11 sanction on supervising attorney; local co-counsel found to have violated Rule 11 but not fined.",
+      "canonical_source_conflicted": "The court identified unsupported propositions, inapposite jurisdictions and inaccurate quotations. Lifetime Well identified one quotation absent from the cited opinion.",
       "ai_incident_law_record_id": "AIEL-2026-046",
+      "allegation_source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
+      "allegation_locator": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.), ECF 42, January 26, 2026, pages 3–6 and 12–17",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
       "source_locator": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified."
+      ]
     },
     {
       "@context": [

@@ -895,10 +895,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-024-deployer.json",
       "id": "aiel-2026-024-deployer",
-      "name": "Webb Law Group, APC (Lenden Webb, supervising attorney)",
+      "name": "Katherine Cervantes (signer) and Lenden Webb (supervisor), counsel for Hill",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
       "source_locator": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
@@ -906,7 +906,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The individual tool operator, underlying case filing date and subsequent compliance remain unverified."
+      ]
     },
     {
       "@context": [
@@ -932,10 +935,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-025-deployer.json",
       "id": "aiel-2026-025-deployer",
-      "name": "Gavril T. Gabriel (plaintiff’s counsel)",
-      "party_kind": "unknown",
+      "name": "Gavril T. Gabriel, counsel for Chaney",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
       "source_locator": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
@@ -943,7 +946,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1242,10 +1248,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-033-deployer.json",
       "id": "aiel-2026-033-deployer",
-      "name": "Kenneth A. Mayeaux (Mayeaux & Associates)",
-      "party_kind": "unknown",
+      "name": "Kenneth A. Mayeaux, counsel for petitioner Amjad Mutie Kattom",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
       "source_locator": "Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.)",
@@ -1253,7 +1259,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish payment or the date the underlying case began."
+      ]
     },
     {
       "@context": [
@@ -1513,9 +1522,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-041-deployer.json",
       "id": "aiel-2026-041-deployer",
       "name": "Defense Counsel for Sushi Katsuei (unnamed in opinion)",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
       "source_locator": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
@@ -1523,7 +1532,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified."
+      ]
     },
     {
       "@context": [
@@ -1708,10 +1720,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-046-deployer.json",
       "id": "aiel-2026-046-deployer",
-      "name": "Attorney Anderson (Anderson and Associates, specially admitted NY co-counsel)",
+      "name": "Yen-Yi Anderson and Jeffrey J. Goldin (signers for IBSpot.com, research by a law clerk)",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
       "source_locator": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
@@ -1719,7 +1731,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified."
+      ]
     },
     {
       "@context": [

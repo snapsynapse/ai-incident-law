@@ -604,3 +604,35 @@ test("citation objections retain their own scope, dates and stage-specific relie
     }
   }
 });
+
+test("reviewed proceedings preserve the scope of each objection and its relief", async () => {
+  const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
+  // Match the source-supported conduct and the distinct terms of the order.
+  const cases = [
+    ["2026-024", /Cervantes/, /Webb.*supervis/, /1,001.*May 22.*supervision.*10 business days/],
+    ["2026-025", /Shubert/, /bad faith/, /2,500.*May 28.*May 12.*emailed/],
+    ["2026-033", /restraining order/, /Rule 11/, /personally.*1,000.*April 3.*5 p.m./],
+    ["2026-041", /July 8/, /bad faith/, /1,710.*1,000.*30 days/],
+    ["2026-046", /one false citation/, /Anderson and Goldin/, /4,000.*Neighborhood Entrepreneur.*Goldin received no fine/],
+  ];
+  for (const [id, objection, finding, relief] of cases) {
+    const native = data.datasets.included.records.find(r => r.error_id === "AIEL-" + id);
+    const read = async kind => JSON.parse(await readFile(
+      path.join(ROOT, kind, "aiel-" + id + "-" + kind + ".json"), "utf8"));
+    const [claim, proceeding, ruling] = await Promise.all(
+      ["allegation", "proceeding", "determination"].map(read));
+    assert.match(claim.summary, objection, id);
+    assert.equal(claim.text, native.allegation_summary);
+    assert.equal(claim.asserted_by, native.allegation_speaker);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(claim.allegation_source, native.allegation_source);
+    assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
+    assert.deepEqual(proceeding.hasDetermination, [ruling["@id"]]);
+    assert.deepEqual(proceeding.heardBy, ruling.issuedBy);
+    assert.deepEqual(ruling.decides, [claim["@id"]]);
+    assert.equal(ruling.projection_basis, "curated-legal-graph");
+    assert.match(ruling.summary, finding, id);
+    assert.match(ruling.remedy.notes, relief, id);
+    assert.equal(ruling.remedy.notes, native.remedy_summary);
+  }
+});

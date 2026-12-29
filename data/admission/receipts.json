@@ -12584,6 +12584,1472 @@
         "Compliance with the sanctions and any reciprocal proceedings were not verified."
       ],
       "record_sha256": "44550803c0f04965c745ec166d7f714612f9b19e4573cb46f1c3e82c6066f917"
+    },
+    "included/AIEL-2026-024": {
+      "baseline_sha256": "f7369f4836d8c5e34d64e30a48b46f85096584f494f7c9d6e64b121ab9af5fda",
+      "record_sha256": "3d5c6523b1894990ae78a80abfb3cc29fe6e55dd9e54a64e5c9bcd4f8d399c6b",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-024/024.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
+          "sha256": "055b4d9a75e86dca0aec7491f3bd127f237eeea89cd7502f6badff83c61bb24b",
+          "document_id": "3:23-cv-06558-PHK",
+          "document_title": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
+          "issuing_body": "U.S. District Court, Northern District of California",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2026-04-28.",
+          "locator": "ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+          "excerpt": "23   of record for Plaintiff Hill. Id. Attorney Cervantes signed the discovery letter. Id.",
+          "identity_excerpts": [
+            "3:23-cv-06558-PHK",
+            "Case 3:23-cv-06558-PHK           Document 230        Filed 04/28/26       Page 1 of 17"
+          ],
+          "ai_attribution_excerpt": "2   CoCounsel AI tool. [Dkt. 197 at 4]. He averred that his firm’s staff have daily ongoing didactic",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:39.313Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-024/024.pdf",
+            "original_sha256": "6c54c6093e768296591840664a2625cb752ecc08f7c53cb5f40a612c6ab6295b"
+          }
+        }
+      },
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "e083764f575d155c4313925dcca6468e8b7f15c359f27af8b696edb2e05d788e",
+          "after_sha256": "754260bee442dbe45cfc76359f2685d7d887648e778a76f711c14c1edc5fd246",
+          "candidate_content": "CoCounsel (firm use reported, operator undetermined)",
+          "reason": "Webb accepted responsibility for inadequate supervision. His firm’s use of CoCounsel does not identify the operator for the letter.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 ai_system_name only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "f35cd33c37e468cc9a43e99bab364b0a1e0d4a2023afda1293997c68fc629ebc",
+          "after_sha256": "2e12be33a52d9c3456a5678a3772d38ffc95bf50725cbbb466d78eb899c53ee2",
+          "candidate_content": "The court challenged the nonexistent South Pointe Wholesale citation and the account of the holding in Mir.",
+          "reason": "Webb accepted responsibility for inadequate supervision. His firm’s use of CoCounsel does not identify the operator for the letter.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 canonical_source_conflicted only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "09b6e72e714f66f2b2a1ff041afbf26918fd32d2531d324cde6d447eee62560f",
+          "after_sha256": "6263f131a863933d7ff0487310e880ece291139ca700905edea31dd7154fa50c",
+          "candidate_content": "Katherine Cervantes (signer) and Lenden Webb (supervisor), counsel for Hill",
+          "reason": "Limit conduct attribution to the role identified for Katherine Cervantes (signer) and Lenden Webb (supervisor), counsel for Hill.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 deployer only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "10f785c6e4f662128181cf1aa7b39172a90d34faa840224dcb8a717019a21224",
+          "after_sha256": "ffd0dc3141945f10d22dd7cece6fa03e2a477a63b248b28598407808d5c53299",
+          "candidate_content": "2025-07-21",
+          "reason": "The supported event precision is 2025-07-21. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 error_date only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "e38d343e38a335cef18b662136e603159d953f2c887ee40a0af0304ace42703c",
+          "after_sha256": "2cad96b85bdb10ac61003523790109348330f24019f49acb5de6c34cbaba095f",
+          "candidate_content": "Cervantes signed the July 21, 2025 letter. The court attributed the defects partly to AI and also to inadequate care and supervision. Webb failed to respond as required. The court addressed Cervantes separately.",
+          "reason": "Webb accepted responsibility for inadequate supervision. His firm’s use of CoCounsel does not identify the operator for the letter.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 error_description only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "0cc540fea7c0e09ef6e99506beea257cc36cf91c2c2f8ece993f13888b59cfe6",
+          "after_sha256": "30940846d2781c2e08385832b16bba051d744c510ac9c142b8b478a95f6e3b05",
+          "candidate_content": "Court sanctions Webb for supervision and response failures after defective discovery letter",
+          "reason": "Webb accepted responsibility for inadequate supervision. His firm’s use of CoCounsel does not identify the operator for the letter.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 error_title only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "60ce4f27aed8863b127e5fc20091b5586a63fe4bd4845180143a10d14f2bc17f",
+          "after_sha256": "c56c4b5b8a89cd87094f4459024ed33effce26c5cc6142adb995222f80bc7709",
+          "candidate_content": "Webb accepted responsibility for inadequate supervision. His firm’s use of CoCounsel does not identify the operator for the letter.",
+          "reason": "Webb accepted responsibility for inadequate supervision. His firm’s use of CoCounsel does not identify the operator for the letter.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 mitigation_gap only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "db04ba86feaf695e48f326dec1036b187fb5f9a5e4751cfbfd0bef367d6a6ddd",
+          "after_sha256": "0fc425f6d525abd8f37bf33471b1c791b095120a248836246dbf053b905f653e",
+          "candidate_content": "The court retained jurisdiction pending compliance. The personal payment could not be made by the firm.",
+          "reason": "The court found defects in the letter and sanctioned Webb for supervisory and response failures. ECF 230 concerns Webb, while ECF 161 separately addressed Cervantes.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 notes_on_resolution only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "4cdb9f275744923c2b47358603c8daf90205afef5549510c72ee14697a0c9bbf",
+          "after_sha256": "166e8853475c3e41068e8a45ce5e19efccac83e269ae6c2eb3b4b2fc327a7546",
+          "candidate_content": "Webb personally owed the court clerk $1,001 by May 22, 2026 with a copy of the order. He had to circulate ECF 129, 177, 178, 228 and 230 to firm attorneys and paralegals and certify within 10 days of completion. Within six months he had to complete at least four live in-person hours from California Bar-approved providers, at least two each on supervision and ethical AI use, then file a sworn declaration with attendance certificates within 10 days. He had to distribute each course’s materials to attorneys, paralegals and law clerks within 10 business days of completion and certify under oath within 10 days of final circulation.",
+          "reason": "The court found defects in the letter and sanctioned Webb for supervisory and response failures. ECF 230 concerns Webb, while ECF 161 separately addressed Cervantes.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 reliance_or_harm only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "0ec49596aa116abfe507cc18fd42fa1ebcf4d04d04d82ccb6a8a8e44288903c6",
+          "candidate_content": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK, ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+          "reason": "The court records this challenge separately from its findings. The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 allegation_locator only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "47c0451398eb7b6f935e95cef590b578f2a8aed3ea682a527dc6ff8f08723040",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
+          "reason": "The court records this challenge separately from its findings. The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 allegation_source only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "8c2243761241873aafc40fe3e299fdc35cfd8a15cb8f15c6b9abc9d6bae97a03",
+          "candidate_content": "U.S. District Court, Northern District of California",
+          "reason": "The court records this challenge separately from its findings. The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 allegation_speaker only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "51ed403f71d8fc745a646cdacc79e74e4a65cb88e9846fa908c814ef0a6eb93b",
+          "candidate_content": "The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+          "reason": "The court records this challenge separately from its findings. The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 allegation_summary only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "0b76835f8c5cd06965af80d43ff6ef02e737d1636857c91075b29fc1c2e73dbf",
+          "candidate_content": "joint counsel",
+          "reason": "Limit conduct attribution to the role identified for Katherine Cervantes (signer) and Lenden Webb (supervisor), counsel for Hill.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 counsel_role only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "e3188486d99edb1403ec337cad3e3333fb6c2c74a1e3db6c0ada84dae11af11a",
+          "candidate_content": "The court found defects in the letter and sanctioned Webb for supervisory and response failures. ECF 230 concerns Webb, while ECF 161 separately addressed Cervantes.",
+          "reason": "The court found defects in the letter and sanctioned Webb for supervisory and response failures. ECF 230 concerns Webb, while ECF 161 separately addressed Cervantes.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 determination_summary only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "bd61dcf397bf9e3a994c61515d673ad94953356b05bb89f95f03fe4730b4ca73",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-024-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-california"
+                ],
+                "determination_ids": [
+                  "aiel-2026-024-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-024-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-california"
+                ],
+                "issued_date": "2026-04-28",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-024-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "The supported event precision is 2025-07-21. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 legal_graph only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "166e8853475c3e41068e8a45ce5e19efccac83e269ae6c2eb3b4b2fc327a7546",
+          "candidate_content": "Webb personally owed the court clerk $1,001 by May 22, 2026 with a copy of the order. He had to circulate ECF 129, 177, 178, 228 and 230 to firm attorneys and paralegals and certify within 10 days of completion. Within six months he had to complete at least four live in-person hours from California Bar-approved providers, at least two each on supervision and ethical AI use, then file a sworn declaration with attendance certificates within 10 days. He had to distribute each course’s materials to attorneys, paralegals and law clerks within 10 business days of completion and certify under oath within 10 days of final circulation.",
+          "reason": "The court found defects in the letter and sanctioned Webb for supervisory and response failures. ECF 230 concerns Webb, while ECF 161 separately addressed Cervantes.",
+          "qualifications": {
+            "scope": "AIEL-2026-024 remedy_summary only. ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+            "exceptions": "The individual tool operator, underlying case filing date and subsequent compliance remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "The individual tool operator, underlying case filing date and subsequent compliance remain unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by U.S. District Court, Northern District of California, related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:53:20.502Z",
+        "packet_sha256": "f9fde7fe36bd3663fcbfd9736e558c2f558a532f0023d1d14f0c925ec9162b75"
+      }
+    },
+    "included/AIEL-2026-025": {
+      "baseline_sha256": "7f76a703e676b4472795f7dd8b88ba68a90fbfa3632334246824e2f6ff96ad76",
+      "record_sha256": "5df5385ad088f2316d7182aee178b90f08b409cd14efbddc5b352bb1e8e75cca",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-025/025.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
+          "sha256": "439aace70795948424871a755827d5ff8f01e4c17c9b260404628828bcde8ace",
+          "document_id": "2:24-cv-10761-ODW-AJR",
+          "document_title": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
+          "issuing_body": "U.S. District Court, Central District of California",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2026-04-28.",
+          "locator": "ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+          "excerpt": "28     Notably, Gabriel raised this issue only after Ogilvie noted in his reply brief that In re Shubert was",
+          "identity_excerpts": [
+            "2:24-cv-10761-ODW-AJR",
+            "Case 2:24-cv-10761-ODW-AJR           Document 46 Filed 04/28/26            Page 1 of 12 Page ID"
+          ],
+          "ai_attribution_excerpt": "11   Gabriel admits to using LexisNexis+, and its drafting feature called Protégé, to draft",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:39.186Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-025/025.pdf",
+            "original_sha256": "9678cabb0520ae74734f87a1c8ee3ffc4f4c20ad48f47259d82eb8bf94c53119"
+          }
+        }
+      },
+      "units": {
+        "field:canonical_source_conflicted": {
+          "before_sha256": "4a7f1ad0f8b9833a66b03a752abbbdfc3baa3c9210b708ab9756f43e4faeed44",
+          "after_sha256": "8b54403a4f61d98fe752d7a3199590ff7acccf98d81ea22b9f3b86fc3fa98199",
+          "candidate_content": "The court found the cited In re Shubert did not exist. The reporter reference led to the unrelated Cause of Action v. FTC.",
+          "reason": "Gabriel did not verify the cited authority and failed to disclose the two additional uses in the Transdev opposition.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 canonical_source_conflicted only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "fa82de66f7aa64dcea2657629fe79bd82c9ccce2abbe6a210b9476e5133beac1",
+          "after_sha256": "b3917a05084f208c1df22c7dac13f3ed609f504b8f891f2b7099c4a040c41eb5",
+          "candidate_content": "Gavril T. Gabriel, counsel for Chaney",
+          "reason": "Limit conduct attribution to the role identified for Gavril T. Gabriel, counsel for Chaney.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 deployer only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "No filing year is established for the challenged submission. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 error_date only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "a731baf1aec444c4075af6cd05f84e7118c660e7ec1cddbb9840a65d0ef58d15",
+          "after_sha256": "0b6272a5d72ade458170222c28e241dd29cd28c53c3c0ca78d0c4f8fb0d02c7c",
+          "candidate_content": "Gabriel reported using LexisNexis+ Protégé to draft portions of his brief. The court identified one citation to In re Shubert in the opposition to Ogilvie’s motion and two in the separate opposition to Transdev’s motion.",
+          "reason": "Gabriel did not verify the cited authority and failed to disclose the two additional uses in the Transdev opposition.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 error_description only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "d9a880051cab038c77ba27750e55ae89528fe789e8c4b5744292e94e23d2dcb7",
+          "after_sha256": "95d958c2bd5ddd8d2e0d66c490d2d68ee8f107e02948243412d4f5ca067bc4ac",
+          "candidate_content": "Court sanctions Gabriel for three uses of a fictitious case and bad faith",
+          "reason": "Gabriel did not verify the cited authority and failed to disclose the two additional uses in the Transdev opposition.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 error_title only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "f5caa47924c05005308c10804a19c01490c02a1f2a29c6236f6b61babcab8eb6",
+          "after_sha256": "d5ccf6e03c27639ee3c628628044621ad59ff72f3bc60565db0320791b15afa4",
+          "candidate_content": "Gabriel did not verify the cited authority and failed to disclose the two additional uses in the Transdev opposition.",
+          "reason": "Gabriel did not verify the cited authority and failed to disclose the two additional uses in the Transdev opposition.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 mitigation_gap only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "4232d117947edfeb80108fde42c48bdbb0f6d6e653f7f88ce2198e739aff7cab",
+          "after_sha256": "264ec0633e25a68266e978abf6aa2fb7695f301b9681b48e17deb5f813eab641",
+          "candidate_content": "The court imposed $500 for the Ogilvie opposition and $1,000 for each of the two additional uses. Further discipline, including contempt and a state bar referral, was conditional on noncompliance.",
+          "reason": "The court found In re Shubert fictitious and found bad faith in Gabriel’s conduct, separately identifying two more uses beyond Ogilvie’s objection.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 notes_on_resolution only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "5c17289b880f7917d22daf0e117507fb0b38d09a08deebf1edc8361c6ea62e75",
+          "after_sha256": "b1e8af13ad705a2cb3a35acb0ac9fda895feb3f491380a56a5bda8cc0c6f98d5",
+          "candidate_content": "Gabriel owed the court $2,500 and had to file proof of payment by May 28, 2026. By May 12 he had to explain his generative AI use and the bad-faith findings in a declaration filed in every Central District of California case in which he appeared and emailed to each other district judge’s chambers.",
+          "reason": "The court found In re Shubert fictitious and found bad faith in Gabriel’s conduct, separately identifying two more uses beyond Ogilvie’s objection.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 reliance_or_harm only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "9b405a067c3e6321ee1a9bd4ca42c690c6b399d144944a7e5684dc717f7e7ab1",
+          "candidate_content": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx), ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+          "reason": "The court records this challenge separately from its findings. Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 allegation_locator only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "1796a65aa16a85b3e3412c530e6ea5c284e674279c5a9c44013db25ec0aa0f34",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
+          "reason": "The court records this challenge separately from its findings. Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 allegation_source only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "2847ee5ed34bcab036453a9054eb559be3ef34dfb54c65bca8c733c3e5f65a3f",
+          "candidate_content": "Ogilvie",
+          "reason": "The court records this challenge separately from its findings. Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 allegation_speaker only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "b9bd9266497c097fa99e5bfc326b967de6482ad93db52868c56908ab81eb4032",
+          "candidate_content": "Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+          "reason": "The court records this challenge separately from its findings. Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 allegation_summary only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Limit conduct attribution to the role identified for Gavril T. Gabriel, counsel for Chaney.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 counsel_role only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "c3aa5b6f4ee944b0337fc543ec0c896446bd024d5a0c6f9c6e277d158e5e11ee",
+          "candidate_content": "The court found In re Shubert fictitious and found bad faith in Gabriel’s conduct, separately identifying two more uses beyond Ogilvie’s objection.",
+          "reason": "The court found In re Shubert fictitious and found bad faith in Gabriel’s conduct, separately identifying two more uses beyond Ogilvie’s objection.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 determination_summary only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "4fb4fde311f610d5e07b2e6bdf9918460ed3ae79043084cad7047e9738247427",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-025-proceeding",
+                "heard_by": [
+                  "u-s-district-court-central-district-of-california"
+                ],
+                "determination_ids": [
+                  "aiel-2026-025-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-025-determination",
+                "issued_by": [
+                  "u-s-district-court-central-district-of-california"
+                ],
+                "issued_date": "2026-04-28",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-025-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "No filing year is established for the challenged submission. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 legal_graph only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "0cfb7bd52bb99af8c2f737e3bf92edafab83854f3a49e5653fb4260c38150a7b",
+          "candidate_content": "Gabriel owed the court $2,500 and had to file proof of payment by May 28, 2026. By May 12 he had to explain his generative AI use and the bad-faith findings in a declaration filed in every Central District of California case in which he appeared and emailed to the chambers of each judge in that district before whom he was not appearing. The order conditioned further disciplinary proceedings, including contempt proceedings and a California State Bar referral, on noncompliance.",
+          "reason": "The court found In re Shubert fictitious and found bad faith in Gabriel’s conduct, separately identifying two more uses beyond Ogilvie’s objection.",
+          "qualifications": {
+            "scope": "AIEL-2026-025 remedy_summary only. ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+            "exceptions": "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified.",
+            "time": "Ruling dated 2026-04-28. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by Ogilvie, related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:53:20.513Z",
+        "packet_sha256": "ca53edd8e774c7f026e8369151c3014a6f3747282d61bd6e3cc468d1b39428bc"
+      }
+    },
+    "included/AIEL-2026-033": {
+      "units": {
+        "field:deployer": {
+          "before_sha256": "76a688306c0a713846b72ed97db7ad018723c75935e97ee6b5f8e36b678374d0",
+          "after_sha256": "2f9ec83350eaa95004571faef2a786441af031786ecb9ceed47df00aa1eaecd6",
+          "candidate_content": "Kenneth A. Mayeaux, counsel for petitioner Amjad Mutie Kattom",
+          "reason": "Align deployer with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 deployer only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "219abb68f6ff4dcc4ba6ef56b74e8e3a7296f0c3eb6c2bd11e5de4925758efed",
+          "candidate_content": "2025-11-18",
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 error_date only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "9631970d8d2148758485b2598dffbd638e94f810677cfa8ef8373a7c955e25ff",
+          "after_sha256": "b848c278598b45b7c3d096d3649615b8ff017fdb201cc11f2b30182c4b604b3b",
+          "candidate_content": "Kenneth Mayeaux filed a temporary restraining order motion and supporting memorandum on November 18, 2025. He acknowledged using ChatGPT to draft the papers and failing to fully verify the authorities.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 error_description only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "3edbfe752e23bf9eacd22cebcdbc3d9462c20657a782399617f3560647150b19",
+          "after_sha256": "482ff6e5ee6b2e1f0f6b7a91a0137bd6f22874a2357951a36367f3f709ded73e",
+          "candidate_content": "Mayeaux acknowledged incomplete verification of the governing law and citations.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 mitigation_gap only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "47d28766982ec54bdc27eee6e0721e1819fc6b50dd98d8ffc9c76cf3dec4029e",
+          "after_sha256": "5b59ad4f78b9358eaf1529a4e66f1fee4a1a8876e2895f23407a6a8ed98caafd",
+          "candidate_content": "The show-cause order cited Rule 11 and 28 U.S.C. § 1927. The court imposed the monetary sanction under Rule 11.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 notes_on_resolution only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "5786c5bb1880b3636fc775d96090b74d2f63569a58318ff77c26f52278e0fbc4",
+          "after_sha256": "0a7ba48a6683d1320ee973b7a04335bb1de7341d5a21196356b1c931590aaadf",
+          "candidate_content": "Mayeaux must personally pay $1,000 to the district court clerk by April 3, 2026 at 5 p.m. His firm may not pay for him.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 reliance_or_harm only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "3d2f2a2ea42a5324eaec9c3473bf5b56d877cae4c952e557d3dbd917ad16538a",
+          "candidate_content": "Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Western District of Louisiana and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 allegation_locator only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "7e0fd72ebc2be531b63e3b388c90412878110ba7f74f475ff461f2f8ffc38dd3",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Western District of Louisiana and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 allegation_source only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "dcf68fb56328c976d1c0c6fcffdbe266ab97c5d566fec526440774fadd215acf",
+          "candidate_content": "U.S. District Court, Western District of Louisiana",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Western District of Louisiana and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 allegation_speaker only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "17c836c9cb5bc82e8cb07867acd7e9c5642849bed4c31c07b0bdeba7b8af5a3a",
+          "candidate_content": "The court charged Kenneth Mayeaux with filing unchecked authorities, including incorrect quotations and nonexistent cases, in a temporary restraining order motion and supporting memorandum.",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Western District of Louisiana and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 allegation_summary only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "bc63552de8a6b3d05f0ad144a93e39d72fc2df730dd2040a84cb58f9dac6bb84",
+          "candidate_content": "petitioner counsel",
+          "reason": "Align counsel_role with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 counsel_role only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "7124623873096a13eef00be5264eadc617de11b9b94fef97d738daa8dcf90fe6",
+          "candidate_content": "The court found that Mayeaux violated Rule 11 by submitting unverified, fictitious authority.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 determination_summary only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "f71b390d91ff5a7a3fda5f804913bfd0c715407d21b83f88f1bd04e3ac89771e",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-033-proceeding",
+                "heard_by": [
+                  "u-s-district-court-western-district-of-louisiana"
+                ],
+                "determination_ids": [
+                  "aiel-2026-033-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-033-determination",
+                "issued_by": [
+                  "u-s-district-court-western-district-of-louisiana"
+                ],
+                "issued_date": "2026-03-06",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-033-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 legal_graph only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "0a7ba48a6683d1320ee973b7a04335bb1de7341d5a21196356b1c931590aaadf",
+          "candidate_content": "Mayeaux must personally pay $1,000 to the district court clerk by April 3, 2026 at 5 p.m. His firm may not pay for him.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-033 remedy_summary only. Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+            "exceptions": "The order does not establish payment or the date the underlying case began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-033/order.txt",
+          "sha256": "3515633f32f3d7114ef2e5ebd6812918a594d26e3f41e5396b9261f37ba31312",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-033/order.pdf",
+            "sha256": "bce0f4daa338a474403f52440942dcfe759d5a504a30fab83b076a74cf86eb1f"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
+          "document_id": "1:25-cv-01497-JE-JPM, Document 28",
+          "document_title": "Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.)",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Western District of Louisiana",
+          "version": "Court-stamped public copy",
+          "locator": "Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+          "excerpt": "Mayeaux cited several incorrect quotations and to cases that did not exist.",
+          "identity_excerpts": [
+            "1:25-cv-01497-JE-JPM",
+            "Document 28"
+          ],
+          "ai_attribution_excerpt": "Mayeaux used ChatGPT",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The order does not establish payment or the date the underlying case began."
+      ],
+      "baseline_sha256": "a3c442024be144b8583de48904baa8a12fd86bb6f427087475ef22eef385467e",
+      "record_sha256": "0935d62f6ae2498f9d5b54e9486a7e4c3d7b22f3383fc73373cf317a5c5b3b3c",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.).",
+        "reviewed_at": "2026-12-29T05:53:10.418Z",
+        "packet_sha256": "6eaff164b8b0fdcd543edf5724a65204daf8c731ccc4916a55cc3ca88b462607"
+      }
+    },
+    "included/AIEL-2026-041": {
+      "units": {
+        "field:canonical_source_conflicted": {
+          "before_sha256": "bf5f4ff2d121ee9e15cd31a21df8b87cdafdb150f276a7fb547558a6632e7b82",
+          "after_sha256": "c8c8be7da4821450f4c6ba8fa132e3009c6c76fe18e804d8e1ab9fba52d9281a",
+          "candidate_content": "Rule 23 and OConner did not establish the proposition about hearsay asserted in the July 8 letter.",
+          "reason": "Align canonical_source_conflicted with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 canonical_source_conflicted only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "d6db7e7b35508dd4ecc227166314f65b2814835727493edd0e624552c525d85a",
+          "candidate_content": "2025-07-08",
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 error_date only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "e935d56fbe1a7797a41928029a78480e0c9f709bf3901e600eaa9d885c407ef1",
+          "after_sha256": "a462cf9f98998207133324dd666eba025fe0f82dd14b791f1c1cdf4406bb5b22",
+          "candidate_content": "Defense counsel acknowledged using a LexisNexis AI tool to help prepare multiple submissions and failing to check them for accuracy. The court identified irrelevant and invented citations. The July 8, 2025 letter was one affected submission.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 error_description only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_title": {
+          "before_sha256": "d943e6f5fbd1bca8c3947736dbcb77f38113644d90d7ec5ad8d337194b82bfb6",
+          "after_sha256": "500ea061bcc0180273e3c2db13002ae17f90ff47604ff9babcebbc2805c7ec7d",
+          "candidate_content": "Southern District of New York orders defense counsel to pay $1,710 in fees and a $1,000 penalty over improper authority",
+          "reason": "Align error_title with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 error_title only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "52c93af6fa7cc001f30b80b2378ab125a27f342968ef2ae3363589408dcce9cf",
+          "after_sha256": "88a9ac2290a1f236e9d8f2003aa53a75a01d31ac8559c8ab5f7ab06c9066444d",
+          "candidate_content": "Defense counsel did not check the AI-assisted submissions for correctness and delayed seeking to replace the defective filings.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 mitigation_gap only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "b7fdd883a66406c3bf6ae8650052ece46f6b41da31d19a2dd166db95611939f7",
+          "after_sha256": "3afae0ba320c3ee97c276edee56c65a5824383ab29975e8ce4603b8ed9c1a153",
+          "candidate_content": "The opinion addresses counsel’s bad faith under its inherent-power and 28 U.S.C. § 1927 analysis. It imposed a separate deterrent penalty. The Rule 37 discovery issues led to separate awards against defendants of $46,980 in fees and $781.88 in costs for Class Counsel.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 notes_on_resolution only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:public_matter_type": {
+          "before_sha256": "87f4d5bbe4350b105af7ac88e157982e6fb7114a045121b613d4dc9253a8c01b",
+          "after_sha256": "50d597ed6d9d856af4152912e6a1130d0532a2660feed7bcea2187cef3edb297",
+          "candidate_content": "sanctions for improper authority and separate discovery conduct",
+          "reason": "Align public_matter_type with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 public_matter_type only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "5052bd53c44d4fdb1283028d55013db6c11d10032be7a050838e4fc1fe74bd69",
+          "after_sha256": "6390161539ecbed3867ecb7b1d3354d38339bbfb414a1f2bbc1126cdfe5c729d",
+          "candidate_content": "Defense counsel must reimburse Class Counsel $1,710 for responding to improper authority and pay a separate $1,000 penalty to the district court clerk by check or money order within 30 days.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 reliance_or_harm only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "e214027a9e4b4ad0118d95d15c81a1e17e3ce7aba267feb52bd3593546e95e6d",
+          "candidate_content": "Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+          "reason": "Attribute the specific predecision challenge to Plaintiffs in Chakma v. Sushi Katsuei and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 allegation_locator only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "53e1bad143118893170f0deddd6eaba48f08d9e9ed5a7cfc0b14822fc4d5653a",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
+          "reason": "Attribute the specific predecision challenge to Plaintiffs in Chakma v. Sushi Katsuei and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 allegation_source only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "e3df4ddc12ee5f0f248ffa4b5877ba344ad109f327faccfcda9306d28fcc8c37",
+          "candidate_content": "Plaintiffs in Chakma v. Sushi Katsuei",
+          "reason": "Attribute the specific predecision challenge to Plaintiffs in Chakma v. Sushi Katsuei and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 allegation_speaker only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "cf263f60372d81243b014cf361aaf9de65006c6fd367a84bcbe5b489e0384ca2",
+          "candidate_content": "On July 15, 2025, plaintiffs alerted the court to fabricated legal authority in at least two defense submissions, including a July 8 letter about interference with class notice.",
+          "reason": "Attribute the specific predecision challenge to Plaintiffs in Chakma v. Sushi Katsuei and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 allegation_summary only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1fa6f714e91b250f1458432d1f8a2f2afad4685e8cf0cbc46c5d3aa2c56b2450",
+          "candidate_content": "defense counsel",
+          "reason": "Align counsel_role with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 counsel_role only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "492196f815a2afcd402a595661d6380c62d0fad13a7ff0e95520008b3c20e8ee",
+          "candidate_content": "The court found bad faith in defense counsel’s use of generative AI without the necessary checks and sanctioned counsel for submitting false and misapplied authority.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 determination_summary only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "700bc5c8f70356d7427d2f6cd5d23977bc4f18379a43e3f02ff79b2c3afb19ed",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-041-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "determination_ids": [
+                  "aiel-2026-041-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-041-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "issued_date": "2026-05-19",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-041-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 legal_graph only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "6390161539ecbed3867ecb7b1d3354d38339bbfb414a1f2bbc1126cdfe5c729d",
+          "candidate_content": "Defense counsel must reimburse Class Counsel $1,710 for responding to improper authority and pay a separate $1,000 penalty to the district court clerk by check or money order within 30 days.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-041 remedy_summary only. Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+            "exceptions": "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-041/order.txt",
+          "sha256": "fbfdaa5f00302d295f99e441b8e7c726e5830787cfbab11ab1eea5938919af94",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-041/order.pdf",
+            "sha256": "da38baf109fd931b3ed554b3564b59643064dbca38664384bb2517d4d7d340af"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
+          "document_id": "1:23-cv-07804-KPF, Document 142",
+          "document_title": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Southern District of New York",
+          "version": "Court-stamped public copy",
+          "locator": "Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+          "excerpt": "Defendants had fabricated legal authority in at least two",
+          "identity_excerpts": [
+            "1:23-cv-07804-KPF",
+            "Document 142"
+          ],
+          "ai_attribution_excerpt": "LexisNexis’s AI tool to help construct multiple submissions",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified."
+      ],
+      "baseline_sha256": "40610c8c9a40423563de762f0fed199ea444708b4ff45c8060feadb70c0cbccd",
+      "record_sha256": "770467ab8dc76589061457ab88544b616bff97fecd3d54d0f110fc87c03f8c7b",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.).",
+        "reviewed_at": "2026-12-29T05:53:10.434Z",
+        "packet_sha256": "9f44e4a4e3d2caf2d95c1a38796a24b01a992b7f3be5440868d145a5ce2691c1"
+      }
+    },
+    "included/AIEL-2026-046": {
+      "evidence": {
+        "0460": {
+          "path": "data/admission/raw/aiel-2026-046/0460.txt",
+          "sha256": "3b040c04fe73108895a4575efcd6e0e972aebc78b1f29cf48673abe933f98803",
+          "official_url": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
+          "document_id": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+          "document_title": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
+          "issuing_body": "U.S. District Court, Eastern District of Pennsylvania",
+          "document_type": "order",
+          "version": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+          "locator": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+          "excerpt": "flagged one quotation presented",
+          "identity_excerpts": [
+            "Case 2:25-cv-05135-MAK            Document 42        Filed 01/26/26      Page 1 of 21",
+            "IN THE UNITED STATES DISTRICT COURT"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-046/0460.pdf",
+            "sha256": "a726f83ad1227cffd8ea607924d1e037c185c629c432f34094d0ca4b3bc58016"
+          },
+          "ai_attribution_excerpt": "used Lexis+ AI and LexisNexis"
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "d67e63b56250fa1585f82b7c785e9a5a81774375269c115ebf5cfc92203c3546",
+          "candidate_content": "Lifetime Well LLC",
+          "reason": "Attribute the narrow challenge independently of relief to Lifetime Well LLC.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "c59aab12ca21221b5b907764380486452e1bc567cfacd7d715d4d360f94fe08d",
+          "candidate_content": "According to Anderson, Lifetime Well objected in its opposition to one false citation in IBSpot.com’s November 4, 2025 motion to dismiss. The quoted language was missing from the cited opinion.",
+          "reason": "Attribute the narrow challenge independently of relief to Lifetime Well LLC.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "b18de5143a4e18a6331ab97ba5bcbcf7e261826d25838bbc30381c796353be1c",
+          "candidate_content": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
+          "reason": "Attribute the narrow challenge independently of relief to Lifetime Well LLC.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "3db4f0f72b8b4edaa5ac9cebf32d70ed92f0720ccbc476b3f98076f58ce7d9cf",
+          "candidate_content": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.), ECF 42, January 26, 2026, pages 3–6 and 12–17",
+          "reason": "Attribute the narrow challenge independently of relief to Lifetime Well LLC.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "0b76835f8c5cd06965af80d43ff6ef02e737d1636857c91075b29fc1c2e73dbf",
+          "candidate_content": "joint counsel",
+          "reason": "Keep the supported actor, event and verification scope for counsel_role distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "f1658e903f2147b53ede25be723e467b4d5f7399dc171a79035d5d00cd5ef111",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-046-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-pennsylvania"
+                ],
+                "determination_ids": [
+                  "aiel-2026-046-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-046-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-pennsylvania"
+                ],
+                "issued_date": "2026-01-26",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-046-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "c8bfce9a567079651f3af9b441ee2ea8fd50f2ff878db2f6b630ddf4c8fb4a0a",
+          "after_sha256": "1625ae905e30fc15ffad7c81573b6a3bf14dd8fc4624fb9571d1b93f8c2ce641",
+          "candidate_content": "Lifetime Well challenges one citation in IBSpot.com’s motion and court sanctions both signing lawyers",
+          "reason": "Keep the supported actor, event and verification scope for error_title distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "8be422256c8cbf944823b801711bfd811554608e60ff676195fc3221432cc9c4",
+          "after_sha256": "ad5f57e459aabc9a5baed040c5a9a0a0417a0677aa1e882015a58753125e76d8",
+          "candidate_content": "Yen-Yi Anderson and Jeffrey J. Goldin (signers for IBSpot.com, research by a law clerk)",
+          "reason": "Keep the supported actor, event and verification scope for deployer distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "09408defb4caff52aa3413cda6c4ec014d03c062f2bbe11936bde8aae2a154c3",
+          "after_sha256": "7efed36b067ce5161c65bdd923104f34351b14abcb845c9d1e9316b7633b98f2",
+          "candidate_content": "Lexis+ AI and LexisNexis Protégé (research tools reported by Anderson)",
+          "reason": "Keep the supported actor, event and verification scope for ai_system_name distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "de0adc941979d4fcc7ffae8dcfe8e79b09387e99dc966a4843809ed41fddd4a9",
+          "candidate_content": "2025-11-04",
+          "reason": "Keep the supported actor, event and verification scope for error_date distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "e79388a46a1e2fbc4d6f61b747f189e6aa25999f76d868b8a80a37b01a68f8b3",
+          "after_sha256": "98e747751f8e4e68c3f0c461c9a2f7099b2bfca6a22ec613e003cc2a3e5f8e69",
+          "candidate_content": "Lifetime Well flagged one quotation in its November 18 opposition. The court separately identified eight citation defects in IBSpot.com’s motion. Anderson reported that a law clerk used Lexis+ AI and LexisNexis Protégé and that detectors flagged the clerk’s later explanations as AI-generated.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "b012d2dd0a96fdae71b70e71d69da1ebfd0991d28f8867fa188deae9c05fb230",
+          "after_sha256": "6a5af51effba9af8550da28300e104019cac663beef3df6da52f872fb301d3ec",
+          "candidate_content": "The court identified unsupported propositions, inapposite jurisdictions and inaccurate quotations. Lifetime Well identified one quotation absent from the cited opinion.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "ff5c442373fdea44d4a49b2c4d3738141b9c3d0c94b8f7d17b8d55a44e7bb87a",
+          "after_sha256": "34d65950b94120efd2a46440a75eb4b14e1a45129971e7e0a429f2ff36852f55",
+          "candidate_content": "Anderson relied on a clerk’s assurances and Goldin filed the motion without checking the authorities. Neither signer performed the independent verification required by Rule 11.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "4f2e71239b5eb3436796a92117c5ba65d19ef8539e703b5f7a6924cf41d5ddda",
+          "candidate_content": "The court confirmed the missing quotation and found that Anderson and Goldin violated Rule 11 by signing and filing the defective motion without verifying its authorities.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "8919aec9d565ff2f4390e293500016bbf817bdf792c609911c29fa54c87f6b01",
+          "candidate_content": "Anderson must personally pay $4,000 to the City Bar Justice Center’s Neighborhood Entrepreneur Law Project. She must send its director a cover letter with payment, the order, memorandum and firm AI policy, request sharing with members’ attorneys and paraprofessionals, and show copies with attachments to all counsel and presiding judges in the two other affected matters. Goldin must send the order, memorandum and his AI policy to the Philadelphia Intellectual Property Lawyers Association president with a letter conveying the court’s request to share them at the next membership meeting. Goldin received no fine. The court declined disciplinary referrals.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "32bfc80b798cb16908e640d6f33c1abe060fae2f23b52b2fb9f12391c4d53fec",
+          "after_sha256": "8919aec9d565ff2f4390e293500016bbf817bdf792c609911c29fa54c87f6b01",
+          "candidate_content": "Anderson must personally pay $4,000 to the City Bar Justice Center’s Neighborhood Entrepreneur Law Project. She must send its director a cover letter with payment, the order, memorandum and firm AI policy, request sharing with members’ attorneys and paraprofessionals, and show copies with attachments to all counsel and presiding judges in the two other affected matters. Goldin must send the order, memorandum and his AI policy to the Philadelphia Intellectual Property Lawyers Association president with a letter conveying the court’s request to share them at the next membership meeting. Goldin received no fine. The court declined disciplinary referrals.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "8e4f2866071f9ca2d0066269ecd2a7079f444485347c36aa7320eae5e4be3462",
+          "after_sha256": "8919aec9d565ff2f4390e293500016bbf817bdf792c609911c29fa54c87f6b01",
+          "candidate_content": "Anderson must personally pay $4,000 to the City Bar Justice Center’s Neighborhood Entrepreneur Law Project. She must send its director a cover letter with payment, the order, memorandum and firm AI policy, request sharing with members’ attorneys and paraprofessionals, and show copies with attachments to all counsel and presiding judges in the two other affected matters. Goldin must send the order, memorandum and his AI policy to the Philadelphia Intellectual Property Lawyers Association president with a letter conveying the court’s request to share them at the next membership meeting. Goldin received no fine. The court declined disciplinary referrals.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 42, January 26, 2026, pages 3–6 and 12–17",
+            "exceptions": "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0460"
+          ]
+        }
+      },
+      "unresolved": [
+        "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified."
+      ],
+      "baseline_sha256": "b0bb2e5cc10b337b2051554ca6ce9d58d4ccf68ad7323aab5d527dda95067759",
+      "record_sha256": "872d9a73f3d7d0ea0090480dd11e242206d43be499c55d21c667338bac333ac1",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-046 changed fields only. ECF 42, January 26, 2026, pages 3–6 and 12–17",
+        "reviewed_at": "2026-12-29T05:53:05Z",
+        "packet_sha256": "2948b028279c77fd5b44972d6b5d9ad0d22aabd246b539019a1115c2acbca00b"
+      }
     }
   }
 }

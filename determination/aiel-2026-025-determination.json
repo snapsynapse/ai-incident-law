@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-025-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found In re Shubert fictitious and found bad faith in Gabriel’s conduct, separately identifying two more uses beyond Ogilvie’s objection.",
+  "issued_date": "2026-04-28",
   "remedy": {
     "status": "sanctioned",
-    "notes": "$2,500 total ($500 + $1,000 + $1,000) for bad faith; ordered to file a disclosure declaration in every Central District of California case in which he appears."
+    "notes": "Gabriel owed the court $2,500 and had to file proof of payment by May 28, 2026. By May 12 he had to explain his generative AI use and the bad-faith findings in a declaration filed in every Central District of California case in which he appeared and emailed to the chambers of each judge in that district before whom he was not appearing. The order conditioned further disciplinary proceedings, including contempt proceedings and a California State Bar referral, on noncompliance."
   },
-  "notes": "$2,500 total ($500 + $1,000 + $1,000) for bad faith; ordered to file a disclosure declaration in every Central District of California case in which he appears.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
   "source_locator": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-025",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

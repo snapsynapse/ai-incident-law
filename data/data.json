@@ -1335,25 +1335,25 @@
         },
         {
           "error_id": "AIEL-2026-024",
-          "error_title": "Supervising attorney sanctioned over associate’s AI fake citation (CoCounsel)",
-          "ai_system_name": "Westlaw CoCounsel",
-          "deployer": "Webb Law Group, APC (Lenden Webb, supervising attorney)",
+          "error_title": "Court sanctions Webb for supervision and response failures after defective discovery letter",
+          "ai_system_name": "CoCounsel (firm use reported, operator undetermined)",
+          "deployer": "Katherine Cervantes (signer) and Lenden Webb (supervisor), counsel for Hill",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "A magistrate judge sanctioned supervising attorney Lenden Webb after his firm filed a discovery letter brief containing a nonexistent case (South Pointe Wholesale v. Vilardi) and a misrepresented holding, \"caused in part by use of AI.\" The associate had used Westlaw CoCounsel. Webb was admonished and personally sanctioned for failure to supervise and failure to obey court orders.",
-          "canonical_source_conflicted": "Genuine case law; duties of candor and supervision (Cal. Rules of Prof. Conduct 5.1)",
-          "mitigation_gap": "No supervision of associate’s AI use; firm relied on a vendor representation that CoCounsel could not produce hallucinations.",
-          "reliance_or_harm": "Fake citation submitted to the court; judicial resources expended across multiple show-cause orders.",
+          "error_description": "Cervantes signed the July 21, 2025 letter. The court attributed the defects partly to AI and also to inadequate care and supervision. Webb failed to respond as required. The court addressed Cervantes separately.",
+          "canonical_source_conflicted": "The court challenged the nonexistent South Pointe Wholesale citation and the account of the holding in Mir.",
+          "mitigation_gap": "Webb accepted responsibility for inadequate supervision. His firm’s use of CoCounsel does not identify the operator for the letter.",
+          "reliance_or_harm": "Webb personally owed the court clerk $1,001 by May 22, 2026 with a copy of the order. He had to circulate ECF 129, 177, 178, 228 and 230 to firm attorneys and paralegals and certify within 10 days of completion. Within six months he had to complete at least four live in-person hours from California Bar-approved providers, at least two each on supervision and ethical AI use, then file a sworn declaration with attendance certificates within 10 days. He had to distribute each course’s materials to attorneys, paralegals and law clerks within 10 business days of completion and certify under oath within 10 days of final circulation.",
           "public_matter_type": "sanctions order",
           "public_matter_name": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, Northern District of California",
           "filing_date": "2026-04-28",
-          "error_date": "2025",
+          "error_date": "2025-07-21",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
           "secondary_source_links": "",
           "confidence_score": "high",
-          "notes_on_resolution": "$1,001 personal sanction + 4 hours CLE + circulation/certification requirements; associate Katherine Cervantes was separately sanctioned (Dkt. 161). Caption shares the name \"Workday\" with AIEL-2025-018 (Mobley) but is unrelated to the hiring-tool matter — here Workday is merely the opposing party and the AI misconduct is by plaintiff’s counsel.",
+          "notes_on_resolution": "The court retained jurisdiction pending compliance. The personal payment could not be made by the firm.",
           "tags": "hallucinated-citations; attorney-discipline; supervision; westlaw-cocounsel; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -1361,29 +1361,62 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-024-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-california"
+                ],
+                "determination_ids": [
+                  "aiel-2026-024-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-024-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-california"
+                ],
+                "issued_date": "2026-04-28",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-024-allegation"
+                ]
+              }
+            ]
+          },
+          "allegation_speaker": "U.S. District Court, Northern District of California",
+          "allegation_summary": "The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
+          "allegation_locator": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK, ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
+          "counsel_role": "joint counsel",
+          "determination_summary": "The court found defects in the letter and sanctioned Webb for supervisory and response failures. ECF 230 concerns Webb, while ECF 161 separately addressed Cervantes.",
+          "remedy_summary": "Webb personally owed the court clerk $1,001 by May 22, 2026 with a copy of the order. He had to circulate ECF 129, 177, 178, 228 and 230 to firm attorneys and paralegals and certify within 10 days of completion. Within six months he had to complete at least four live in-person hours from California Bar-approved providers, at least two each on supervision and ethical AI use, then file a sworn declaration with attendance certificates within 10 days. He had to distribute each course’s materials to attorneys, paralegals and law clerks within 10 business days of completion and certify under oath within 10 days of final circulation."
         },
         {
           "error_id": "AIEL-2026-025",
-          "error_title": "Plaintiff counsel sanctioned $2,500 for LexisNexis Protégé-hallucinated citations",
+          "error_title": "Court sanctions Gabriel for three uses of a fictitious case and bad faith",
           "ai_system_name": "LexisNexis+ (Protégé)",
-          "deployer": "Gavril T. Gabriel (plaintiff’s counsel)",
+          "deployer": "Gavril T. Gabriel, counsel for Chaney",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "A district judge sanctioned plaintiff’s counsel Gavril T. Gabriel for citing a fabricated case (\"In re Shubert, 799 F.3d 1124\") three times across summary-judgment oppositions. Gabriel admitted using LexisNexis+ and its drafting feature Protégé. The court found bad faith, compounded by attempts to bury and minimize the misconduct.",
-          "canonical_source_conflicted": "Genuine case law",
-          "mitigation_gap": "No verification of AI-generated citations; concealment of AI use until ordered to disclose.",
-          "reliance_or_harm": "Fabricated authority cited three times; bad-faith conduct found.",
+          "error_description": "Gabriel reported using LexisNexis+ Protégé to draft portions of his brief. The court identified one citation to In re Shubert in the opposition to Ogilvie’s motion and two in the separate opposition to Transdev’s motion.",
+          "canonical_source_conflicted": "The court found the cited In re Shubert did not exist. The reporter reference led to the unrelated Cause of Action v. FTC.",
+          "mitigation_gap": "Gabriel did not verify the cited authority and failed to disclose the two additional uses in the Transdev opposition.",
+          "reliance_or_harm": "Gabriel owed the court $2,500 and had to file proof of payment by May 28, 2026. By May 12 he had to explain his generative AI use and the bad-faith findings in a declaration filed in every Central District of California case in which he appeared and emailed to each other district judge’s chambers.",
           "public_matter_type": "sanctions order",
           "public_matter_name": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, Central District of California",
           "filing_date": "2026-04-28",
-          "error_date": "2026",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
           "secondary_source_links": "",
           "confidence_score": "high",
-          "notes_on_resolution": "$2,500 total ($500 + $1,000 + $1,000) for bad faith; ordered to file a disclosure declaration in every Central District of California case in which he appears.",
+          "notes_on_resolution": "The court imposed $500 for the Ogilvie opposition and $1,000 for each of the two additional uses. Further discipline, including contempt and a state bar referral, was conditional on noncompliance.",
           "tags": "hallucinated-citations; attorney-discipline; lexisnexis-protege; bad-faith; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -1391,7 +1424,41 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-025-proceeding",
+                "heard_by": [
+                  "u-s-district-court-central-district-of-california"
+                ],
+                "determination_ids": [
+                  "aiel-2026-025-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-025-determination",
+                "issued_by": [
+                  "u-s-district-court-central-district-of-california"
+                ],
+                "issued_date": "2026-04-28",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-025-allegation"
+                ]
+              }
+            ]
+          },
+          "allegation_speaker": "Ogilvie",
+          "allegation_summary": "Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
+          "allegation_locator": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx), ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
+          "counsel_role": "plaintiff counsel",
+          "determination_summary": "The court found In re Shubert fictitious and found bad faith in Gabriel’s conduct, separately identifying two more uses beyond Ogilvie’s objection.",
+          "remedy_summary": "Gabriel owed the court $2,500 and had to file proof of payment by May 28, 2026. By May 12 he had to explain his generative AI use and the bad-faith findings in a declaration filed in every Central District of California case in which he appeared and emailed to the chambers of each judge in that district before whom he was not appearing. The order conditioned further disciplinary proceedings, including contempt proceedings and a California State Bar referral, on noncompliance."
         },
         {
           "error_id": "AIEL-2026-026",
@@ -1711,23 +1778,23 @@
           "error_id": "AIEL-2026-033",
           "error_title": "Louisiana attorney sanctioned $1,000 for ChatGPT-fabricated citations",
           "ai_system_name": "ChatGPT (named; admitted)",
-          "deployer": "Kenneth A. Mayeaux (Mayeaux & Associates)",
+          "deployer": "Kenneth A. Mayeaux, counsel for petitioner Amjad Mutie Kattom",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Attorney Kenneth A. Mayeaux used ChatGPT to draft a memorandum in support of a habeas petition and submitted it without verifying the citations. The memorandum contained hallucinated case law. Mayeaux admitted both using ChatGPT and failing to vet the citations before filing. The court sanctioned him $1,000 personally under Fed. R. Civ. P. 11 and 28 U.S.C. § 1927.",
+          "error_description": "Kenneth Mayeaux filed a temporary restraining order motion and supporting memorandum on November 18, 2025. He acknowledged using ChatGPT to draft the papers and failing to fully verify the authorities.",
           "canonical_source_conflicted": "Genuine federal immigration/habeas caselaw; Fed. R. Civ. P. 11",
-          "mitigation_gap": "Attorney used ChatGPT to draft legal memoranda and filed without any citation verification.",
-          "reliance_or_harm": "$1,000 personal sanction against counsel; false citations submitted in habeas proceedings.",
+          "mitigation_gap": "Mayeaux acknowledged incomplete verification of the governing law and citations.",
+          "reliance_or_harm": "Mayeaux must personally pay $1,000 to the district court clerk by April 3, 2026 at 5 p.m. His firm may not pay for him.",
           "public_matter_type": "sanctions order (Rule 11)",
           "public_matter_name": "Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.)",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, Western District of Louisiana",
           "filing_date": "2026-03-06",
-          "error_date": "2026",
+          "error_date": "2025-11-18",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
           "secondary_source_links": "",
           "confidence_score": "high",
-          "notes_on_resolution": "$1,000 personal sanction (2026 WL 637419); attorney admitted ChatGPT use and failure to verify.",
+          "notes_on_resolution": "The show-cause order cited Rule 11 and 28 U.S.C. § 1927. The court imposed the monetary sanction under Rule 11.",
           "tags": "hallucinated-citations; attorney-discipline; admitted-ai; chatgpt; habeas; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -1735,7 +1802,42 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "U.S. District Court, Western District of Louisiana",
+          "allegation_summary": "The court charged Kenneth Mayeaux with filing unchecked authorities, including incorrect quotations and nonexistent cases, in a temporary restraining order motion and supporting memorandum.",
+          "allegation_locator": "Kattom v. Bondi, ECF 28, March 6, 2026, pages 1–4, recounting ECF 14 on page 1",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
+          "determination_summary": "The court found that Mayeaux violated Rule 11 by submitting unverified, fictitious authority.",
+          "remedy_summary": "Mayeaux must personally pay $1,000 to the district court clerk by April 3, 2026 at 5 p.m. His firm may not pay for him.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-033-proceeding",
+                "heard_by": [
+                  "u-s-district-court-western-district-of-louisiana"
+                ],
+                "determination_ids": [
+                  "aiel-2026-033-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-033-determination",
+                "issued_by": [
+                  "u-s-district-court-western-district-of-louisiana"
+                ],
+                "issued_date": "2026-03-06",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-033-allegation"
+                ]
+              }
+            ]
+          },
+          "counsel_role": "petitioner counsel"
         },
         {
           "error_id": "AIEL-2026-034",
@@ -1955,25 +2057,25 @@
         },
         {
           "error_id": "AIEL-2026-041",
-          "error_title": "S.D.N.Y. defense counsel sanctioned $2,710 for LexisNexis AI-hallucinated citations",
+          "error_title": "Southern District of New York orders defense counsel to pay $1,710 in fees and a $1,000 penalty over improper authority",
           "ai_system_name": "LexisNexis AI tool (named; admitted)",
           "deployer": "Defense Counsel for Sushi Katsuei (unnamed in opinion)",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Defense counsel in a wage-and-hour class action admitted using LexisNexis's AI tool to help construct submissions without reviewing them for correctness, resulting in AI-hallucinated citations. The court imposed $1,710 in attorneys' fees (AI-authority-related) and a $1,000 monetary penalty on defense counsel under Rule 37, 28 U.S.C. § 1927, and inherent powers. A separate $46,980 discovery sanction was also imposed on defendants for unrelated witness-declaration misconduct.",
-          "canonical_source_conflicted": "Genuine federal employment/wage-and-hour caselaw; court submission standards",
-          "mitigation_gap": "Counsel used LexisNexis AI to draft court submissions without reviewing AI output for accuracy before filing.",
-          "reliance_or_harm": "$1,710 AI-attributable attorneys' fees + $1,000 monetary penalty = $2,710 on defense counsel; fabricated citations submitted in class-action proceedings.",
-          "public_matter_type": "sanctions order (Rule 37 / inherent power)",
+          "error_description": "Defense counsel acknowledged using a LexisNexis AI tool to help prepare multiple submissions and failing to check them for accuracy. The court identified irrelevant and invented citations. The July 8, 2025 letter was one affected submission.",
+          "canonical_source_conflicted": "Rule 23 and OConner did not establish the proposition about hearsay asserted in the July 8 letter.",
+          "mitigation_gap": "Defense counsel did not check the AI-assisted submissions for correctness and delayed seeking to replace the defective filings.",
+          "reliance_or_harm": "Defense counsel must reimburse Class Counsel $1,710 for responding to improper authority and pay a separate $1,000 penalty to the district court clerk by check or money order within 30 days.",
+          "public_matter_type": "sanctions for improper authority and separate discovery conduct",
           "public_matter_name": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, Southern District of New York",
           "filing_date": "2026-05-19",
-          "error_date": "2026",
+          "error_date": "2025-07-08",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
           "secondary_source_links": "",
           "confidence_score": "high",
-          "notes_on_resolution": "AI-attributable sanction $2,710 ($1,710 fees + $1,000 penalty); LexisNexis AI confirmed by counsel admission and court finding. Separate $46,980 discovery sanction not AI-related.",
+          "notes_on_resolution": "The opinion addresses counsel’s bad faith under its inherent-power and 28 U.S.C. § 1927 analysis. It imposed a separate deterrent penalty. The Rule 37 discovery issues led to separate awards against defendants of $46,980 in fees and $781.88 in costs for Class Counsel.",
           "tags": "hallucinated-citations; attorney-discipline; admitted-ai; court-finding; lexisnexis-ai; wage-and-hour; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -1981,7 +2083,42 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "Plaintiffs in Chakma v. Sushi Katsuei",
+          "allegation_summary": "On July 15, 2025, plaintiffs alerted the court to fabricated legal authority in at least two defense submissions, including a July 8 letter about interference with class notice.",
+          "allegation_locator": "Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
+          "determination_summary": "The court found bad faith in defense counsel’s use of generative AI without the necessary checks and sanctioned counsel for submitting false and misapplied authority.",
+          "remedy_summary": "Defense counsel must reimburse Class Counsel $1,710 for responding to improper authority and pay a separate $1,000 penalty to the district court clerk by check or money order within 30 days.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-041-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "determination_ids": [
+                  "aiel-2026-041-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-041-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "issued_date": "2026-05-19",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-041-allegation"
+                ]
+              }
+            ]
+          },
+          "counsel_role": "defense counsel"
         },
         {
           "error_id": "AIEL-2026-042",
@@ -2140,25 +2277,25 @@
         },
         {
           "error_id": "AIEL-2026-046",
-          "error_title": "E.D. Pennsylvania attorney sanctioned $4,000 for Lexis+ AI / LexisNexis Protégé hallucinated citations",
-          "ai_system_name": "Lexis+ AI and LexisNexis Protégé (named; court-found via firm's sworn account)",
-          "deployer": "Attorney Anderson (Anderson and Associates, specially admitted NY co-counsel)",
+          "error_title": "Lifetime Well challenges one citation in IBSpot.com’s motion and court sanctions both signing lawyers",
+          "ai_system_name": "Lexis+ AI and LexisNexis Protégé (research tools reported by Anderson)",
+          "deployer": "Yen-Yi Anderson and Jeffrey J. Goldin (signers for IBSpot.com, research by a law clerk)",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "An unnamed law clerk used Lexis+ AI and LexisNexis Protégé to research a filing, generating at least eight false case citation hallucinations. Supervising attorney Anderson signed the brief without verifying the AI output. The court found both co-counsel violated Rule 11 but imposed the $4,000 monetary sanction only on Anderson, crediting the firm's sworn account of the law clerk's AI tool use without rejecting the LexisNexis attribution.",
-          "canonical_source_conflicted": "Eight non-existent federal case citations; Fed. R. Civ. P. 11",
-          "mitigation_gap": "Supervising attorney failed to verify AI-generated research before signing and filing; AI detectors flagged the case explanations as 100% AI-generated.",
-          "reliance_or_harm": "$4,000 Rule 11 sanction on supervising attorney; local co-counsel found to have violated Rule 11 but not fined.",
+          "error_description": "Lifetime Well flagged one quotation in its November 18 opposition. The court separately identified eight citation defects in IBSpot.com’s motion. Anderson reported that a law clerk used Lexis+ AI and LexisNexis Protégé and that detectors flagged the clerk’s later explanations as AI-generated.",
+          "canonical_source_conflicted": "The court identified unsupported propositions, inapposite jurisdictions and inaccurate quotations. Lifetime Well identified one quotation absent from the cited opinion.",
+          "mitigation_gap": "Anderson relied on a clerk’s assurances and Goldin filed the motion without checking the authorities. Neither signer performed the independent verification required by Rule 11.",
+          "reliance_or_harm": "Anderson must personally pay $4,000 to the City Bar Justice Center’s Neighborhood Entrepreneur Law Project. She must send its director a cover letter with payment, the order, memorandum and firm AI policy, request sharing with members’ attorneys and paraprofessionals, and show copies with attachments to all counsel and presiding judges in the two other affected matters. Goldin must send the order, memorandum and his AI policy to the Philadelphia Intellectual Property Lawyers Association president with a letter conveying the court’s request to share them at the next membership meeting. Goldin received no fine. The court declined disciplinary referrals.",
           "public_matter_type": "sanctions order (Rule 11)",
           "public_matter_name": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, Eastern District of Pennsylvania",
           "filing_date": "2026-01-26",
-          "error_date": "2026",
+          "error_date": "2025-11-04",
           "public_record_link": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
           "secondary_source_links": "https://storage.courtlistener.com/recap/gov.uscourts.paed.643304/gov.uscourts.paed.643304.42.0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "$4,000 on Anderson; local co-counsel Goldin also found to violate Rule 11 but not fined; LexisNexis tool attribution credited from firm's sworn show-cause response.",
+          "notes_on_resolution": "Anderson must personally pay $4,000 to the City Bar Justice Center’s Neighborhood Entrepreneur Law Project. She must send its director a cover letter with payment, the order, memorandum and firm AI policy, request sharing with members’ attorneys and paraprofessionals, and show copies with attachments to all counsel and presiding judges in the two other affected matters. Goldin must send the order, memorandum and his AI policy to the Philadelphia Intellectual Property Lawyers Association president with a letter conveying the court’s request to share them at the next membership meeting. Goldin received no fine. The court declined disciplinary referrals.",
           "tags": "hallucinated-citations; attorney-discipline; court-finding; lexisnexis-ai; lexis-protege; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -2166,7 +2303,42 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "Lifetime Well LLC",
+          "allegation_summary": "According to Anderson, Lifetime Well objected in its opposition to one false citation in IBSpot.com’s November 4, 2025 motion to dismiss. The quoted language was missing from the cited opinion.",
+          "allegation_source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
+          "allegation_locator": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.), ECF 42, January 26, 2026, pages 3–6 and 12–17",
+          "counsel_role": "joint counsel",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-046-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-pennsylvania"
+                ],
+                "determination_ids": [
+                  "aiel-2026-046-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-046-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-pennsylvania"
+                ],
+                "issued_date": "2026-01-26",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-046-allegation"
+                ]
+              }
+            ]
+          },
+          "determination_summary": "The court confirmed the missing quotation and found that Anderson and Goldin violated Rule 11 by signing and filing the defective motion without verifying its authorities.",
+          "remedy_summary": "Anderson must personally pay $4,000 to the City Bar Justice Center’s Neighborhood Entrepreneur Law Project. She must send its director a cover letter with payment, the order, memorandum and firm AI policy, request sharing with members’ attorneys and paraprofessionals, and show copies with attachments to all counsel and presiding judges in the two other affected matters. Goldin must send the order, memorandum and his AI policy to the Philadelphia Intellectual Property Lawyers Association president with a letter conveying the court’s request to share them at the next membership meeting. Goldin received no fine. The court declined disciplinary referrals."
         },
         {
           "error_id": "AIEL-2026-047",

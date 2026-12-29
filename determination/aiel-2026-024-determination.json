@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-024-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found defects in the letter and sanctioned Webb for supervisory and response failures. ECF 230 concerns Webb, while ECF 161 separately addressed Cervantes.",
+  "issued_date": "2026-04-28",
   "remedy": {
     "status": "sanctioned",
-    "notes": "$1,001 personal sanction + 4 hours CLE + circulation/certification requirements; associate Katherine Cervantes was separately sanctioned (Dkt. 161). Caption shares the name \"Workday\" with AIEL-2025-018 (Mobley) but is unrelated to the hiring-tool matter — here Workday is merely the opposing party and the AI misconduct is by plaintiff’s counsel."
+    "notes": "Webb personally owed the court clerk $1,001 by May 22, 2026 with a copy of the order. He had to circulate ECF 129, 177, 178, 228 and 230 to firm attorneys and paralegals and certify within 10 days of completion. Within six months he had to complete at least four live in-person hours from California Bar-approved providers, at least two each on supervision and ethical AI use, then file a sworn declaration with attendance certificates within 10 days. He had to distribute each course’s materials to attorneys, paralegals and law clerks within 10 business days of completion and certify under oath within 10 days of final circulation."
   },
-  "notes": "$1,001 personal sanction + 4 hours CLE + circulation/certification requirements; associate Katherine Cervantes was separately sanctioned (Dkt. 161). Caption shares the name \"Workday\" with AIEL-2025-018 (Mobley) but is unrelated to the hiring-tool matter — here Workday is merely the opposing party and the AI misconduct is by plaintiff’s counsel.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
   "source_locator": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The individual tool operator, underlying case filing date and subsequent compliance remain unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-024",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

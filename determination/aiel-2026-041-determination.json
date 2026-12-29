@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-041-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found bad faith in defense counsel’s use of generative AI without the necessary checks and sanctioned counsel for submitting false and misapplied authority.",
+  "issued_date": "2026-05-19",
   "remedy": {
     "status": "sanctioned",
-    "notes": "AI-attributable sanction $2,710 ($1,710 fees + $1,000 penalty); LexisNexis AI confirmed by counsel admission and court finding. Separate $46,980 discovery sanction not AI-related."
+    "notes": "Defense counsel must reimburse Class Counsel $1,710 for responding to improper authority and pay a separate $1,000 penalty to the district court clerk by check or money order within 30 days."
   },
-  "notes": "AI-attributable sanction $2,710 ($1,710 fees + $1,000 penalty); LexisNexis AI confirmed by counsel admission and court finding. Separate $46,980 discovery sanction not AI-related.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
   "source_locator": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-041",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

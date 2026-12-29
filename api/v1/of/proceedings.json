@@ -1675,8 +1675,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-024-proceeding.json",
       "id": "aiel-2026-024-proceeding",
       "title": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
-      "filed_date": "2026-04-28",
-      "filing_date_source": "2026-04-28",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-california.json"
       ],
@@ -1709,8 +1707,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The individual tool operator, underlying case filing date and subsequent compliance remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-024",
       "matter_type": "sanctions order",
       "filing_status": "sanctioned"
@@ -1741,8 +1742,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-025-proceeding.json",
       "id": "aiel-2026-025-proceeding",
       "title": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
-      "filed_date": "2026-04-28",
-      "filing_date_source": "2026-04-28",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-central-district-of-california.json"
       ],
@@ -1775,8 +1774,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-025",
       "matter_type": "sanctions order",
       "filing_status": "sanctioned"
@@ -2277,15 +2279,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-033-proceeding.json",
       "id": "aiel-2026-033-proceeding",
       "title": "Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.)",
-      "filed_date": "2026-03-06",
-      "filing_date_source": "2026-03-06",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-louisiana.json"
       ],
@@ -2318,11 +2319,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish payment or the date the underlying case began."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-033",
       "matter_type": "sanctions order (Rule 11)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -2751,15 +2756,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-041-proceeding.json",
       "id": "aiel-2026-041-proceeding",
       "title": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
-      "filed_date": "2026-05-19",
-      "filing_date_source": "2026-05-19",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json"
       ],
@@ -2792,11 +2796,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-041",
-      "matter_type": "sanctions order (Rule 37 / inherent power)",
-      "filing_status": "sanctioned"
+      "matter_type": "sanctions for improper authority and separate discovery conduct",
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -3092,15 +3100,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-046-proceeding.json",
       "id": "aiel-2026-046-proceeding",
       "title": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
-      "filed_date": "2026-01-26",
-      "filing_date_source": "2026-01-26",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-pennsylvania.json"
       ],
@@ -3133,11 +3140,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-046",
       "matter_type": "sanctions order (Rule 11)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [
