@@ -165,8 +165,17 @@ test("curated remedy and speaker searches return the supporting text on the case
   const card = element("cardsView").innerHTML;
   assert.match(card, /card-case-AIEL-2026-070/);
   assert.match(card, /Claim by Counsel for Thomas Murphy and counsel for Charlotte Mountain/);
-  assert.match(card, /<strong>Finding<\/strong>.*Rule 11/);
+  assert.match(card, /<strong>Outcome<\/strong>.*Rule 11/);
   assert.match(card, /<strong>Remedy<\/strong>.*\$500.*14 days.*December 31, 2026/);
   element("searchInput").emit("input", "AIEL-2026-034");
-  assert.doesNotMatch(element("cardsView").innerHTML, /Claim, finding and remedy/);
+  assert.doesNotMatch(element("cardsView").innerHTML, /<summary>Claim/);
+});
+
+test("CNN shows a claim without promising an adjudication or remedy", () => {
+  const { element } = browser();
+  element("searchInput").emit("input", "AIEL-2026-020");
+  const card = element("cardsView").innerHTML;
+  assert.match(card, /<summary>Claim<\/summary>/);
+  assert.match(card, /information and belief.*17,000 CNN works/);
+  assert.doesNotMatch(card, /<strong>(Outcome|Remedy)<\/strong>/);
 });

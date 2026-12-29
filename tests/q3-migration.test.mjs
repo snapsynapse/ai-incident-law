@@ -126,7 +126,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "AIEL-2024-003", "AIEL-2026-042", "AIEL-2026-072", "AIEL-2026-073",
     "AIEL-2024-001", "AIEL-2025-006", "AIEL-2026-027", "AIEL-2026-030", "AIEL-2026-052",
     "AIEL-2026-034", "AIEL-2026-040", "AIEL-2026-049", "AIEL-2026-070", "AIEL-2026-071",
-    "AIEL-2025-004", "AIEL-2024-008", "AIEL-2026-032", "AIEL-2026-035", "AIEL-2026-047"
+    "AIEL-2025-004", "AIEL-2024-008", "AIEL-2026-032", "AIEL-2026-035", "AIEL-2026-047",
+    "AIEL-2024-010", "AIEL-2024-014", "AIEL-2024-015", "AIEL-2025-016", "AIEL-2026-020"
   ];
   for (const id of corrections) {
     const key = "included/" + id;
@@ -167,6 +168,12 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
         source_locator: "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
         source_review_unresolved: receipts.records["included/AIEL-2024-008"].unresolved
       });
+    } else if (row.id === "u-s-district-court-district-of-massachusetts-doj-hud") {
+      // Louis retains the retired composite authority. Only the receipt limits change.
+      assert.deepEqual(row, {
+        ...JSON.parse(JSON.stringify(priorRow)),
+        source_review_unresolved: receipts.records["included/AIEL-2024-010"].unresolved
+      });
     } else if (row["@type"] === "of:Authority" && correctedSources.has(priorRow.source)) {
       // A shared court can inherit receipt metadata but no change of identity or scope.
       const { admission_status, source_review_unresolved, ...identity } = row;
@@ -200,6 +207,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "85728df02360623c9e8d19be338786edf91bd8799cb1aeacaa5a7f421531b70a",
     // Four bounded wording changes and the Tiekert claim at 4acc850.
     "3197727cf3f0508aef272db0c09eab64a764e4d35c135e196ddd5a33987f1222",
+    // The five court corrections at 42f50bc.
+    "65140c4486cd8c1116e869244563d2df0383b08aef3924ad03483f25e15c76cd",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)

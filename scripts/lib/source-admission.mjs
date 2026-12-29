@@ -344,14 +344,38 @@ export function validateAdmission({ data, legacy, admissions, root, priorAdmissi
           name + " must bind the cited allegation source");
       }
     }
-    for (const name of ["determination_summary", "remedy_summary"]) {
-      const unit = receipt.units["field:" + name];
-      if (unit && currentRecord[name] !== undefined) {
+    // A case overview may support the claim while a separate order controls
+    // the outcome. An executed agreement can support relief, never the ruling.
+    const rulingUrl = currentRecord.determination_source ?? currentRecord.public_record_link;
+    const citesRuling = evidence => evidence.official_url === rulingUrl
+      && evidence.document_type !== "settlement agreement"
+      && ADJUDICATIVE_DOCUMENT.test(evidence.document_type);
+    const graphUnit = receipt.units["field:legal_graph"];
+    if (currentRecord.determination_summary && graphUnit) {
+      requireValue(graphUnit.evidence.some(id => citesRuling(receipt.evidence[id])),
+        "The curated graph must bind the cited ruling");
+    }
+    for (const part of ["determination", "remedy"]) {
+      const separate = Object.hasOwn(currentRecord, part + "_source");
+      const url = separate ? currentRecord[part + "_source"] : rulingUrl;
+      if (separate || Object.hasOwn(currentRecord, part + "_locator")) {
+        for (const suffix of ["source", "locator", "summary"]) {
+          const name = part + "_" + suffix;
+          nonempty(currentRecord[name], name);
+        }
+        requireValue(currentRecord.legal_graph?.determinations?.length === 1,
+          part + " source requires one curated ruling");
+      }
+      for (const suffix of ["source", "locator", "summary"]) {
+        const name = part + "_" + suffix;
+        const unit = receipt.units["field:" + name];
+        if (!unit || currentRecord[name] === undefined) continue;
         requireValue(unit.evidence.some(id => {
           const evidence = receipt.evidence[id];
-          return evidence.official_url === currentRecord.public_record_link
-            && ADJUDICATIVE_DOCUMENT.test(evidence.document_type);
-        }), name + " requires its own adjudicative evidence matching public_record_link");
+          if (evidence.official_url !== url) return false;
+          if (part === "remedy" && separate) return evidence.document_type === "settlement agreement";
+          return citesRuling(evidence);
+        }), name + " requires its own adjudicative evidence or a separately cited settlement agreement for relief");
       }
     }
     if (changed.includes("field:public_record_link")) {

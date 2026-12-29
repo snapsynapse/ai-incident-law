@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2024-014-allegation.json",
   "id": "aiel-2024-014-allegation",
-  "text": "A grainy surveillance still was run through facial recognition and returned Robert Williams as a candidate. Police allegedly relied on the output and a flawed photo identification process, leading to a wrongful arrest for a theft he did not commit.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Robert Williams alleged that Detroit police wrongfully arrested him in January 2020 after a Michigan State Police search of a blurry surveillance still returned a possible match to his expired license photo and an off-site contractor viewed a lineup based on that lead.",
+  "summary": "Robert Williams alleged that Detroit police wrongfully arrested him in January 2020 after a Michigan State Police search of a blurry surveillance still returned a possible match to his expired license photo and an off-site contractor viewed a lineup based on that lead.",
+  "asserted_by": "Robert Williams, through counsel",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2024-014#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2024-014-deployer.json"
   ],
-  "ai_system_name": "Michigan State Police / DataWorks Plus facial-recognition pipeline",
-  "deployer": "Detroit Police Department and Michigan State Police",
+  "ai_system_name": "Michigan State Police facial-recognition search (product not established by the case summary)",
+  "deployer": "City of Detroit (Detroit Police Department investigation following a Michigan State Police search)",
   "domain": "criminal justice",
   "error_type": "false match",
-  "canonical_source_conflicted": "Actual suspect identity and warrant probable-cause standards",
-  "mitigation_gap": "No policy requiring independent corroboration before arrest; warrant materials did not adequately disclose the limits of the face-recognition lead.",
-  "reliance_or_harm": "Williams was arrested, detained, and later brought a civil-rights suit; settlement included damages and policy reforms.",
+  "canonical_source_conflicted": "Williams disputed the identification and alleged that the warrant application failed to establish probable cause.",
   "ai_incident_law_record_id": "AIEL-2024-014",
+  "allegation_source": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
+  "allegation_locator": "ACLU, Williams v. City of Detroit, Summary, opening paragraphs on the investigation, January 2020 arrest and warrant challenge.",
   "source": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
   "source_locator": "Williams v. City of Detroit, No. 2:21-cv-10827",
   "evidence_type": "party case page",
@@ -44,6 +50,6 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+    "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
   ]
 }

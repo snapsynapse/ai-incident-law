@@ -437,9 +437,9 @@
         <p class="case-detail"><strong>Recorded dates:</strong> verification ${recordDate(raw.last_verified_date)}; check ${recordDate(raw.last_checked_date)}. These dates do not certify current legal status.</p>
         ${record.sourceReview.source_review_unresolved?.length ? `<p class="case-detail"><strong>Open review questions:</strong> ${record.sourceReview.source_review_unresolved.map(escapeHtml).join(" ")}</p>` : ""}
         ${raw.allegation_summary ? `<details class="case-detail">
-          <summary>Claim, finding and remedy</summary>
+          <summary>${raw.determination_summary ? "Claim, outcome and remedy" : "Claim"}</summary>
           <p><strong>Claim by ${escapeHtml(raw.allegation_speaker)}</strong> ${escapeHtml(raw.allegation_summary)}</p>
-          ${raw.determination_summary ? `<p><strong>Finding</strong> ${escapeHtml(raw.determination_summary)}</p>` : ""}
+          ${raw.determination_summary ? `<p><strong>Outcome</strong> ${escapeHtml(raw.determination_summary)}</p>` : ""}
           ${raw.remedy_summary ? `<p><strong>Remedy</strong> ${escapeHtml(raw.remedy_summary)}</p>` : ""}
         </details>` : ""}
         ${raw.mitigation_gap ? `<p class="case-detail"><strong>Mitigation gap:</strong> ${escapeHtml(raw.mitigation_gap)}</p>` : ""}

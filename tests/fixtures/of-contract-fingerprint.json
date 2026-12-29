@@ -8,10 +8,10 @@
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 15,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 24,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 50,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 271
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 20,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 25,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 49,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 266
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 56,
-        "populated": 15,
-        "present": 15
+        "missing": 51,
+        "populated": 20,
+        "present": 20
       },
       "allegation_source": {
-        "missing": 56,
-        "populated": 15,
-        "present": 15
+        "missing": 51,
+        "populated": 20,
+        "present": 20
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 15,
-        "populated": 56,
-        "present": 56
+        "missing": 20,
+        "populated": 51,
+        "present": 51
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 15,
-        "populated": 56,
-        "present": 56
+        "missing": 20,
+        "populated": 51,
+        "present": 51
       },
       "source": {
         "missing": 0,
@@ -3479,9 +3479,9 @@
         "present": 30
       },
       "summary": {
-        "missing": 56,
-        "populated": 15,
-        "present": 15
+        "missing": 51,
+        "populated": 20,
+        "present": 20
       },
       "text": {
         "missing": 0,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 46,
-        "populated": 22,
-        "present": 22
+        "missing": 44,
+        "populated": 24,
+        "present": 24
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 15,
-        "populated": 53,
-        "present": 53
+        "missing": 19,
+        "populated": 49,
+        "present": 49
       },
       "projection_basis": {
         "missing": 0,
@@ -3703,9 +3703,9 @@
         "present": 27
       },
       "summary": {
-        "missing": 53,
-        "populated": 15,
-        "present": 15
+        "missing": 49,
+        "populated": 19,
+        "present": 19
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 21,
-        "populated": 52,
-        "present": 52
+        "missing": 19,
+        "populated": 54,
+        "present": 54
       },
       "filing_date_source": {
-        "missing": 16,
-        "populated": 57,
-        "present": 57
+        "missing": 18,
+        "populated": 55,
+        "present": 55
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 49,
-        "populated": 24,
-        "present": 24
+        "missing": 48,
+        "populated": 25,
+        "present": 25
       },
       "projection_basis": {
         "missing": 0,
@@ -4131,19 +4131,21 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2024-010-determination.json": {
       "remedy": {
-        "notes": "On November 20, 2024, the District of Massachusetts approved the class settlement and dismissed the claims against SafeRent with prejudice (ECF 135). The order limits certification to settlement purposes and precludes using the settlement as an admission of wrongdoing.",
+        "notes": "The order directed implementation of the agreement, including payments to eligible class members and notice and administration costs. It retained enforcement jurisdiction for five years from SafeRent’s confirmation of the specified practice changes.",
         "status": "settled"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2024-014-determination.json": {
       "remedy": {
-        "notes": "On June 28, 2024, the district court dismissed all claims with prejudice by stipulation and retained jurisdiction for four years to enforce the settlement (ECF 73). The agreement requires Detroit police to implement the revised facial-recognition directive. It puts damages, fees and costs in a separately redacted release.",
+        "notes": "The court retained jurisdiction to enforce the settlement for four years from entry of the order. The agreement requires Detroit police policy changes, training and an audit. Damages, fees and costs are addressed in a separate redacted release.",
         "status": "settled"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2024-015-determination.json": {
       "remedy": {
-        "notes": "At a 2024-07-08 settlement conference the parties reached a settlement in principle, and Magistrate Judge Wettre administratively terminated the action on 2024-07-09 by a 60-day order that is expressly not a Rule 41 dismissal (Dkt. 125). On 2024-09-05 defense counsel filed the executed Settlement Agreement and Release, under which the Township of Woodbridge pays $300,000 with no admission of liability, together with stipulations of dismissal (Dkt. 126). No merits ruling on the facial-recognition claims was issued; defendants' summary-judgment motion was pending when the case settled. An entered dismissal order after Dkt. 126 was not located.",
+        "notes": "Under the agreement, the Township of Woodbridge agreed to pay Nijeer Parks and Daniel W. Sexton, Esq., LLC a total of $300,000 within 30 days after delivery to Township counsel of the duly executed and acknowledged agreement with all required attachments. Release of funds also required the certified judgment search specified in paragraph 3. Neither the Township nor the non-settling defendants admitted liability. Parks released the Township, John E. McCormac, Robert Hubner, Andrew Lyszyk, Joseph Licciardi and related persons and entities specified in paragraph 9 from known and unknown claims through the agreement date, including lawsuit claims, fees and costs. The parties filed separate stipulations of dismissal with prejudice for the Township and the four individuals.",
+        "source": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.126.0.pdf",
+        "source_locator": "Parks v. McCormac, ECF 126, filed September 5, 2024, PDF pages 2–6 and 11–13, recitals and paragraphs 1, 3 and 9, accompanying stipulations at pages 21–22",
         "status": "settled"
       }
     },
@@ -4167,8 +4169,8 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2025-016-determination.json": {
       "remedy": {
-        "notes": "The City of Detroit was dismissed by stipulation on November 6, 2024. On August 5, 2025, the district court granted Oliver summary judgment and denied Woodruff partial summary judgment. The Sixth Circuit listed appeal 25-1788 as awaiting submission to a panel on November 20, 2026.",
-        "status": "city dismissed; summary judgment for Oliver; appeal listed pending 2026-11-20"
+        "notes": "The court granted LaShauntia Oliver’s motion for summary judgment and denied Woodruff’s motion for partial summary judgment.",
+        "status": "summary judgment for Oliver"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2026-005-determination.json": {
@@ -4582,25 +4584,25 @@
     "https://aiincidentlaw.org/allegation/aiel-2024-010-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Fair Housing Act and voucher-backed rent-payment facts",
+      "canonical_source_conflicted": "Louis and Douglas alleged a disparate impact under the Fair Housing Act from a scoring method that overlooked voucher support.",
       "evidence_type": "official statement",
       "projection_basis": "native-record-projection",
       "source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
       "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al.",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2024-014-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Actual suspect identity and warrant probable-cause standards",
+      "canonical_source_conflicted": "Williams disputed the identification and alleged that the warrant application failed to establish probable cause.",
       "evidence_type": "party case page",
       "projection_basis": "native-record-projection",
       "source": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
       "source_locator": "Williams v. City of Detroit, No. 2:21-cv-10827",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2024-015-allegation.json": {
@@ -4613,8 +4615,8 @@
       "source_locator": "Parks v. McCormac, No. 2:21-cv-04021 (D.N.J.)",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ]
     },
@@ -4675,7 +4677,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-mied-5_23-cv-11886/pdf/USCOURTS-mied-5_23-cv-11886-1.pdf",
       "source_locator": "Woodruff v. Oliver, No. 5:23-cv-11886",
       "source_review_unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ]
     },
@@ -4711,7 +4713,7 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-020-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "CNN copyrighted works (17,000+ registrations) and CNN trademarks; 17 U.S.C. § 501 and the Lanham Act",
+      "canonical_source_conflicted": "CNN’s copyright and trademark claims concern its works and marks. The figure of more than 17,000 in paragraph 7 is an alleged count of works copied, not a count of copyright registrations.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.664916/gov.uscourts.nysd.664916.1.0_1.pdf",
@@ -5660,7 +5662,7 @@
       "source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
       "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al.",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-massachusetts.json": {
@@ -5671,7 +5673,7 @@
       "source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
       "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al.",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-new-jersey.json": {
@@ -5683,8 +5685,8 @@
       "source_locator": "Parks v. McCormac, No. 2:21-cv-04021 (D.N.J.)",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ]
     },
@@ -5738,7 +5740,7 @@
       "source": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
       "source_locator": "Williams v. City of Detroit, No. 2:21-cv-10827",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-new-york.json": {
@@ -6030,23 +6032,23 @@
     "https://aiincidentlaw.org/determination/aiel-2024-010-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "evidence_type": "official statement",
+      "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
-      "source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
-      "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al.",
+      "source": "https://cohenmilstein.com/wp-content/uploads/2022/05/SafeRent-Final-Approval-Order-11-20-2024.pdf",
+      "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al., No. 1:22-cv-10800-AK, ECF 135, November 20, 2024, paragraphs 3–4, 9–13, 17–19.",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2024-014-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "evidence_type": "party case page",
-      "projection_basis": "legacy-filing-status-inference",
-      "source": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
-      "source_locator": "Williams v. City of Detroit, No. 2:21-cv-10827",
+      "evidence_type": "primary record",
+      "projection_basis": "curated-legal-graph",
+      "source": "https://assets.aclu.org/live/uploads/2024/06/Final-Order-of-Dismissal-and-Settlement-Agreement.pdf",
+      "source_locator": "Williams v. City of Detroit, No. 2:21-cv-10827, ECF 73, June 28, 2024, caption and paragraphs 1–3, attached agreement sections 2–9.",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2024-015-determination.json": {
@@ -6058,8 +6060,8 @@
       "source_locator": "Parks v. McCormac, No. 2:21-cv-04021 (D.N.J.)",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ]
     },
@@ -6099,11 +6101,11 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-mied-5_23-cv-11886/pdf/USCOURTS-mied-5_23-cv-11886-1.pdf",
       "source_locator": "Woodruff v. Oliver, No. 5:23-cv-11886",
       "source_review_unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ]
     },
@@ -6720,7 +6722,7 @@
       "source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
       "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al.",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2024-014-deployer.json": {
@@ -6731,7 +6733,7 @@
       "source": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
       "source_locator": "Williams v. City of Detroit, No. 2:21-cv-10827",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2024-015-deployer.json": {
@@ -6743,8 +6745,8 @@
       "source_locator": "Parks v. McCormac, No. 2:21-cv-04021 (D.N.J.)",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ]
     },
@@ -6800,7 +6802,7 @@
       "source": "https://govinfo.gov/content/pkg/USCOURTS-mied-5_23-cv-11886/pdf/USCOURTS-mied-5_23-cv-11886-1.pdf",
       "source_locator": "Woodruff v. Oliver, No. 5:23-cv-11886",
       "source_review_unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ]
     },
@@ -7431,18 +7433,18 @@
       "source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
       "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al.",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2024-014-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "party case page",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
       "source_locator": "Williams v. City of Detroit, No. 2:21-cv-10827",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2024-015-proceeding.json": {
@@ -7454,8 +7456,8 @@
       "source_locator": "Parks v. McCormac, No. 2:21-cv-04021 (D.N.J.)",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ]
     },
@@ -7519,11 +7521,11 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-mied-5_23-cv-11886/pdf/USCOURTS-mied-5_23-cv-11886-1.pdf",
       "source_locator": "Woodruff v. Oliver, No. 5:23-cv-11886",
       "source_review_unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ]
     },

@@ -24,7 +24,8 @@
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2024-014-proceeding.json",
   "id": "aiel-2024-014-proceeding",
   "title": "Williams v. City of Detroit, No. 2:21-cv-10827",
-  "filing_date_source": "2021-04",
+  "filed_date": "2021-04-13",
+  "filing_date_source": "2021-04-13",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-michigan.json"
   ],
@@ -57,10 +58,10 @@
   "evidence_type": "party case page",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
+  "projection_basis": "curated-legal-graph",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+    "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
   ],
   "ai_incident_law_record_id": "AIEL-2024-014",
   "matter_type": "federal civil rights lawsuit",

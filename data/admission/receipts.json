@@ -830,7 +830,7 @@
     },
     "included/AIEL-2024-015": {
       "baseline_sha256": "804f2c0187a9ed5863c268d7c123eef5360ad6c7117de042a012cd227d1892f7",
-      "record_sha256": "1ded1004294865f7af6fd22cc53a8176607615979dfb5479dcff68c840fe4e99",
+      "record_sha256": "d3725d018b25b3180090a25205bfcd4b4a28c79b2e728a110ecf075e08f831e7",
       "evidence": {
         "aclu-party-case-page": {
           "path": "data/admission/raw/aiel-2024-015/aclu-case-page.html",
@@ -919,7 +919,7 @@
           "document_type": "amicus brief",
           "source_role": "party case page",
           "version": "Filed 2024-01-29; ACLU-hosted copy retrieved 2026-09-10",
-          "locator": "Page 27, quoting Sgt. Tapia's warrant affidavit on the NYSIC facial-recognition search",
+          "locator": "January 29, 2024, caption, PDF pages 30–32 and 36 on match uncertainty, warrants, corroboration and the post-arrest alibi. The account of the January 2019 lead appears in the affidavit discussion on pages 30–32.",
           "excerpt": "AMICUS CURIAE BRIEF OF THE AMERICAN CIVIL LIBERTIES",
           "identity_excerpts": [
             "Case 2:21-cv-04021-JKS-LDW Document 113-1",
@@ -936,6 +936,32 @@
             "original_sha256": "599bd21fd3f4a8b50ea16f44ed8c2506ec25c78e9ea5a1bbb6d7bf42a8cae01b"
           },
           "sha256": "53ce287f86605b2c32ed82c0bf3e38041ef6af31c52243f9af85e25e4ef1be34"
+        },
+        "dnj-dkt-126-executed-agreement": {
+          "path": "data/admission/raw/aiel-2024-015/dkt-126.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.126.0.pdf",
+          "document_id": "No. 2:21-cv-04021, Dkt. 126",
+          "document_title": "Parks and Township of Woodbridge, Settlement Agreement and Release",
+          "issuing_body": "Nijeer Parks and Township of Woodbridge",
+          "document_type": "settlement agreement",
+          "source_role": "primary record",
+          "version": "Filed 2024-09-05; RECAP archive copy retrieved 2026-09-10; pages 20-22 and 27 are image-only",
+          "locator": "ECF 126, PDF pages 2–6, recitals and paragraphs 1 and 3, pages 11–13, paragraph 9, execution page 20 and accompanying stipulations pages 21–22.",
+          "excerpt": "THREE HUNDRED THOUSAND DOLLARS ($300,000.00). This payment is in",
+          "identity_excerpts": [
+            "NIJEER PARKS",
+            "Settlement Agreement and Release"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-09-10T05:48:08Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.126.0.pdf",
+            "original_path": "data/admission/raw/aiel-2024-015/dkt-126.pdf",
+            "original_sha256": "f924f3c92d7f377460cf45fa4c4170ece75e53e71754d890aaadd76698527bd0"
+          },
+          "sha256": "4d990a74cc66192ed4b23ef5bb56b05d8f1aa527ef7e8e7a0d4a0ffb5ed1d6a1"
         }
       },
       "units": {
@@ -970,7 +996,7 @@
         },
         "field:legal_graph": {
           "before_sha256": null,
-          "after_sha256": "4e34e8e9fb113baf3f73a0b6978195ab387d2a7d3b4b7ad3a2ea82f766132995",
+          "after_sha256": "512801ca714c47d13ed25fbed1a52d6efea8623be607bde6a797e087b440686b",
           "candidate_content": {
             "authorities": [
               {
@@ -995,7 +1021,8 @@
                   "aiel-2024-015-determination"
                 ],
                 "matter_type": "federal civil rights action",
-                "procedural_stage": "federal-civil-action-after-removal"
+                "procedural_stage": "federal-civil-action-after-removal",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -1005,18 +1032,22 @@
                   "u-s-district-court-district-of-new-jersey"
                 ],
                 "issued_date": "2024-07-09",
-                "disposition": "settled"
+                "disposition": "settled",
+                "decides": [
+                  "aiel-2024-015-allegation"
+                ]
               }
             ]
           },
-          "reason": "Curates the District of New Jersey proceeding and the 2024-07-09 termination-on-settlement determination so the projection is asserted rather than inferred from the display status.",
+          "reason": "Preserve the settlement link as procedural resolution of the action only. Withhold the unsupported proceeding date.",
           "qualifications": {
-            "scope": "Only the named changed unit was checked against the retained court documents in this packet.",
-            "exceptions": "No unchanged legacy field, legal entailment, exhaustive docket review, authenticated human approval, or post-retrieval currentness is certified.",
-            "time": "The order and settlement filing date from July and September 2024 and were retrieved 2026-09-10; no Verified renewal is asserted and the filing date field is left as legacy pending a primary source."
+            "scope": "Preserve the settlement link as procedural resolution of the action only. Withhold the unsupported proceeding date.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
           },
           "evidence": [
-            "dnj-dkt-125-termination-order"
+            "dnj-dkt-125-termination-order",
+            "dnj-dkt-126-executed-agreement"
           ]
         },
         "field:needs_review": {
@@ -1035,17 +1066,18 @@
         },
         "field:notes_on_resolution": {
           "before_sha256": "6463f2068222a69f18707bc17a4441f677278398f6912f4ccb625d13b708a308",
-          "after_sha256": "ea2306916c14a91e83e020d6ee041247ca59e251ee81832567453fdea7770c57",
-          "candidate_content": "At a 2024-07-08 settlement conference the parties reached a settlement in principle, and Magistrate Judge Wettre administratively terminated the action on 2024-07-09 by a 60-day order that is expressly not a Rule 41 dismissal (Dkt. 125). On 2024-09-05 defense counsel filed the executed Settlement Agreement and Release, under which the Township of Woodbridge pays $300,000 with no admission of liability, together with stipulations of dismissal (Dkt. 126). No merits ruling on the facial-recognition claims was issued; defendants' summary-judgment motion was pending when the case settled. An entered dismissal order after Dkt. 126 was not located.",
-          "reason": "Records the termination order and settlement filing chronology; no merits finding is asserted.",
+          "after_sha256": "f43f993b5ec5ed254929d39a9195fd4bb9bf85185873e53bf5930e084f286f63",
+          "candidate_content": "The July 9, 2024 administrative termination gave the parties 60 days, subject to extension, to submit dismissal papers or request reopening if settlement failed. Defense counsel filed the executed agreement and stipulations on September 5. The filings do not establish a later court order of dismissal.",
+          "reason": "Distinguish filing from judicial disposition.",
           "qualifications": {
-            "scope": "Only the named changed unit was checked against the retained court documents in this packet.",
-            "exceptions": "No unchanged legacy field, legal entailment, exhaustive docket review, authenticated human approval, or post-retrieval currentness is certified.",
-            "time": "The order and settlement filing date from July and September 2024 and were retrieved 2026-09-10; no Verified renewal is asserted and the filing date field is left as legacy pending a primary source."
+            "scope": "Distinguish filing from judicial disposition.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
           },
           "evidence": [
             "dnj-dkt-125-termination-order",
-            "dnj-dkt-126-settlement-filing"
+            "dnj-dkt-126-settlement-filing",
+            "dnj-dkt-126-executed-agreement"
           ]
         },
         "field:public_matter_name": {
@@ -1079,16 +1111,17 @@
         },
         "field:reliance_or_harm": {
           "before_sha256": "92967e0b307fe991acd8be9f742edcb23182f5e53a14bafc96ce15cee33cfd2f",
-          "after_sha256": "17618dd7b59f8738c2d1dbd7e3be28476cf412b110b779e43d6669385af10d1f",
-          "candidate_content": "Parks spent about 10 days in jail before charges were dismissed; civil-rights litigation followed, and the Township of Woodbridge settled for $300,000 in 2024 without admitting liability.",
-          "reason": "Adds the settlement amount and the no-admission term from the filed agreement.",
+          "after_sha256": "8dffda975f7b9fa620236196bc39f0e47b6e89dcee1cee5a21db2077f72cc6ba",
+          "candidate_content": "Amici reported that Parks spent ten days in jail. The Township later agreed to settle without admitting liability.",
+          "reason": "Separate reported detention from settlement.",
           "qualifications": {
-            "scope": "Only the named changed unit was checked against the retained court documents in this packet.",
-            "exceptions": "No unchanged legacy field, legal entailment, exhaustive docket review, authenticated human approval, or post-retrieval currentness is certified.",
-            "time": "The order and settlement filing date from July and September 2024 and were retrieved 2026-09-10; no Verified renewal is asserted and the filing date field is left as legacy pending a primary source."
+            "scope": "Separate reported detention from settlement.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
           },
           "evidence": [
-            "dnj-dkt-126-settlement-filing"
+            "aclu-amicus-ecf-113-1",
+            "dnj-dkt-126-executed-agreement"
           ]
         },
         "field:secondary_source_links": {
@@ -1106,21 +1139,205 @@
             "aclu-amicus-ecf-113-1",
             "aclu-party-case-page"
           ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "1f41392776283cb96dbf0487d4e725142a71f40dbdd36c44d2df7bf4dd144c88",
+          "candidate_content": "https://assets.aclu.org/live/uploads/2024/01/113-1.-ACLU-ACLU-NJ-Amicus-Brief-Filed.pdf",
+          "reason": "Use the amici’s own brief.",
+          "qualifications": {
+            "scope": "Use the amici’s own brief.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "aclu-amicus-ecf-113-1"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "7bdd745762caf57e30af99ced22a0d43f17778e0e75aaea9920fc455ff47aacc",
+          "candidate_content": "Parks v. McCormac, ECF 113-1, January 29, 2024, PDF pages 30–32 and 36",
+          "reason": "Locate the challenge to the warrant applications.",
+          "qualifications": {
+            "scope": "Locate the challenge to the warrant applications.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "aclu-amicus-ecf-113-1"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "095a512348b02673e3e6761779b9c3c5d945a9240b323d602302742954428967",
+          "candidate_content": "American Civil Liberties Union and American Civil Liberties Union of New Jersey, amici supporting Parks",
+          "reason": "Identify both amici and their alignment.",
+          "qualifications": {
+            "scope": "Identify both amici and their alignment.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "aclu-amicus-ecf-113-1"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "d433399f54d15acf177c3298cf1b9e114d0478a5bf35f998d05f4dab2a3da741",
+          "candidate_content": "The ACLU and ACLU of New Jersey argued that Woodbridge officers overstated a possible facial recognition match to Nijeer Parks and failed to corroborate the lead before seeking arrest warrants.",
+          "reason": "Separate the warrant challenge from the alibi issue after arrest.",
+          "qualifications": {
+            "scope": "Separate the warrant challenge from the alibi issue after arrest.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "aclu-amicus-ecf-113-1"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "e4fac92265ad25b8081ea203eb3042e2382388c272dbec5485b0e20691c92f9e",
+          "after_sha256": "6d277f8c83885d4031ac367e3f664a98bf71b98af1a0e49375adad44be98020f",
+          "candidate_content": "Amici supporting Nijeer Parks argued that Woodbridge officers treated a possible facial recognition match as definitive and sought arrest warrants without adequate corroboration. They separately alleged that police did not investigate Parks’s alibi after his arrest.",
+          "reason": "Preserve attribution and chronology.",
+          "qualifications": {
+            "scope": "Preserve attribution and chronology.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "aclu-amicus-ecf-113-1"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "044fdbcc8bd7d12ad31b717cdbcff664b1ab67b4983d73ff8df61b90c47e50bb",
+          "after_sha256": "0e258e8a8f64bc25fbb88a12cb2becea78195fee9d7dbc0c56ff85464103f6c0",
+          "candidate_content": "Amici challenged the officers’ description of the match and lack of corroboration before seeking warrants. Their separate alibi criticism concerned the period after arrest.",
+          "reason": "Avoid backdating the alibi challenge.",
+          "qualifications": {
+            "scope": "Avoid backdating the alibi challenge.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "aclu-amicus-ecf-113-1"
+          ]
+        },
+        "field:filing_date": {
+          "before_sha256": "bb0fe2542feb9d0bc098ecd75e84e659601f8df37ca8fa84e3eeaef34b940b0c",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "No commencement date is established in the retained federal papers.",
+          "qualifications": {
+            "scope": "No commencement date is established in the retained federal papers.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "dnj-dkt-125-termination-order",
+            "dnj-dkt-126-settlement-filing"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "e29c81263fde7b23a6c5764596205c94c27491f5dfe3e33617a6975863ee506c",
+          "candidate_content": "Following settlement in principle, the court administratively terminated the action and pending motions on July 9, 2024. The order expressly excluded a Rule 41 dismissal and did not decide the warrant allegations on the merits.",
+          "reason": "Describe only the administrative order.",
+          "qualifications": {
+            "scope": "Describe only the administrative order.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "dnj-dkt-125-termination-order"
+          ]
+        },
+        "field:remedy_source": {
+          "before_sha256": null,
+          "after_sha256": "945491ad0d93aaad4cc78f4927990099f921d1692d8f81d3243e711fd6364efa",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.126.0.pdf",
+          "reason": "Cite the agreement separately from the court order.",
+          "qualifications": {
+            "scope": "Cite the agreement separately from the court order.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "dnj-dkt-126-executed-agreement"
+          ]
+        },
+        "field:remedy_locator": {
+          "before_sha256": null,
+          "after_sha256": "3834fcb29d21e7141fe33e889d8e38e6bbc898589c46a69b7e28aeb0534f3682",
+          "candidate_content": "Parks v. McCormac, ECF 126, filed September 5, 2024, PDF pages 2–6 and 11–13, recitals and paragraphs 1, 3 and 9, accompanying stipulations at pages 21–22",
+          "reason": "Identify payment, release and separate stipulations.",
+          "qualifications": {
+            "scope": "Identify payment, release and separate stipulations.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "dnj-dkt-126-executed-agreement"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "4891c1128ab230c221e4cdc78b004f7a5488de699a67745288e9ececeaee6e78",
+          "candidate_content": "Under the agreement, the Township of Woodbridge agreed to pay Nijeer Parks and Daniel W. Sexton, Esq., LLC a total of $300,000 within 30 days after delivery to Township counsel of the duly executed and acknowledged agreement with all required attachments. Release of funds also required the certified judgment search specified in paragraph 3. Neither the Township nor the non-settling defendants admitted liability. Parks released the Township, John E. McCormac, Robert Hubner, Andrew Lyszyk, Joseph Licciardi and related persons and entities specified in paragraph 9 from known and unknown claims through the agreement date, including lawsuit claims, fees and costs. The parties filed separate stipulations of dismissal with prejudice for the Township and the four individuals.",
+          "reason": "Distinguish the contractual terms from the administrative order, and the sole payer from the non-settling individuals.",
+          "qualifications": {
+            "scope": "Distinguish the contractual terms from the administrative order, and the sole payer from the non-settling individuals.",
+            "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "dnj-dkt-126-executed-agreement"
+          ]
+        },
+        "field:deployer": {
+          "candidate_content": "Township of Woodbridge (Woodbridge Police Department use of a lead from outside investigators)",
+          "reason": "Identify the participating municipality and distinguish the outside search from the local warrant applications.",
+          "evidence": [
+            "aclu-amicus-ecf-113-1",
+            "dnj-dkt-126-executed-agreement"
+          ],
+          "qualifications": {
+            "scope": "Institutional participation and the challenged conduct in this action.",
+            "exceptions": "A police lead is not a merits finding. The role of a department does not make it a separately named defendant.",
+            "time": "Through September 30, 2026. No renewal of historical verification dates."
+          },
+          "before_sha256": "d9e6185602a377485cd5be2d0dfe129c620c074269896703032e380e4358c47a",
+          "after_sha256": "440a2799810b5b95c40f69bfcde6db0be8cf36c72a61181311636481344dcec7"
+        },
+        "field:error_date": {
+          "candidate_content": "2019",
+          "reason": "The amicus brief places the facial lead in January 2019 but does not date the warrant applications. Avoid assigning the detention month to the challenged conduct.",
+          "evidence": [
+            "aclu-amicus-ecf-113-1"
+          ],
+          "qualifications": {
+            "scope": "Year of the challenged conduct.",
+            "exceptions": "The precise date of the warrant applications is unverified.",
+            "time": "Through September 30, 2026. No renewal of historical verification dates."
+          },
+          "before_sha256": "ee67d2e083b493b9a4694bb7ca9d5c55985185255db84effc2c1c29ba6425e6d",
+          "after_sha256": "bc855b713402120bf0c74426aea399eac2fd6ab1c3d9b8670993e0df4f607f72"
         }
       },
       "unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ],
       "review": {
-        "actor": "claude-code:ai-incident-law session 2026-09-09",
+        "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Source-consistency review of the changed AIEL-2024-015 units against the retained termination order, settlement filing and amicus brief; the ACLU case page evidence from the prior receipt is retained.",
-        "reviewed_at": "2026-09-10T05:53:02.536Z",
-        "packet_sha256": "cd97f4e649657b2ecf4b8b1bfacbd38b6ce730183b2090f6a44425115c8201a0"
+        "scope": "Review of listed changes to attribution, timing and resolution, preserving earlier evidence and qualifications.",
+        "reviewed_at": "2026-12-29T05:37:48.528Z",
+        "packet_sha256": "8cefb012a5e1ef4b3958aca28637374ae9a1cb1a9a4a9e0458d445e4d27b07b9"
       }
     },
     "included/AIEL-2024-017": {
@@ -1268,7 +1485,7 @@
     },
     "included/AIEL-2026-020": {
       "baseline_sha256": "03e08c6db14e6fd4b3ba650c0cf88183d4aacbe2c40630a0067fbedd8444c208",
-      "record_sha256": "8c98943ad08fea684ab50abc44179806fe53d89f67bd6fc05fd3e7ded163a1e5",
+      "record_sha256": "e491a620172513e8debf6f04fb5dc679df1dcdd9214e1b6c2389ba8c7d2a2e12",
       "evidence": {
         "cnn-filed-complaint": {
           "path": "data/admission/raw/aiel-2026-020/complaint.txt",
@@ -1279,11 +1496,13 @@
           "issuing_body": "U.S. District Court, Southern District of New York",
           "document_type": "complaint",
           "version": "Filed 2026-05-28; RECAP PDF retrieved 2026-09-09",
-          "locator": "Court stamp and caption on page 1",
-          "excerpt": "Case 1:26-cv-04427       Document 1         Filed 05/28/26",
+          "locator": "ECF 1, page 1 (caption, stamp), pages 5–6, paragraphs 7–9 (copying, outputs, attribution and works), page 22, paragraph 57 (alternative sourcing).",
+          "excerpt": "unlawfully copied over 17,000 CNN stories, videos, images, and other works",
           "identity_excerpts": [
             "CABLE NEWS NETWORK, INC.",
-            "Perplexity AI, Inc."
+            "Perplexity AI, Inc.",
+            "Case 1:26-cv-04427       Document 1         Filed 05/28/26",
+            "CNN Digital Platforms, or via third parties, to use as RAG Content."
           ],
           "acquisition": "primary_retrieval",
           "retrieval": {
@@ -1293,7 +1512,8 @@
             "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.664916/gov.uscourts.nysd.664916.1.0_1.pdf",
             "original_path": "data/admission/raw/aiel-2026-020/complaint.pdf",
             "original_sha256": "24084289b1deaf52ca6637c6a8ee26c96dffcc3fbf682483ccfb7f4ff3d5eef3"
-          }
+          },
+          "ai_attribution_excerpt": "Perplexity’s GenAI Products generate outputs that are"
         },
         "perplexity-argument-letter": {
           "path": "data/admission/raw/aiel-2026-020/perplexity-argument-letter.txt",
@@ -1349,16 +1569,129 @@
         },
         "field:notes_on_resolution": {
           "before_sha256": "079ac49982ea817356b0a94d1023d99a0eefee0ffd06f94a6cbab86e4e936db0",
-          "after_sha256": "f3e2ae44332865e8e0001f5a7d0f710cd2bb4b738f5e43276531432df3678182",
-          "candidate_content": "Complaint (Doc 1, 54 pp) pulled from RECAP and verified 2026-06-01. Copyright + Lanham (trademark/false-attribution) claims; part of a multi-publisher wave against Perplexity (NYT, Chicago Tribune, Encyclopaedia Britannica/Merriam-Webster, Reddit, Dow Jones). In an October 23, 2026 letter to the court (ECF 42), Perplexity’s counsel reported filing its reply on its motion to dismiss (ECF 30), described briefing as complete and requested oral argument.",
-          "reason": "Describe the specific procedural event and its limits.",
+          "after_sha256": "4ecd5b71924327c0eb0cdb54803e4b982eb847b36d61d9154bcfb63a7f44bffa",
+          "candidate_content": "The May 28 complaint records CNN’s claims. Separately, in an October 23, 2026 letter after the edition cutoff (ECF 42), Perplexity’s counsel reported filing a reply and completing briefing on the motion to dismiss (ECF 30) and requested oral argument. The letter does not establish a ruling.",
+          "reason": "Preserve counsel’s later report and oral argument request as post-cutoff history, separate from the complaint. Neither filing supports a determination.",
           "qualifications": {
-            "scope": "Describe the specific procedural event and its limits.",
-            "exceptions": "The letter establishes counsel’s report and request. The court’s decision on either the motion or the request and later docket events were not verified.",
-            "time": "Filed October 23, 2026."
+            "scope": "CNN’s May 28, 2026 complaint, notes_on_resolution.",
+            "exceptions": "The complaint alleges conduct. No ruling or liability determination is inferred.",
+            "time": "ECF 42 postdates September 30 and remains a historical note only."
           },
           "evidence": [
+            "cnn-filed-complaint",
             "perplexity-argument-letter"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "e718b25c015906e5fedd850f579e1008904c026b5a23bdccb57d8f560beac888",
+          "after_sha256": "7498435282e2dac408f5123d8b6c7eb3fcb9e37092dc0445e8db4a5a65dbfb0a",
+          "candidate_content": "Perplexity answer engine and generative AI products (CNN identifies PerplexityBot and Perplexity-User among the tools used)",
+          "reason": "Paragraph 7 identifies two crawling tools among others. Paragraph 57 also allows third-party sourcing.",
+          "qualifications": {
+            "scope": "CNN’s May 28, 2026 complaint, ai_system_name.",
+            "exceptions": "The complaint alleges conduct. No ruling or liability determination is inferred.",
+            "time": "Complaint filed within the September 30, 2026 edition. Historical verification date unchanged."
+          },
+          "evidence": [
+            "cnn-filed-complaint"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "fdaece17336fc798414a60a4f97efa92316cc124caf4b895598ce532ddd1b8ec",
+          "after_sha256": "5a4e88a45dbbc38b26cd8ac0fb831ec28f85c5a2f3126202e5cf4e8428057236",
+          "candidate_content": "Cable News Network, Inc. (CNN) sued Perplexity AI, Inc. on May 28, 2026 under the Copyright Act and the Lanham Act. CNN alleged on information and belief that Perplexity copied more than 17,000 CNN works. CNN described direct collection and possible third-party sourcing for retrieval-augmented generation. It alleged that outputs reproduced its content and that Perplexity falsely attributed invented material to CNN.",
+          "reason": "Separate the input-stage estimate, alternative acquisition routes and output allegations under paragraphs 7–8 and 57.",
+          "qualifications": {
+            "scope": "CNN’s May 28, 2026 complaint, error_description.",
+            "exceptions": "The complaint alleges conduct. No ruling or liability determination is inferred.",
+            "time": "Complaint filed within the September 30, 2026 edition. Historical verification date unchanged."
+          },
+          "evidence": [
+            "cnn-filed-complaint"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "74067e171c7e68629fabce8bdf0041ccaf96a17be903cd01af4f060cb3f23d7b",
+          "after_sha256": "0099c4d7b2b22ad82f8a909aa55d8dfdfb585c465838f01b640f825dc6b1f536",
+          "candidate_content": "CNN’s copyright and trademark claims concern its works and marks. The figure of more than 17,000 in paragraph 7 is an alleged count of works copied, not a count of copyright registrations.",
+          "reason": "Paragraphs 7 and 9 discuss works and registered rights. Do not recast the number of works as the number of registrations.",
+          "qualifications": {
+            "scope": "CNN’s May 28, 2026 complaint, canonical_source_conflicted.",
+            "exceptions": "The complaint alleges conduct. No ruling or liability determination is inferred.",
+            "time": "Complaint filed within the September 30, 2026 edition. Historical verification date unchanged."
+          },
+          "evidence": [
+            "cnn-filed-complaint"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "41b586407e4ea110de05ada128e77ef1b262a629172be771d6b53157b8a64c9f",
+          "after_sha256": "1b3a4aaa228d562f48f3a70e6e7969cf47e5c28467b4a41ac715a5c863279077",
+          "candidate_content": "CNN alleged copying without permission and false attribution in generated answers. It identified named crawlers but also described third-party sourcing without specifying how each work was obtained.",
+          "reason": "Paragraphs 7–8 and 57 support alleged conduct, without a finding about the operation of particular technical controls.",
+          "qualifications": {
+            "scope": "CNN’s May 28, 2026 complaint, mitigation_gap.",
+            "exceptions": "The complaint alleges conduct. No ruling or liability determination is inferred.",
+            "time": "Complaint filed within the September 30, 2026 edition. Historical verification date unchanged."
+          },
+          "evidence": [
+            "cnn-filed-complaint"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "221a775173a0f8958eaa63b84c7862a0c9d38204cd01d2c0f8855735c6ab039f",
+          "candidate_content": "Cable News Network, Inc. (CNN)",
+          "reason": "The complaint caption and paragraphs 7–8 identify CNN as claimant.",
+          "qualifications": {
+            "scope": "CNN’s May 28, 2026 complaint, allegation_speaker.",
+            "exceptions": "The complaint alleges conduct. No ruling or liability determination is inferred.",
+            "time": "Complaint filed within the September 30, 2026 edition. Historical verification date unchanged."
+          },
+          "evidence": [
+            "cnn-filed-complaint"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "df85548ac7cb2eb4c34f66f116856c964df484110bf835cd18e1136730633d06",
+          "candidate_content": "CNN alleged on information and belief that Perplexity copied more than 17,000 CNN works. It alleged that Perplexity generated outputs identical or substantially similar to CNN content and falsely attributed invented material to CNN.",
+          "reason": "Attribute the estimate to CNN on information and belief. Distinguish reproduction from false attribution as alleged in paragraphs 7–8.",
+          "qualifications": {
+            "scope": "CNN’s May 28, 2026 complaint, allegation_summary.",
+            "exceptions": "The complaint alleges conduct. No ruling or liability determination is inferred.",
+            "time": "Complaint filed within the September 30, 2026 edition. Historical verification date unchanged."
+          },
+          "evidence": [
+            "cnn-filed-complaint"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "698c202261ce6801dcceff9b69c1bdbfdd61e62bc3b574f02453e819652f6754",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.664916/gov.uscourts.nysd.664916.1.0_1.pdf",
+          "reason": "ECF 1 supplies the claim independently of the later letter.",
+          "qualifications": {
+            "scope": "CNN’s May 28, 2026 complaint, allegation_source.",
+            "exceptions": "The complaint alleges conduct. No ruling or liability determination is inferred.",
+            "time": "Complaint filed within the September 30, 2026 edition. Historical verification date unchanged."
+          },
+          "evidence": [
+            "cnn-filed-complaint"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "0fedc859438131b55f5b73f1bbbe582ba10ea347fe042c48a44c195712a8c390",
+          "candidate_content": "Cable News Network, Inc. v. Perplexity AI, Inc., No. 1:26-cv-04427 (S.D.N.Y.), complaint, ECF 1, May 28, 2026, paragraphs 7–8 and 57, pages 5 and 22",
+          "reason": "Locate the claim and source qualifications separately in paragraphs 7–8 and 57.",
+          "qualifications": {
+            "scope": "CNN’s May 28, 2026 complaint, allegation_locator.",
+            "exceptions": "The complaint alleges conduct. No ruling or liability determination is inferred.",
+            "time": "Complaint filed within the September 30, 2026 edition. Historical verification date unchanged."
+          },
+          "evidence": [
+            "cnn-filed-complaint"
           ]
         }
       },
@@ -1369,9 +1702,9 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "The newly retained record supports only the specific changes in this receipt. Earlier complaint-link evidence retained from b00ae6df29248f143de2c5ac339a4b943dadb80129ddfa53b10be8c30b3e7e10.",
-        "reviewed_at": "2026-11-22T02:31:09.998Z",
-        "packet_sha256": "3814ea12fe151c3a289475281288b430ea999b589232bf420612d32e0b588ba8"
+        "scope": "CNN complaint attribution, copying estimate, sourcing and output allegations. ECF 42 remains a later procedural request only. Earlier complaint-link evidence retained from b00ae6df29248f143de2c5ac339a4b943dadb80129ddfa53b10be8c30b3e7e10.",
+        "reviewed_at": "2026-12-29T05:32:23.263Z",
+        "packet_sha256": "29f211b6e816034c820fdf976a4adc8e0a7e41293e8668c440db48a26ea1ec3c"
       }
     },
     "included/AIEL-2026-069": {
@@ -4917,7 +5250,7 @@
     },
     "included/AIEL-2024-010": {
       "baseline_sha256": "1b8563fc88c3b46518c4920b461f47f2b6357eeb43e458a58da6824b347b1ed0",
-      "record_sha256": "f22076f994c492f9d648a9136790946d9988f10ef6b74602952ecaba151cccd6",
+      "record_sha256": "7aca757f98e103ab201bbc483440abf6a2822f0d23329bd2791079dbbda70526",
       "evidence": {
         "current-case-page-role": {
           "path": "data/admission/raw/aiel-2024-010/case-page-extracted.txt",
@@ -4940,7 +5273,8 @@
             "path": "data/admission/raw/aiel-2024-010/case-page-original.html",
             "sha256": "97ce30b24dc440bf9f46ab0f32e10bae155ce0c5d0b6fac675efda7b0ba3abe2"
           },
-          "provenance_note": "Exact original HTML, readable extraction and historical transport receipt copied byte-identically from the retained October 3 link ledger. This agent role review uses retained_snapshot, does not invent a new retrieval timestamp and does not classify the case page as a court order."
+          "provenance_note": "Exact original HTML, readable extraction and historical transport receipt copied byte-identically from the retained October 3 link ledger. This agent role review uses retained_snapshot, does not invent a new retrieval timestamp and does not classify the case page as a court order.",
+          "ai_attribution_excerpt": "a score derived from Defendant SafeRent’s algorithm-based screening software"
         },
         "safe-rent-final-order-135": {
           "path": "data/admission/raw/aiel-2024-010/safe-rent-final-order-135.txt",
@@ -4951,7 +5285,7 @@
           "issuing_body": "U.S. District Court for the District of Massachusetts",
           "document_type": "final order",
           "version": "Filed and signed November 20, 2024.",
-          "locator": "ECF 135, paragraphs 9, 12, and 19; signature on page 6. Judge Kelley approved the settlement, dismissed claims against SafeRent with prejudice, and limited the use of the settlement as evidence.",
+          "locator": "Louis et al. v. SafeRent Solutions, LLC et al., No. 1:22-cv-10800-AK, ECF 135, November 20, 2024, paragraphs 3–4, 9–13, 17–19.",
           "excerpt": "The Court hereby finally approves the Settlement",
           "identity_excerpts": [
             "1:22-cv-10800-AK",
@@ -4968,6 +5302,24 @@
             "original_path": "data/admission/raw/aiel-2024-010/safe-rent-final-order-135.pdf",
             "original_sha256": "a4b8af884b339b6d4996db12b31916550a07ff17171ba9301a2a1e843e52dc7e"
           }
+        },
+        "louis-complaint": {
+          "path": "data/admission/raw/aiel-2024-010/complaint-extract.txt",
+          "official_url": "https://cohenmilstein.com/wp-content/uploads/2023/07/Complaint-Louis-v-SafeRent-05252022.pdf",
+          "sha256": "e7d7a43b0cbf4f65d8639e2172b450ac8adc10c71c14cc168d6227e7b4594cdd",
+          "document_id": "1:22-cv-10800, ECF 1",
+          "document_title": "Louis et al. v. SafeRent Solutions, LLC et al., complaint",
+          "issuing_body": "Plaintiffs, filed in the U.S. District Court for the District of Massachusetts",
+          "document_type": "complaint",
+          "version": "Filed May 25, 2022. Selected lines from counsel’s court-stamped copy.",
+          "locator": "Pages 1 and 39, filing stamp, caption and signature. Pages 21–23, Louis and Douglas allegations about 2021 denials and subsequent acceptance of Douglas.",
+          "excerpt": "Ms. Douglas’ rental application was initially rejected solely due to her SafeRent",
+          "identity_excerpts": [
+            "Case 1:22-cv-10800 Document 1 Filed 05/25/22",
+            "/s/ Todd S. Kaplan"
+          ],
+          "acquisition": "retained_snapshot",
+          "provenance_note": "Partial text extract from the public complaint retrieved from class counsel. Unrelated personal details omitted. Original PDF SHA-256 0913576a219aa0455faf8f0953f1b36e5e8655f0d61cbe8b8891485066a02de0."
         }
       },
       "units": {
@@ -4979,7 +5331,7 @@
           "qualifications": {
             "scope": "Classify the current linked DOJ Civil Rights case page as an official statement. It is primary evidence of the agency’s own account of filing its Statement of Interest and reports allegations and court developments; this role review is not review of the linked filing or court opinion.",
             "exceptions": "Existing settled status, settlement relief, FHA interpretation and all other native claims remain outside the changed-unit review. The case page is not itself an adjudicative opinion or evidence of later final settlement approval.",
-            "time": "Historical October 3, 2026 source snapshot only. All native filing/error/Verified/Checked dates, legal status, confidence, AI attribution, source URLs and event grain remain unchanged; no current-docket review."
+            "time": "October 3, 2026 case-page snapshot for source role only. Filing and incident dates are separate units. No human dates renewed."
           },
           "evidence": [
             "current-case-page-role"
@@ -5015,7 +5367,7 @@
         },
         "field:legal_graph": {
           "before_sha256": "6f58b1d03110084100db50b103cbbbdda5b757ba1ffdd30c21f573a4f852cd89",
-          "after_sha256": "9e99a883af7150f8b1a35d2c847258ee4f3418a1f4501482fe1fc1e07df6e138",
+          "after_sha256": "c6388070b6bf063a983da6119480820d7f68394aa1e4986cc926e96bad1510fe",
           "candidate_content": {
             "authorities": [
               {
@@ -5034,7 +5386,8 @@
                 ],
                 "determination_ids": [
                   "aiel-2024-010-determination"
-                ]
+                ],
+                "filed_date": "2022-05-25"
               }
             ],
             "determinations": [
@@ -5044,7 +5397,10 @@
                   "u-s-district-court-district-of-massachusetts"
                 ],
                 "disposition": "settled",
-                "issued_date": "2024-11-20"
+                "issued_date": "2024-11-20",
+                "decides": [
+                  "aiel-2024-010-allegation"
+                ]
               }
             ],
             "retired_identifiers": [
@@ -5056,11 +5412,268 @@
               }
             ]
           },
-          "reason": "Date the existing settlement determination from the filed and signed final approval order. Other graph entries retain their original basis.",
+          "reason": "ECF 135 covers SafeRent and settlement-only certification. No agency issued this order.",
           "qualifications": {
-            "scope": "Date the existing settlement determination from the filed and signed final approval order. Other graph entries retain their original basis.",
-            "exceptions": "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified.",
-            "time": "Filed and signed November 20, 2024."
+            "scope": "AIEL-2024-010 legal_graph only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "safe-rent-final-order-135",
+            "louis-complaint"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "434944aa882a7d225d6ac70013715e1c6d24fb8e5dcd2295732f8610e489cb08",
+          "candidate_content": "U.S. Department of Justice, Louis et al. v. SafeRent et al. (D. Mass.), Overview, plaintiffs’ allegations and the government’s January 9, 2023 statement of interest.",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 allegation_locator only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "b2e539678e5f3a44dd10b22833bea42a27bbac3cef8098614c074ef40eeb4ca3",
+          "candidate_content": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 allegation_source only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "c398d74d68bbb29d9f2d84213a29ebe8df9110bd1532aa489e55f2e042f0ee91",
+          "candidate_content": "Mary Louis and Monica Douglas",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 allegation_speaker only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "c6bdd6f05a2e74acd61a191b603b3e9957bdc6f0b7ea695daeb2f2ae5a0468cd",
+          "candidate_content": "Mary Louis and Monica Douglas alleged that SafeRent scores caused housing denials and disproportionately disadvantaged Black and Hispanic applicants by relying on credit history and non-tenancy debt while overlooking housing voucher support.",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 allegation_summary only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "1435f11400500f6cb2849ae7f228c94c1a22fbaf0ca5a0f0d547f69580fe5fea",
+          "after_sha256": "cb6cd1f4c6997488dbea5b72013baf0825dc650102f847b6832b9dad49ac2279",
+          "candidate_content": "Louis and Douglas alleged a disparate impact under the Fair Housing Act from a scoring method that overlooked voucher support.",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 canonical_source_conflicted only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "64a79ec36fde6e1de7e361065096259782333dc4fcd0449c47d2e81b4f46a599",
+          "after_sha256": "997d55494d7ee16c74b1e92cfe786589313d33bd7f4ef202e108946faa68b3c6",
+          "candidate_content": "SafeRent Solutions, LLC (tenant screening)",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 deployer only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role",
+            "louis-complaint"
+          ]
+        },
+        "field:determination_locator": {
+          "before_sha256": null,
+          "after_sha256": "185f5c75dc438bee448d923591fb0ba7c45dd3f8091decc078bb1b6fce681347",
+          "candidate_content": "Louis et al. v. SafeRent Solutions, LLC et al., No. 1:22-cv-10800-AK, ECF 135, November 20, 2024, paragraphs 3–4, 9–13, 17–19.",
+          "reason": "ECF 135 covers SafeRent and settlement-only certification. No agency issued this order.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 determination_locator only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "safe-rent-final-order-135"
+          ]
+        },
+        "field:determination_source": {
+          "before_sha256": null,
+          "after_sha256": "7e20bb324a4e3ded405150e86e59029f193274c2a144a50975e4d4ee79a4cfb0",
+          "candidate_content": "https://cohenmilstein.com/wp-content/uploads/2022/05/SafeRent-Final-Approval-Order-11-20-2024.pdf",
+          "reason": "ECF 135 covers SafeRent and settlement-only certification. No agency issued this order.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 determination_source only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "safe-rent-final-order-135"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "125b571599c2b23fe51be2bbb68f6bb5a0d5d972af4249a705aeb9b68ebd3a4b",
+          "candidate_content": "The District of Massachusetts certified the classes for settlement only, approved the settlement with SafeRent and dismissed the claims against SafeRent with prejudice. The settlement cannot be used as an admission of wrongdoing.",
+          "reason": "ECF 135 covers SafeRent and settlement-only certification. No agency issued this order.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 determination_summary only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "safe-rent-final-order-135"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "804c12be1ab6e75fa6d35c9867fa8b90489c6a4a565107e438e1f9316e670ed1",
+          "after_sha256": "0728f1ba82e6454d88291bc7b5c4ddc6bd8e025d86e431cf6ba2ce48194f8ddf",
+          "candidate_content": "2021",
+          "reason": "ECF 1 distinguishes 2021 denial events from the May 25, 2022 filing.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 error_date only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "louis-complaint"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "b4bea0ceb87458406d5659bdae97194a7fbec31b0f56ebec3d9eb7535177ae94",
+          "after_sha256": "5a2c611bbdb00fd470c85fafec1bebd844b0deede7ee412d4e3f17b039e1256c",
+          "candidate_content": "Mary Louis and Monica Douglas alleged that SafeRent scores prompted housing denials and disproportionately disadvantaged Black and Hispanic applicants. The complaint describes denials in 2021 and says Douglas’s application was later accepted. The United States filed a statement of interest on January 9, 2023. On July 26, 2023, the court allowed the Fair Housing Act claims against both defendants to proceed at the pleading stage.",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 error_description only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role",
+            "louis-complaint"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "83b12cc3fe18549eb2a2b2df6931e4c645f2c5f14cd6cb558d4bc88d7d216c84",
+          "after_sha256": "7f301969f740a7302e853efb9379649b0c7ec958b67d29e892e12f85cdd2cf74",
+          "candidate_content": "Louis and Douglas alleged SafeRent scores disproportionately disadvantaged Black and Hispanic rental applicants",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 error_title only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:filing_date": {
+          "before_sha256": "6642a6d3b2c70d4b658f1ad9a3174ad18ccaf3cad23085d1e40d96731121daa7",
+          "after_sha256": "0b58e5472ccccf94a16d77d4c990cacc6ba9a4fc4d82c3ad32e27ed5eac0868f",
+          "candidate_content": "2022-05-25",
+          "reason": "ECF 1 distinguishes 2021 denial events from the May 25, 2022 filing.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 filing_date only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "louis-complaint"
+          ]
+        },
+        "field:jurisdiction": {
+          "before_sha256": "7ef6991c1ebfec0f8d5ef4a1a01cdad2c457a7afa846c0c53165a4cbdd27fabe",
+          "after_sha256": "0a70af56c7c4591df3e27f9eb309c6a7a2b2913e818dd621388fbe52a2acf110",
+          "candidate_content": "U.S. District Court, District of Massachusetts",
+          "reason": "ECF 135 covers SafeRent and settlement-only certification. No agency issued this order.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 jurisdiction only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "safe-rent-final-order-135"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "276e2b221ffa89bb609dad5752da06bbd23764e0374dfaf29efa268edc3025de",
+          "after_sha256": "03f7863418eb95af9202bcd22ada1fbb606a55c7fd443446188feee9a71e956a",
+          "candidate_content": "The applicants alleged that the algorithm weighed credit history and non-tenancy debt while overlooking how housing vouchers supported rent payments.",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 mitigation_gap only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:public_matter_type": {
+          "before_sha256": "bef5cee2dcb62885e680d1abf0539482597dc6976ff8849ff4c4b1380014f3fd",
+          "after_sha256": "a1f326ca6201963f38cab0a50d4db755f48b77363b7a5a1cd544cf103435dabf",
+          "candidate_content": "federal housing discrimination lawsuit",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 public_matter_type only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "db7bf87d780ff74c74ce0cc040f893c9111930932dc573b5ab3147234010ced1",
+          "after_sha256": "5d5f70071d3c410f0318b5947cc3c2b294fb2e30bd221d34376194e9b46660cd",
+          "candidate_content": "Both applicants attributed initial housing denials to their scores. The subsequent settlement covered SafeRent, without a finding of liability.",
+          "reason": "DOJ describes the applicants’ allegation and distinguishes the government filing from the pleading ruling.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 reliance_or_harm only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role",
+            "louis-complaint",
+            "safe-rent-final-order-135"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "272ad8c05d9e598130fe366c3e4002906dcf4a6b9f0e17ff894073246c9bffb4",
+          "candidate_content": "The order directed implementation of the agreement, including payments to eligible class members and notice and administration costs. It retained enforcement jurisdiction for five years from SafeRent’s confirmation of the specified practice changes.",
+          "reason": "ECF 135 covers SafeRent and settlement-only certification. No agency issued this order.",
+          "qualifications": {
+            "scope": "AIEL-2024-010 remedy_summary only.",
+            "exceptions": "No adjudication of disparate impact, testing conclusion or relief against another defendant is inferred.",
+            "time": "2021 denials, May 2022 filing, 2023 participation and pleading ruling, November 2024 settlement order."
           },
           "evidence": [
             "safe-rent-final-order-135"
@@ -5068,20 +5681,20 @@
         }
       },
       "unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "The new order supports only the additions named in this receipt. The earlier source-quality unit remains bound to its original case-page evidence. Predecessor receipt d13628e94c58c065340173be9534536cfa9ac12e3865c038b01c80598d7b1174.",
-        "reviewed_at": "2026-11-22T01:29:53.896Z",
-        "packet_sha256": "6e3ab272f3a02edba53430aede9ac508d39a0515e5a55884e7c87828aef431f8"
+        "scope": "Applicant allegations, filing dates and SafeRent settlement only. Distinguish agency participation from judicial findings.",
+        "reviewed_at": "2026-12-29T05:34:00.944Z",
+        "packet_sha256": "bff09023e39aca8873abf0b4c12e5e41c0117c7a039a42a8a3a6fd3221136eb6"
       }
     },
     "included/AIEL-2024-014": {
       "baseline_sha256": "58dd130f5b7a53a37b0433e0320941ce1421eafcec987d420327ecf02926a51b",
-      "record_sha256": "7ec911c078d5eb711b5f2d1970c172db41debbc6b28e34c79c6b13e5db3f7797",
+      "record_sha256": "53e1a1036ed60cdbc162410a58fb19308372a90b0fa0ea110cbed48e8d53bafa",
       "evidence": {
         "current-case-page-role": {
           "path": "data/admission/raw/aiel-2024-014/case-page-extracted.txt",
@@ -5092,7 +5705,7 @@
           "issuing_body": "American Civil Liberties Union",
           "document_type": "counsel case page",
           "version": "Exact October 3, 2026 retained public case-page observation; no new source request or currentness finding",
-          "locator": "Retained extracted text lines 1-1, characters 2103-3857: publisher account, filing/participation and document-role context",
+          "locator": "ACLU case page, What’s at Stake and Summary, opening paragraphs on the search, lineup, arrest and complaint.",
           "excerpt": "In April 2021, the ACLU, ACLU of Michigan, and University of Michigan Law School’s Civil Rights Litigation Initiative filed a civil-rights lawsuit on Mr. Williams’ behalf against the individual detective responsible for his arrest, the City of Detroit, and Detroit’s Chief of Police. The lawsuit alleged that the detective, through his omissions in the warrant application, misled the magistrate judge, resulting in issuance of an arrest warrant without the required probable cause. It also alleged what discovery in Mr. Williams’ case and several more recent facial-recognition false arrests in Detroit have since made obvious: That the city lacked any policy for law enforcement use of face recognition technology at the time the technology was used in this case, and that Detroit failed to train its police officers on the dangers of misusing face recognition technology in their investigations. On June 28, 2024, the parties in this case formalized a groundbreaking settlement agreement , concluding the lawsuit and achieving the nation’s strongest police department policies constraining law enforcement’s use of face recognition technology. Under the agreement, police will be required to back up face recognition results with independent and reliable evidence linking a suspect to a crime before making any arrest. They also be trained on face recognition technology and its dangers, especially for people of color, whom these tools are known to misidentify at higher rates. And an audit will be conducted of all cases since 2017 in which the Detroit Police Department used face recognition technology to obtain an arrest warrant. A copy of the settlement agreement, along with selected pleadings and discovery documents from the case, are below. ",
           "identity_excerpts": [
             "Williams v. City of Detroit",
@@ -5104,7 +5717,8 @@
             "path": "data/admission/raw/aiel-2024-014/case-page-original.html",
             "sha256": "6937cb49bc5e4365559130647d94ac8b7910ac39356be88dfb0cafd47fddbaa3"
           },
-          "provenance_note": "Exact original HTML, readable extraction and historical transport receipt copied byte-identically from the retained October 3 link ledger. This agent role review uses retained_snapshot, does not invent a new retrieval timestamp and does not classify the case page as a court order."
+          "provenance_note": "Exact original HTML, readable extraction and historical transport receipt copied byte-identically from the retained October 3 link ledger. This agent role review uses retained_snapshot, does not invent a new retrieval timestamp and does not classify the case page as a court order.",
+          "ai_attribution_excerpt": "sending it to the Michigan State Police to run a face recognition technology search"
         },
         "williams-dismissal-73": {
           "path": "data/admission/raw/aiel-2024-014/williams-dismissal-73.txt",
@@ -5115,7 +5729,7 @@
           "issuing_body": "U.S. District Court for the Eastern District of Michigan",
           "document_type": "order",
           "version": "Filed and signed June 28, 2024.",
-          "locator": "ECF 73 paragraphs 1–3 on pages 1–2; the signed agreement at sections 1 and 9 describes the policy and separately redacted damages release.",
+          "locator": "Williams v. City of Detroit, No. 2:21-cv-10827, ECF 73, June 28, 2024, caption and paragraphs 1–3, attached agreement sections 2–9. Section 5 identifies April 13, 2021 as the filing date.",
           "excerpt": "all Defendants are dismissed with prejudice and without costs.",
           "identity_excerpts": [
             "2:21-cv-10827-LJM-DRG",
@@ -5143,7 +5757,7 @@
           "qualifications": {
             "scope": "Classify the current linked ACLU page as a counsel-maintained party case page. It identifies Williams as its client and recounts the organizations’ own litigation and settlement announcement. This preserves its primary value for counsel’s own statements and actions.",
             "exceptions": "The page is not the filed settlement agreement or court determination. Existing damages, policy reforms, settled status and other native claims are not newly accepted; no adjudicative finding is inferred from a counsel narrative.",
-            "time": "Historical October 3, 2026 source snapshot only. All native filing/error/Verified/Checked dates, legal status, confidence, AI attribution, source URLs and event grain remain unchanged; no current-docket review."
+            "time": "October 3, 2026 case-page snapshot for source role only. Filing and incident dates are separate units. No human dates renewed."
           },
           "evidence": [
             "current-case-page-role"
@@ -5176,18 +5790,284 @@
           "evidence": [
             "williams-dismissal-73"
           ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "92bf5b09d0d1466fe8f731176a6cb18208760c0e890075baa562c77298d14685",
+          "after_sha256": "8f0749688e8621513862190b2427afd274e06aa6193fcb918a6479cde2d1144e",
+          "candidate_content": "Michigan State Police facial-recognition search (product not established by the case summary)",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 ai_system_name only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "b0c20f1d08ee928a05ab69eeff35e57d890aa7f7efebc264ffcf3b620f609c5d",
+          "candidate_content": "ACLU, Williams v. City of Detroit, Summary, opening paragraphs on the investigation, January 2020 arrest and warrant challenge.",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 allegation_locator only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "0942f3217f4729d19a249261290c67337649e3ba5074988f004ab7fec2f3bda9",
+          "candidate_content": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 allegation_source only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "3242c857dde356f0f2faede6488c90478f396da96db1dd60c4726629ecb1bb69",
+          "candidate_content": "Robert Williams, through counsel",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 allegation_speaker only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "d8e11e4146898fc750b7ffb514a9e5410f296510f31166c9441ee517e2f5b80d",
+          "candidate_content": "Robert Williams alleged that Detroit police wrongfully arrested him in January 2020 after a Michigan State Police search of a blurry surveillance still returned a possible match to his expired license photo and an off-site contractor viewed a lineup based on that lead.",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 allegation_summary only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "9a985e7412db89d39622dd1634ed2baba315540e204beedc12bb682cb7b1abfa",
+          "after_sha256": "1d8121d025cf1143d1aa0293bf33339f0bba0d1d1d0a678ea4bb7c85f249fbbb",
+          "candidate_content": "Williams disputed the identification and alleged that the warrant application failed to establish probable cause.",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 canonical_source_conflicted only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:deployer": {
+          "candidate_content": "City of Detroit (Detroit Police Department investigation following a Michigan State Police search)",
+          "reason": "Identify the municipal party and distinguish the state search from Detroit’s use of the lead.",
+          "evidence": [
+            "current-case-page-role",
+            "williams-dismissal-73"
+          ],
+          "qualifications": {
+            "scope": "Institutional participation and the challenged conduct in this action.",
+            "exceptions": "A police lead is not a merits finding. The role of a department does not make it a separately named defendant.",
+            "time": "Through September 30, 2026. No renewal of historical verification dates."
+          },
+          "before_sha256": "fc5d20cbdfdd13c6dbc39771760d97c51934c7beab209f5265fd960a3622d5b3",
+          "after_sha256": "9c6ade62110880a68f1eef50e4c3dc21810e77290702f2aae7d323ad2369d2a1"
+        },
+        "field:determination_locator": {
+          "before_sha256": null,
+          "after_sha256": "ab37a25e095a3aa89e1e5c25cce54634d8eaac94b43eb180b2c3b568a819f95a",
+          "candidate_content": "Williams v. City of Detroit, No. 2:21-cv-10827, ECF 73, June 28, 2024, caption and paragraphs 1–3, attached agreement sections 2–9.",
+          "reason": "ECF 73 identifies the settling parties, dismissal and enforcement period. Section 5 of the attached agreement dates the lawsuit.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 determination_locator only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "williams-dismissal-73"
+          ]
+        },
+        "field:determination_source": {
+          "before_sha256": null,
+          "after_sha256": "97fae8a8e770bb18b28a1aa472a7d59e9267eaaa6313f2f7e8785de159dd7cf0",
+          "candidate_content": "https://assets.aclu.org/live/uploads/2024/06/Final-Order-of-Dismissal-and-Settlement-Agreement.pdf",
+          "reason": "ECF 73 identifies the settling parties, dismissal and enforcement period. Section 5 of the attached agreement dates the lawsuit.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 determination_source only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "williams-dismissal-73"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "613e0c00258b706d7df6cb9d57dd8cbe804ab95215fee0185bc5d0b0c0ffa159",
+          "candidate_content": "By stipulation the Eastern District of Michigan dismissed Williams’s claims against the City of Detroit, Chief James White in his official capacity and Detective Donald Bussa in his individual capacity with prejudice and without costs. The settlement did not admit liability.",
+          "reason": "ECF 73 identifies the settling parties, dismissal and enforcement period. Section 5 of the attached agreement dates the lawsuit.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 determination_summary only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "williams-dismissal-73"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "6fa1c605759ddf86b612571ef4d94f78ba56cab897cd83f723c81f786259d7c3",
+          "after_sha256": "8eb295580213cde7dc5b7451c1177170b210d453c870611d070d40c736876c23",
+          "candidate_content": "According to Williams’s counsel, Detroit police sent a blurry surveillance still to Michigan State Police for a facial-recognition search. It returned a possible match to Williams’s expired license photo. Detroit police used the lead to construct a lineup for an off-site store contractor who had not witnessed the theft. Williams alleged the resulting arrest in January 2020 was wrongful.",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 error_description only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "2d352f7a6994b97b1097aaa40d73a47ee41d48c8b66470e9359da0e392627fe4",
+          "after_sha256": "7c141f739bec4562407ef5f3a15cf38dfd7f2aec2df45750a5ea41a7f77bca0c",
+          "candidate_content": "Robert Williams alleged wrongful arrest after a possible facial-recognition match",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 error_title only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:filing_date": {
+          "before_sha256": "51b8d26d185a131e0d5bb355b82fada25f3247131a6437033684e56425c6db77",
+          "after_sha256": "317e9aad3235a558d10604ba5a013caf88e9d51344cee40319b1c7dc2954b432",
+          "candidate_content": "2021-04-13",
+          "reason": "ECF 73-1 section 5 states the filing date independently of the June 2024 dismissal.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 filing_date only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "williams-dismissal-73"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "2228b391fc6f2e55a0749e3c4d14efb686d425a0accfb1079dba7b12c5f8c4d0",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2024-014-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-michigan"
+                ],
+                "determination_ids": [
+                  "aiel-2024-014-determination"
+                ],
+                "filed_date": "2021-04-13"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2024-014-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-michigan"
+                ],
+                "issued_date": "2024-06-28",
+                "disposition": "settled",
+                "decides": [
+                  "aiel-2024-014-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "ECF 73 identifies the settling parties, dismissal and enforcement period. Section 5 of the attached agreement dates the lawsuit.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 legal_graph only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "williams-dismissal-73"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "8e9a36a97076f976054891d43312628ce84e90d21912637f22525cda7b76d778",
+          "after_sha256": "d70e7d3f71cfc1f85ccdf157559e4508cbd6d816abf97d243910b9d63037716f",
+          "candidate_content": "Williams alleged that a Detroit detective omitted information bearing on the reliability of the lead and lineup, and that Detroit lacked adequate policy and training.",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 mitigation_gap only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "68261f2f458c353a5987f2db2e1c96a70d28ce99b9b0158b78674da2b180a472",
+          "after_sha256": "001bd449658a686f525a9361eda0b9e0b43d97418878dc0989ecfaad7753486c",
+          "candidate_content": "Williams’s counsel reported that Detroit police arrested him and detained him for thirty hours. The parties settled the disputed claims without an admission of liability.",
+          "reason": "Counsel describes the state search and Detroit’s investigation. The challenged identification remains an allegation.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 reliance_or_harm only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "current-case-page-role",
+            "williams-dismissal-73"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "47610ad7857ce3129243fd356c3b3b46ce1ab4c77ab909afc2c8ec84baa7a226",
+          "candidate_content": "The court retained jurisdiction to enforce the settlement for four years from entry of the order. The agreement requires Detroit police policy changes, training and an audit. Damages, fees and costs are addressed in a separate redacted release.",
+          "reason": "ECF 73 identifies the settling parties, dismissal and enforcement period. Section 5 of the attached agreement dates the lawsuit.",
+          "qualifications": {
+            "scope": "AIEL-2024-014 remedy_summary only.",
+            "exceptions": "The Michigan search is distinct from Detroit’s investigation. No merits finding or monetary amount is inferred.",
+            "time": "January 2020 arrest, April 2021 lawsuit and June 2024 settlement order."
+          },
+          "evidence": [
+            "williams-dismissal-73"
+          ]
         }
       },
       "unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "The new order supports only the additions named in this receipt. The earlier source-quality unit remains bound to its original case-page evidence. Predecessor receipt cf8370a000f7763daf279916ac84e29e9a07b51c15db41ecd4bebf16620c2b7f.",
-        "reviewed_at": "2026-11-22T01:29:54.040Z",
-        "packet_sha256": "f42004e028d1fef05013730febf54316e86efba0cd3406d2b7dea20dfc6c4125"
+        "scope": "Distinguish allegations about state and Detroit roles from the stipulated dismissal and settlement. No monetary amount or compliance verified.",
+        "reviewed_at": "2026-12-29T05:37:48.527Z",
+        "packet_sha256": "d46037d25455027fdb0dd97767e8db9faae7427a1ba2bbe4705b9c295c4c83a3"
       }
     },
     "included/AIEL-2024-008": {
@@ -5582,7 +6462,7 @@
     },
     "included/AIEL-2025-016": {
       "baseline_sha256": "c8b8092b21a9b87c165ab49906143d9724da73167bd2774a4417b1bc9b8cc241",
-      "record_sha256": "bd4614682df7444856a710feb9b2329f3cbc02ec61b17f776247d6f56508d6fa",
+      "record_sha256": "de8023c9b4f185c33244558a13d7b23a02b7778196b5be96a302b1f2264fd683",
       "evidence": {
         "district": {
           "path": "data/admission/raw/aiel-2025-016/district-ecf-78.txt",
@@ -5593,7 +6473,7 @@
           "issuing_body": "U.S. District Court for the Eastern District of Michigan",
           "document_type": "order",
           "version": "August 5, 2025",
-          "locator": "Pages 1 and 49; page 1 footnote 1 identifies the dismissal of the City.",
+          "locator": "ECF 78, pages 1 and 3–12, 23–25, 29, 33–34 and 49, including footnote 1.",
           "identity_excerpts": [
             "5:23-cv-11886-JEL-APP",
             "ECF No. 78",
@@ -5608,7 +6488,8 @@
             "final_url": "https://www.govinfo.gov/content/pkg/USCOURTS-mied-5_23-cv-11886/pdf/USCOURTS-mied-5_23-cv-11886-1.pdf",
             "original_path": "data/admission/raw/aiel-2025-016/district-ecf-78.pdf",
             "original_sha256": "9b1587649feae8c7c249c8bca29a06934823ace30ae30397ada2e7dcca288769"
-          }
+          },
+          "ai_attribution_excerpt": "Investigator Nathan Howell performed the facial recognition search"
         },
         "appeal": {
           "path": "data/admission/raw/aiel-2025-016/appeals-pending-2026-11-20.txt",
@@ -5668,46 +6549,226 @@
         },
         "field:filing_status": {
           "before_sha256": "004b2c808d911be4cd7f8fdb586e794c273e9ad9718a7f63e9672a9874389489",
-          "after_sha256": "fc8a846f6a1b7cce1fba77d96639d273f34db74b2a92d95533a3d6ccdb5273a4",
-          "candidate_content": "city dismissed; summary judgment for Oliver; appeal listed pending 2026-11-20",
-          "reason": "Distinguish the stipulated city dismissal and the ruling on Oliver’s motion from the pending appeal.",
+          "after_sha256": "6d4a784a60484560b219e2c6618727673a66a47a2081785196ea8b3aa93a5c23",
+          "candidate_content": "summary judgment for Oliver",
+          "reason": "Limit the projected ruling to Oliver.",
           "qualifications": {
-            "scope": "District docket identity, primary source, district disposition and dated appellate status only.",
-            "exceptions": "The merits and AI attribution are outside this unit review.",
-            "time": "The district order is dated August 5, 2025. The appeals listing is dated November 20, 2026."
+            "scope": "Limit the projected ruling to Oliver.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "594f5a51331d7b5d3dc0f490b9659e621371171a1a18389f88ca62d62aae50fd",
+          "after_sha256": "a68e30b618d7b74802f8b6a33fe32ef7b7fca6b6a391b6916e419bef064a0f63",
+          "candidate_content": "The City of Detroit was dismissed by stipulated order on November 6, 2024 (ECF 24). On August 5, 2025, the court granted Oliver summary judgment and denied Woodruff’s motion for partial summary judgment (ECF 78).",
+          "reason": "Separate the City’s dismissal from the ruling on Oliver. The later appeal listing is preserved for audit but excluded from the edition.",
+          "qualifications": {
+            "scope": "Separate the City’s dismissal from the ruling on Oliver. The later appeal listing is preserved for audit but excluded from the edition.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
           },
           "evidence": [
             "district",
             "appeal"
           ]
         },
-        "field:notes_on_resolution": {
-          "before_sha256": "594f5a51331d7b5d3dc0f490b9659e621371171a1a18389f88ca62d62aae50fd",
-          "after_sha256": "0afb58000cc12f90248f523460475c4a49f239a88f9979ad59a975d0ac7bec87",
-          "candidate_content": "The City of Detroit was dismissed by stipulation on November 6, 2024. On August 5, 2025, the district court granted Oliver summary judgment and denied Woodruff partial summary judgment. The Sixth Circuit listed appeal 25-1788 as awaiting submission to a panel on November 20, 2026.",
-          "reason": "Record the district order and the dated appellate listing separately.",
+        "field:error_title": {
+          "before_sha256": "ffd9c231a73346d0361f3c3a262135c5161070c9da42f0aa637cde64b2d1180a",
+          "after_sha256": "de9ebae8653e937952dd145b1a3eeeee70115d5d1a8003b440be8867213b8d9e",
+          "candidate_content": "Woodruff challenged the investigation following a facial recognition lead and photo lineup",
+          "reason": "Avoid treating the technology’s legal effect as decided.",
           "qualifications": {
-            "scope": "District docket identity, primary source, district disposition and dated appellate status only.",
-            "exceptions": "The merits and AI attribution are outside this unit review.",
-            "time": "The district order is dated August 5, 2025. The appeals listing is dated November 20, 2026."
+            "scope": "Avoid treating the technology’s legal effect as decided.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
           },
           "evidence": [
-            "district",
-            "appeal"
+            "district"
           ]
+        },
+        "field:error_description": {
+          "before_sha256": "c2cd4df09ba3975763dcb888eabf4eb5a149fdd770a717cffc57a7a2d119600c",
+          "after_sha256": "23cb87039e9d45cb01ac8aacfb06885188df9218a8a94839dc98f7d13a229cf4",
+          "candidate_content": "Detroit police used a facial recognition lead to select Porcha Woodruff for a photo lineup. The victim identified Woodruff. She argued that Detective LaShauntia Oliver should have investigated further before seeking an arrest warrant. The court found no indication that Oliver knew of Woodruff’s advanced pregnancy when preparing the request.",
+          "reason": "Distinguish the sequence, claim and evidentiary qualification.",
+          "qualifications": {
+            "scope": "Distinguish the sequence, claim and evidentiary qualification.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "de21177ed111e61f6f40fce5f60e1bf2e6d1d79d8863f4d46f805f2a9423b06f",
+          "candidate_content": "Porcha Woodruff",
+          "reason": "The order reports Woodruff’s argument separately from that of amici.",
+          "qualifications": {
+            "scope": "The order reports Woodruff’s argument separately from that of amici.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "7eed65d93e2a266079f575264aa0845fecfa8e6123b12d4ab795d74bb3b1007f",
+          "candidate_content": "Woodruff argued that further investigation after the facial recognition lead and photo lineup would have revealed she was eight months pregnant and ruled her out as the suspect before Oliver sought an arrest warrant.",
+          "reason": "Attribute the pregnancy argument to Woodruff.",
+          "qualifications": {
+            "scope": "Attribute the pregnancy argument to Woodruff.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "9b633663819effa910db5f833d0b9a9eb9c426bfb9905942ba73d2b55bc12fac",
+          "candidate_content": "https://govinfo.gov/content/pkg/USCOURTS-mied-5_23-cv-11886/pdf/USCOURTS-mied-5_23-cv-11886-1.pdf",
+          "reason": "Use the district court’s account of Woodruff’s challenge.",
+          "qualifications": {
+            "scope": "Use the district court’s account of Woodruff’s challenge.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "6cfb8689c54a0129ff42a24b6aeb84b0db276f5ced999d3530a195d980b32917",
+          "candidate_content": "Woodruff v. Oliver, ECF 78, August 5, 2025, pages 7–8 and 23–25, discussing ECF 29 at PageID.861–862",
+          "reason": "Locate the lineup, warrant request and challenge.",
+          "qualifications": {
+            "scope": "Locate the lineup, warrant request and challenge.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "fc1bab898225692cc91aab9c8617d595c4750c5d84a8e3d115614d89b12dd730",
+          "after_sha256": "e2ee2e6385157663fee62f58763ceaf41a9b8fea5cf4c3ac9a268b852aefe6ca",
+          "candidate_content": "Woodruff argued that Oliver should have investigated further after the lineup. The order does not establish that Oliver knowingly omitted pregnancy from the warrant request.",
+          "reason": "Preserve the court’s knowledge qualification.",
+          "qualifications": {
+            "scope": "Preserve the court’s knowledge qualification.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "63e80081b6550e941a574e9f00c8f2c687b726b6bb8cc44d6f2407f709fbff1f",
+          "candidate_content": "The court rejected Woodruff’s challenge to Oliver’s warrant request. It found no indication that Oliver knew Woodruff was eight months pregnant when drafting the request. It expressly left open the separate argument by amici that the role of facial recognition undermined probable cause.",
+          "reason": "Limit the rejection to the challenge against Oliver, preserving the reservation at page 34.",
+          "qualifications": {
+            "scope": "Limit the rejection to the challenge against Oliver, preserving the reservation at page 34.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "0704f60a3432969f71c83fe29ca453659c1740047d30b900e13bfd024c7de9e5",
+          "candidate_content": "The court granted LaShauntia Oliver’s motion for summary judgment and denied Woodruff’s motion for partial summary judgment.",
+          "reason": "Exclude Detroit’s earlier stipulated dismissal.",
+          "qualifications": {
+            "scope": "Exclude Detroit’s earlier stipulated dismissal.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "f770d940db877215d19c78cd0079f68d6b2e72461d9c188fb3fd05e0dd8feae0",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2025-016-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-michigan"
+                ],
+                "determination_ids": [
+                  "aiel-2025-016-determination"
+                ],
+                "procedural_stage": "district court action, including stipulated dismissal of the City and summary judgment for Oliver",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2025-016-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-michigan"
+                ],
+                "issued_date": "2025-08-05",
+                "disposition": "rejected",
+                "decides": [
+                  "aiel-2025-016-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "ECF 78 resolved the warrant claim against Oliver, not the earlier City dismissal. Filing month unverified.",
+          "qualifications": {
+            "scope": "ECF 78 resolved the warrant claim against Oliver, not the earlier City dismissal. Filing month unverified.",
+            "exceptions": "Appeal tracking outside this edition is excluded. No appellate outcome is inferred. The filing month in the legacy record requires confirmation from the original complaint or docket.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "district"
+          ]
+        },
+        "field:deployer": {
+          "candidate_content": "City of Detroit (Detroit Police Department investigation, including Detective LaShauntia Oliver’s warrant request)",
+          "reason": "Distinguish the municipal party and its stipulated dismissal from the remaining defendant Oliver.",
+          "evidence": [
+            "district"
+          ],
+          "qualifications": {
+            "scope": "Institutional participation and the challenged conduct in this action.",
+            "exceptions": "A police lead is not a merits finding. The role of a department does not make it a separately named defendant.",
+            "time": "Through September 30, 2026. No renewal of historical verification dates."
+          },
+          "before_sha256": "4b62080b6f9c3fb7b28d420910eb04310934dd027d59f6d7b9dd3c60c4cf9e9d",
+          "after_sha256": "64039897d18d7cf36aef4b5997a96b853f387199f2a37a85ede58b2028a68464"
         }
       },
       "unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "District docket identity, primary source, district disposition and dated appellate status only.",
-        "reviewed_at": "2026-11-22T01:11:14.778Z",
-        "packet_sha256": "7211a0b8419dcc9b0999ae61410ba39e65e8d56baf82f4d13f3680be01036dc6"
+        "scope": "Review of listed changes to attribution, timing and resolution, preserving earlier evidence and qualifications.",
+        "reviewed_at": "2026-12-29T05:37:48.529Z",
+        "packet_sha256": "9a005f319350710ef842b49ec019f483c3cf1ecfdfbff93f92b9f38120e63a9e"
       }
     },
     "included/AIEL-2025-018": {

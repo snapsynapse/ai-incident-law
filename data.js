@@ -550,21 +550,21 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2024-010",
-          "error_title": "SafeRent Score allegedly downgraded housing-voucher applicants",
+          "error_title": "Louis and Douglas alleged SafeRent scores disproportionately disadvantaged Black and Hispanic rental applicants",
           "ai_system_name": "SafeRent Score",
-          "deployer": "SafeRent Solutions, LLC / tenant-screening users",
+          "deployer": "SafeRent Solutions, LLC (tenant screening)",
           "domain": "housing",
           "error_type": "discriminatory output",
-          "error_description": "Tenant-screening score allegedly relied heavily on credit history and non-tenancy debt in a way that disadvantaged Black and Hispanic rental applicants using housing vouchers. DOJ and HUD filed a statement of interest supporting Fair Housing Act disparate-impact applicability to algorithmic tenant screening.",
-          "canonical_source_conflicted": "Fair Housing Act and voucher-backed rent-payment facts",
-          "mitigation_gap": "No adequate fair-housing disparate-impact testing; model allegedly omitted or undervalued voucher payment certainty.",
-          "reliance_or_harm": "Voucher holders allegedly denied housing; settlement created monetary and injunctive relief.",
-          "public_matter_type": "court complaint / agency statement of interest",
+          "error_description": "Mary Louis and Monica Douglas alleged that SafeRent scores prompted housing denials and disproportionately disadvantaged Black and Hispanic applicants. The complaint describes denials in 2021 and says Douglas’s application was later accepted. The United States filed a statement of interest on January 9, 2023. On July 26, 2023, the court allowed the Fair Housing Act claims against both defendants to proceed at the pleading stage.",
+          "canonical_source_conflicted": "Louis and Douglas alleged a disparate impact under the Fair Housing Act from a scoring method that overlooked voucher support.",
+          "mitigation_gap": "The applicants alleged that the algorithm weighed credit history and non-tenancy debt while overlooking how housing vouchers supported rent payments.",
+          "reliance_or_harm": "Both applicants attributed initial housing denials to their scores. The subsequent settlement covered SafeRent, without a finding of liability.",
+          "public_matter_type": "federal housing discrimination lawsuit",
           "public_matter_name": "Louis et al. v. SafeRent Solutions, LLC et al.",
           "filing_status": "settled",
-          "jurisdiction": "U.S. District Court, District of Massachusetts; DOJ; HUD",
-          "filing_date": "2022-05",
-          "error_date": "2022",
+          "jurisdiction": "U.S. District Court, District of Massachusetts",
+          "filing_date": "2022-05-25",
+          "error_date": "2021",
           "public_record_link": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
           "secondary_source_links": "https://justice.gov/archives/opa/pr/justice-department-files-statement-interest-fair-housing-act-case-alleging-unlawful-algorithm; https://cohenmilstein.com/rental-applicants-reach-2-28m-settlement-agreement-for-discriminatory-ai-powered-screening-tool/; https://cohenmilstein.com/wp-content/uploads/2022/05/SafeRent-Final-Approval-Order-11-20-2024.pdf",
           "confidence_score": "high",
@@ -595,7 +595,8 @@ window.AIEL_DATA = {
                 ],
                 "determination_ids": [
                   "aiel-2024-010-determination"
-                ]
+                ],
+                "filed_date": "2022-05-25"
               }
             ],
             "determinations": [
@@ -605,7 +606,10 @@ window.AIEL_DATA = {
                   "u-s-district-court-district-of-massachusetts"
                 ],
                 "disposition": "settled",
-                "issued_date": "2024-11-20"
+                "issued_date": "2024-11-20",
+                "decides": [
+                  "aiel-2024-010-allegation"
+                ]
               }
             ],
             "retired_identifiers": [
@@ -616,7 +620,15 @@ window.AIEL_DATA = {
                 "reason": "Retired composite identifier that conflated the court with participating federal agencies."
               }
             ]
-          }
+          },
+          "allegation_speaker": "Mary Louis and Monica Douglas",
+          "allegation_summary": "Mary Louis and Monica Douglas alleged that SafeRent scores caused housing denials and disproportionately disadvantaged Black and Hispanic applicants by relying on credit history and non-tenancy debt while overlooking housing voucher support.",
+          "allegation_locator": "U.S. Department of Justice, Louis et al. v. SafeRent et al. (D. Mass.), Overview, plaintiffs’ allegations and the government’s January 9, 2023 statement of interest.",
+          "determination_summary": "The District of Massachusetts certified the classes for settlement only, approved the settlement with SafeRent and dismissed the claims against SafeRent with prejudice. The settlement cannot be used as an admission of wrongdoing.",
+          "remedy_summary": "The order directed implementation of the agreement, including payments to eligible class members and notice and administration costs. It retained enforcement jurisdiction for five years from SafeRent’s confirmation of the specified practice changes.",
+          "determination_locator": "Louis et al. v. SafeRent Solutions, LLC et al., No. 1:22-cv-10800-AK, ECF 135, November 20, 2024, paragraphs 3–4, 9–13, 17–19.",
+          "allegation_source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
+          "determination_source": "https://cohenmilstein.com/wp-content/uploads/2022/05/SafeRent-Final-Approval-Order-11-20-2024.pdf"
         },
         {
           "error_id": "AIEL-2022-011",
@@ -811,20 +823,20 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2024-014",
-          "error_title": "Facial-recognition false match led to Robert Williams arrest",
-          "ai_system_name": "Michigan State Police / DataWorks Plus facial-recognition pipeline",
-          "deployer": "Detroit Police Department and Michigan State Police",
+          "error_title": "Robert Williams alleged wrongful arrest after a possible facial-recognition match",
+          "ai_system_name": "Michigan State Police facial-recognition search (product not established by the case summary)",
+          "deployer": "City of Detroit (Detroit Police Department investigation following a Michigan State Police search)",
           "domain": "criminal justice",
           "error_type": "false match",
-          "error_description": "A grainy surveillance still was run through facial recognition and returned Robert Williams as a candidate. Police allegedly relied on the output and a flawed photo identification process, leading to a wrongful arrest for a theft he did not commit.",
-          "canonical_source_conflicted": "Actual suspect identity and warrant probable-cause standards",
-          "mitigation_gap": "No policy requiring independent corroboration before arrest; warrant materials did not adequately disclose the limits of the face-recognition lead.",
-          "reliance_or_harm": "Williams was arrested, detained, and later brought a civil-rights suit; settlement included damages and policy reforms.",
+          "error_description": "According to Williams’s counsel, Detroit police sent a blurry surveillance still to Michigan State Police for a facial-recognition search. It returned a possible match to Williams’s expired license photo. Detroit police used the lead to construct a lineup for an off-site store contractor who had not witnessed the theft. Williams alleged the resulting arrest in January 2020 was wrongful.",
+          "canonical_source_conflicted": "Williams disputed the identification and alleged that the warrant application failed to establish probable cause.",
+          "mitigation_gap": "Williams alleged that a Detroit detective omitted information bearing on the reliability of the lead and lineup, and that Detroit lacked adequate policy and training.",
+          "reliance_or_harm": "Williams’s counsel reported that Detroit police arrested him and detained him for thirty hours. The parties settled the disputed claims without an admission of liability.",
           "public_matter_type": "federal civil rights lawsuit",
           "public_matter_name": "Williams v. City of Detroit, No. 2:21-cv-10827",
           "filing_status": "settled",
           "jurisdiction": "U.S. District Court, Eastern District of Michigan",
-          "filing_date": "2021-04",
+          "filing_date": "2021-04-13",
           "error_date": "2020-01",
           "public_record_link": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
           "secondary_source_links": "https://freep.com/story/news/local/michigan/detroit/2024/06/28/man-wrongfully-arrested-with-facial-recognition-tech-settles-lawsuit/74243839007/; https://aclumich.org/cases/facial-recognition/; https://assets.aclu.org/live/uploads/2024/06/Final-Order-of-Dismissal-and-Settlement-Agreement.pdf",
@@ -838,29 +850,63 @@ window.AIEL_DATA = {
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/bias-prevention.json",
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "Robert Williams, through counsel",
+          "allegation_summary": "Robert Williams alleged that Detroit police wrongfully arrested him in January 2020 after a Michigan State Police search of a blurry surveillance still returned a possible match to his expired license photo and an off-site contractor viewed a lineup based on that lead.",
+          "allegation_locator": "ACLU, Williams v. City of Detroit, Summary, opening paragraphs on the investigation, January 2020 arrest and warrant challenge.",
+          "determination_summary": "By stipulation the Eastern District of Michigan dismissed Williams’s claims against the City of Detroit, Chief James White in his official capacity and Detective Donald Bussa in his individual capacity with prejudice and without costs. The settlement did not admit liability.",
+          "determination_locator": "Williams v. City of Detroit, No. 2:21-cv-10827, ECF 73, June 28, 2024, caption and paragraphs 1–3, attached agreement sections 2–9.",
+          "remedy_summary": "The court retained jurisdiction to enforce the settlement for four years from entry of the order. The agreement requires Detroit police policy changes, training and an audit. Damages, fees and costs are addressed in a separate redacted release.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2024-014-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-michigan"
+                ],
+                "determination_ids": [
+                  "aiel-2024-014-determination"
+                ],
+                "filed_date": "2021-04-13"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2024-014-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-michigan"
+                ],
+                "issued_date": "2024-06-28",
+                "disposition": "settled",
+                "decides": [
+                  "aiel-2024-014-allegation"
+                ]
+              }
+            ]
+          },
+          "allegation_source": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
+          "determination_source": "https://assets.aclu.org/live/uploads/2024/06/Final-Order-of-Dismissal-and-Settlement-Agreement.pdf"
         },
         {
           "error_id": "AIEL-2024-015",
           "error_title": "Facial-recognition lead contributed to Nijeer Parks detention",
           "ai_system_name": "Out-of-state facial-recognition search run by a Rockland County (N.Y.) Sheriff's investigator via the New York State Intelligence Center; IDEMIA, Inc. pleaded as maker of the software (Clearview AI is not identified as the system used in the retrieved filings)",
-          "deployer": "Woodbridge Police Department and intelligence-center intermediaries",
+          "deployer": "Township of Woodbridge (Woodbridge Police Department use of a lead from outside investigators)",
           "domain": "criminal justice",
           "error_type": "false match",
-          "error_description": "A blurry fake-ID image was run through facial recognition and returned Nijeer Parks as a possible match. Police allegedly obtained a warrant without adequately verifying alibi evidence or disclosing the uncertainty of the technology.",
+          "error_description": "Amici supporting Nijeer Parks argued that Woodbridge officers treated a possible facial recognition match as definitive and sought arrest warrants without adequate corroboration. They separately alleged that police did not investigate Parks’s alibi after his arrest.",
           "canonical_source_conflicted": "Actual suspect identity, alibi evidence, and warrant probable-cause standards",
-          "mitigation_gap": "No adequate alibi check, DNA/fingerprint corroboration, or transparent disclosure of FRT provenance before arrest.",
-          "reliance_or_harm": "Parks spent about 10 days in jail before charges were dismissed; civil-rights litigation followed, and the Township of Woodbridge settled for $300,000 in 2024 without admitting liability.",
+          "mitigation_gap": "Amici challenged the officers’ description of the match and lack of corroboration before seeking warrants. Their separate alibi criticism concerned the period after arrest.",
+          "reliance_or_harm": "Amici reported that Parks spent ten days in jail. The Township later agreed to settle without admitting liability.",
           "public_matter_type": "federal civil rights lawsuit",
           "public_matter_name": "Parks v. McCormac, No. 2:21-cv-04021 (D.N.J.)",
           "filing_status": "settled",
           "jurisdiction": "U.S. District Court, District of New Jersey",
-          "filing_date": "2022-09",
-          "error_date": "2019-02",
+          "error_date": "2019",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.125.0.pdf",
           "secondary_source_links": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.126.0.pdf; https://assets.aclu.org/live/uploads/2024/01/113-1.-ACLU-ACLU-NJ-Amicus-Brief-Filed.pdf; https://aclu.org/cases/parks-v-mccormac; https://aclu-nj.org/press-releases/aclu-nj-and-aclu-national-file-amicus-challenge-wrongful-arrest-due-face-recognition/; https://nytimes.com/2020/12/29/technology/facial-recognition-misidentify-jail.html",
           "confidence_score": "high",
-          "notes_on_resolution": "At a 2024-07-08 settlement conference the parties reached a settlement in principle, and Magistrate Judge Wettre administratively terminated the action on 2024-07-09 by a 60-day order that is expressly not a Rule 41 dismissal (Dkt. 125). On 2024-09-05 defense counsel filed the executed Settlement Agreement and Release, under which the Township of Woodbridge pays $300,000 with no admission of liability, together with stipulations of dismissal (Dkt. 126). No merits ruling on the facial-recognition claims was issued; defendants' summary-judgment motion was pending when the case settled. An entered dismissal order after Dkt. 126 was not located.",
+          "notes_on_resolution": "The July 9, 2024 administrative termination gave the parties 60 days, subject to extension, to submit dismissal papers or request reopening if settlement failed. Defense counsel filed the executed agreement and stipulations on September 5. The filings do not establish a later court order of dismissal.",
           "tags": "facial-recognition; false-match; wrongful-arrest; civil-rights; public-record-confirmed",
           "source_quality": "primary record",
           "research_status": "included",
@@ -890,7 +936,8 @@ window.AIEL_DATA = {
                   "aiel-2024-015-determination"
                 ],
                 "matter_type": "federal civil rights action",
-                "procedural_stage": "federal-civil-action-after-removal"
+                "procedural_stage": "federal-civil-action-after-removal",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -900,32 +947,43 @@ window.AIEL_DATA = {
                   "u-s-district-court-district-of-new-jersey"
                 ],
                 "issued_date": "2024-07-09",
-                "disposition": "settled"
+                "disposition": "settled",
+                "decides": [
+                  "aiel-2024-015-allegation"
+                ]
               }
             ]
-          }
+          },
+          "allegation_source": "https://assets.aclu.org/live/uploads/2024/01/113-1.-ACLU-ACLU-NJ-Amicus-Brief-Filed.pdf",
+          "allegation_locator": "Parks v. McCormac, ECF 113-1, January 29, 2024, PDF pages 30–32 and 36",
+          "allegation_speaker": "American Civil Liberties Union and American Civil Liberties Union of New Jersey, amici supporting Parks",
+          "allegation_summary": "The ACLU and ACLU of New Jersey argued that Woodbridge officers overstated a possible facial recognition match to Nijeer Parks and failed to corroborate the lead before seeking arrest warrants.",
+          "determination_summary": "Following settlement in principle, the court administratively terminated the action and pending motions on July 9, 2024. The order expressly excluded a Rule 41 dismissal and did not decide the warrant allegations on the merits.",
+          "remedy_source": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.126.0.pdf",
+          "remedy_locator": "Parks v. McCormac, ECF 126, filed September 5, 2024, PDF pages 2–6 and 11–13, recitals and paragraphs 1, 3 and 9, accompanying stipulations at pages 21–22",
+          "remedy_summary": "Under the agreement, the Township of Woodbridge agreed to pay Nijeer Parks and Daniel W. Sexton, Esq., LLC a total of $300,000 within 30 days after delivery to Township counsel of the duly executed and acknowledged agreement with all required attachments. Release of funds also required the certified judgment search specified in paragraph 3. Neither the Township nor the non-settling defendants admitted liability. Parks released the Township, John E. McCormac, Robert Hubner, Andrew Lyszyk, Joseph Licciardi and related persons and entities specified in paragraph 9 from known and unknown claims through the agreement date, including lawsuit claims, fees and costs. The parties filed separate stipulations of dismissal with prejudice for the Township and the four individuals."
         },
         {
           "error_id": "AIEL-2025-016",
-          "error_title": "Facial-recognition-seeded lineup led to Porcha Woodruff arrest",
+          "error_title": "Woodruff challenged the investigation following a facial recognition lead and photo lineup",
           "ai_system_name": "Detroit Police Department facial-recognition system",
-          "deployer": "Detroit Police Department",
+          "deployer": "City of Detroit (Detroit Police Department investigation, including Detective LaShauntia Oliver’s warrant request)",
           "domain": "criminal justice",
           "error_type": "false match",
-          "error_description": "Detroit police used a facial-recognition lead to place Porcha Woodruff in a lineup for a carjacking investigation. The suit alleges obvious exculpatory circumstances, including pregnancy, were not adequately reconciled before arrest.",
+          "error_description": "Detroit police used a facial recognition lead to select Porcha Woodruff for a photo lineup. The victim identified Woodruff. She argued that Detective LaShauntia Oliver should have investigated further before seeking an arrest warrant. The court found no indication that Oliver knew of Woodruff’s advanced pregnancy when preparing the request.",
           "canonical_source_conflicted": "Actual suspect identity and warrant probable-cause standards",
-          "mitigation_gap": "FRT output seeded the lineup without sufficient independent corroboration or review of distinguishing characteristics.",
+          "mitigation_gap": "Woodruff argued that Oliver should have investigated further after the lineup. The order does not establish that Oliver knowingly omitted pregnancy from the warrant request.",
           "reliance_or_harm": "Woodruff was arrested while pregnant, detained, and later sued after charges were dropped.",
           "public_matter_type": "federal civil rights lawsuit",
           "public_matter_name": "Woodruff v. Oliver, No. 5:23-cv-11886",
-          "filing_status": "city dismissed; summary judgment for Oliver; appeal listed pending 2026-11-20",
+          "filing_status": "summary judgment for Oliver",
           "jurisdiction": "U.S. District Court, Eastern District of Michigan",
           "filing_date": "2023-07",
           "error_date": "2023-02",
           "public_record_link": "https://govinfo.gov/content/pkg/USCOURTS-mied-5_23-cv-11886/pdf/USCOURTS-mied-5_23-cv-11886-1.pdf",
           "secondary_source_links": "https://democracynow.org/2023/8/9/porcha_woodruff_false_facial_recognition_arrest; https://cbsnews.com/detroit/news/woman-wrongly-accused-carjacking-loses-lawsuit-detroit-police-used-facial-tech/",
           "confidence_score": "high",
-          "notes_on_resolution": "The City of Detroit was dismissed by stipulation on November 6, 2024. On August 5, 2025, the district court granted Oliver summary judgment and denied Woodruff partial summary judgment. The Sixth Circuit listed appeal 25-1788 as awaiting submission to a panel on November 20, 2026.",
+          "notes_on_resolution": "The City of Detroit was dismissed by stipulated order on November 6, 2024 (ECF 24). On August 5, 2025, the court granted Oliver summary judgment and denied Woodruff’s motion for partial summary judgment (ECF 78).",
           "tags": "facial-recognition; false-match; wrongful-arrest; civil-rights; public-record-confirmed",
           "source_quality": "primary record",
           "research_status": "included",
@@ -934,7 +992,41 @@ window.AIEL_DATA = {
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/bias-prevention.json",
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "Porcha Woodruff",
+          "allegation_summary": "Woodruff argued that further investigation after the facial recognition lead and photo lineup would have revealed she was eight months pregnant and ruled her out as the suspect before Oliver sought an arrest warrant.",
+          "allegation_source": "https://govinfo.gov/content/pkg/USCOURTS-mied-5_23-cv-11886/pdf/USCOURTS-mied-5_23-cv-11886-1.pdf",
+          "allegation_locator": "Woodruff v. Oliver, ECF 78, August 5, 2025, pages 7–8 and 23–25, discussing ECF 29 at PageID.861–862",
+          "determination_summary": "The court rejected Woodruff’s challenge to Oliver’s warrant request. It found no indication that Oliver knew Woodruff was eight months pregnant when drafting the request. It expressly left open the separate argument by amici that the role of facial recognition undermined probable cause.",
+          "remedy_summary": "The court granted LaShauntia Oliver’s motion for summary judgment and denied Woodruff’s motion for partial summary judgment.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2025-016-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-michigan"
+                ],
+                "determination_ids": [
+                  "aiel-2025-016-determination"
+                ],
+                "procedural_stage": "district court action, including stipulated dismissal of the City and summary judgment for Oliver",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2025-016-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-michigan"
+                ],
+                "issued_date": "2025-08-05",
+                "disposition": "rejected",
+                "decides": [
+                  "aiel-2025-016-allegation"
+                ]
+              }
+            ]
+          }
         },
         {
           "error_id": "AIEL-2024-017",
@@ -1078,13 +1170,13 @@ window.AIEL_DATA = {
         {
           "error_id": "AIEL-2026-020",
           "error_title": "CNN sues Perplexity over alleged use of its content in AI answers",
-          "ai_system_name": "Perplexity answer engine + GenAI products (PerplexityBot / Perplexity-User crawlers; \"AI-First\" search index; RAG)",
+          "ai_system_name": "Perplexity answer engine and generative AI products (CNN identifies PerplexityBot and Perplexity-User among the tools used)",
           "deployer": "Perplexity AI, Inc.",
           "domain": "media / content",
           "error_type": "unauthorized content use; false attribution",
-          "error_description": "CNN (a Warner Bros. Discovery subsidiary) sued Perplexity AI in the Southern District of New York (No. 1:26-cv-04427, filed 2026-05-28; jury demanded). The complaint alleges a two-stage harm: at the input stage, Perplexity’s \"PerplexityBot\" and \"Perplexity-User\" crawlers copy CNN content (over 17,000 works) to build an \"AI-First\" search index; at the output stage, Perplexity’s GenAI products (answer engine, enterprise chatbot, APIs, Comet browser) generate verbatim or substantially similar reproductions. CNN brings Copyright Act (17 U.S.C. § 101 et seq.) and Lanham Act claims, the latter including \"confabulated or ‘hallucinated’ content that Perplexity falsely attributes to CNN.\"",
-          "canonical_source_conflicted": "CNN copyrighted works (17,000+ registrations) and CNN trademarks; 17 U.S.C. § 501 and the Lanham Act",
-          "mitigation_gap": "Alleged crawling/copying of copyrighted content without licensing, and AI output that fabricates and falsely attributes content to CNN without adequate provenance or attribution controls.",
+          "error_description": "Cable News Network, Inc. (CNN) sued Perplexity AI, Inc. on May 28, 2026 under the Copyright Act and the Lanham Act. CNN alleged on information and belief that Perplexity copied more than 17,000 CNN works. CNN described direct collection and possible third-party sourcing for retrieval-augmented generation. It alleged that outputs reproduced its content and that Perplexity falsely attributed invented material to CNN.",
+          "canonical_source_conflicted": "CNN’s copyright and trademark claims concern its works and marks. The figure of more than 17,000 in paragraph 7 is an alleged count of works copied, not a count of copyright registrations.",
+          "mitigation_gap": "CNN alleged copying without permission and false attribution in generated answers. It identified named crawlers but also described third-party sourcing without specifying how each work was obtained.",
           "reliance_or_harm": "CNN alleges licensing/market harm from large-scale reproduction plus consumer confusion and brand dilution from hallucinated content falsely attributed to CNN.",
           "public_matter_type": "federal lawsuit",
           "public_matter_name": "Cable News Network, Inc. v. Perplexity AI, Inc., No. 1:26-cv-04427",
@@ -1095,7 +1187,7 @@ window.AIEL_DATA = {
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.664916/gov.uscourts.nysd.664916.1.0_1.pdf",
           "secondary_source_links": "https://courtlistener.com/docket/73402641/cable-news-network-inc-v-perplexity-ai-inc/; https://storage.courtlistener.com/recap/gov.uscourts.nysd.664916/gov.uscourts.nysd.664916.42.0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "Complaint (Doc 1, 54 pp) pulled from RECAP and verified 2026-06-01. Copyright + Lanham (trademark/false-attribution) claims; part of a multi-publisher wave against Perplexity (NYT, Chicago Tribune, Encyclopaedia Britannica/Merriam-Webster, Reddit, Dow Jones). In an October 23, 2026 letter to the court (ECF 42), Perplexity’s counsel reported filing its reply on its motion to dismiss (ECF 30), described briefing as complete and requested oral argument.",
+          "notes_on_resolution": "The May 28 complaint records CNN’s claims. Separately, in an October 23, 2026 letter after the edition cutoff (ECF 42), Perplexity’s counsel reported filing a reply and completing briefing on the motion to dismiss (ECF 30) and requested oral argument. The letter does not establish a ruling.",
           "tags": "generative-ai; copyright; lanham-act; trademark; content-reproduction; hallucinated-attribution; rag; media",
           "source_quality": "primary record",
           "research_status": "included",
@@ -1111,7 +1203,11 @@ window.AIEL_DATA = {
                 "reason": "Retired because a filed complaint is an unresolved allegation, not an adjudicative Determination."
               }
             ]
-          }
+          },
+          "allegation_speaker": "Cable News Network, Inc. (CNN)",
+          "allegation_summary": "CNN alleged on information and belief that Perplexity copied more than 17,000 CNN works. It alleged that Perplexity generated outputs identical or substantially similar to CNN content and falsely attributed invented material to CNN.",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.664916/gov.uscourts.nysd.664916.1.0_1.pdf",
+          "allegation_locator": "Cable News Network, Inc. v. Perplexity AI, Inc., No. 1:26-cv-04427 (S.D.N.Y.), complaint, ECF 1, May 28, 2026, paragraphs 7–8 and 57, pages 5 and 22"
         },
         {
           "error_id": "AIEL-2026-021",
@@ -3747,7 +3843,7 @@ window.AIEL_DATA = {
     "AIEL-2024-010": {
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ]
     },
     "AIEL-2022-011": {
@@ -3762,22 +3858,22 @@ window.AIEL_DATA = {
     "AIEL-2024-014": {
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ]
     },
     "AIEL-2024-015": {
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ]
     },
     "AIEL-2025-016": {
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ]
     },

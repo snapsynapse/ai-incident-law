@@ -649,7 +649,8 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2024-010-proceeding.json",
       "id": "aiel-2024-010-proceeding",
       "title": "Louis et al. v. SafeRent Solutions, LLC et al.",
-      "filing_date_source": "2022-05",
+      "filed_date": "2022-05-25",
+      "filing_date_source": "2022-05-25",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-massachusetts.json"
       ],
@@ -685,10 +686,10 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ],
       "ai_incident_law_record_id": "AIEL-2024-010",
-      "matter_type": "court complaint / agency statement of interest",
+      "matter_type": "federal housing discrimination lawsuit",
       "filing_status": "settled"
     },
     {
@@ -984,7 +985,8 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2024-014-proceeding.json",
       "id": "aiel-2024-014-proceeding",
       "title": "Williams v. City of Detroit, No. 2:21-cv-10827",
-      "filing_date_source": "2021-04",
+      "filed_date": "2021-04-13",
+      "filing_date_source": "2021-04-13",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-michigan.json"
       ],
@@ -1017,10 +1019,10 @@
       "evidence_type": "party case page",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ],
       "ai_incident_law_record_id": "AIEL-2024-014",
       "matter_type": "federal civil rights lawsuit",
@@ -1053,7 +1055,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2024-015-proceeding.json",
       "id": "aiel-2024-015-proceeding",
       "title": "Parks v. McCormac, No. 2:21-cv-04021",
-      "filing_date_source": "2022-09",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-new-jersey.json"
       ],
@@ -1090,8 +1091,8 @@
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ],
       "ai_incident_law_record_id": "AIEL-2024-015",
@@ -1118,14 +1119,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2025-016-proceeding.json",
       "id": "aiel-2025-016-proceeding",
       "title": "Woodruff v. Oliver, No. 5:23-cv-11886",
-      "filing_date_source": "2023-07",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-michigan.json"
       ],
@@ -1158,15 +1159,16 @@
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ],
       "ai_incident_law_record_id": "AIEL-2025-016",
       "matter_type": "federal civil rights lawsuit",
-      "filing_status": "city dismissed; summary judgment for Oliver; appeal listed pending 2026-11-20"
+      "filing_status": "summary judgment for Oliver",
+      "procedural_stage": "district court action, including stipulated dismissal of the City and summary judgment for Oliver"
     },
     {
       "@context": [

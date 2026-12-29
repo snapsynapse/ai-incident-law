@@ -826,3 +826,55 @@ test("the Board publishing host exception is exact", async () => {
     await rm(f.root, { recursive: true, force: true });
   }
 });
+
+test("an order and a separate settlement cannot substitute for one another", async () => {
+  const f = await fixture();
+  try {
+    const after = dataOf(record({
+      legal_graph: { determinations: [{ id: "decision" }] },
+      determination_source: "https://agency.example/order",
+      determination_locator: "Order, page 1",
+      determination_summary: "The court closed the case.",
+      remedy_source: "https://agency.example/agreement",
+      remedy_locator: "Payment clause",
+      remedy_summary: "The parties agreed on a payment."
+    }));
+    const receipt = receiptFor({ before: f.before, after, source: f.source });
+    receipt.evidence.order = { ...receipt.evidence.primary, official_url: "https://agency.example/order" };
+    receipt.evidence.agreement = { ...receipt.evidence.primary,
+      official_url: "https://agency.example/agreement", document_type: "settlement agreement" };
+    const check = () => {
+      receipt.review.packet_sha256 = packetDigest(receipt);
+      return validateAdmission({ data: after, legacy: f.legacy, root: f.root,
+        admissions: { version: 1, records: { "included/AIEL-TEST-001": receipt } } });
+    };
+    receipt.units["field:legal_graph"].evidence = ["primary", "order"];
+    for (const [name, unit] of Object.entries(receipt.units)) {
+      if (name.startsWith("field:determination_")) unit.evidence = ["order"];
+      if (name.startsWith("field:remedy_")) unit.evidence = ["agreement"];
+    }
+    assert.equal(check().status, "passed");
+    for (const kind of ["determination", "remedy"]) {
+      for (const suffix of ["summary", "source", "locator"]) {
+        const unit = receipt.units["field:" + kind + "_" + suffix];
+        const original = unit.evidence;
+        unit.evidence = [kind === "determination" ? "agreement" : "order"];
+        assert.match(check().errors.join(" "), /own adjudicative evidence/);
+        unit.evidence = original;
+      }
+    }
+    receipt.units["field:legal_graph"].evidence = ["primary", "agreement"];
+    assert.match(check().errors.join(" "), /graph must bind the cited ruling/);
+    receipt.units["field:legal_graph"].evidence = ["primary", "order"];
+    receipt.evidence.order.document_type = "settlement agreement";
+    assert.match(check().errors.join(" "), /graph must bind the cited ruling/);
+    receipt.evidence.order.document_type = "final order";
+    receipt.evidence.agreement.document_type = "party filing";
+    assert.equal(check().status, "failed");
+    receipt.evidence.agreement.document_type = "settlement agreement";
+    receipt.evidence.order.document_type = "agency case page";
+    assert.equal(check().status, "failed");
+  } finally {
+    await rm(f.root, { recursive: true, force: true });
+  }
+});

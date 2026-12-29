@@ -490,3 +490,69 @@ test("Batch 3 proceedings use the reviewed court, counsel and ruling rather than
     }
   }
 });
+
+test("civil claims preserve their speakers, source roles and scope of relief", async () => {
+  const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
+  for (const [id, speaker, filed, issued, disposition] of [
+    ["2024-010", /Mary Louis and Monica Douglas/, "2022-05-25", "2024-11-20", "settled"],
+    ["2024-014", /Robert Williams, through counsel/, "2021-04-13", "2024-06-28", "settled"],
+    ["2024-015", /amici supporting Parks/, undefined, "2024-07-09", "settled"],
+    ["2025-016", /Porcha Woodruff/, undefined, "2025-08-05", "rejected"],
+    ["2026-020", /Cable News Network/, "2026-05-28"]
+  ]) {
+    const native = data.datasets.included.records.find(r => r.error_id === "AIEL-" + id);
+    const read = async kind => JSON.parse(await readFile(
+      path.join(ROOT, kind, "aiel-" + id + "-" + kind + ".json"), "utf8"));
+    const [claim, proceeding, outcome] = await Promise.all(
+      ["allegation", "proceeding", "determination"].map(read));
+    assert.match(claim.asserted_by, speaker);
+    assert.equal(claim.text, native.allegation_summary);
+    assert.equal(claim.text, claim.summary);
+    assert.equal(claim.allegation_source, native.allegation_source);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(proceeding.filed_date, filed);
+    assert.equal(proceeding.filing_date_source, filed);
+    assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
+    if (id === "2026-020") {
+      assert.match(claim.text, /information and belief.*17,000 CNN works/);
+      assert.doesNotMatch(claim.text, /registrations|oral argument/);
+      assert.deepEqual(proceeding.hasDetermination, []);
+      assert.equal(outcome["@type"], "of:Tombstone");
+      assert.equal(outcome.deprecated, true);
+      continue;
+    }
+    assert.equal(outcome.issued_date, issued);
+    assert.equal(outcome.disposition, disposition);
+    assert.equal(outcome.projection_basis, "curated-legal-graph");
+    assert.deepEqual(outcome.issuedBy, proceeding.heardBy);
+    assert.deepEqual(proceeding.hasDetermination, [outcome["@id"]]);
+    assert.deepEqual(outcome.decides, [claim["@id"]]);
+    assert.equal(outcome.remedy.notes, native.remedy_summary);
+    if (native.determination_source) {
+      assert.notEqual(outcome.source, claim.source);
+      assert.equal(outcome.source, native.determination_source);
+      assert.equal(outcome.source_locator, native.determination_locator);
+      assert.equal(outcome.evidence_type, "primary record");
+    }
+    if (id === "2024-010") {
+      assert.match(outcome.source_locator, /ECF 135/);
+      assert.match(outcome.summary, /settlement only.*against SafeRent with prejudice/);
+      assert.doesNotMatch(claim.text, /testing/i);
+    } else if (id === "2024-014") {
+      assert.match(outcome.source_locator, /ECF 73/);
+      assert.match(outcome.remedy.notes, /four years/);
+      assert.doesNotMatch(outcome.remedy.notes, /300,000/);
+    } else if (id === "2024-015") {
+      assert.equal(native.error_date, "2019");
+      assert.match(outcome.source, /\.125\.0\.pdf$/);
+      assert.match(outcome.summary, /administratively terminated.*excluded a Rule 41 dismissal/);
+      assert.match(outcome.remedy.source, /\.126\.0\.pdf$/);
+      assert.match(outcome.remedy.source_locator, /ECF 126/);
+      assert.match(outcome.remedy.notes, /Township of Woodbridge.*300,000.*30 days/);
+    } else {
+      assert.match(outcome.summary, /no indication that Oliver knew/);
+      assert.match(outcome.remedy.notes, /Oliver.*summary judgment/);
+      assert.doesNotMatch(outcome.remedy.notes, /Detroit|appeal/);
+    }
+  }
+});

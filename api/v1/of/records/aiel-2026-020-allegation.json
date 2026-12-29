@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-020-allegation.json",
   "id": "aiel-2026-020-allegation",
-  "text": "CNN (a Warner Bros. Discovery subsidiary) sued Perplexity AI in the Southern District of New York (No. 1:26-cv-04427, filed 2026-05-28; jury demanded). The complaint alleges a two-stage harm: at the input stage, Perplexity’s \"PerplexityBot\" and \"Perplexity-User\" crawlers copy CNN content (over 17,000 works) to build an \"AI-First\" search index; at the output stage, Perplexity’s GenAI products (answer engine, enterprise chatbot, APIs, Comet browser) generate verbatim or substantially similar reproductions. CNN brings Copyright Act (17 U.S.C. § 101 et seq.) and Lanham Act claims, the latter including \"confabulated or ‘hallucinated’ content that Perplexity falsely attributes to CNN.\"",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "CNN alleged on information and belief that Perplexity copied more than 17,000 CNN works. It alleged that Perplexity generated outputs identical or substantially similar to CNN content and falsely attributed invented material to CNN.",
+  "summary": "CNN alleged on information and belief that Perplexity copied more than 17,000 CNN works. It alleged that Perplexity generated outputs identical or substantially similar to CNN content and falsely attributed invented material to CNN.",
+  "asserted_by": "Cable News Network, Inc. (CNN)",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-020#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-020-deployer.json"
   ],
-  "ai_system_name": "Perplexity answer engine + GenAI products (PerplexityBot / Perplexity-User crawlers; \"AI-First\" search index; RAG)",
+  "ai_system_name": "Perplexity answer engine and generative AI products (CNN identifies PerplexityBot and Perplexity-User among the tools used)",
   "deployer": "Perplexity AI, Inc.",
   "domain": "media / content",
   "error_type": "unauthorized content use; false attribution",
-  "canonical_source_conflicted": "CNN copyrighted works (17,000+ registrations) and CNN trademarks; 17 U.S.C. § 501 and the Lanham Act",
-  "mitigation_gap": "Alleged crawling/copying of copyrighted content without licensing, and AI output that fabricates and falsely attributes content to CNN without adequate provenance or attribution controls.",
-  "reliance_or_harm": "CNN alleges licensing/market harm from large-scale reproduction plus consumer confusion and brand dilution from hallucinated content falsely attributed to CNN.",
+  "canonical_source_conflicted": "CNN’s copyright and trademark claims concern its works and marks. The figure of more than 17,000 in paragraph 7 is an alleged count of works copied, not a count of copyright registrations.",
   "ai_incident_law_record_id": "AIEL-2026-020",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.664916/gov.uscourts.nysd.664916.1.0_1.pdf",
+  "allegation_locator": "Cable News Network, Inc. v. Perplexity AI, Inc., No. 1:26-cv-04427 (S.D.N.Y.), complaint, ECF 1, May 28, 2026, paragraphs 7–8 and 57, pages 5 and 22",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.664916/gov.uscourts.nysd.664916.1.0_1.pdf",
   "source_locator": "Cable News Network, Inc. v. Perplexity AI, Inc., No. 1:26-cv-04427",
   "evidence_type": "primary record",
