@@ -37,19 +37,24 @@
   "decides": [
     "https://aiincidentlaw.org/allegation/aiel-2017-012-allegation.json"
   ],
-  "disposition": "confirmed",
+  "disposition": "partial",
+  "issued_date": "2017-11-09",
   "remedy": {
-    "status": "resolved",
-    "notes": "Algorithm invalidated on rulemaking grounds; later proceedings addressed successor systems and systemic relief."
+    "status": "temporary relief affirmed",
+    "notes": "On November 9, 2017, the Arkansas Supreme Court affirmed the temporary restraining order protecting the plaintiffs from reassessments and reductions in care hours. It found a likelihood of success on notice, without resolving the merits."
   },
-  "notes": "Algorithm invalidated on rulemaking grounds; later proceedings addressed successor systems and systemic relief.",
+  "notes": "On November 9, 2017, the Arkansas Supreme Court affirmed the temporary restraining order protecting the plaintiffs from reassessments and reductions in care hours. It found a likelihood of success on notice, without resolving the merits.",
   "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-  "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
+  "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
   "evidence_type": "primary record",
   "verified": "2026-09-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "curated-legal-graph",
-  "admission_status": "legacy-unreviewed",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+    "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2017-012",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json",

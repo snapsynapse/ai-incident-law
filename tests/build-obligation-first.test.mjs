@@ -637,6 +637,10 @@ test("reviewed proceedings preserve the scope of each objection and its relief",
     ["2023-009", /EEOC.*55.*60/, /consent decree.*denial/, /365,000.*resuming.*interview/],
     ["2023-013", /FTC alleged.*alerts/, /Commission reopened.*modified/, /C-4308.*separate federal injunction/],
     ["2026-021", /Bar Association.*five.*two filings/, /reciprocal discipline/, /publicly reprimanded/],
+    ["2026-036", /Defendants objected.*quotations/, /fees.*earlier sanctions/, /94,704.*80,498.*14,205.*30 days.*pro hac vice/],
+    ["2026-048", /Frontier.*misattributions/, /Tenth Circuit.*sanctions/, /1,000.*30 days.*sworn.*Maryland/],
+    ["2026-064", /Rice.*Rodriguez.*Mansky/, /did not determine whether AI/, /admonished.*no sanction/],
+    ["2026-065", /dean.*M and A/, /rejected.*confidentiality/, /one €1,250.*four weeks.*final/],
   ];
   for (const [id, objection, finding, relief] of cases) {
     const native = data.datasets.included.records.find(r => r.error_id === "AIEL-" + id);
@@ -676,4 +680,20 @@ test("Murphy remand and Mobley preliminary certification leave the claims unreso
     }
     assert.ok(!determinations.some(r => r.ai_incident_law_record_id === id));
   }
+});
+
+test("Ledgerwood preserves the Arkansas temporary order and leaves appellate filing undated", async () => {
+  const read = async kind => JSON.parse(await readFile(
+    path.join(ROOT, kind, "aiel-2017-012-" + kind + ".json"), "utf8"));
+  const claim = await read("allegation");
+  const appeal = await read("proceeding");
+  const ruling = await read("determination");
+  assert.match(claim.summary, /Seven beneficiaries.*rulemaking/);
+  assert.equal(appeal.filed_date, undefined);
+  assert.deepEqual(appeal.hasDetermination, [ruling["@id"]]);
+  assert.deepEqual(ruling.decides, [claim["@id"]]);
+  assert.deepEqual(ruling.issuedBy, ["https://aiincidentlaw.org/authority/arkansas-supreme-court.json"]);
+  assert.equal(ruling.issued_date, "2017-11-09");
+  assert.equal(ruling.disposition, "partial");
+  assert.match(ruling.notes, /temporary restraining order.*without resolving the merits/);
 });

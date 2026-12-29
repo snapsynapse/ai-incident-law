@@ -134,7 +134,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "AIEL-2026-026", "AIEL-2026-038", "AIEL-2026-051", "AIEL-2026-055", "AIEL-2026-059",
     "AIEL-2026-050", "AIEL-2026-053", "AIEL-2026-056", "AIEL-2026-061", "AIEL-2026-062",
     "AIEL-2026-029", "AIEL-2026-043", "AIEL-2026-044", "AIEL-2026-066", "AIEL-2026-068",
-    "AIEL-2023-009", "AIEL-2023-013", "AIEL-2024-017", "AIEL-2025-018", "AIEL-2026-021"
+    "AIEL-2023-009", "AIEL-2023-013", "AIEL-2024-017", "AIEL-2025-018", "AIEL-2026-021",
+    "AIEL-2026-036", "AIEL-2026-048", "AIEL-2026-064", "AIEL-2026-065", "AIEL-2017-012"
   ];
   for (const id of corrections) {
     const key = "included/" + id;
@@ -164,11 +165,23 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "u-s-district-court-middle-district-of-florida",
     "u-s-district-court-middle-district-of-florida-florida-supreme-court"
   ]);
+  const ledgerwood = new Set([
+    "arkansas-supreme-court",
+    "arkansas-supreme-court-u-s-district-court-eastern-district-of-arkansas-eighth-circuit"
+  ]);
   const priorRows = new Map(Object.values(prePilot).flat().map(row => [row["@id"], row]));
   for (const row of records) {
     const priorRow = priorRows.get(row["@id"]);
     assert.ok(priorRow, row["@id"]);
-    if (neusom.delete(row.id)) {
+    if (ledgerwood.delete(row.id)) {
+      assert.equal(priorRow.source_locator, "Ledgerwood v. Arkansas Department of Human Services / related federal litigation");
+      assert.deepEqual(row, {
+        ...JSON.parse(JSON.stringify(priorRow)),
+        source_locator: "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+        admission_status: "source-consistency-reviewed-changes",
+        source_review_unresolved: receipts.records["included/AIEL-2017-012"].unresolved
+      });
+    } else if (neusom.delete(row.id)) {
       assert.equal(priorRow.source_locator, "In re Thomas Grant Neusom / The Florida Bar v. Neusom");
       assert.deepEqual(row, {
         ...JSON.parse(JSON.stringify(priorRow)),
@@ -205,6 +218,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
       assert.deepEqual(row, JSON.parse(JSON.stringify(priorRow)));
     }
   }
+  assert.equal(ledgerwood.size, 0);
   assert.equal(neusom.size, 0);
   assert.equal(relocated.size, 0);
   const checked = await checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: published });
@@ -238,6 +252,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "4847d49389cb00f8b3efb36bbba8882bc6f191f0e760a8079b9e7e6191fac6c0",
     // Batch 10 at 09329ab.
     "4d9155d18192a0b48d24be6fad21e8c1ab3118bc0c66fc7b76bee0d94921d11c",
+    // Batch 11 at af43ffb.
+    "79e5e56f9628c81599a3e160db49617e132085860f991c7576f109dd00ca6c06",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)

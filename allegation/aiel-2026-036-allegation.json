@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-036-allegation.json",
   "id": "aiel-2026-036-allegation",
-  "text": "In a two-phase sanctions proceeding, the U.S. District Court for the District of Oregon struck plaintiff's summary-judgment briefs, dismissed claims with prejudice, and imposed sanctions on pro hac vice counsel Stephen Brigandi for submitting briefing containing non-existent cases and fabricated quotations that the court attributed to an unidentified AI tool. A December 2025 order imposed a $15,500 Rule 11 sanction; the March 2026 order finalized a fee award of $94,704.38 apportioned 85% to Brigandi and 15% to local counsel Timothy Murphy.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Defendants objected that plaintiffs’ summary judgment briefing cited nonexistent cases and included fabricated quotations.",
+  "summary": "Defendants objected that plaintiffs’ summary judgment briefing cited nonexistent cases and included fabricated quotations.",
+  "asserted_by": "Defendants",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-036#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-036-deployer.json"
   ],
-  "ai_system_name": "Unnamed generative AI (court finding)",
-  "deployer": "Stephen Brigandi (pro hac vice lead counsel)",
+  "ai_system_name": "Unnamed generative AI (described in ECF 215, individual operator unverified)",
+  "deployer": "Stephen Brigandi (lead counsel) and Timothy Murphy (local counsel), for plaintiffs",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Non-existent case citations and fabricated quotations; Fed. R. Civ. P. 11",
-  "mitigation_gap": "Lead counsel submitted AI-generated briefing without verification; court found \"one of the clients may have played a role in generating the fake citations\" via an unidentified AI tool.",
-  "reliance_or_harm": "$15,500 monetary sanction on Brigandi; $94,704.38 attorney-fee award ($80,498.72 Brigandi, $14,205.66 Murphy); claims dismissed with prejudice; summary-judgment briefs stricken.",
+  "canonical_source_conflicted": "The December 12 document identifies nonexistent authorities and fabricated quotations attributed to existing authorities in three summary judgment briefs.",
   "ai_incident_law_record_id": "AIEL-2026-036",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
+  "allegation_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.), March 23, 2026, ECF 225, pages 1, 4–5 and 9–10.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
   "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
   "evidence_type": "primary record",
   "verified": "2026-07-25",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+  ]
 }

@@ -24,9 +24,7 @@
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2017-012-proceeding.json",
   "id": "aiel-2017-012-proceeding",
-  "title": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
-  "filed_date": "2017-01-27",
-  "filing_date_source": "2017-01-27",
+  "title": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
   "heardBy": [
     "https://aiincidentlaw.org/authority/arkansas-supreme-court.json"
   ],
@@ -55,14 +53,18 @@
     "https://aiincidentlaw.org/determination/aiel-2017-012-determination.json"
   ],
   "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-  "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
+  "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
   "evidence_type": "primary record",
   "verified": "2026-09-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "curated-legal-graph",
-  "admission_status": "legacy-unreviewed",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+    "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2017-012",
   "matter_type": "state APA / civil rights litigation",
-  "filing_status": "resolved",
+  "filing_status": "temporary relief affirmed",
   "procedural_stage": "state-appeal"
 }

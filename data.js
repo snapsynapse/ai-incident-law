@@ -810,25 +810,25 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2017-012",
-          "error_title": "RUGs care-allocation algorithm cut disabled beneficiaries' Medicaid hours",
+          "error_title": "Arkansas beneficiaries challenge rulemaking notice for RUGs attendant-care allocations",
           "ai_system_name": "Resource Utilization Groups (RUGs) computerized care-allocation algorithm",
           "deployer": "Arkansas Department of Human Services",
           "domain": "government services / healthcare",
-          "error_type": "wrongful eligibility / allocation",
-          "error_description": "Arkansas replaced nurse assessment logic with a computerized RUGs allocation model that reduced home-care hours for many Medicaid beneficiaries. Litigation alleged the system failed to account for individualized conditions and was implemented without proper rulemaking or due process.",
-          "canonical_source_conflicted": "Medicaid home- and community-based services rules, state APA procedures, individualized care needs",
-          "mitigation_gap": "No adequate rulemaking, transparency, individualized validation, or notice process accompanied the algorithmic allocation change.",
-          "reliance_or_harm": "Disabled beneficiaries lost care hours and challenged the system; state-court rulings and later federal litigation led to relief and reforms.",
+          "error_type": "challenged allocation methodology and rulemaking notice",
+          "error_description": "Arkansas DHS used data from ArPath assessments to assign RUGs tiers that determined attendant-care hours. Seven beneficiaries challenged the rulemaking notice in a January 26, 2017 circuit court complaint. The Arkansas Supreme Court reviewed only the temporary restraining order.",
+          "canonical_source_conflicted": "The issue on interlocutory appeal was the adequacy of notice for the change to RUGs under Arkansas rulemaking procedures.",
+          "mitigation_gap": "The beneficiaries challenged the explanation provided during rulemaking. The temporary ruling concerned notice rather than a finding that every allocation was inaccurate.",
+          "reliance_or_harm": "Beneficiaries described reduced care and resulting injuries. The court found sufficient evidence of irreparable harm for temporary relief.",
           "public_matter_type": "state APA / civil rights litigation",
-          "public_matter_name": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
-          "filing_status": "resolved",
+          "public_matter_name": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+          "filing_status": "temporary relief affirmed",
           "jurisdiction": "Arkansas Supreme Court; U.S. District Court, Eastern District of Arkansas; Eighth Circuit",
-          "filing_date": "2017-01-27",
+          "filing_date": "2017-01-26",
           "error_date": "2016",
           "public_record_link": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
           "secondary_source_links": "https://humanservices.arkansas.gov/divisions-shared-services/aging-adult-behavioral-health-services/find-home-community-based-services-for-adults-seniors/archoices-in-homecare/court-ordered-information/; https://btah.org/case-study/arkansas-medicaid-home-and-community-based-services-hours-cuts.html",
           "confidence_score": "high",
-          "notes_on_resolution": "Algorithm invalidated on rulemaking grounds; later proceedings addressed successor systems and systemic relief.",
+          "notes_on_resolution": "On November 9, 2017, the Arkansas Supreme Court affirmed the temporary restraining order protecting the plaintiffs from reassessments and reductions in care hours. It found a likelihood of success on notice, without resolving the merits.",
           "tags": "internal-use-but-public-consequence; government-benefits; healthcare; eligibility-error; due-process; public-record-confirmed",
           "source_quality": "primary record",
           "research_status": "included",
@@ -857,7 +857,8 @@ window.AIEL_DATA = {
                 "determination_ids": [
                   "aiel-2017-012-determination"
                 ],
-                "procedural_stage": "state-appeal"
+                "procedural_stage": "state-appeal",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -866,7 +867,11 @@ window.AIEL_DATA = {
                 "issued_by": [
                   "arkansas-supreme-court"
                 ],
-                "disposition": "confirmed"
+                "disposition": "partial",
+                "issued_date": "2017-11-09",
+                "decides": [
+                  "aiel-2017-012-allegation"
+                ]
               }
             ],
             "retired_identifiers": [
@@ -877,7 +882,11 @@ window.AIEL_DATA = {
                 "reason": "Retired composite identifier that conflated state and federal procedural stages."
               }
             ]
-          }
+          },
+          "allegation_speaker": "Seven ARChoices beneficiaries",
+          "allegation_summary": "Seven beneficiaries alleged that Arkansas DHS failed to provide sufficient detail about its RUGs methodology during rulemaking.",
+          "allegation_source": "https://humanservices.arkansas.gov/divisions-shared-services/aging-adult-behavioral-health-services/find-home-community-based-services-for-adults-seniors/archoices-in-homecare/court-ordered-information/",
+          "allegation_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation, Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry"
         },
         {
           "error_id": "AIEL-2023-013",
@@ -2204,25 +2213,25 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-036",
-          "error_title": "D. Oregon attorney sanctioned $15,500 + $94,704 fees for AI-hallucinated briefs",
-          "ai_system_name": "Unnamed generative AI (court finding)",
-          "deployer": "Stephen Brigandi (pro hac vice lead counsel)",
+          "error_title": "District of Oregon allocates $94,704.38 in fees and expenses for defective summary judgment briefing",
+          "ai_system_name": "Unnamed generative AI (described in ECF 215, individual operator unverified)",
+          "deployer": "Stephen Brigandi (lead counsel) and Timothy Murphy (local counsel), for plaintiffs",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "In a two-phase sanctions proceeding, the U.S. District Court for the District of Oregon struck plaintiff's summary-judgment briefs, dismissed claims with prejudice, and imposed sanctions on pro hac vice counsel Stephen Brigandi for submitting briefing containing non-existent cases and fabricated quotations that the court attributed to an unidentified AI tool. A December 2025 order imposed a $15,500 Rule 11 sanction; the March 2026 order finalized a fee award of $94,704.38 apportioned 85% to Brigandi and 15% to local counsel Timothy Murphy.",
-          "canonical_source_conflicted": "Non-existent case citations and fabricated quotations; Fed. R. Civ. P. 11",
-          "mitigation_gap": "Lead counsel submitted AI-generated briefing without verification; court found \"one of the clients may have played a role in generating the fake citations\" via an unidentified AI tool.",
-          "reliance_or_harm": "$15,500 monetary sanction on Brigandi; $94,704.38 attorney-fee award ($80,498.72 Brigandi, $14,205.66 Murphy); claims dismissed with prejudice; summary-judgment briefs stricken.",
-          "public_matter_type": "sanctions order (Rule 11 / inherent power)",
+          "error_description": "Defendants challenged nonexistent cases and fabricated quotations in plaintiffs’ 2025 summary judgment papers. The December 12 opinion filed as ECF 215 discusses generative AI misuse. The March 23 fee order separately addresses local counsel Murphy’s failure to participate meaningfully.",
+          "canonical_source_conflicted": "The December 12 document identifies nonexistent authorities and fabricated quotations attributed to existing authorities in three summary judgment briefs.",
+          "mitigation_gap": "The fee order distinguishes Brigandi’s responsibility for the sanctionable briefing from Murphy’s separate failure to participate as required of local counsel.",
+          "reliance_or_harm": "The March 23 order allocated $94,704.38 in fees and expenses between Brigandi and Murphy. This amount excludes any earlier penalty.",
+          "public_matter_type": "allocation of fees and expenses following Rule 11 and local rule violations",
           "public_matter_name": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, District of Oregon",
-          "filing_date": "2026-03-23",
+          "filing_date": "2021-01-29",
           "error_date": "2025",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
           "secondary_source_links": "https://courtlistener.com/docket/55220104/226/couvrette-v-wisnovsky/",
           "confidence_score": "high",
-          "notes_on_resolution": "Two-order matter: Dec 12, 2025 (AI sanction + $15,500 + claims dismissed); March 23, 2026 (fee split finalized). Total exposure ~$110,204. On March 24, 2026, ECF No. 226 recorded a Rule 60(a) administrative correction because an incorrect PDF had been attached to ECF No. 225. The court replaced that attachment with a corrected PDF for scrivener's errors. The corrected ECF No. 225 retains the $94,704.38 total and exact 85/15 allocation ($80,498.72 to Brigandi and $14,205.66 to Murphy), so the corpus figures are unchanged.",
+          "notes_on_resolution": "ECF 225 refers to the December 12, 2025 order as ECF 212. The retained December 12 document bears ECF 215. The March 23 award is reported separately without aggregating penalties. The court did not prohibit Murphy from sponsoring future pro hac vice applications.",
           "tags": "hallucinated-citations; attorney-discipline; unnamed-ai; court-finding; rule-11; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -2230,7 +2239,41 @@ window.AIEL_DATA = {
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "counsel_role": "joint counsel",
+          "allegation_summary": "Defendants objected that plaintiffs’ summary judgment briefing cited nonexistent cases and included fabricated quotations.",
+          "allegation_speaker": "Defendants",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
+          "allegation_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.), March 23, 2026, ECF 225, pages 1, 4–5 and 9–10.",
+          "determination_summary": "The court quantified fees and expenses resulting from the briefing violations addressed in the earlier sanctions ruling. It separately found that Murphy willfully failed to participate meaningfully as local counsel.",
+          "remedy_summary": "The court awarded defendants $94,704.38. Brigandi was ordered to pay $80,498.72 and Murphy $14,205.66 within 30 days of the March 23 order. Murphy must attach the order to any future pro hac vice motion he sponsors as local counsel in the district.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-036-proceeding",
+                "heard_by": [
+                  "u-s-district-court-district-of-oregon"
+                ],
+                "determination_ids": [
+                  "aiel-2026-036-determination"
+                ],
+                "filed_date": "2021-01-29"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-036-determination",
+                "issued_by": [
+                  "u-s-district-court-district-of-oregon"
+                ],
+                "issued_date": "2026-03-23",
+                "disposition": "partial",
+                "decides": [
+                  "aiel-2026-036-allegation"
+                ]
+              }
+            ]
+          }
         },
         {
           "error_id": "AIEL-2026-037",
@@ -2815,28 +2858,62 @@ window.AIEL_DATA = {
           "deployer": "Kusmin L. Amarsingh (attorney appearing pro se on her own appeal)",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Attorney Kusmin Amarsingh, appearing pro se in her own employment appeal against Frontier Airlines, admitted using ChatGPT as a research and drafting aid that generated seven fabricated case citations and two misattributed quotations. She admitted not verifying any of the citations. The Tenth Circuit affirmed the judgment against her, imposed a $1,000 sanction payable to Frontier, and referred the matter to Maryland attorney-disciplinary authorities.",
-          "canonical_source_conflicted": "Seven non-existent federal cases plus two real cases cited with fabricated quotations; Fed. R. App. P.",
-          "mitigation_gap": "Attorney used ChatGPT for research and drafting and filed without verifying any citations or quotations.",
-          "reliance_or_harm": "$1,000 sanction payable to Frontier Airlines; referral to Maryland attorney-disciplinary authority; appeal affirmed against her.",
+          "error_description": "Kusmin L. Amarsingh represented herself on appeal in a passenger dispute involving racial discrimination and breach of contract claims. She acknowledged using ChatGPT for research and drafting. She admitted that she did not verify seven fabricated case citations or check two quotations against real decisions.",
+          "canonical_source_conflicted": "Seven nonexistent case citations and two real cases that did not support the propositions or contain the attributed quotations.",
+          "mitigation_gap": "Amarsingh did not verify the seven cases or the two quotations and did not review Frontier’s corrected response brief.",
+          "reliance_or_harm": "Amarsingh must pay Frontier $1,000 within 30 days of filing of the decision to offset fees and costs, and file sworn certification of compliance with the court. The clerk must send the order and judgment to the appropriate Maryland attorney disciplinary authority.",
           "public_matter_type": "sanctions order (appellate)",
           "public_matter_name": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. Court of Appeals for the Tenth Circuit",
           "filing_date": "2026-02-09",
-          "error_date": "2025",
+          "error_date": "2025-01-24",
           "public_record_link": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
           "secondary_source_links": "https://govinfo.gov/content/pkg/USCOURTS-ca10-24-01391/pdf/USCOURTS-ca10-24-01391-0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "$1,000 to Frontier (fee offset); mandatory Maryland bar referral; attorney appeared pro se on her own employment appeal.",
-          "tags": "hallucinated-citations; attorney-discipline; admitted-ai; chatgpt; pro-se-attorney; appellate; employment; legal-services",
+          "notes_on_resolution": "The court denied leave to file a corrected opening brief. It separately affirmed the dismissal of the discrimination and contract claims.",
+          "tags": "hallucinated-citations; attorney-discipline; admitted-ai; chatgpt; pro-se-attorney; appellate; passenger-discrimination; breach-of-contract; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-07-24",
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "Frontier Airlines, Inc.",
+          "allegation_summary": "Frontier’s corrected response brief identified fabricated citations and misattributions in Amarsingh’s opening brief.",
+          "allegation_locator": "Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+          "allegation_source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
+          "determination_summary": "The Tenth Circuit found nonexistent citations and misattributions in Amarsingh’s brief and imposed sanctions for her conduct.",
+          "remedy_summary": "Amarsingh must pay Frontier $1,000 within 30 days of filing of the decision to offset fees and costs, and file sworn certification of compliance with the court. The clerk must send the order and judgment to the appropriate Maryland attorney disciplinary authority.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-048-proceeding",
+                "heard_by": [
+                  "u-s-court-of-appeals-for-the-tenth-circuit"
+                ],
+                "determination_ids": [
+                  "aiel-2026-048-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-048-determination",
+                "issued_by": [
+                  "u-s-court-of-appeals-for-the-tenth-circuit"
+                ],
+                "issued_date": "2026-02-09",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-048-allegation"
+                ]
+              }
+            ]
+          }
         },
         {
           "error_id": "AIEL-2026-049",
@@ -3706,30 +3783,65 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-064",
-          "error_title": "S.D. Mississippi admonishes counsel over fictitious citation traced to an unconfirmed Google AI preview",
+          "error_title": "Court admonishes Rice over a fictitious citation and misquotations, leaving AI involvement unresolved",
           "ai_system_name": "Google AI preview (raised in the record; attribution not determined)",
           "deployer": "Aaron Randall Rice, counsel for plaintiff Johnny Fuselier",
           "domain": "legal services",
           "error_type": "fabricated authority (AI attribution undetermined)",
-          "error_description": "In a 5 February 2026 response opposing summary judgment, counsel cited \"Rodriguez v. It's Just Lunch, Int'l, 2013 WL 12173926 (5th Cir. 2013),\" a case that does not exist: the reporter number belongs to Vasudevan Software, Inc. v. Microstrategy, Inc. and the caption to an unrelated S.D.N.Y. matter. The brief also attributed to Minnesota Voters Alliance v. Mansky language the Supreme Court did not use. Ordered to disclose whether and how he had used artificial intelligence, counsel explained that he had replaced his Westlaw subscription with Fastcase, was unfamiliar with it, and turned to Google web search to locate authority, intending to verify citations in Fastcase afterwards. He obtained the Rodriguez citation through those searches but was unable to confirm its source, stating he was \"not certain it came from the AI preview, simply because [he is] skeptical of AI responses and do[es] not use interactive AI tools for legal research,\" while acknowledging that because the citation refers to a nonexistent opinion \"it may have appeared there.\" The court recounted this account without rejecting it and did not determine the citation's origin.",
-          "canonical_source_conflicted": "A nonexistent Fifth Circuit decision and a quotation not present in Minnesota Voters Alliance v. Mansky, against counsel's certification duties under Fed. R. Civ. P. 11",
-          "mitigation_gap": "Counsel changed research platforms, was unfamiliar with the replacement, and used general web search as an interim substitute for a legal database. He planned to verify citations in Fastcase but, rushing to meet the filing deadline, did not verify this one. The record shows no verification step between retrieving a citation from web search results and filing it.",
-          "reliance_or_harm": "The fictitious citation and misattributed quotation reached a summary-judgment response brief in a First Amendment case. On review of counsel's show-cause response the court found an admonishment sufficient and imposed no sanction, citing the limited nature of the violations, counsel's ownership of the mistakes, and changes he had implemented to prevent recurrence. Counsel was admonished and warned that future conduct of this kind will result in sanctions.",
+          "error_description": "Aaron Randall Rice filed a February 5, 2026 opposition to summary judgment. He said he obtained the Rodriguez citation through Google but could not confirm whether an AI preview supplied it. He separately said he inadvertently carried altered, unbracketed wording from his outline into his discussion of Mansky.",
+          "canonical_source_conflicted": "The court identified a nonexistent authority as cited and two passages absent from Minnesota Voters Alliance v. Mansky.",
+          "mitigation_gap": "Rice said he intended to verify the web citation in Fastcase but did not do so before filing. The court distinguished the separate editing error involving Mansky.",
+          "reliance_or_harm": "The court admonished Rice and warned that future conduct of this kind would result in sanctions. It imposed no sanction in this order.",
           "public_matter_type": "show-cause order and admonishment (Rule 11)",
           "public_matter_name": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
           "filing_status": "admonished; no sanction imposed",
           "jurisdiction": "U.S. District Court, Southern District of Mississippi",
           "filing_date": "2026-05-22",
-          "error_date": "2026-02",
+          "error_date": "2026-02-05",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
           "secondary_source_links": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.25.0.pdf",
           "confidence_score": "medium",
-          "notes_on_resolution": "Order of Chief District Judge Halil S. Ozerden, 22 May 2026, resolving the 1 May 2026 show-cause order at ECF No. 25. Admitted under the undetermined-attribution rule in INTENT.md: AI is raised in the primary source and remains undisplaced, but no tribunal finding attributes the citation to it. Counsel's own words, quoted by the court, are that he was \"not certain it came from the AI preview\" though \"it may have appeared there.\" The court itself made no attribution finding, observing only that \"[i]n the age of artificial intelligence, all attorneys must remember their obligations under Rule 11.\" The implicated mechanism is passive exposure to an AI-generated summary in general web search results rather than use of a legal-research AI tool, which distinguishes this record from the corpus's tool-attributed sanctions and connects it to AIEL-GLOB-013 on Google AI Overviews. Both orders resolved through the CourtListener RECAP API and verified against caption, docket number, entry number and filing stamp.",
-          "tags": "fabricated-citations; attribution-not-determined; google-ai-overviews; passive-ai-exposure; rule-11; admonishment; no-sanction; legal-services",
+          "notes_on_resolution": "The show-cause order gives 2013 WL 12173926 for Rodriguez and 2013 WL 1217396 for Vasudevan. These strings differ. No identity between the decisions is inferred.",
+          "tags": "fabricated-citations; attribution-not-determined; potential-ai-preview; rule-11; admonishment; no-sanction; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-08-19",
-          "needs_review": "no"
+          "needs_review": "no",
+          "allegation_speaker": "U.S. District Court, Southern District of Mississippi",
+          "allegation_summary": "The court challenged Rice’s citation of an apparently fictitious Rodriguez case and two quotations attributed to Minnesota Voters Alliance v. Mansky that did not appear there.",
+          "allegation_locator": "Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.25.0.pdf",
+          "determination_summary": "The court found that the Rodriguez authority as cited did not exist and that two quotations attributed to Mansky were absent. It did not determine whether AI supplied the citation.",
+          "remedy_summary": "The court admonished Rice and warned that future conduct of this kind would result in sanctions. It imposed no sanction in this order.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-064-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-mississippi"
+                ],
+                "determination_ids": [
+                  "aiel-2026-064-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-064-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-mississippi"
+                ],
+                "issued_date": "2026-05-22",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-064-allegation"
+                ]
+              }
+            ]
+          },
+          "counsel_role": "plaintiff counsel"
         },
         {
           "error_id": "AIEL-2026-065",
@@ -3738,25 +3850,59 @@ window.AIEL_DATA = {
           "deployer": "Respondent advocate (name not published), Netherlands",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Acting in two tenancy matters outside her usual employment-law practice, the respondent advocate drafted conclusions of answer using an AI tool and filed them without checking their output. The filings contained incorrect references to partly nonexistent case law, including ECLI citations that proved untraceable on verification. The dean of the local bar obtained the filings and correspondence, questioned her, and lodged a dean's objection under article 46 Advocatenwet. Asked which AI tool she had used in these matters, the advocate answered that she had not been able to determine which tool it was; the last tool she had used was LegalPA, which she had cancelled the previous month. She stated she had not checked whether the decisions the tool referred to existed and had not been alert to the risk that AI tools invent case law.",
-          "canonical_source_conflicted": "Cited Dutch judicial decisions, referenced by ECLI, that proved untraceable or partly nonexistent on verification, against the core values of expertise and integrity in article 10a Advocatenwet",
-          "mitigation_gap": "The advocate accepted instructions in an area of law in which she had neither training nor experience, treated AI output as she would search-engine results, and performed no verification of the cited decisions before filing. She was not alert to the risk that an AI tool would generate nonexistent case law, and she did not appear at the hearings in either matter.",
-          "reliance_or_harm": "The fabricated references reached filed conclusions of answer in two tenancy proceedings in which the advocate also failed to appear, and in one of which she raised no defence to the alternative claim. The tribunal declared the dean's objection unfounded as to the core value of confidentiality and well-founded on the remainder, imposed the measure of reprimand, and ordered payment of EUR 1,250 in costs of the proceedings, comprising EUR 750 to the Netherlands Bar and EUR 500 to the State, payable within four weeks of the decision becoming irrevocable.",
+          "error_description": "The lawyer filed M’s answer on July 10, 2025. The disciplinary council examined inaccurate case references in the answers in M and A. The lawyer acknowledged AI use but did not identify the tool used for these pleadings. She mentioned LegalPA as the last tool used.",
+          "canonical_source_conflicted": "The disciplinary council identified erroneous references, including nonexistent decisions, and deficiencies in handling tenancy issues.",
+          "mitigation_gap": "The lawyer relied on AI-generated case references without verifying them and lacked sufficient tenancy expertise.",
+          "reliance_or_harm": "The council reprimanded the lawyer and ordered one €1,250 payment to the Netherlands Bar within four weeks after the decision becomes final. The amount includes €750 in Bar costs and €500 in State costs.",
           "public_matter_type": "disciplinary decision on a dean's objection",
           "public_matter_name": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
           "filing_status": "reprimanded; costs ordered",
           "jurisdiction": "Raad van Discipline 's-Hertogenbosch",
           "filing_date": "2026-07-27",
-          "error_date": "2025",
+          "error_date": "2025-07-10",
           "public_record_link": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
           "secondary_source_links": "",
           "confidence_score": "high",
-          "notes_on_resolution": "Decision of 27 July 2026, Raad van Discipline in het ressort 's-Hertogenbosch (mr. E. Loesberg presiding), on the official Dutch government tuchtrecht publication. Promoted from AIEL-GLOB-016 under the jurisdiction rule in INTENT.md: source language does not block admission. Operative language quoted in the original with English renderings. Measure: \"legt aan verweerster de maatregel van berisping\" (imposes on the respondent the measure of reprimand). Costs: \"veroordeelt verweerster tot betaling van de proceskosten van EUR 1.250,- aan de Nederlandse Orde van Advocaten\", split at 7.1 into \"EUR 750,-\" for the Netherlands Bar and \"EUR 500,- kosten van de Staat\". This is a costs order (proceskosten), not a fine; a third-party tracker recorded it as a monetary fine and that characterisation is not adopted. On AI attribution, the tool is NOT named for these matters: asked \"Welke AI-tool heeft u gebruikt in de hiervoor genoemde zaken?\" the advocate answered \"Ik heb niet kunnen achterhalen welke AI-tool ik heb gebruikt\" (I have not been able to determine which AI tool I used), and identified LegalPA only as \"de laatste tool die ik heb gebruikt\" (the last tool I used), cancelled the month before. An earlier draft of this record attributed the matter to LegalPA; that overstated the source and has been corrected. The decision records the defect as \"onjuiste verwijzingen naar (deels niet bestaande) rechtspraak\" (incorrect references to partly nonexistent case law) and ECLI references that \"na controle niet traceerbaar bleken\" (proved untraceable on verification). The confidentiality limb of the objection was rejected because she entered no confidential data into the tool.",
+          "notes_on_resolution": "The council reprimanded the lawyer and ordered one €1,250 payment to the Netherlands Bar within four weeks after the decision becomes final. The amount includes €750 in Bar costs and €500 in State costs.",
           "tags": "hallucinated-citations; attorney-discipline; admitted-ai; unnamed-ai; reprimand; costs-order; tenancy-law; netherlands; source-language-dutch; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-08-19",
-          "needs_review": "no"
+          "needs_review": "no",
+          "allegation_speaker": "The dean of the local bar (deken)",
+          "allegation_summary": "The dean alleged that the lawyer provided inadequate representation in M and A, missing hearings and submitting inaccurate or incomplete filings partly because of insufficient tenancy-law expertise and AI use.",
+          "allegation_source": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
+          "allegation_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch), ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-065-proceeding",
+                "heard_by": [
+                  "raad-van-discipline-s-hertogenbosch"
+                ],
+                "determination_ids": [
+                  "aiel-2026-065-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-065-determination",
+                "issued_by": [
+                  "raad-van-discipline-s-hertogenbosch"
+                ],
+                "issued_date": "2026-07-27",
+                "disposition": "partial",
+                "decides": [
+                  "aiel-2026-065-allegation"
+                ]
+              }
+            ]
+          },
+          "determination_summary": "The council upheld the inadequate representation objection concerning M and A. It rejected the separate confidentiality allegation and upheld the remainder of the dean’s objection.",
+          "remedy_summary": "The council reprimanded the lawyer and ordered one €1,250 payment to the Netherlands Bar within four weeks after the decision becomes final. The amount includes €750 in Bar costs and €500 in State costs."
         },
         {
           "error_id": "AIEL-2026-066",
@@ -4954,7 +5100,11 @@ window.AIEL_DATA = {
       "admission_status": "legacy-unreviewed"
     },
     "AIEL-2017-012": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ]
     },
     "AIEL-2023-013": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5095,7 +5245,10 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-036": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ]
     },
     "AIEL-2026-037": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5165,7 +5318,10 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-048": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ]
     },
     "AIEL-2026-049": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5257,10 +5413,16 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-064": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ]
     },
     "AIEL-2026-065": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ]
     },
     "AIEL-2026-066": {
       "admission_status": "source-consistency-reviewed-changes",

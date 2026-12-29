@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-048-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The Tenth Circuit found nonexistent citations and misattributions in Amarsingh’s brief and imposed sanctions for her conduct.",
+  "issued_date": "2026-02-09",
   "remedy": {
     "status": "sanctioned",
-    "notes": "$1,000 to Frontier (fee offset); mandatory Maryland bar referral; attorney appeared pro se on her own employment appeal."
+    "notes": "Amarsingh must pay Frontier $1,000 within 30 days of filing of the decision to offset fees and costs, and file sworn certification of compliance with the court. The clerk must send the order and judgment to the appropriate Maryland attorney disciplinary authority."
   },
-  "notes": "$1,000 to Frontier (fee offset); mandatory Maryland bar referral; attorney appeared pro se on her own employment appeal.",
   "source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
   "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-048",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

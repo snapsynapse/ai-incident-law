@@ -37,19 +37,23 @@
   "decides": [
     "https://aiincidentlaw.org/allegation/aiel-2026-036-allegation.json"
   ],
-  "disposition": "confirmed",
+  "disposition": "partial",
+  "summary": "The court quantified fees and expenses resulting from the briefing violations addressed in the earlier sanctions ruling. It separately found that Murphy willfully failed to participate meaningfully as local counsel.",
+  "issued_date": "2026-03-23",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Two-order matter: Dec 12, 2025 (AI sanction + $15,500 + claims dismissed); March 23, 2026 (fee split finalized). Total exposure ~$110,204. On March 24, 2026, ECF No. 226 recorded a Rule 60(a) administrative correction because an incorrect PDF had been attached to ECF No. 225. The court replaced that attachment with a corrected PDF for scrivener's errors. The corrected ECF No. 225 retains the $94,704.38 total and exact 85/15 allocation ($80,498.72 to Brigandi and $14,205.66 to Murphy), so the corpus figures are unchanged."
+    "notes": "The court awarded defendants $94,704.38. Brigandi was ordered to pay $80,498.72 and Murphy $14,205.66 within 30 days of the March 23 order. Murphy must attach the order to any future pro hac vice motion he sponsors as local counsel in the district."
   },
-  "notes": "Two-order matter: Dec 12, 2025 (AI sanction + $15,500 + claims dismissed); March 23, 2026 (fee split finalized). Total exposure ~$110,204. On March 24, 2026, ECF No. 226 recorded a Rule 60(a) administrative correction because an incorrect PDF had been attached to ECF No. 225. The court replaced that attachment with a corrected PDF for scrivener's errors. The corrected ECF No. 225 retains the $94,704.38 total and exact 85/15 allocation ($80,498.72 to Brigandi and $14,205.66 to Murphy), so the corpus figures are unchanged.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
   "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
   "evidence_type": "primary record",
   "verified": "2026-07-25",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-036",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

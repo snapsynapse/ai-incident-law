@@ -1,17 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "counsel": 41,
-      "deployer": 30
+      "counsel": 43,
+      "deployer": 28
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 55,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 47,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 27,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 231
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 60,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 50,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 24,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 226
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 16,
-        "populated": 55,
-        "present": 55
+        "missing": 11,
+        "populated": 60,
+        "present": 60
       },
       "allegation_source": {
-        "missing": 16,
-        "populated": 55,
-        "present": 55
+        "missing": 11,
+        "populated": 60,
+        "present": 60
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 55,
-        "populated": 16,
-        "present": 16
+        "missing": 60,
+        "populated": 11,
+        "present": 11
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 55,
-        "populated": 16,
-        "present": 16
+        "missing": 60,
+        "populated": 11,
+        "present": 11
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 10,
-        "populated": 61,
-        "present": 61
+        "missing": 5,
+        "populated": 66,
+        "present": 66
       },
       "summary": {
-        "missing": 16,
-        "populated": 55,
-        "present": 55
+        "missing": 11,
+        "populated": 60,
+        "present": 60
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 11,
-        "populated": 51,
-        "present": 51
+        "missing": 6,
+        "populated": 56,
+        "present": 56
       },
       "territorial_scope": {
         "missing": 3,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 13,
-        "populated": 55,
-        "present": 55
+        "missing": 8,
+        "populated": 60,
+        "present": 60
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 52,
-        "populated": 16,
-        "present": 16
+        "missing": 56,
+        "populated": 12,
+        "present": 12
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 10,
-        "populated": 58,
-        "present": 58
+        "missing": 5,
+        "populated": 63,
+        "present": 63
       },
       "summary": {
-        "missing": 16,
-        "populated": 52,
-        "present": 52
+        "missing": 12,
+        "populated": 56,
+        "present": 56
       },
       "verified": {
         "missing": 5,
@@ -3755,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 29,
+        "explicit_unknown": 28,
         "missing": 0,
-        "populated": 42,
+        "populated": 43,
         "present": 71
       },
       "projection_basis": {
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 10,
-        "populated": 61,
-        "present": 61
+        "missing": 5,
+        "populated": 66,
+        "present": 66
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 46,
-        "populated": 27,
-        "present": 27
+        "missing": 50,
+        "populated": 23,
+        "present": 23
       },
       "filing_date_source": {
-        "missing": 45,
-        "populated": 28,
-        "present": 28
+        "missing": 49,
+        "populated": 24,
+        "present": 24
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 26,
-        "populated": 47,
-        "present": 47
+        "missing": 23,
+        "populated": 50,
+        "present": 50
       },
       "projection_basis": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 11,
-        "populated": 62,
-        "present": 62
+        "missing": 6,
+        "populated": 67,
+        "present": 67
       },
       "territorial_scope": {
         "missing": 3,
@@ -4021,9 +4021,9 @@
         "present": 12
       },
       "source_review_unresolved": {
-        "missing": 10,
-        "populated": 5,
-        "present": 5
+        "missing": 9,
+        "populated": 6,
+        "present": 6
       },
       "verified": {
         "missing": 3,
@@ -4083,8 +4083,8 @@
   "nested_semantics": {
     "https://aiincidentlaw.org/determination/aiel-2017-012-determination.json": {
       "remedy": {
-        "notes": "Algorithm invalidated on rulemaking grounds; later proceedings addressed successor systems and systemic relief.",
-        "status": "resolved"
+        "notes": "On November 9, 2017, the Arkansas Supreme Court affirmed the temporary restraining order protecting the plaintiffs from reassessments and reductions in care hours. It found a likelihood of success on notice, without resolving the merits.",
+        "status": "temporary relief affirmed"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2022-011-determination.json": {
@@ -4271,7 +4271,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-036-determination.json": {
       "remedy": {
-        "notes": "Two-order matter: Dec 12, 2025 (AI sanction + $15,500 + claims dismissed); March 23, 2026 (fee split finalized). Total exposure ~$110,204. On March 24, 2026, ECF No. 226 recorded a Rule 60(a) administrative correction because an incorrect PDF had been attached to ECF No. 225. The court replaced that attachment with a corrected PDF for scrivener's errors. The corrected ECF No. 225 retains the $94,704.38 total and exact 85/15 allocation ($80,498.72 to Brigandi and $14,205.66 to Murphy), so the corpus figures are unchanged.",
+        "notes": "The court awarded defendants $94,704.38. Brigandi was ordered to pay $80,498.72 and Murphy $14,205.66 within 30 days of the March 23 order. Murphy must attach the order to any future pro hac vice motion he sponsors as local counsel in the district.",
         "status": "sanctioned"
       }
     },
@@ -4337,7 +4337,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-048-determination.json": {
       "remedy": {
-        "notes": "$1,000 to Frontier (fee offset); mandatory Maryland bar referral; attorney appeared pro se on her own employment appeal.",
+        "notes": "Amarsingh must pay Frontier $1,000 within 30 days of filing of the decision to offset fees and costs, and file sworn certification of compliance with the court. The clerk must send the order and judgment to the appropriate Maryland attorney disciplinary authority.",
         "status": "sanctioned"
       }
     },
@@ -4433,13 +4433,13 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-064-determination.json": {
       "remedy": {
-        "notes": "Order of Chief District Judge Halil S. Ozerden, 22 May 2026, resolving the 1 May 2026 show-cause order at ECF No. 25. Admitted under the undetermined-attribution rule in INTENT.md: AI is raised in the primary source and remains undisplaced, but no tribunal finding attributes the citation to it. Counsel's own words, quoted by the court, are that he was \"not certain it came from the AI preview\" though \"it may have appeared there.\" The court itself made no attribution finding, observing only that \"[i]n the age of artificial intelligence, all attorneys must remember their obligations under Rule 11.\" The implicated mechanism is passive exposure to an AI-generated summary in general web search results rather than use of a legal-research AI tool, which distinguishes this record from the corpus's tool-attributed sanctions and connects it to AIEL-GLOB-013 on Google AI Overviews. Both orders resolved through the CourtListener RECAP API and verified against caption, docket number, entry number and filing stamp.",
+        "notes": "The court admonished Rice and warned that future conduct of this kind would result in sanctions. It imposed no sanction in this order.",
         "status": "admonished; no sanction imposed"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2026-065-determination.json": {
       "remedy": {
-        "notes": "Decision of 27 July 2026, Raad van Discipline in het ressort 's-Hertogenbosch (mr. E. Loesberg presiding), on the official Dutch government tuchtrecht publication. Promoted from AIEL-GLOB-016 under the jurisdiction rule in INTENT.md: source language does not block admission. Operative language quoted in the original with English renderings. Measure: \"legt aan verweerster de maatregel van berisping\" (imposes on the respondent the measure of reprimand). Costs: \"veroordeelt verweerster tot betaling van de proceskosten van EUR 1.250,- aan de Nederlandse Orde van Advocaten\", split at 7.1 into \"EUR 750,-\" for the Netherlands Bar and \"EUR 500,- kosten van de Staat\". This is a costs order (proceskosten), not a fine; a third-party tracker recorded it as a monetary fine and that characterisation is not adopted. On AI attribution, the tool is NOT named for these matters: asked \"Welke AI-tool heeft u gebruikt in de hiervoor genoemde zaken?\" the advocate answered \"Ik heb niet kunnen achterhalen welke AI-tool ik heb gebruikt\" (I have not been able to determine which AI tool I used), and identified LegalPA only as \"de laatste tool die ik heb gebruikt\" (the last tool I used), cancelled the month before. An earlier draft of this record attributed the matter to LegalPA; that overstated the source and has been corrected. The decision records the defect as \"onjuiste verwijzingen naar (deels niet bestaande) rechtspraak\" (incorrect references to partly nonexistent case law) and ECLI references that \"na controle niet traceerbaar bleken\" (proved untraceable on verification). The confidentiality limb of the objection was rejected because she entered no confidential data into the tool.",
+        "notes": "The council reprimanded the lawyer and ordered one €1,250 payment to the Netherlands Bar within four weeks after the decision becomes final. The amount includes €750 in Bar costs and €500 in State costs.",
         "status": "reprimanded; costs ordered"
       }
     },
@@ -4494,13 +4494,17 @@
   },
   "provenance_claims": {
     "https://aiincidentlaw.org/allegation/aiel-2017-012-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Medicaid home- and community-based services rules, state APA procedures, individualized care needs",
+      "canonical_source_conflicted": "The issue on interlocutory appeal was the adequacy of notice for the change to RUGs under Arkansas rulemaking procedures.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation"
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2022-011-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -4920,13 +4924,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-036-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Non-existent case citations and fabricated quotations; Fed. R. Civ. P. 11",
+      "canonical_source_conflicted": "The December 12 document identifies nonexistent authorities and fabricated quotations attributed to existing authorities in three summary judgment briefs.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
-      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)"
+      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-037-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5061,13 +5068,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-048-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Seven non-existent federal cases plus two real cases cited with fabricated quotations; Fed. R. App. P.",
+      "canonical_source_conflicted": "Seven nonexistent case citations and two real cases that did not support the propositions or contain the attributed quotations.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
-      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)"
+      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-049-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5249,22 +5259,28 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-064-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "A nonexistent Fifth Circuit decision and a quotation not present in Minnesota Voters Alliance v. Mansky, against counsel's certification duties under Fed. R. Civ. P. 11",
+      "canonical_source_conflicted": "The court identified a nonexistent authority as cited and two passages absent from Minnesota Voters Alliance v. Mansky.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
-      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28"
+      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-065-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Cited Dutch judicial decisions, referenced by ECLI, that proved untraceable or partly nonexistent on verification, against the core values of expertise and integrity in article 10a Advocatenwet",
+      "canonical_source_conflicted": "The disciplinary council identified erroneous references, including nonexistent decisions, and deficiencies in handling tenancy issues.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
-      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
+      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-066-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5395,20 +5411,28 @@
       ]
     },
     "https://aiincidentlaw.org/authority/arkansas-supreme-court-u-s-district-court-eastern-district-of-arkansas-eighth-circuit.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "curated-retirement",
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation"
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/arkansas-supreme-court.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation"
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/armed-services-board-of-contract-appeals.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5605,12 +5629,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/raad-van-discipline-s-hertogenbosch.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
-      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
+      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ]
     },
     "https://aiincidentlaw.org/authority/supreme-court-of-alabama.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5718,12 +5745,15 @@
       "source_locator": "United States v. Farris, No. 25-5623 (6th Cir.)"
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-tenth-circuit.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
-      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)"
+      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-central-district-of-california.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5831,12 +5861,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-oregon.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
-      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)"
+      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-utah.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6025,12 +6058,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-mississippi.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
-      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28"
+      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6129,12 +6165,16 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2017-012-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation"
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2022-011-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6498,12 +6538,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-036-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
-      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)"
+      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-037-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6628,12 +6671,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-048-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
-      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)"
+      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-049-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6800,20 +6846,26 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-064-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
-      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28"
+      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-065-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
-      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
+      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-066-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6911,12 +6963,16 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2017-012-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation"
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2022-011-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7303,12 +7359,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-036-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
-      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)"
+      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-037-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7428,12 +7487,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-048-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
-      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)"
+      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-049-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7600,20 +7662,26 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-064-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
-      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28"
+      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-065-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
-      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
+      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-066-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7711,12 +7779,16 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2017-012-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation"
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2022-011-court-of-claims-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -8123,12 +8195,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-036-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
-      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)"
+      "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-037-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8253,12 +8328,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-048-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
-      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)"
+      "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-049-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8425,20 +8503,26 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-064-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
-      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28"
+      "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-065-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
-      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
+      "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-066-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",

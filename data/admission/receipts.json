@@ -21176,6 +21176,1580 @@
         "reviewed_at": "2026-12-29T05:56:48Z",
         "packet_sha256": "6738c522c7eea3ebd0d3e0d92a1ab4c796938f1207cc9d16681060cfa8966370"
       }
+    },
+    "included/AIEL-2026-036": {
+      "baseline_sha256": "e53cda787ef2ebada7690b6ae9a2738f1080ab516af78554a836a2b819503abf",
+      "record_sha256": "126c93bcc67cbbdceb7e1fdc00fb5699bc1d2862ef3b86df956536630fe0295e",
+      "evidence": {
+        "earlier": {
+          "path": "data/admission/raw/aiel-2026-036/215.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.215.0.pdf",
+          "sha256": "81b82729bcc133b14121c2db1af396afa6a11500bb13e1e6ce2e51691757b3cf",
+          "document_id": "1:21-cv-00157-CL, ECF 215",
+          "document_title": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
+          "issuing_body": "U.S. District Court, District of Oregon",
+          "document_type": "opinion and order",
+          "version": "December 12, 2025 file stamped ECF 215. No equivalence with ECF 212 asserted.",
+          "locator": "ECF 215 pages 1–6, caption, AI discussion, commencement and summary judgment filings, pages 28–29 sanctions.",
+          "excerpt": "On January 29, 2021, Joanne Couvrette",
+          "identity_excerpts": [
+            "1:21-cv-00157-CL",
+            "Document 215"
+          ],
+          "ai_attribution_excerpt": "Plaintiffs' misuse of generative",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T06:01:53.327Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.215.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-036/215.pdf",
+            "original_sha256": "ce395c1000b0b3a099f254c53f9b7994f85554d72fe4d5b6a098a49d399f67fb"
+          }
+        },
+        "fees": {
+          "path": "data/admission/raw/aiel-2026-036/036.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
+          "sha256": "e33ae94d0af936f59395ed64a5f13a80191e464c219eaa9ed79d947ac419bf49",
+          "document_id": "1:21-cv-00157-CL, ECF 225",
+          "document_title": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
+          "issuing_body": "U.S. District Court, District of Oregon",
+          "document_type": "opinion and order",
+          "version": "March 23, 2026 file stamped ECF 225. Attachment revision status unverified.",
+          "locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.), March 23, 2026, ECF 225, pages 1, 4–5 and 9–10.",
+          "excerpt": "within thirty (30) days",
+          "identity_excerpts": [
+            "1:21-cv-00157-CL",
+            "Document 225"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:39.978Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-036/036.pdf",
+            "original_sha256": "98db400a0f6bd0a0e6ce1a50996b9d73ad5883b2ec36d07db3d80039a64799a4"
+          }
+        }
+      },
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "68a60a69c88f55b6fe434e720cc8617908678d1aaf2d760aaf43e27a04513d31",
+          "after_sha256": "0412da437396a99328813eb46e4223519d3983790fd0b40ce3a3f5102e67cc9c",
+          "candidate_content": "Unnamed generative AI (described in ECF 215, individual operator unverified)",
+          "reason": "Use the stamped December 12 record for its own account only.",
+          "qualifications": {
+            "scope": "Couvrette ai_system_name only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "earlier"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "c4190b1789660bf63e194ac8baf3810643612fcc56e4c9be759167a4676208b9",
+          "candidate_content": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.), March 23, 2026, ECF 225, pages 1, 4–5 and 9–10.",
+          "reason": "ECF 225 recounts the objections and specifies each lawyer’s separate obligation.",
+          "qualifications": {
+            "scope": "Couvrette allegation_locator only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "5b97584b638043329addba1445a140a57928c0b1551a3550735a2021a56df3cc",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
+          "reason": "ECF 225 recounts the objections and specifies each lawyer’s separate obligation.",
+          "qualifications": {
+            "scope": "Couvrette allegation_source only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "ad2627a7be6e1fb78999bafe0a73e62b2ff28f8cf9a74973822a73104e8e080b",
+          "candidate_content": "Defendants",
+          "reason": "ECF 225 recounts the objections and specifies each lawyer’s separate obligation.",
+          "qualifications": {
+            "scope": "Couvrette allegation_speaker only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "8b041a03e3f8930dd60f922d4c708db7110ed1a6fba13e4a181fc727539d9c33",
+          "candidate_content": "Defendants objected that plaintiffs’ summary judgment briefing cited nonexistent cases and included fabricated quotations.",
+          "reason": "ECF 225 recounts the objections and specifies each lawyer’s separate obligation.",
+          "qualifications": {
+            "scope": "Couvrette allegation_summary only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "12b9c5eb9eac9ebb8222adac206a0b2539316d14da10e07f7b62fda364f25139",
+          "after_sha256": "e4f5438fad93b115d4903eea9398f78d40fa311edf36c14d31f2fb88bfbb8ef6",
+          "candidate_content": "The December 12 document identifies nonexistent authorities and fabricated quotations attributed to existing authorities in three summary judgment briefs.",
+          "reason": "Use the stamped December 12 record for its own account only.",
+          "qualifications": {
+            "scope": "Couvrette canonical_source_conflicted only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "earlier"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "0b76835f8c5cd06965af80d43ff6ef02e737d1636857c91075b29fc1c2e73dbf",
+          "candidate_content": "joint counsel",
+          "reason": "Distinguish the earlier briefing violations from the later fee allocation and local counsel’s separate obligations.",
+          "qualifications": {
+            "scope": "Couvrette counsel_role only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees",
+            "earlier"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "aff091e14c65918975c1c60fe5fc9c1775a6578f638ca42cef76e7ede3a43a2f",
+          "after_sha256": "58db4c2f391550a547a96c0ed7e2c3a7e3029bd82a5c4c8e052ca9aa2cc79dac",
+          "candidate_content": "Stephen Brigandi (lead counsel) and Timothy Murphy (local counsel), for plaintiffs",
+          "reason": "Distinguish the earlier briefing violations from the later fee allocation and local counsel’s separate obligations.",
+          "qualifications": {
+            "scope": "Couvrette deployer only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees",
+            "earlier"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "62ddfc7316cde73b4ef92167b043e90f83d24209853c3f45b4245f44e6042ace",
+          "candidate_content": "The court quantified fees and expenses resulting from the briefing violations addressed in the earlier sanctions ruling. It separately found that Murphy willfully failed to participate meaningfully as local counsel.",
+          "reason": "Distinguish the earlier briefing violations from the later fee allocation and local counsel’s separate obligations.",
+          "qualifications": {
+            "scope": "Couvrette determination_summary only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees",
+            "earlier"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "6e811828159b14237ab3f553b85fd168107fe4ec068588c61468713791f59e12",
+          "after_sha256": "1a6d4035d4e1d7b3c2947ce09913493af5a15ff698b8e968c1a19243ff3ad2d2",
+          "candidate_content": "Defendants challenged nonexistent cases and fabricated quotations in plaintiffs’ 2025 summary judgment papers. The December 12 opinion filed as ECF 215 discusses generative AI misuse. The March 23 fee order separately addresses local counsel Murphy’s failure to participate meaningfully.",
+          "reason": "Distinguish the earlier briefing violations from the later fee allocation and local counsel’s separate obligations.",
+          "qualifications": {
+            "scope": "Couvrette error_description only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees",
+            "earlier"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "89af63bd5a0b7dc21466e35fd44ecb9554d1632c66111f924ef22cd0a78b2bd3",
+          "after_sha256": "2d64848705c6e6d874ca9027b40db9df3ffb891ad569e0801124992ddcd6e3da",
+          "candidate_content": "District of Oregon allocates $94,704.38 in fees and expenses for defective summary judgment briefing",
+          "reason": "ECF 225 recounts the objections and specifies each lawyer’s separate obligation.",
+          "qualifications": {
+            "scope": "Couvrette error_title only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees"
+          ]
+        },
+        "field:filing_date": {
+          "before_sha256": "42c1c3137fe1ef8fdee2351d30973b3bd726f22f21f511e1db44bde4ed281c01",
+          "after_sha256": "3a5f511ebeb6883c465cab4c1d51a1d7af018c610eab1014fa0251758177d2ff",
+          "candidate_content": "2021-01-29",
+          "reason": "Use the stamped December 12 record for its own account only.",
+          "qualifications": {
+            "scope": "Couvrette filing_date only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "earlier"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "0fc429c5b0a4d5aa4ae359d623a8aaa3ae983667a3f800f1dc67eb33c6c73aad",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-036-proceeding",
+                "heard_by": [
+                  "u-s-district-court-district-of-oregon"
+                ],
+                "determination_ids": [
+                  "aiel-2026-036-determination"
+                ],
+                "filed_date": "2021-01-29"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-036-determination",
+                "issued_by": [
+                  "u-s-district-court-district-of-oregon"
+                ],
+                "issued_date": "2026-03-23",
+                "disposition": "partial",
+                "decides": [
+                  "aiel-2026-036-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Distinguish the earlier briefing violations from the later fee allocation and local counsel’s separate obligations.",
+          "qualifications": {
+            "scope": "Couvrette legal_graph only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees",
+            "earlier"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "593a0bc82217393fab42ee008e12ace577fe0fccb7dac1812f22c3b1be0b730a",
+          "after_sha256": "856607670ef87f441d9f493e283a009e2557725be54439978d2b6232530af6bf",
+          "candidate_content": "The fee order distinguishes Brigandi’s responsibility for the sanctionable briefing from Murphy’s separate failure to participate as required of local counsel.",
+          "reason": "ECF 225 recounts the objections and specifies each lawyer’s separate obligation.",
+          "qualifications": {
+            "scope": "Couvrette mitigation_gap only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "c47e4715f4d4e0c3eb15b242a887aa1ae2396e4db6a51029d2f1dd9a063044f5",
+          "after_sha256": "5b234a4b27f65428ebb01f369dfef29f109500b2acf5206a781aa81d5fbff720",
+          "candidate_content": "ECF 225 refers to the December 12, 2025 order as ECF 212. The retained December 12 document bears ECF 215. The March 23 award is reported separately without aggregating penalties. The court did not prohibit Murphy from sponsoring future pro hac vice applications.",
+          "reason": "Distinguish the earlier briefing violations from the later fee allocation and local counsel’s separate obligations.",
+          "qualifications": {
+            "scope": "Couvrette notes_on_resolution only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees",
+            "earlier"
+          ]
+        },
+        "field:public_matter_type": {
+          "before_sha256": "fd18c30eae588c5931c1a363fd3b4dc0ed8f301b4bbd49b78827cef15c050557",
+          "after_sha256": "13c8cc13a73937038c90303781bc7efb92c57999289eab2d472d4f994c316331",
+          "candidate_content": "allocation of fees and expenses following Rule 11 and local rule violations",
+          "reason": "ECF 225 recounts the objections and specifies each lawyer’s separate obligation.",
+          "qualifications": {
+            "scope": "Couvrette public_matter_type only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "23dd47a70682201f626416386aa328af8f24153183b1ffbed108c4050a8cb543",
+          "after_sha256": "99f56984ceae325baa19dddd445365954653f9d06eac8bf2d69920aa8727e242",
+          "candidate_content": "The March 23 order allocated $94,704.38 in fees and expenses between Brigandi and Murphy. This amount excludes any earlier penalty.",
+          "reason": "ECF 225 recounts the objections and specifies each lawyer’s separate obligation.",
+          "qualifications": {
+            "scope": "Couvrette reliance_or_harm only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "62ebea52de146cf322a2d5f6d38fac507c383df56271386a46e198c1b39c4893",
+          "candidate_content": "The court awarded defendants $94,704.38. Brigandi was ordered to pay $80,498.72 and Murphy $14,205.66 within 30 days of the March 23 order. Murphy must attach the order to any future pro hac vice motion he sponsors as local counsel in the district.",
+          "reason": "ECF 225 recounts the objections and specifies each lawyer’s separate obligation.",
+          "qualifications": {
+            "scope": "Couvrette remedy_summary only.",
+            "exceptions": "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination.",
+            "time": "2021 commencement, 2025 briefing and March 23, 2026 allocation."
+          },
+          "evidence": [
+            "fees"
+          ]
+        }
+      },
+      "unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Fee allocation only. Do not combine exposures or infer the identity of missing docket entries.",
+        "reviewed_at": "2026-12-29T06:01:53.393Z",
+        "packet_sha256": "32f54281c79e9909b05190b4df084aaee03aa092d6af713ac05031b2bb706ce1"
+      }
+    },
+    "included/AIEL-2026-048": {
+      "units": {
+        "field:canonical_source_conflicted": {
+          "before_sha256": "e1cda61581d86e3fc2a663339cd3010f512a432d7a655f7f46075c5ce85066c6",
+          "after_sha256": "06af5cc7b42bc1ec4feb7c7b448e05b67234dad88d67e1532f21505accecd1a6",
+          "candidate_content": "Seven nonexistent case citations and two real cases that did not support the propositions or contain the attributed quotations.",
+          "reason": "Align canonical_source_conflicted with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 canonical_source_conflicted only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "10f785c6e4f662128181cf1aa7b39172a90d34faa840224dcb8a717019a21224",
+          "after_sha256": "34d81fbce89073688bf2f26708fe487dbf9fe620a226a1eab0b192daa7a38549",
+          "candidate_content": "2025-01-24",
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 error_date only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "ed98e4cdc54d8fcfedd75cd6d6979f796c760891377568e037f8edba90342859",
+          "after_sha256": "eb5e04890a6a28d5c07992a61bcb015e73ebd5ac20686c2bf1ce59891df16b4a",
+          "candidate_content": "Kusmin L. Amarsingh represented herself on appeal in a passenger dispute involving racial discrimination and breach of contract claims. She acknowledged using ChatGPT for research and drafting. She admitted that she did not verify seven fabricated case citations or check two quotations against real decisions.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 error_description only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "4a7bc9bc90da74a2c2643956d6daaf2f0b1551ae9ec72d4fa5973af74fdae469",
+          "after_sha256": "a5e3c006b05716aef4d69a68796f0ec67f951307303e61091db7d239a0b1c36d",
+          "candidate_content": "Amarsingh did not verify the seven cases or the two quotations and did not review Frontier’s corrected response brief.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 mitigation_gap only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "3621b06c0aba288b4332b211567efaca7443d4b2bd1390c84c1f5c07ab2d639c",
+          "after_sha256": "2db805b5e4a113cbdc4437deff8e90b02572485454868ea6cd6ccf389cd65e5d",
+          "candidate_content": "The court denied leave to file a corrected opening brief. It separately affirmed the dismissal of the discrimination and contract claims.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 notes_on_resolution only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "29243fbaa58e90f210d084dad99e1d2bf472386e7e757041e8034d6d25b5c82d",
+          "after_sha256": "435ed6da1d42dd5d83c8395c4d12efa75bf4a441a02a4add8b48b511377abe1d",
+          "candidate_content": "Amarsingh must pay Frontier $1,000 within 30 days of filing of the decision to offset fees and costs, and file sworn certification of compliance with the court. The clerk must send the order and judgment to the appropriate Maryland attorney disciplinary authority.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 reliance_or_harm only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:tags": {
+          "before_sha256": "41d626a4670dd29f4df5bb90ded2366e3550625d0cc2ba6b357e02d3be751793",
+          "after_sha256": "97bd6793b7b22e6ee5b124aa1256412044c1daa9b15207242cfad2b117b73002",
+          "candidate_content": "hallucinated-citations; attorney-discipline; admitted-ai; chatgpt; pro-se-attorney; appellate; passenger-discrimination; breach-of-contract; legal-services",
+          "reason": "Align tags with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 tags only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "b50ce27e4a29abd1a9544a5458e30a38fce574daed24e32c90ed16e46aec66e8",
+          "candidate_content": "Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+          "reason": "Attribute the specific predecision challenge to Frontier Airlines, Inc. and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 allegation_locator only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "4d3fde1260eb39f5d623d0f47426b7f61d4ccf70536d0f10db3b0efc2755264e",
+          "candidate_content": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
+          "reason": "Attribute the specific predecision challenge to Frontier Airlines, Inc. and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 allegation_source only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "412827244059fb1da6f9fd0caf1dcfa93d94527f4917d9e86d72cc865876797c",
+          "candidate_content": "Frontier Airlines, Inc.",
+          "reason": "Attribute the specific predecision challenge to Frontier Airlines, Inc. and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 allegation_speaker only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "f98b00da1ddda71d2e4e7894b33d6abbd74024239b067637a10442253c3ecd6d",
+          "candidate_content": "Frontier’s corrected response brief identified fabricated citations and misattributions in Amarsingh’s opening brief.",
+          "reason": "Attribute the specific predecision challenge to Frontier Airlines, Inc. and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order",
+            "comparison"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 allegation_summary only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "f82736106c382bd27e1960fe439dec823568ca1346e390dfe071ccf139911b03",
+          "candidate_content": "The Tenth Circuit found nonexistent citations and misattributions in Amarsingh’s brief and imposed sanctions for her conduct.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order",
+            "comparison"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 determination_summary only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "6e5c1aa1b939bbabd227c9af72f5a0e54dbf5c13297068b8eed140f3841a812b",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-048-proceeding",
+                "heard_by": [
+                  "u-s-court-of-appeals-for-the-tenth-circuit"
+                ],
+                "determination_ids": [
+                  "aiel-2026-048-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-048-determination",
+                "issued_by": [
+                  "u-s-court-of-appeals-for-the-tenth-circuit"
+                ],
+                "issued_date": "2026-02-09",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-048-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 legal_graph only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "435ed6da1d42dd5d83c8395c4d12efa75bf4a441a02a4add8b48b511377abe1d",
+          "candidate_content": "Amarsingh must pay Frontier $1,000 within 30 days of filing of the decision to offset fees and costs, and file sworn certification of compliance with the court. The clerk must send the order and judgment to the appropriate Maryland attorney disciplinary authority.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-048 remedy_summary only. Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+            "exceptions": "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-048/order.txt",
+          "sha256": "31aff6fcd40fbb64495cd523f3cff50319c056582dbb1d6ed70139f08a88c129",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-048/order.pdf",
+            "sha256": "2f69e06835d950e817aaae4f99bbe50e9b9a77647a20e43c54df4e28d9f30447"
+          },
+          "official_url": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
+          "document_id": "24-1391, Document: 30-1",
+          "document_title": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
+          "document_type": "judgment",
+          "issuing_body": "U.S. Court of Appeals for the Tenth Circuit",
+          "version": "Tenth Circuit order and judgment. Layout text matches the GovInfo publication.",
+          "locator": "Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+          "excerpt": "Frontier’s corrected response brief, which would have alerted her to the fabricated",
+          "identity_excerpts": [
+            "24-1391",
+            "Document: 30-1"
+          ],
+          "ai_attribution_excerpt": "Amarsingh admitted that she had used a GenAI tool",
+          "acquisition": "retained_snapshot"
+        },
+        "comparison": {
+          "path": "data/admission/raw/aiel-2026-048/comparison.txt",
+          "sha256": "31aff6fcd40fbb64495cd523f3cff50319c056582dbb1d6ed70139f08a88c129",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-048/comparison.pdf",
+            "sha256": "e13f55c8e0b88a752255b85eb7f056a2b1e163074981c3ff9e0525b06d588a46"
+          },
+          "official_url": "https://govinfo.gov/content/pkg/USCOURTS-ca10-24-01391/pdf/USCOURTS-ca10-24-01391-0.pdf",
+          "document_id": "24-1391, Document: 30-1",
+          "document_title": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
+          "document_type": "judgment",
+          "issuing_body": "U.S. Court of Appeals for the Tenth Circuit",
+          "version": "GovInfo copy of the same order and judgment. Distinct PDF bytes, identical pdftotext -layout output.",
+          "locator": "Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
+          "excerpt": "Frontier’s corrected response brief, which would have alerted her to the fabricated",
+          "identity_excerpts": [
+            "24-1391",
+            "Document: 30-1"
+          ],
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ],
+      "baseline_sha256": "5680a6bb406b631b377eff21e17e6765a32154f51dd3e3c606d054e90dd4d2fb",
+      "record_sha256": "b7a7add01b0f8c51fa3964dac15c177ead43065108ffa10e61642564a04e833e",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.).",
+        "reviewed_at": "2026-12-29T06:03:05.745Z",
+        "packet_sha256": "2e3fe7ddf1b0592458e94fcacd6f94942c901a63981d04a8155356d0c427d978"
+      }
+    },
+    "included/AIEL-2026-064": {
+      "units": {
+        "field:canonical_source_conflicted": {
+          "before_sha256": "55404d7c5bd5f91896a1113ac6d440400068880025ee42f5a86762ba9f3b396a",
+          "after_sha256": "7886ef84f054737d79bb5174b1b31a0524ebe50e4a4dd160f011b19a61935663",
+          "candidate_content": "The court identified a nonexistent authority as cited and two passages absent from Minnesota Voters Alliance v. Mansky.",
+          "reason": "Align canonical_source_conflicted with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 canonical_source_conflicted only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "48b7d6c0d05283842fac54d086d183ec6eb0e3c69d137f695d586380643ce22b",
+          "after_sha256": "dad283c195682c9a87eb22d24cdcb6590a99dbdbce6ad3fdf74f59d87cd0c04a",
+          "candidate_content": "2026-02-05",
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 error_date only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "9ab46a67999853edc6edb9b4bab30583f7c4ed7fb5a63150698ff65116d831b7",
+          "after_sha256": "be0c09892bcee528146af166ba18949abe42231201018713c58abbf2ed5946eb",
+          "candidate_content": "Aaron Randall Rice filed a February 5, 2026 opposition to summary judgment. He said he obtained the Rodriguez citation through Google but could not confirm whether an AI preview supplied it. He separately said he inadvertently carried altered, unbracketed wording from his outline into his discussion of Mansky.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 error_description only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_title": {
+          "before_sha256": "cf495f51037656b6acd09f2a03b54aa9481052afb23eabb3b77f1b015511b17e",
+          "after_sha256": "503b95b42d7d9c6b9d71c0b897b58d3e38aec537f6964fdc337f3dafbb7b7383",
+          "candidate_content": "Court admonishes Rice over a fictitious citation and misquotations, leaving AI involvement unresolved",
+          "reason": "Align error_title with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 error_title only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "9bf8f22aa5c2d027e18583ef41e3daac8da194f416ebee98787bdde87499ebef",
+          "after_sha256": "ece672cd5e73685f8e831487d68abc294243683404c63ec58f79a343a5740d56",
+          "candidate_content": "Rice said he intended to verify the web citation in Fastcase but did not do so before filing. The court distinguished the separate editing error involving Mansky.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 mitigation_gap only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "1ce47ee8f43927eb7bcbb7f3c370ecab1e9935a94cc3c86aece098078cdccd2c",
+          "after_sha256": "8a596b604679be8c8e5c61f8487ef603c0edab72a098b327e1b1ad0093217767",
+          "candidate_content": "The show-cause order gives 2013 WL 12173926 for Rodriguez and 2013 WL 1217396 for Vasudevan. These strings differ. No identity between the decisions is inferred.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "notice",
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 notes_on_resolution only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "0c23035d776457874300b3c3848bb221dd22b436086348570457dc59b0490789",
+          "after_sha256": "b9e513a842682ee1865244bbf3f7a5ae89f453af2179997306cff06c19aa44d0",
+          "candidate_content": "The court admonished Rice and warned that future conduct of this kind would result in sanctions. It imposed no sanction in this order.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 reliance_or_harm only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:tags": {
+          "before_sha256": "3b9c8f4838a980bcb01cfbdfed2e00ec9c51ebd4fe23d21d81dcbad93eaa750b",
+          "after_sha256": "7544da8c6ab29ba68225fdc94a36ff7652194e12c8b48c602c02022f566e8c50",
+          "candidate_content": "fabricated-citations; attribution-not-determined; potential-ai-preview; rule-11; admonishment; no-sanction; legal-services",
+          "reason": "Align tags with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 tags only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "459357e4a2ff267a3365660287f25b3c30754862b7846fba0a31d06729561b91",
+          "candidate_content": "Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Southern District of Mississippi and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "notice"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 allegation_locator only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "433d34700d6fc96f0836217d01e1e52728ed7faa451eed027a5699ec675cad21",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.25.0.pdf",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Southern District of Mississippi and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "notice"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 allegation_source only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "b9296a93438dba11c4eded4f323ac080a5ba4ae23e821dc8ed4cea9a72d8947d",
+          "candidate_content": "U.S. District Court, Southern District of Mississippi",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Southern District of Mississippi and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "notice"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 allegation_speaker only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "9249e3d1d03aca105fd8f5bb0eb407a6abf5f184dcc3786340c9f2b505125cab",
+          "candidate_content": "The court challenged Rice’s citation of an apparently fictitious Rodriguez case and two quotations attributed to Minnesota Voters Alliance v. Mansky that did not appear there.",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Southern District of Mississippi and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "notice"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 allegation_summary only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Align counsel_role with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 counsel_role only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "578d3bc6aea3876d02953a1e826ccf0c29cb1ab03fd00213e4f0d61f28422200",
+          "candidate_content": "The court found that the Rodriguez authority as cited did not exist and that two quotations attributed to Mansky were absent. It did not determine whether AI supplied the citation.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 determination_summary only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "7aa980e3c589a560dbb2cf83d6fed651da046bbbf50846ef493d249e94a7b719",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-064-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-mississippi"
+                ],
+                "determination_ids": [
+                  "aiel-2026-064-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-064-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-mississippi"
+                ],
+                "issued_date": "2026-05-22",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-064-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 legal_graph only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "b9e513a842682ee1865244bbf3f7a5ae89f453af2179997306cff06c19aa44d0",
+          "candidate_content": "The court admonished Rice and warned that future conduct of this kind would result in sanctions. It imposed no sanction in this order.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-064 remedy_summary only. Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–2, concerning ECF 20",
+            "exceptions": "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "notice": {
+          "path": "data/admission/raw/aiel-2026-064/notice.txt",
+          "sha256": "ee69a9ff6ed0aa49d176622d5591584ae568d102ad8493a1fbb6b1495a60f925",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-064/notice.pdf",
+            "sha256": "cc20d04779c84a67ceec4eed43423bbb1889e316d40c570da99824d958bdc8e5"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.25.0.pdf",
+          "document_id": "1:25-cv-00268-HSO-BWR, Document 25",
+          "document_title": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 25, order to show cause",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Southern District of Mississippi",
+          "version": "Court-stamped public copy",
+          "locator": "Fuselier v. Riscassi, ECF 25, May 1, 2026, pages 1–3, challenges to ECF 20 concerning Rodriguez and Mansky.",
+          "excerpt": "Response brief [20] that contained inaccurate citations and quotations",
+          "identity_excerpts": [
+            "1:25-cv-00268-HSO-BWR",
+            "Document 25"
+          ],
+          "acquisition": "retained_snapshot"
+        },
+        "order": {
+          "path": "data/admission/raw/aiel-2026-064/order.txt",
+          "sha256": "20a4f2c8c17a6efa670d213fb58b24f050ebc9190bc034a6153daeacc4807d29",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-064/order.pdf",
+            "sha256": "2b72eb0fd5dd76ccec94961e6d9d937a8a20c7f5681ab37904ec3552f24a79cb"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
+          "document_id": "1:25-cv-00268-HSO-BWR, Document 28",
+          "document_title": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Southern District of Mississippi",
+          "version": "Court-stamped public copy",
+          "locator": "May 22, 2026, ECF 28, pages 1–4 and 6, response, explanation and warning.",
+          "excerpt": "ADMONISHED and WARNED that future conduct of this kind will result in",
+          "identity_excerpts": [
+            "1:25-cv-00268-HSO-BWR",
+            "Document 28"
+          ],
+          "ai_attribution_excerpt": "came from the AI preview",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ],
+      "baseline_sha256": "5b37fbb0b043fb0db83bc79939904814f6730d1b77bbb8f04561d3533a4c86eb",
+      "record_sha256": "00c9c63fb98267125762cf7f1fcf810bbba18d2125ed717c525d5c598a888c73",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28.",
+        "reviewed_at": "2026-12-29T06:03:05.759Z",
+        "packet_sha256": "b2cd8a275d342748cf93a8763d2599ba1f274fbbce656930849b0bcf47ee0836"
+      }
+    },
+    "included/AIEL-2026-065": {
+      "evidence": {
+        "0650": {
+          "path": "data/admission/raw/aiel-2026-065/0650.txt",
+          "sha256": "4427ffc1625cb6b94c9fd9496c777d5dd619b45f7af2c7eaecb2a654f92e8936",
+          "official_url": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
+          "document_id": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17, 3.1, 5.3–5.12, 7 and Beslissing (English summary from Dutch)",
+          "document_title": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
+          "issuing_body": "Raad van Discipline 's-Hertogenbosch",
+          "document_type": "disciplinary order",
+          "version": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17, 3.1, 5.3–5.12, 7 and Beslissing (English summary from Dutch)",
+          "locator": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17, 3.1, 5.3–5.12, 7 and Beslissing (English summary from Dutch)",
+          "excerpt": "legt aan verweerster de maatregel van berisping",
+          "identity_excerpts": [
+            "ECLI:NL:TADRSHE:2026:93",
+            "26-379/DB/LI/D"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-065/0650.html",
+            "sha256": "a12cc4c5dce4ebcdad83b56b7d236524af1e073960c0ef044e2d7ad707fec221"
+          },
+          "ai_attribution_excerpt": "het gebruik van een AI-tool",
+          "original_language_excerpt": "verklaart het dekenbezwaar ongegrond, voor zover het ziet op schending van de kernwaarde vertrouwelijkheid, en voor het overige gegrond",
+          "english_rendering": "The council dismissed the dean’s objection insofar as it concerned breach of confidentiality and upheld the remainder."
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "eda7591c4ea148667a906a991e2b54b94e4f4d5416707f853ddcfc4f2f39dbdb",
+          "candidate_content": "The dean of the local bar (deken)",
+          "reason": "Attribute the narrow challenge independently of relief to The dean of the local bar (deken).",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "b1e8d9c34b562566426e2af96718046138553b83a87576655a95c7014599d7a0",
+          "candidate_content": "The dean alleged that the lawyer provided inadequate representation in M and A, missing hearings and submitting inaccurate or incomplete filings partly because of insufficient tenancy-law expertise and AI use.",
+          "reason": "Attribute the narrow challenge independently of relief to The dean of the local bar (deken).",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "af16593671e3dcf126ff13ece8c46c3f22de81a898074aba745560ca066a82dd",
+          "candidate_content": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
+          "reason": "Attribute the narrow challenge independently of relief to The dean of the local bar (deken).",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "82d78cc456345d9cc209cd037551d4f0f63130aab78ce5baf1c040f5e1bb940f",
+          "candidate_content": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch), ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+          "reason": "Attribute the narrow challenge independently of relief to The dean of the local bar (deken).",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "6cd1ba374411060d694a23f44ea6acd49c3ee8c99b40322da3d87ec1c22230d2",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-065-proceeding",
+                "heard_by": [
+                  "raad-van-discipline-s-hertogenbosch"
+                ],
+                "determination_ids": [
+                  "aiel-2026-065-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-065-determination",
+                "issued_by": [
+                  "raad-van-discipline-s-hertogenbosch"
+                ],
+                "issued_date": "2026-07-27",
+                "disposition": "partial",
+                "decides": [
+                  "aiel-2026-065-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "10f785c6e4f662128181cf1aa7b39172a90d34faa840224dcb8a717019a21224",
+          "after_sha256": "54ad5588f966ae3830ea6b33f1c01e98c5e0124c8de175811761e050ef3e1627",
+          "candidate_content": "2025-07-10",
+          "reason": "Keep the supported actor, event and verification scope for error_date distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "9058b610a7ef844cbff6651dd488e044037574cbb002e1ed913fa213f38e3580",
+          "after_sha256": "6fc82b635423e73c6caaf424a20ee19d602b1d95dfbb4b9a1d3ebdafb877c0f1",
+          "candidate_content": "The lawyer filed M’s answer on July 10, 2025. The disciplinary council examined inaccurate case references in the answers in M and A. The lawyer acknowledged AI use but did not identify the tool used for these pleadings. She mentioned LegalPA as the last tool used.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "b6f287dd6e9e1a5311283a690b8ed4fc5e496f5aef78bed1683f196291d0ba33",
+          "after_sha256": "b45d940415288ed1f5e8b81544a7581df149badbaf1df66de147670ce6f01990",
+          "candidate_content": "The disciplinary council identified erroneous references, including nonexistent decisions, and deficiencies in handling tenancy issues.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "184e9189212103ca19a676b67924e0f67cb9249b0ea16b54b3b20f5e910563c6",
+          "after_sha256": "79e26196f1471a900ff95ede1455591b7437d880bd76d1d5de3d9b2aef854202",
+          "candidate_content": "The lawyer relied on AI-generated case references without verifying them and lacked sufficient tenancy expertise.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "0988a5a8ac66d4e0dec5d4d953e65e0b1f740dc76d09f64b2d30822a47355d5c",
+          "candidate_content": "The council upheld the inadequate representation objection concerning M and A. It rejected the separate confidentiality allegation and upheld the remainder of the dean’s objection.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "e42f8849a6ccce72edee361bbb9581909dd5a5d4f5326f46985a0268cc96e54b",
+          "candidate_content": "The council reprimanded the lawyer and ordered one €1,250 payment to the Netherlands Bar within four weeks after the decision becomes final. The amount includes €750 in Bar costs and €500 in State costs.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "e7d6de298c9623f6dae783d9d0a4287e0c3546a29c62271e0299f03fa8549389",
+          "after_sha256": "e42f8849a6ccce72edee361bbb9581909dd5a5d4f5326f46985a0268cc96e54b",
+          "candidate_content": "The council reprimanded the lawyer and ordered one €1,250 payment to the Netherlands Bar within four weeks after the decision becomes final. The amount includes €750 in Bar costs and €500 in State costs.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "aad5052afdfcc5b4602036ed622116bb025736e845dcdd295e996a3ebd15bb2d",
+          "after_sha256": "e42f8849a6ccce72edee361bbb9581909dd5a5d4f5326f46985a0268cc96e54b",
+          "candidate_content": "The council reprimanded the lawyer and ordered one €1,250 payment to the Netherlands Bar within four weeks after the decision becomes final. The amount includes €750 in Bar costs and €500 in State costs.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+            "exceptions": "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0650"
+          ]
+        }
+      },
+      "unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ],
+      "baseline_sha256": "e19291304f3411a967d5aa81fd6793e2db17028b8a98a4823d7386b751cdfe67",
+      "record_sha256": "1ca418dadc9c1ac3047d9286aaabb774880ed26a152e0c314f4c9a73ac8d148b",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-065 changed fields only. ECLI:NL:TADRSHE:2026:93, July 27, 2026, §§2.4, 2.11–2.17 and 3.1 (English summary of Dutch text)",
+        "reviewed_at": "2026-12-29T05:59:33Z",
+        "packet_sha256": "f747cf4c54c3507d1d29fdc98c88f8e8043d7d0d3b13c89d73133b0dc0d35398"
+      }
+    },
+    "included/AIEL-2017-012": {
+      "evidence": {
+        "0120": {
+          "path": "data/admission/raw/aiel-2017-012/0120.txt",
+          "sha256": "928b03facd3830cd1b5ae67921aefda0fa37f4c29a56289042cd86a4faa6edb9",
+          "official_url": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
+          "document_id": "Arkansas Judiciary, November 2017 Appellate Update, pages 6–7, CV-17-183",
+          "document_title": "November 2017 Appellate Update",
+          "issuing_body": "Arkansas Judiciary",
+          "document_type": "official summary",
+          "version": "Arkansas Judiciary, November 2017 Appellate Update, pages 6–7, CV-17-183",
+          "locator": "Arkansas Judiciary, November 2017 Appellate Update, pages 6–7, CV-17-183",
+          "excerpt": "reassessing appellees by using the RUGs methodology",
+          "identity_excerpts": [
+            "CV-17-183",
+            "temporary restraining order"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2017-012/0120.pdf",
+            "sha256": "2624781cfd72a246bc9cb6751559eeafff076bd552ce66e2b9f6d8511b0c3440"
+          },
+          "ai_attribution_excerpt": "new RUGs methodology"
+        },
+        "0121": {
+          "path": "data/admission/raw/aiel-2017-012/0121.txt",
+          "sha256": "7af17b25f8882b45046db94a4e0802de1f4762d6981d53a98f035cdd708b97a8",
+          "official_url": "https://humanservices.arkansas.gov/divisions-shared-services/aging-adult-behavioral-health-services/find-home-community-based-services-for-adults-seniors/archoices-in-homecare/court-ordered-information/",
+          "document_id": "Arkansas DHS ARChoices court-ordered information, opening chronology",
+          "document_title": "ARChoices court-ordered information",
+          "issuing_body": "Arkansas Department of Human Services",
+          "document_type": "agency statement",
+          "version": "Arkansas DHS ARChoices court-ordered information, opening chronology",
+          "locator": "Arkansas DHS ARChoices court-ordered information, opening chronology",
+          "excerpt": "alleging that it did not provide sufficient details regarding RUGs",
+          "identity_excerpts": [
+            "ARChoices",
+            "January 26, 2017"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2017-012/0121.html",
+            "sha256": "cb2f926ee488670e6d497991e4272f7568cea39d054043307ccc8e39adf797c9"
+          },
+          "ai_attribution_excerpt": "ArPath Assessment tool"
+        },
+        "0122": {
+          "path": "data/admission/raw/aiel-2017-012/0122.txt",
+          "sha256": "769c2ce413fc200e766957a9c4f0d881c8ecf6aec67643feeac78e6f7879ecf9",
+          "official_url": "https://cases.justia.com/arkansas/supreme-court/2017-cv-17-183.pdf?ts=1510243597",
+          "document_id": "2017 Ark. 308, CV-17-183, November 9, 2017, pages 1–7 and conclusion",
+          "document_title": "Arkansas Department of Human Services v. Ledgerwood",
+          "issuing_body": "Arkansas Supreme Court",
+          "document_type": "order",
+          "version": "2017 Ark. 308, CV-17-183, November 9, 2017, pages 1–7 and conclusion",
+          "locator": "2017 Ark. 308, CV-17-183, November 9, 2017, pages 1–7 and conclusion",
+          "excerpt": "On January 26, 2017, appellees filed a complaint",
+          "identity_excerpts": [
+            "Cite as 2017 Ark. 308",
+            "CV-17-183"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2017-012/0122.pdf",
+            "sha256": "3424819ec62f16e7e20061340308c26d3ad4b8ea04d59373a3532c40c1fb32d9"
+          },
+          "ai_attribution_excerpt": "complex computer",
+          "provenance_note": "Court opinion reproduced by Justia. The docket, dates, TRO posture and notice issue correspond to the Arkansas Judiciary update. No issuer opinion byte match claimed."
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "52762c2f911b103e233425276615a577e023778891b50e1570ac9dbefd7495d6",
+          "candidate_content": "Seven ARChoices beneficiaries",
+          "reason": "Attribute the narrow challenge independently of relief to Seven ARChoices beneficiaries.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0121",
+            "0122"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "54e9bd59063e7a26f98103c7d5d6f8943bb3e2ff21e5e794040f0b46bdc1e252",
+          "candidate_content": "Seven beneficiaries alleged that Arkansas DHS failed to provide sufficient detail about its RUGs methodology during rulemaking.",
+          "reason": "Attribute the narrow challenge independently of relief to Seven ARChoices beneficiaries.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0121",
+            "0122"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "f19308e545d02590360f4811001cd0bf7f146f6378b9642472a424996bfcc170",
+          "candidate_content": "https://humanservices.arkansas.gov/divisions-shared-services/aging-adult-behavioral-health-services/find-home-community-based-services-for-adults-seniors/archoices-in-homecare/court-ordered-information/",
+          "reason": "Attribute the narrow challenge independently of relief to Seven ARChoices beneficiaries.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0121",
+            "0122"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "a440d87f3cf4056f4aef8e0e4d6620e1fa1a077c702ad2fabdc3e5e94d6c70cb",
+          "candidate_content": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation, Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+          "reason": "Attribute the narrow challenge independently of relief to Seven ARChoices beneficiaries.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0121",
+            "0122"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "cd564f42c12f191aa2631ee021dd30c7bf7ed56bc7d1aeb6a880593c77da001e",
+          "after_sha256": "d67fc27923f3d84b28f40dad9e7a933653ca3eec5f1ce7176499fc3e19c7845c",
+          "candidate_content": "Arkansas beneficiaries challenge rulemaking notice for RUGs attendant-care allocations",
+          "reason": "Keep the supported actor, event and verification scope for error_title distinct from the disposition.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:error_type": {
+          "before_sha256": "30587deef364b5ae6ee52476196150e9dffc97689f46ebf90d0e27549af71f7f",
+          "after_sha256": "6150275a71169878f6d6f3e5a54afce68d98863a12ff9ed2639bbc6809681394",
+          "candidate_content": "challenged allocation methodology and rulemaking notice",
+          "reason": "Keep the supported actor, event and verification scope for error_type distinct from the disposition.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:filing_date": {
+          "before_sha256": "a93b8ad414071974be0d51f2162744da5a349deb457c352ddd0de825d65e659f",
+          "after_sha256": "4d08f5d8b895bfc0b28beced4bf3ee468f4a88c4f86b4e9a8e6fccb5caba75d8",
+          "candidate_content": "2017-01-26",
+          "reason": "DHS and the court opinion both give January 26 for the circuit complaint, resolving the prior January 27 entry. Not the appeal filing date.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:filing_status": {
+          "before_sha256": "0772fde17309bd271c343f359e848907b3a93b420878fd1e0b68bbdadcd98eda",
+          "after_sha256": "97ded106b09ed5fb08f0bca72dba8b456ac1a372f5da35c7c34e500585553fbc",
+          "candidate_content": "temporary relief affirmed",
+          "reason": "Keep the supported actor, event and verification scope for filing_status distinct from the disposition.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:public_matter_name": {
+          "before_sha256": "bb9ee0504a08625bf23c3cfb3419c5aae174ceef9c1ed3245880b295ee5b8f64",
+          "after_sha256": "35e66d95665c8d028e8fadf2a972961d18313ca4e4394a92c7921e1302c44afe",
+          "candidate_content": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+          "reason": "Keep the supported actor, event and verification scope for public_matter_name distinct from the disposition.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": "0c7dfebe1b1dac3f86dff52303f6c1440786994e7580038e61f42cedbcab7fa4",
+          "after_sha256": "39d83a8d818542e6adb0b68fff1c98bad94dcddabf0fd1bb0783dbf3100f63b3",
+          "candidate_content": {
+            "authorities": [
+              {
+                "id": "arkansas-supreme-court",
+                "name": "Arkansas Supreme Court",
+                "territorial_scope": [
+                  "us-ar"
+                ]
+              }
+            ],
+            "proceedings": [
+              {
+                "id": "aiel-2017-012-proceeding",
+                "heard_by": [
+                  "arkansas-supreme-court"
+                ],
+                "determination_ids": [
+                  "aiel-2017-012-determination"
+                ],
+                "procedural_stage": "state-appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2017-012-determination",
+                "issued_by": [
+                  "arkansas-supreme-court"
+                ],
+                "disposition": "partial",
+                "issued_date": "2017-11-09",
+                "decides": [
+                  "aiel-2017-012-allegation"
+                ]
+              }
+            ],
+            "retired_identifiers": [
+              {
+                "kind": "authority",
+                "id": "arkansas-supreme-court-u-s-district-court-eastern-district-of-arkansas-eighth-circuit",
+                "former_type": "of:Authority",
+                "reason": "Retired composite identifier that conflated state and federal procedural stages."
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "0aa00a80c03215e9b6313d0a0b5e5e101d77824a35919148f79d01bf27c1ba0e",
+          "after_sha256": "73f8fb73b658b167b8d5c92926bde6fd9f26ba16967b63216f501a8a43b636b7",
+          "candidate_content": "Arkansas DHS used data from ArPath assessments to assign RUGs tiers that determined attendant-care hours. Seven beneficiaries challenged the rulemaking notice in a January 26, 2017 circuit court complaint. The Arkansas Supreme Court reviewed only the temporary restraining order.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "1ba7dd92befb4e12f72cdf77080ce7203af00fc4ceac8bbdc36e5553163ce6fb",
+          "after_sha256": "612266e39dda402bedd0ec6b7b81a3b287bf7ba75225d66c250f7c76b9a1992d",
+          "candidate_content": "The issue on interlocutory appeal was the adequacy of notice for the change to RUGs under Arkansas rulemaking procedures.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "e465f14ebdf4de6e4f92bcb4d18dac7457351e8a1192c110dd05aeafe8db44a0",
+          "after_sha256": "590355643050342bd0a15708c01a090b9bd5399143358961b600e8c7367d00c4",
+          "candidate_content": "The beneficiaries challenged the explanation provided during rulemaking. The temporary ruling concerned notice rather than a finding that every allocation was inaccurate.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "addf1cfea43be5685d97106f2923c024ad4908d799551313a9230e2702350951",
+          "after_sha256": "1122587c2a6f51fbea955398a2be5d42e77e55c9111668171be85960de4086cf",
+          "candidate_content": "Beneficiaries described reduced care and resulting injuries. The court found sufficient evidence of irreparable harm for temporary relief.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "7e20403d66bbd69d20698953e543da05fbbd6842292458bf20b840dc3036ac83",
+          "after_sha256": "445a9b0a94d344c482bb4fa6a2e8ec136e44a8aa47e3be2d4e36d1624c1addac",
+          "candidate_content": "On November 9, 2017, the Arkansas Supreme Court affirmed the temporary restraining order protecting the plaintiffs from reassessments and reductions in care hours. It found a likelihood of success on notice, without resolving the merits.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+            "exceptions": "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0120",
+            "0121",
+            "0122"
+          ]
+        }
+      },
+      "unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ],
+      "baseline_sha256": "d9934705bc8d839659daf1e17dca74f99a3b1c2767cb7e7f275200bdc5468389",
+      "record_sha256": "13db4226e5ed17d9b970df36d786c3659af70778b67054b0e9503a02a0a54bb5",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2017-012 changed fields only. Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
+        "reviewed_at": "2026-12-29T06:00:16Z",
+        "packet_sha256": "d4ce992651eb94a8a54e77f7b2f41e2700d8a6d1a71cf748c490f25f1a7979b7"
+      }
     }
   }
 }

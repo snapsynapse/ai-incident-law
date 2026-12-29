@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-048-allegation.json",
   "id": "aiel-2026-048-allegation",
-  "text": "Attorney Kusmin Amarsingh, appearing pro se in her own employment appeal against Frontier Airlines, admitted using ChatGPT as a research and drafting aid that generated seven fabricated case citations and two misattributed quotations. She admitted not verifying any of the citations. The Tenth Circuit affirmed the judgment against her, imposed a $1,000 sanction payable to Frontier, and referred the matter to Maryland attorney-disciplinary authorities.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Frontier’s corrected response brief identified fabricated citations and misattributions in Amarsingh’s opening brief.",
+  "summary": "Frontier’s corrected response brief identified fabricated citations and misattributions in Amarsingh’s opening brief.",
+  "asserted_by": "Frontier Airlines, Inc.",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-048#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-048-deployer.json"
@@ -32,15 +38,18 @@
   "deployer": "Kusmin L. Amarsingh (attorney appearing pro se on her own appeal)",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Seven non-existent federal cases plus two real cases cited with fabricated quotations; Fed. R. App. P.",
-  "mitigation_gap": "Attorney used ChatGPT for research and drafting and filed without verifying any citations or quotations.",
-  "reliance_or_harm": "$1,000 sanction payable to Frontier Airlines; referral to Maryland attorney-disciplinary authority; appeal affirmed against her.",
+  "canonical_source_conflicted": "Seven nonexistent case citations and two real cases that did not support the propositions or contain the attributed quotations.",
   "ai_incident_law_record_id": "AIEL-2026-048",
+  "allegation_source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
+  "allegation_locator": "Amarsingh v. Frontier Airlines, No. 24-1391, Document 30-1, February 9, 2026, pages 12–14 and 17–18, identifying Dkt. 19",
   "source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
   "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+  ]
 }
