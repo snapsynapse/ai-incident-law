@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2026-063-deployer.json",
   "id": "aiel-2026-063-deployer",
-  "name": "Ian G. Gottlieb and GLG Law, LLC",
-  "party_kind": "organization",
+  "name": "Ian G. Gottlieb (attorney for TOV Realty and Kosel Equity)",
+  "party_kind": "person",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
   "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
@@ -33,5 +33,10 @@
   "verified": "2026-08-16",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+    "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+    "Compliance with the sanctions and any reciprocal proceedings were not verified."
+  ]
 }

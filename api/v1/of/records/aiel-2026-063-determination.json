@@ -35,18 +35,24 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-063-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found erroneous citations in both briefs and a Rule 1.1 competence violation. It attributed the errors to negligence, not intentional deception. GLG Law shared responsibility for lacking safeguards. The court did not decide whether other rules were violated.",
+  "issued_date": "2026-07-31",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Per curiam order of 31 July 2026, the Connecticut Supreme Court's first generative-AI hallucination sanction, consolidating two docket numbers. Verified against the Judicial Branch's own advance-release copy. The order names no AI product, so the record uses the unnamed-but-admitted qualifier. The monetary component is a charitable donation of $1,000 each by counsel and the firm, not a fine, and the third-party hallucination tracker recorded only a single $1,000 figure and omitted the firm's parallel obligation."
+    "notes": "The court ordered Gottlieb to complete six additional hours of ethics and law office management education beyond his annual twelve, including three on generative AI. Gottlieb and GLG Law must each donate $1,000 to CT Bar Institute, Inc. Within six months of issuance they must report whether they complied under both dockets through the Appellate Clerk, copying the Statewide Grievance Committee. Gottlieb must comply with reciprocal discipline obligations elsewhere. The court’s courtesy copy to the committee is not a further disciplinary referral."
   },
-  "notes": "Per curiam order of 31 July 2026, the Connecticut Supreme Court's first generative-AI hallucination sanction, consolidating two docket numbers. Verified against the Judicial Branch's own advance-release copy. The order names no AI product, so the record uses the unnamed-but-admitted qualifier. The monetary component is a charitable donation of $1,000 each by counsel and the firm, not a fine, and the third-party hallucination tracker recorded only a single $1,000 figure and omitted the firm's parallel obligation.",
   "source": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
   "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
   "evidence_type": "primary record",
   "verified": "2026-08-16",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+    "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+    "Compliance with the sanctions and any reciprocal proceedings were not verified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-063",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

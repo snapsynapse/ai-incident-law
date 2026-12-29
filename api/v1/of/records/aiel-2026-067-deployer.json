@@ -23,9 +23,9 @@
   "@id": "https://aiincidentlaw.org/party/aiel-2026-067-deployer.json",
   "id": "aiel-2026-067-deployer",
   "name": "Kenneth H. Keefe, The Keefe Law Firm, P.A., South Pasadena, Florida, counsel for appellants",
-  "party_kind": "unknown",
+  "party_kind": "person",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
   "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
@@ -33,5 +33,9 @@
   "verified": "2026-09-02",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+    "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+  ]
 }

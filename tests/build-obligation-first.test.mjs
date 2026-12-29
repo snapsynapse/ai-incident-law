@@ -556,3 +556,51 @@ test("civil claims preserve their speakers, source roles and scope of relief", a
     }
   }
 });
+
+test("citation objections retain their own scope, dates and stage-specific relief", async () => {
+  const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
+  const cases = [
+    ["022", "2025-06-26", "2026-05-26", /Meade Motorcars/, /June 26, 2025.*Davis v\. Davis/,
+      /denial of relief.*trial court.*\$100.*appeal costs/],
+    ["058", "2025-05-05", "2025-10-06", /Counsel for Thomas Dexter Jakes/, /Youngblood.*motion to dismiss/,
+      /5,000.*at least \$500.*November 15, 2025.*revoked.*withdrawal.*attach/],
+    ["060", undefined, "2026-07-28", /^Respondents$/, /Illinois Human Rights Act.*Illinois Administrative Code/,
+      /15,000.*30 days.*1,500.*ten defects.*Disciplinary Commission/],
+    ["063", "2025", "2026-07-31", /amici curiae represented by/, /briefs appeared to contain/,
+      /six additional hours.*three on generative AI.*each donate.*six months.*both dockets/],
+    ["067", undefined, "2026-08-21", /U.S. Bank National Association, as trustee/, /Gonzalez.*Maciejewski/,
+      /14 days.*500 for the late response.*1,000 for AI misuse.*amended initial brief only/]
+  ];
+  for (const [id, event, issued, speaker, subject, relief] of cases) {
+    const native = data.datasets.included.records.find(r => r.error_id === "AIEL-2026-" + id);
+    const read = async kind => JSON.parse(await readFile(
+      path.join(ROOT, kind, "aiel-2026-" + id + "-" + kind + ".json"), "utf8"));
+    const [claim, proceeding, ruling] = await Promise.all(
+      ["allegation", "proceeding", "determination"].map(read));
+    assert.equal(native.error_date, event);
+    assert.match(claim.asserted_by, speaker);
+    assert.match(claim.summary, subject);
+    assert.equal(claim.text, native.allegation_summary);
+    assert.equal(claim.text, claim.summary);
+    assert.doesNotMatch(claim.text, /ChatGPT|DeepSeek|\$|Rule 375|Rule 9\.410/);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(proceeding.filed_date, id === "060" ? "2025-07-29" : undefined);
+    assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
+    assert.deepEqual(proceeding.hasDetermination, [ruling["@id"]]);
+    assert.deepEqual(ruling.issuedBy, proceeding.heardBy);
+    assert.deepEqual(ruling.decides, [claim["@id"]]);
+    assert.equal(ruling.projection_basis, "curated-legal-graph");
+    assert.equal(ruling.issued_date, issued);
+    assert.equal(ruling.summary, native.determination_summary);
+    assert.equal(ruling.remedy.notes, native.remedy_summary);
+    assert.match(ruling.remedy.notes, relief);
+    if (id === "022") {
+      assert.match(ruling.summary, /Davis.*July 10.*denying relief/);
+      assert.doesNotMatch(ruling.remedy.notes, /November|reconsideration/);
+    } else if (id === "063") {
+      assert.match(ruling.summary, /Rule 1\.1.*negligence/);
+      assert.doesNotMatch(claim.deployer, /GLG Law/);
+      assert.match(ruling.remedy.notes, /not a further disciplinary referral/);
+    }
+  }
+});

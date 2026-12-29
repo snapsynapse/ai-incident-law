@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-022-proceeding.json",
   "id": "aiel-2026-022-proceeding",
   "title": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
-  "filed_date": "2026-05-26",
-  "filing_date_source": "2026-05-26",
   "heardBy": [
     "https://aiincidentlaw.org/authority/ohio-court-of-appeals-sixth-appellate-district.json"
   ],
@@ -59,13 +58,14 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
+  "projection_basis": "curated-legal-graph",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+    "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
   ],
   "ai_incident_law_record_id": "AIEL-2026-022",
-  "matter_type": "sanctions order",
-  "filing_status": "sanctioned",
+  "matter_type": "appeal from denial of relief from sanctions",
+  "filing_status": "denial of relief from trial sanction affirmed",
+  "procedural_stage": "appeal from denial of relief",
   "neutral_citation": "2026-Ohio-1930"
 }

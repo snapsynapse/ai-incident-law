@@ -1,17 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "counsel": 13,
-      "deployer": 58
+      "counsel": 17,
+      "deployer": 54
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 20,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 25,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 49,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 266
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 25,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 30,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 44,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 261
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 51,
-        "populated": 20,
-        "present": 20
+        "missing": 46,
+        "populated": 25,
+        "present": 25
       },
       "allegation_source": {
-        "missing": 51,
-        "populated": 20,
-        "present": 20
+        "missing": 46,
+        "populated": 25,
+        "present": 25
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 20,
-        "populated": 51,
-        "present": 51
+        "missing": 25,
+        "populated": 46,
+        "present": 46
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 20,
-        "populated": 51,
-        "present": 51
+        "missing": 25,
+        "populated": 46,
+        "present": 46
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 41,
-        "populated": 30,
-        "present": 30
+        "missing": 38,
+        "populated": 33,
+        "present": 33
       },
       "summary": {
-        "missing": 51,
-        "populated": 20,
-        "present": 20
+        "missing": 46,
+        "populated": 25,
+        "present": 25
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 36,
-        "populated": 26,
-        "present": 26
+        "missing": 33,
+        "populated": 29,
+        "present": 29
       },
       "territorial_scope": {
         "missing": 3,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 44,
-        "populated": 24,
-        "present": 24
+        "missing": 39,
+        "populated": 29,
+        "present": 29
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 19,
-        "populated": 49,
-        "present": 49
+        "missing": 24,
+        "populated": 44,
+        "present": 44
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 41,
-        "populated": 27,
-        "present": 27
+        "missing": 38,
+        "populated": 30,
+        "present": 30
       },
       "summary": {
-        "missing": 49,
-        "populated": 19,
-        "present": 19
+        "missing": 44,
+        "populated": 24,
+        "present": 24
       },
       "verified": {
         "missing": 5,
@@ -3755,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 46,
+        "explicit_unknown": 44,
         "missing": 0,
-        "populated": 25,
+        "populated": 27,
         "present": 71
       },
       "projection_basis": {
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 41,
-        "populated": 30,
-        "present": 30
+        "missing": 38,
+        "populated": 33,
+        "present": 33
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 19,
-        "populated": 54,
-        "present": 54
+        "missing": 23,
+        "populated": 50,
+        "present": 50
       },
       "filing_date_source": {
-        "missing": 18,
-        "populated": 55,
-        "present": 55
+        "missing": 22,
+        "populated": 51,
+        "present": 51
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 48,
-        "populated": 25,
-        "present": 25
+        "missing": 43,
+        "populated": 30,
+        "present": 30
       },
       "projection_basis": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 42,
-        "populated": 31,
-        "present": 31
+        "missing": 39,
+        "populated": 34,
+        "present": 34
       },
       "territorial_scope": {
         "missing": 3,
@@ -4187,8 +4187,8 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-022-determination.json": {
       "remedy": {
-        "notes": "The Sixth District affirmed the denial of relief from the $100 sanction on May 26, 2026. The Supreme Court of Ohio declined review on September 15 and denied reconsideration on November 10 (No. 2026-0841).",
-        "status": "sanctioned"
+        "notes": "The Sixth District affirmed the denial of relief from the trial court’s $100 award to Meade and ordered Guo to pay appeal costs. The $100 was not a new appellate sanction.",
+        "status": "denial of relief from trial sanction affirmed"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2026-023-determination.json": {
@@ -4397,7 +4397,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-058-determination.json": {
       "remedy": {
-        "notes": "Memorandum Order, ECF No. 71, by Judge William S. Stickman IV. The native image-only order was verified through RECAP against its caption, docket, filing date, entry number, and PACER case ID, then OCR-reviewed across all six pages. Corrects the review draft's mistaken first name: the sanctioned attorney is Tyrone Blackburn, not Arthur Aidala Blackburn.",
+        "notes": "Blackburn must pay Jakes’s counsel $5,000 in attorneys’ fees in monthly installments of at least $500 until paid in full, with the first $500 due by November 15, 2025. The court denied the rest of the fee petition, revoked Blackburn’s pro hac vice status and granted his withdrawal. He must attach this order to each future notice of appearance or motion to appear pro hac vice in the Western District of Pennsylvania.",
         "status": "sanctioned"
       }
     },
@@ -4409,7 +4409,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-060-determination.json": {
       "remedy": {
-        "notes": "Published opinion filed 28 July 2026, Second Division, Presiding Justice Van Tine. Verified against the Illinois courts' own resource copy; caption, docket number, neutral citation and filing date all match. The $1,500-per-item rate is the court's own stated calculation and is higher than the $1,000-per-fabrication rate it surveyed from other Illinois decisions.",
+        "notes": "Cole was ordered to pay the First District appellate clerk $15,000 within 30 days of the July 28, 2026 opinion, calculated at $1,500 for each of ten defects in the briefs. The court directed the clerk to send the opinion to the Illinois Attorney Registration and Disciplinary Commission.",
         "status": "sanctioned"
       }
     },
@@ -4427,7 +4427,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-063-determination.json": {
       "remedy": {
-        "notes": "Per curiam order of 31 July 2026, the Connecticut Supreme Court's first generative-AI hallucination sanction, consolidating two docket numbers. Verified against the Judicial Branch's own advance-release copy. The order names no AI product, so the record uses the unnamed-but-admitted qualifier. The monetary component is a charitable donation of $1,000 each by counsel and the firm, not a fine, and the third-party hallucination tracker recorded only a single $1,000 figure and omitted the firm's parallel obligation.",
+        "notes": "The court ordered Gottlieb to complete six additional hours of ethics and law office management education beyond his annual twelve, including three on generative AI. Gottlieb and GLG Law must each donate $1,000 to CT Bar Institute, Inc. Within six months of issuance they must report whether they complied under both dockets through the Appellate Clerk, copying the Statewide Grievance Committee. Gottlieb must comply with reciprocal discipline obligations elsewhere. The court’s courtesy copy to the committee is not a further disciplinary referral.",
         "status": "sanctioned"
       }
     },
@@ -4451,8 +4451,8 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-067-determination.json": {
       "remedy": {
-        "notes": "Opinion by Rothstein-Youakim, J. (Northcutt and Smith, JJ., concurring), marked subject to revision prior to official publication at the time of verification — recheck for a final So. 3d citation. Counsel admitted using AI as \"a supplemental research tool\" but did not \"fully appreciate that such tools can generate inaccurate or nonexistent citations.\" The opinion itself cites Damien Charlotin's hallucination database at footnote 2 and discusses the June 15, 2026 amendment to Fla. R. Gen. Prac. & Jud. Admin. 2.515(d), which now requires an express representation that cited authorities exist and are accurately cited.",
-        "status": "sanctioned; judgment affirmed"
+        "notes": "The court struck the amended initial and reply briefs on February 20 and allowed rebriefing. It ordered Keefe to pay the appellate clerk $1,500 within 14 days of the August 21 opinion, $500 for the late response and $1,000 for AI misuse. The trial court was to determine reasonable fees for U.S. Bank’s work researching and answering the amended initial brief only. Keefe alone owed both the fine and fees and could not charge his clients. The court referred him to The Florida Bar.",
+        "status": "sanctioned"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2026-068-determination.json": {
@@ -4735,14 +4735,14 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-022-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Genuine Ohio case law (cases cited did not exist at the given citations)",
+      "canonical_source_conflicted": "The Sixth District could not locate the five decisions at the citations given. It distinguished nonexistent cases from real decisions that lacked the attributed quotations or did not support Guo’s propositions.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/6/2026/2026-Ohio-1930.pdf",
       "source_citation": "2026-Ohio-1930",
       "source_locator": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-023-allegation.json": {
@@ -5113,7 +5113,7 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
       "source_locator": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-059-allegation.json": {
@@ -5126,13 +5126,17 @@
       "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-060-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Nonexistent Illinois appellate authority, fabricated statutory language including a supposed 'full investigation' requirement under the Illinois Human Rights Act, and counsel's duties under Illinois Supreme Court Rules 341(h)(5) and 375(b)",
+      "canonical_source_conflicted": "The court counted ten defects in the briefs: four false statutory quotations, one nonexistent case and five existing cases that did not support the propositions or contain the quoted language. The Act did not impose the claimed full-investigation requirement. The count excludes errors in Cole’s response.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
-      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462"
+      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-061-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5153,13 +5157,18 @@
       "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-063-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Approximately seven fabricated or inaccurately generated citations, against rule 1.1 of the Connecticut Rules of Professional Conduct and counsel's duty of candour to the court",
+      "canonical_source_conflicted": "The Connecticut Supreme Court found a violation of the Rule 1.1 duty of competence. It did not decide other professional conduct rules, including candor.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
-      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)"
+      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-064-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5189,13 +5198,17 @@
       "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-067-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Forty-six fabricated or misrepresented case citations, including the wholly fictitious Board of Regents v. Wilson, 365 So. 2d 213 (Fla. 1st DCA 1979), against the appellate rules of professional candor",
+      "canonical_source_conflicted": "The court documented 46 instances, counting recurring authorities across the amended initial brief and reply. Gonzalez did not address a noteholder’s rights and Maciejewski did not discuss ratification. The reply cited the fictitious Board of Regents v. Wilson. The earlier initial brief is outside this count.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
-      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)"
+      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-068-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5273,12 +5286,16 @@
       ]
     },
     "https://aiincidentlaw.org/authority/appellate-court-of-illinois-first-district.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
-      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462"
+      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/appellate-court-of-illinois-third-district.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5373,12 +5390,17 @@
       ]
     },
     "https://aiincidentlaw.org/authority/connecticut-supreme-court.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
-      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)"
+      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ]
     },
     "https://aiincidentlaw.org/authority/court-of-appeals-of-ohio-eleventh-appellate-district.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5393,12 +5415,16 @@
       ]
     },
     "https://aiincidentlaw.org/authority/district-court-of-appeal-of-florida-second-district.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
-      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)"
+      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/district-of-columbia-court-of-appeals.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5485,7 +5511,7 @@
       "source_citation": "2026-Ohio-1930",
       "source_locator": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ]
     },
     "https://aiincidentlaw.org/authority/raad-van-discipline-s-hertogenbosch.json": {
@@ -5901,7 +5927,7 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
       "source_locator": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-texas.json": {
@@ -6149,12 +6175,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/6/2026/2026-Ohio-1930.pdf",
       "source_citation": "2026-Ohio-1930",
       "source_locator": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-023-determination.json": {
@@ -6486,11 +6512,11 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
       "source_locator": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-059-determination.json": {
@@ -6502,12 +6528,16 @@
       "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-060-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
-      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462"
+      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-061-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6526,12 +6556,17 @@
       "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-063-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
-      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)"
+      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-064-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6558,12 +6593,16 @@
       "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-067-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
-      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)"
+      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-068-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6862,7 +6901,7 @@
       "source_citation": "2026-Ohio-1930",
       "source_locator": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-023-deployer.json": {
@@ -7193,7 +7232,7 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
       "source_locator": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-059-deployer.json": {
@@ -7205,12 +7244,16 @@
       "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)"
     },
     "https://aiincidentlaw.org/party/aiel-2026-060-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
-      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462"
+      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-061-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7229,12 +7272,17 @@
       "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265"
     },
     "https://aiincidentlaw.org/party/aiel-2026-063-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
-      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)"
+      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-064-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7261,12 +7309,16 @@
       "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66"
     },
     "https://aiincidentlaw.org/party/aiel-2026-067-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
-      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)"
+      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-068-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7580,12 +7632,12 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/6/2026/2026-Ohio-1930.pdf",
       "source_citation": "2026-Ohio-1930",
       "source_locator": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-023-proceeding.json": {
@@ -7917,11 +7969,11 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
       "source_locator": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-059-proceeding.json": {
@@ -7933,12 +7985,16 @@
       "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-060-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
-      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462"
+      "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-061-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -7957,12 +8013,17 @@
       "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-063-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
-      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)"
+      "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-064-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -7989,12 +8050,16 @@
       "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-067-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
-      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)"
+      "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-068-proceeding.json": {
       "admission_status": "legacy-unreviewed",

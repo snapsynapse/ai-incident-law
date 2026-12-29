@@ -38,18 +38,23 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-060-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court confirmed the misquotations but declined to strike the brief or dismiss the appeal. It found Cole’s violation of Rule 341(h)(5) willful under Rule 375(a) and his arguments frivolous under Rule 375(b).",
+  "issued_date": "2026-07-28",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Published opinion filed 28 July 2026, Second Division, Presiding Justice Van Tine. Verified against the Illinois courts' own resource copy; caption, docket number, neutral citation and filing date all match. The $1,500-per-item rate is the court's own stated calculation and is higher than the $1,000-per-fabrication rate it surveyed from other Illinois decisions."
+    "notes": "Cole was ordered to pay the First District appellate clerk $15,000 within 30 days of the July 28, 2026 opinion, calculated at $1,500 for each of ten defects in the briefs. The court directed the clerk to send the opinion to the Illinois Attorney Registration and Disciplinary Commission."
   },
-  "notes": "Published opinion filed 28 July 2026, Second Division, Presiding Justice Van Tine. Verified against the Illinois courts' own resource copy; caption, docket number, neutral citation and filing date all match. The $1,500-per-item rate is the court's own stated calculation and is higher than the $1,000-per-fabrication rate it surveyed from other Illinois decisions.",
   "source": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
   "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
   "evidence_type": "primary record",
   "verified": "2026-08-16",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+    "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-060",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

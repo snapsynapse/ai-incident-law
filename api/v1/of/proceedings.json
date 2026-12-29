@@ -1531,15 +1531,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-022-proceeding.json",
       "id": "aiel-2026-022-proceeding",
       "title": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
-      "filed_date": "2026-05-26",
-      "filing_date_source": "2026-05-26",
       "heardBy": [
         "https://aiincidentlaw.org/authority/ohio-court-of-appeals-sixth-appellate-district.json"
       ],
@@ -1573,14 +1572,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ],
       "ai_incident_law_record_id": "AIEL-2026-022",
-      "matter_type": "sanctions order",
-      "filing_status": "sanctioned",
+      "matter_type": "appeal from denial of relief from sanctions",
+      "filing_status": "denial of relief from trial sanction affirmed",
+      "procedural_stage": "appeal from denial of relief",
       "neutral_citation": "2026-Ohio-1930"
     },
     {
@@ -3890,15 +3890,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-058-proceeding.json",
       "id": "aiel-2026-058-proceeding",
       "title": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
-      "filed_date": "2025-10-06",
-      "filing_date_source": "2025-10-06",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-pennsylvania.json"
       ],
@@ -3931,14 +3930,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ],
       "ai_incident_law_record_id": "AIEL-2026-058",
       "matter_type": "sanctions order (Rule 11)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "Rule 11 sanctions"
     },
     {
       "@context": [
@@ -4025,15 +4025,16 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-060-proceeding.json",
       "id": "aiel-2026-060-proceeding",
       "title": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
-      "filed_date": "2026-07-28",
-      "filing_date_source": "2026-07-28",
+      "filed_date": "2025-07-29",
+      "filing_date_source": "2025-07-29",
       "heardBy": [
         "https://aiincidentlaw.org/authority/appellate-court-of-illinois-first-district.json"
       ],
@@ -4066,11 +4067,16 @@
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-060",
-      "matter_type": "sanctions order (Illinois Supreme Court Rule 375(b))",
-      "filing_status": "sanctioned"
+      "matter_type": "judicial review and appellate sanctions under Illinois Supreme Court Rule 375(a) and (b)",
+      "filing_status": "sanctioned",
+      "procedural_stage": "judicial review"
     },
     {
       "@context": [
@@ -4223,15 +4229,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-063-proceeding.json",
       "id": "aiel-2026-063-proceeding",
       "title": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
-      "filed_date": "2026-07-31",
-      "filing_date_source": "2026-07-31",
       "heardBy": [
         "https://aiincidentlaw.org/authority/connecticut-supreme-court.json"
       ],
@@ -4258,11 +4263,17 @@
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-063",
       "matter_type": "sanctions order (inherent supervisory authority)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "appeal"
     },
     {
       "@context": [
@@ -4475,15 +4486,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-067-proceeding.json",
       "id": "aiel-2026-067-proceeding",
       "title": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
-      "filed_date": "2026-08-21",
-      "filing_date_source": "2026-08-21",
       "heardBy": [
         "https://aiincidentlaw.org/authority/district-court-of-appeal-of-florida-second-district.json"
       ],
@@ -4516,11 +4526,16 @@
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-067",
-      "matter_type": "sanctions order (appellate court's inherent authority)",
-      "filing_status": "sanctioned; judgment affirmed"
+      "matter_type": "declaratory judgment appeal and sanctions under Florida Rule of Appellate Procedure 9.410(a)",
+      "filing_status": "sanctioned",
+      "procedural_stage": "appeal"
     },
     {
       "@context": [

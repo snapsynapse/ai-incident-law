@@ -6846,7 +6846,7 @@
     },
     "included/AIEL-2026-022": {
       "baseline_sha256": "334b788f6c3f801c2adddb9da25a3d7d997a6f896a1db97760d01fce15de931c",
-      "record_sha256": "bc82814c43feb4a7a1fbc1f039a7579e4b033fc1b066517cc4567259997a61fd",
+      "record_sha256": "58da70e7ee85a691f073fc6f67cf2ed21cae86013a9ff110efd12a42b6c55789",
       "evidence": {
         "appeal": {
           "path": "data/admission/raw/aiel-2026-022/appeal.txt",
@@ -6857,7 +6857,7 @@
           "issuing_body": "Ohio Court of Appeals, Sixth District",
           "document_type": "judgment",
           "version": "May 26, 2026.",
-          "locator": "Paragraphs 15–20, 57–62.",
+          "locator": "2026-Ohio-1930, caption and paragraphs 15–20, 24–26 and 57–63.",
           "excerpt": "The trial court awarded Meade $100 in sanctions.",
           "identity_excerpts": [
             "2026-Ohio-1930",
@@ -6930,13 +6930,13 @@
         },
         "field:error_description": {
           "before_sha256": "22b8cfba0c3599c1362bc67cd966f56e641ebd80992fe60ac1019652d90f6148",
-          "after_sha256": "d866b19e9a3d7b8f68e06094fc5962b0a17c43a1f7aaefed17040e8b343da9c4",
-          "candidate_content": "The Sandusky County Court of Common Pleas sanctioned Xingkui Guo $100 on August 11, 2025, over citations in his trial-court filings. On appeal, Guo attributed the errors to his use of DeepSeek and limited access to Ohio research tools. On May 26, 2026, the Sixth District affirmed the denial of his motion to set aside the sanction.",
-          "reason": "Describe the litigant’s attribution and the narrower ruling actually under appellate review.",
+          "after_sha256": "1b66a4e70e04a64f4d462f01e9e6cd4a6796ae37a42597d5c251d0fe2cf84029",
+          "candidate_content": "Meade challenged authorities in Guo’s June 26, 2025 filing. Guo defended the citations in his July 10 opposition. The Sixth District examined four citations in that opposition, including Davis, and another in his July 21 motion to set aside the judgment vacating the foreign judgment. Guo attributed his citation errors to DeepSeek and described limits on his access to legal research.",
+          "reason": "Separate the original challenge from the later filings and explanations.",
           "qualifications": {
-            "scope": "Describe the litigant’s attribution and the narrower ruling actually under appellate review.",
-            "exceptions": "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified.",
-            "time": "May 26, 2026."
+            "scope": "Separate the original challenge from the later filings and explanations.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
           },
           "evidence": [
             "appeal"
@@ -6944,18 +6944,17 @@
         },
         "field:notes_on_resolution": {
           "before_sha256": "3dd900258cb752cac9087c0d378a744118e3eb440120e82960da19b4ab183597",
-          "after_sha256": "58e121326a6a85a69e829c239b422f417cc24525524098b58342e36c9a19bdd7",
-          "candidate_content": "The Sixth District affirmed the denial of relief from the $100 sanction on May 26, 2026. The Supreme Court of Ohio declined review on September 15 and denied reconsideration on November 10 (No. 2026-0841).",
-          "reason": "Distinguish the appellate ruling from the two later discretionary orders.",
+          "after_sha256": "148661018527bb9f8fde392008744cc2ca6408f99d31ae83a4bbc1e70659cef1",
+          "candidate_content": "The Sandusky County Court of Common Pleas awarded Meade $100 on August 11, 2025 and denied Guo’s motion to vacate that sanction on September 11. The Sixth District affirmed the denial on May 26, 2026. The Supreme Court of Ohio declined review on September 15, 2026 (No. 2026-0841).",
+          "reason": "Exclude later reconsideration from the edition and distinguish the three courts.",
           "qualifications": {
-            "scope": "Distinguish the appellate ruling from the two later discretionary orders.",
-            "exceptions": "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified.",
-            "time": "May 26, 2026. September 15, 2026. November 10, 2026."
+            "scope": "Exclude later reconsideration from the edition and distinguish the three courts.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
           },
           "evidence": [
             "appeal",
-            "jurisdiction",
-            "reconsideration"
+            "jurisdiction"
           ]
         },
         "field:secondary_source_links": {
@@ -6972,18 +6971,255 @@
             "jurisdiction",
             "reconsideration"
           ]
+        },
+        "field:error_title": {
+          "before_sha256": "b7a695d652109f1ba3e704a9b14bd683cde398d6fb6d2d066cc2088e8877c744",
+          "after_sha256": "f34f1be06a5cca58aab1633a40cf1ce6c018365bc559cee0d8cff1d832c442db",
+          "candidate_content": "Ohio appeals court upholds denial of relief from Guo’s $100 trial sanction for citation errors",
+          "reason": "Separate the earlier sanction from the appellate result.",
+          "qualifications": {
+            "scope": "Separate the earlier sanction from the appellate result.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "b1ad289c6cdb168f6d284dbb81a1be38d2a4c44e6993bdf2756a69876bcc120c",
+          "after_sha256": "6985d8d7b9f5ece7c3f5f2a66ab071976334f93b448d8379db982278dceb7141",
+          "candidate_content": "Xingkui Guo, self-represented appellant",
+          "reason": "The caption identifies Guo as pro se.",
+          "qualifications": {
+            "scope": "The caption identifies Guo as pro se.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "75f38e403bd4cd49b5c81b5973bd9a1bb6b4399a5b45d6178ae0cc6fdc57d2ea",
+          "after_sha256": "e6aae7327924a1b4291a691d74e197acca3e64f9024ba226ed64a339e0eebea5",
+          "candidate_content": "DeepSeek (according to Guo)",
+          "reason": "Keep the product identification attributed to Guo.",
+          "qualifications": {
+            "scope": "Keep the product identification attributed to Guo.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "10f785c6e4f662128181cf1aa7b39172a90d34faa840224dcb8a717019a21224",
+          "after_sha256": "a07d01af55610a0dc5c0b8d5e76d772596e9f668b6a32a0fb0dbc746c46c6e79",
+          "candidate_content": "2025-06-26",
+          "reason": "Date of the filing challenged by Meade, not the later opposition or appeal.",
+          "qualifications": {
+            "scope": "Date of the filing challenged by Meade, not the later opposition or appeal.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "0c249760addb622cba365d3b158ae2933387cd246fe103c25382e018624d541a",
+          "after_sha256": "0440c0670295a16fbfd25377d31d13aed0e735449249a510e0f3fc3936e38c34",
+          "candidate_content": "The Sixth District could not locate the five decisions at the citations given. It distinguished nonexistent cases from real decisions that lacked the attributed quotations or did not support Guo’s propositions.",
+          "reason": "Do not label every case nonexistent.",
+          "qualifications": {
+            "scope": "Do not label every case nonexistent.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "635174bc2cae2b39306765e0db0131c87cf2cb3bbe0968eaf8d0ee4eee83457d",
+          "after_sha256": "e0b7114e04ac5cb46f3bdeb3d083094b7fb340bab365f59c321f41a27e4211f9",
+          "candidate_content": "The court held Guo responsible for verifying his authorities despite his research constraints. He initially maintained that the challenged citations were accurate.",
+          "reason": "Avoid inferring an absence of any verification.",
+          "qualifications": {
+            "scope": "Avoid inferring an absence of any verification.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:public_matter_type": {
+          "before_sha256": "b42e0b893f1966a024bf4533ad90f09d70269311ab0b92d6102f737a659150e6",
+          "after_sha256": "9f8b0dea2779eb232e8137758bbcaec7280800914aad28d93e9e7dcd5112fbbb",
+          "candidate_content": "appeal from denial of relief from sanctions",
+          "reason": "Keep the hearing authority aligned with its appellate stage.",
+          "qualifications": {
+            "scope": "Keep the hearing authority aligned with its appellate stage.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:filing_status": {
+          "before_sha256": "feddd07b987bccc1161e33de2f53abaf755e232f328e4137f5554ecaccf55121",
+          "after_sha256": "522ba7b72ff52c9783e99348b9c4d822d2d08fd90f295b416b2a8cba8f513e54",
+          "candidate_content": "denial of relief from trial sanction affirmed",
+          "reason": "The appellate court did not impose the trial award.",
+          "qualifications": {
+            "scope": "The appellate court did not impose the trial award.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "ec6523ec0eb61d74423781daf977d427a1efd4c3cc71f243222893b88b0f0d29",
+          "candidate_content": "Meade Motorcars, LLC",
+          "reason": "Meade moved for sanctions.",
+          "qualifications": {
+            "scope": "Meade moved for sanctions.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "06dfdff6198ebc625874768cd3cbe0194f50854af51db244b36ce27b9f869767",
+          "candidate_content": "Meade alleged that Guo’s June 26, 2025 filing contained incorrect citations, including a citation to Davis v. Davis that Meade could not locate even with a law librarian’s help.",
+          "reason": "State the challenge without treating the suggestion of fabrication as a proven fact.",
+          "qualifications": {
+            "scope": "State the challenge without treating the suggestion of fabrication as a proven fact.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "23f68851df98a927628007be26d594dafefd8a81840f6226c086b38bbe4b6f07",
+          "candidate_content": "Guo v. Meade Motorcars, 2026-Ohio-1930, paragraph 15, request for sanctions before the July 8 hearing",
+          "reason": "Identify the request rather than the later appellate findings.",
+          "qualifications": {
+            "scope": "Identify the request rather than the later appellate findings.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "3441c0e89ab79222ccb4cbd6acd3eab7481767c47dc7889f42dc092aa2434fae",
+          "candidate_content": "In reviewing the denial of relief, the Sixth District found that Davis, also cited in Guo’s July 10 opposition, did not exist at the citation provided. It concluded that Guo had not established a meritorious defense and that the trial court did not abuse its discretion in denying relief.",
+          "reason": "Confirmation concerns the shared citation defect, not direct review of the original sanction.",
+          "qualifications": {
+            "scope": "Confirmation concerns the shared citation defect, not direct review of the original sanction.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "a3922366ef46cd88a9cb6cba6390509a8def4640839a9326659dda2e61a80731",
+          "candidate_content": "The Sixth District affirmed the denial of relief from the trial court’s $100 award to Meade and ordered Guo to pay appeal costs. The $100 was not a new appellate sanction.",
+          "reason": "Separate the trial award from the appellate costs order.",
+          "qualifications": {
+            "scope": "Separate the trial award from the appellate costs order.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "26d9294b099db3e445da55c6127ed88940e23c575a84a33cb97946b41e2f643c",
+          "candidate_content": "https://supremecourt.ohio.gov/rod/docs/pdf/6/2026/2026-Ohio-1930.pdf",
+          "reason": "Bind the identified speaker to the court’s report of the objection.",
+          "qualifications": {
+            "scope": "Bind the identified speaker to the court’s report of the objection.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "7356ec7d585c8fd405710052c7873656e881bc92e37fd994e797ff3ccc437de1",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-022-proceeding",
+                "heard_by": [
+                  "ohio-court-of-appeals-sixth-appellate-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-022-determination"
+                ],
+                "procedural_stage": "appeal from denial of relief",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-022-determination",
+                "issued_by": [
+                  "ohio-court-of-appeals-sixth-appellate-district"
+                ],
+                "issued_date": "2026-05-26",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-022-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Tie the ruling to appellate consideration of the shared citation issue only.",
+          "qualifications": {
+            "scope": "Tie the ruling to appellate consideration of the shared citation issue only.",
+            "exceptions": "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "appeal"
+          ]
         }
       },
       "unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Order-level review of the named changed fields. Other fields retain their existing review status.",
-        "reviewed_at": "2026-11-22T02:23:50.351Z",
-        "packet_sha256": "6f602653ae5ad83b0248799e4ab103fd6dbd07719233fbd88d95cce8096fb4c4"
+        "scope": "Review of listed changes to attribution, timing and resolution, preserving earlier evidence and qualifications.",
+        "reviewed_at": "2026-12-29T05:45:29.973Z",
+        "packet_sha256": "6aca4720aeffac339275124643c50b60630bb7615838983d665dbb2f44d5e041"
       }
     },
     "included/AIEL-2026-035": {
@@ -7690,7 +7926,7 @@
     },
     "included/AIEL-2026-058": {
       "baseline_sha256": "c3e6965ee18c289cef1b88beaa574fa837271cf9b8d678cc463c53b87970076b",
-      "record_sha256": "e7ea6b3b7c87c97543c7584a89c430524d81ae6105bdaaadc819ae58a1749682",
+      "record_sha256": "fafe8a2482238e8d0dedbf8a6d0765642b514626cf559073d2b074c3e6ab0821",
       "evidence": {
         "fee-order": {
           "path": "data/admission/raw/aiel-2026-058/fee-order.txt",
@@ -7712,6 +7948,62 @@
             "path": "data/admission/raw/aiel-2026-058/fee-order.pdf",
             "sha256": "a3c4b8d9d7bb1f0297d40fe351d858b7aaef22d3e2b1dbba9958520352ce60d4"
           }
+        },
+        "context": {
+          "path": "data/admission/raw/aiel-2026-058/fee-order-context.txt",
+          "sha256": "e87be08051362023741d3799e07fdd8ec5c6231d6f70b070293acc5bd4e4da54",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
+          "document_id": "2:24-cv-01608-WSS, ECF 71",
+          "document_title": "Jakes v. Youngblood, Memorandum Order",
+          "issuing_body": "U.S. District Court for the Western District of Pennsylvania",
+          "document_type": "order",
+          "version": "Filed October 6, 2025.",
+          "locator": "ECF 71, PDF pages 1–2 and 4. Selected passages from the scanned decision. Page 2 checked visually.",
+          "excerpt": "counsel took issue with the errant citations in Blackburn’s brief in support of Defendant’s motion to dismiss",
+          "identity_excerpts": [
+            "2:24-cv-01608-WSS",
+            "Filed 10/06/25"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-058/fee-order.pdf",
+            "sha256": "a3c4b8d9d7bb1f0297d40fe351d858b7aaef22d3e2b1dbba9958520352ce60d4"
+          },
+          "ai_attribution_excerpt": "his use of generative artificial intelligence (“AI”) to draft his briefs"
+        },
+        "ecf-43": {
+          "path": "data/admission/raw/aiel-2026-058/ecf-43-caption.txt",
+          "sha256": "aed09463b96246a3574cb36d6c65570fe94eda51c22791bfd64bdab7cb36c404",
+          "document_id": "2:24-cv-01608-WSS, ECF 43",
+          "document_type": "party filing",
+          "document_title": "Youngblood dismissal brief",
+          "issuing_body": "Counsel for Duane Youngblood",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.43.0.pdf",
+          "locator": "Page 1 filing stamp and caption only.",
+          "identity_excerpts": [
+            "2:24-cv-01608-WSS",
+            "Thomas Dexter Jakes"
+          ],
+          "excerpt": "Defendant Duane Youngblood's Motion to Dismiss according to Rule 12(b)(6)",
+          "acquisition": "retained_snapshot",
+          "version": "Court-stamped caption extract. Full source PDF SHA-256 17982ef617917593fe51f12797d66cd9ee1bae40c26844de6ee0771c6a0c7bbd"
+        },
+        "ecf-46": {
+          "path": "data/admission/raw/aiel-2026-058/ecf-46-caption.txt",
+          "sha256": "54b28fc0070c72d4297f22b3e7f9754603e14b86a133337793032386d832d4a4",
+          "document_id": "2:24-cv-01608-WSS, ECF 46",
+          "document_type": "party filing",
+          "document_title": "Youngblood reply brief",
+          "issuing_body": "Counsel for Duane Youngblood",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.46.0.pdf",
+          "locator": "Page 1 filing stamp and caption only.",
+          "identity_excerpts": [
+            "2:24-cv-01608-WSS",
+            "Thomas Dexter Jakes"
+          ],
+          "excerpt": "REPLY MEMORANDUM OF LAW IN FURTHER SUPPORT OF DEFENDANT",
+          "acquisition": "retained_snapshot",
+          "version": "Court-stamped caption extract. Full source PDF SHA-256 f55f681cef5f81198be6c08cbd569b1f2126085a0cdb22ff82e5bd94793b8f6f"
         }
       },
       "units": {
@@ -7742,18 +8034,217 @@
           "evidence": [
             "fee-order"
           ]
+        },
+        "field:error_date": {
+          "before_sha256": "10f785c6e4f662128181cf1aa7b39172a90d34faa840224dcb8a717019a21224",
+          "after_sha256": "3ca9ab2921393f03c7330f186c5b768ade18bdc90ebbab7e05965a76a9f6f31a",
+          "candidate_content": "2025-05-05",
+          "reason": "Use the filing stamp of the challenged dismissal brief.",
+          "qualifications": {
+            "scope": "Use the filing stamp of the challenged dismissal brief.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "ecf-43"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1fa6f714e91b250f1458432d1f8a2f2afad4685e8cf0cbc46c5d3aa2c56b2450",
+          "candidate_content": "defense counsel",
+          "reason": "The order identifies Blackburn as counsel for Youngblood.",
+          "qualifications": {
+            "scope": "The order identifies Blackburn as counsel for Youngblood.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "context"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "8b5b630fb567bd81237817ccc8614acb3b75bb3763fbe0424832ff64c0610bf6",
+          "after_sha256": "4619b1e3450d160885816139fabb7f51bca64ffc5ffa2f402eb89214a90650b8",
+          "candidate_content": "Counsel for Thomas Dexter Jakes challenged citation errors in Tyrone Blackburn’s May 5, 2025 dismissal brief for Duane Youngblood. The court found similar defects in the June 2 reply. Blackburn admitted using generative AI to draft the briefs and attributed the errors to unfamiliarity with the technology. The court rejected that explanation.",
+          "reason": "Separate the challenge from later briefing and the admission.",
+          "qualifications": {
+            "scope": "Separate the challenge from later briefing and the admission.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "context",
+            "ecf-43",
+            "ecf-46"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "248f64a75733c210b8c4d74befcc7c0601763da501fed940348e2267036a6119",
+          "after_sha256": "889c6db4eacd7398df7c21668a0ab9db947e5cdabec64a82f749d0f7a345109d",
+          "candidate_content": "The court found Blackburn repeated citation problems in his reply after opposing counsel had flagged the initial brief.",
+          "reason": "Identify the missed opportunity to correct the errors.",
+          "qualifications": {
+            "scope": "Identify the missed opportunity to correct the errors.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "context"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "604495f224c17dffba156a6e903f1b04e71fc94a62393069ac7a4b04d85b3823",
+          "after_sha256": "93c9f89663c7800caba87f3c2fb9cbdcedd7aa11b2cbd0eac002fc43f6c50141",
+          "candidate_content": "The court sanctioned Blackburn under Rule 11. It granted only $5,000 of the $76,197.63 fee request and denied the balance. It also revoked his pro hac vice status, granted his withdrawal and imposed a future attachment requirement.",
+          "reason": "Separate the partially granted fee petition from the citation violation.",
+          "qualifications": {
+            "scope": "Separate the partially granted fee petition from the citation violation.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "context",
+            "fee-order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "3c3402f208615fcaa9f926268c0c7dc12879affeddc3c12b1afca0c574f6726a",
+          "candidate_content": "Counsel for Thomas Dexter Jakes",
+          "reason": "The order identifies the objector by role.",
+          "qualifications": {
+            "scope": "The order identifies the objector by role.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "context"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "64a5221628190c75ed7dc5d7b76eb0225b3cdd27a9c694a03c7754869f30e1ce",
+          "candidate_content": "Jakes’s counsel challenged citation errors in Blackburn’s brief supporting Youngblood’s motion to dismiss.",
+          "reason": "Limit the assertion to the initial dismissal brief.",
+          "qualifications": {
+            "scope": "Limit the assertion to the initial dismissal brief.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "context"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "8c62cee633078f413825215cc27dbc19fb856da973ca26de5165dc8a90c76ca5",
+          "candidate_content": "Jakes v. Youngblood, ECF 71, October 6, 2025, PDF page 2, final paragraph",
+          "reason": "Locate the objection on the scanned page.",
+          "qualifications": {
+            "scope": "Locate the objection on the scanned page.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "context"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "444f2c2115694c86eadb3396b1946ea89855fbbcce6dcd4dd1b3ccfa813b4a10",
+          "candidate_content": "The court found Blackburn’s briefing contained inaccurate citations and quotations, including misquotations of its own opinion. It found the same problems in the reply and imposed Rule 11 sanctions.",
+          "reason": "Confirm the citation objection without implying full fee recovery.",
+          "qualifications": {
+            "scope": "Confirm the citation objection without implying full fee recovery.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "context",
+            "fee-order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "ff28cfcec8695e62bca86d99c4d935130869ff2eb247c7919e0aa75d72e082b5",
+          "candidate_content": "Blackburn must pay Jakes’s counsel $5,000 in attorneys’ fees in monthly installments of at least $500 until paid in full, with the first $500 due by November 15, 2025. The court denied the rest of the fee petition, revoked Blackburn’s pro hac vice status and granted his withdrawal. He must attach this order to each future notice of appearance or motion to appear pro hac vice in the Western District of Pennsylvania.",
+          "reason": "Preserve the operative payment and filing terms.",
+          "qualifications": {
+            "scope": "Preserve the operative payment and filing terms.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "fee-order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "7fb99eefc89d5e6a73c2817edb59882b595b580e0f5e81fcffbcf32f161e7beb",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
+          "reason": "Bind the identified speaker to the court’s report of the objection.",
+          "qualifications": {
+            "scope": "Bind the identified speaker to the court’s report of the objection.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "context"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "8033d5c8b40a53d85ef40d5d849723f03b89f091da0c8eee08eeb0b1d18c0a6d",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-058-proceeding",
+                "heard_by": [
+                  "u-s-district-court-western-district-of-pennsylvania"
+                ],
+                "determination_ids": [
+                  "aiel-2026-058-determination"
+                ],
+                "procedural_stage": "Rule 11 sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-058-determination",
+                "issued_by": [
+                  "u-s-district-court-western-district-of-pennsylvania"
+                ],
+                "issued_date": "2025-10-06",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-058-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "The citation objection was sustained independently of fee amount. Withhold unsupported commencement date.",
+          "qualifications": {
+            "scope": "The citation objection was sustained independently of fee amount. Withhold unsupported commencement date.",
+            "exceptions": "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          },
+          "evidence": [
+            "fee-order"
+          ]
         }
       },
       "unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Order-level review of the named changed fields. Other fields retain their existing review status.",
-        "reviewed_at": "2026-11-22T02:23:50.358Z",
-        "packet_sha256": "0929ab1cf4694fdbe812574c1ee7392ed973cf23d4dde560d30731c12fa2d417"
+        "scope": "Review of listed changes to attribution, timing and resolution, preserving earlier evidence and qualifications.",
+        "reviewed_at": "2026-12-29T05:45:29.976Z",
+        "packet_sha256": "d7f92b9f612ba93f6097ff40a5d481c95a38d9c82287032f1140376910a4db5d"
       }
     },
     "included/AIEL-2025-004": {
@@ -11076,6 +11567,1023 @@
         "reviewed_at": "2026-12-29T05:16:21Z",
         "packet_sha256": "11fabcdbcea2e697eba5ee2782812589b2561c8955aaf369cfad61f806cc66f6"
       }
+    },
+    "included/AIEL-2026-060": {
+      "baseline_sha256": "ecac8f86566919b2eec1a2aa6bfad41c680bf553afdf5e8deb390902e7279647",
+      "record_sha256": "e89a2362c3751cca4f0d58582a3fa2097836e43d0ab47def8bfbea13c7ba12b5",
+      "evidence": {
+        "scott-opinion": {
+          "path": "data/admission/raw/aiel-2026-060/060.txt",
+          "official_url": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
+          "sha256": "f6f23e6a09ea76feb12a938558d41a57b93811810255957b09ed2f7d1455f99d",
+          "document_id": "2026 IL App (1st) 251462",
+          "document_title": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
+          "issuing_body": "Appellate Court of Illinois, First District",
+          "document_type": "opinion and order",
+          "version": "Illinois Official Reports copy of the July 28, 2026 opinion, electronically signed October 20, 2026. Only the July decision and earlier events are used.",
+          "locator": "Caption and paragraphs 14, 18–23, 33, 37–44, 47, 56–57, 61 and 81–82.",
+          "excerpt": "Respondents identified the two false quotations discussed above",
+          "identity_excerpts": [
+            "2026 IL App (1st) 251462",
+            "No. 1-25-1462"
+          ],
+          "ai_attribution_excerpt": "using ChatGPT to draft briefs without verifying the citations and quotations it generates",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:43:15.983Z",
+            "content_type": "application/pdf",
+            "final_url": "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/23d7df84-ed51-48df-8477-3a6872db40d5/Scott%20v.%20IL%20Human%20Rights%20Commn%202026%20IL%20App%20(1st)%20251462.pdf",
+            "original_path": "data/admission/raw/aiel-2026-060/060.pdf",
+            "original_sha256": "81a7df41ac2884b59a7e4086fa4555fe57c95829cb7d004360118d73d87a0fe5"
+          }
+        }
+      },
+      "units": {
+        "field:canonical_source_conflicted": {
+          "before_sha256": "ff1719059e20eda38568a64db736cd8030c37d9a42853d3a51cc1cf0c0a70d22",
+          "after_sha256": "fb32c2b9692b78acbcd977890e6163bfa05d35c2ce543f586423216b9788afc2",
+          "candidate_content": "The court counted ten defects in the briefs: four false statutory quotations, one nonexistent case and five existing cases that did not support the propositions or contain the quoted language. The Act did not impose the claimed full-investigation requirement. The count excludes errors in Cole’s response.",
+          "reason": "Paragraphs 37–44, 56 and 61 distinguish Cole’s account, the court’s findings and the ten brief defects.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 canonical_source_conflicted only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "Paragraph 14 dates the petition. Paragraph 37 dates the response, not the defective brief. Paragraphs 81–82 resolve the appeal and sanctions.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 error_date only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "6a47e32f22cca42605e2716be4e79e7b12e034c9c00fe5a00415f74e5d72a289",
+          "after_sha256": "f17ecae847c65fad4f2f9f3065d027d04b7e1af4106946849bf72fe026242944",
+          "candidate_content": "Respondents challenged two misquotations in Kimberly Scott’s opening brief. On July 2, 2026, Mason Cole conceded errors, said he used ChatGPT to synthesize material in this case and claimed he checked every citation in LexisNexis. He blamed his verification failure on appellate inexperience. The court described drafting with ChatGPT without verification and identified further errors in that response.",
+          "reason": "Paragraphs 37–44, 56 and 61 distinguish Cole’s account, the court’s findings and the ten brief defects.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 error_description only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "8cc0f278a2ce113be1c667446bcc1a0478cdf11797b520c6f906a80ce2a75424",
+          "after_sha256": "0dda7f1df411ad18cf2b0bb579ee95ea4c0bb973f2e108d5eb7cb2c28a98626b",
+          "candidate_content": "Illinois appellate court fines Mason Cole $15,000 for ten false citations and quotations in Scott’s briefs",
+          "reason": "Paragraphs 37–44, 56 and 61 distinguish Cole’s account, the court’s findings and the ten brief defects.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 error_title only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:filing_date": {
+          "before_sha256": "00a17541269132c9f9e199c11cd780113041598176f226c453388f29ac7bcdc4",
+          "after_sha256": "445a57ee24b66acab1284508054659c04d62977eb55a48edc1a57f1657ef681a",
+          "candidate_content": "2025-07-29",
+          "reason": "Paragraph 14 dates the petition. Paragraph 37 dates the response, not the defective brief. Paragraphs 81–82 resolve the appeal and sanctions.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 filing_date only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "720e6c9033346b9c02d30cb8ec8d9899133bb388eee952b051e55c82f0a5d3ab",
+          "after_sha256": "85cc5f0a7b7f3018cc3035cf66fd60b50c01d7cb5f537d0fd609c71f41f31c3a",
+          "candidate_content": "Cole reported using ChatGPT for synthesis in this case and checking every citation in LexisNexis. He acknowledged errors and attributed his verification failure to appellate inexperience. The court described drafting with ChatGPT without verifying its output and found further errors in his July 2 response.",
+          "reason": "Paragraphs 37–44, 56 and 61 distinguish Cole’s account, the court’s findings and the ten brief defects.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 mitigation_gap only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "d66bee5292a13dc0e327caea975a9975cac49dadd0c4cedbc21b4f1f9ce2f201",
+          "after_sha256": "9eed8958f4e055422c33b3782349eb011b7aa5ecf3a93622a2d81d9ce5cc31d8",
+          "candidate_content": "The court found a willful Rule 341(h)(5) violation supporting sanctions under Rule 375(a) and frivolous arguments under Rule 375(b). It imposed $1,500 for each of ten defects in the briefs. It affirmed the Commission’s dismissal because the Department lacked jurisdiction, without deciding the underlying discrimination evidence.",
+          "reason": "Paragraphs 37–44, 56 and 61 distinguish Cole’s account, the court’s findings and the ten brief defects.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 notes_on_resolution only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:public_matter_type": {
+          "before_sha256": "48d72dcbab46aa7dc83e92b835402df7778f8d75c73a33f4cfcc7dcfa0b027a5",
+          "after_sha256": "5895cae248d0e150319659e1ab5b556fa3f04664a7df61e0a7a56b8dc95996e6",
+          "candidate_content": "judicial review and appellate sanctions under Illinois Supreme Court Rule 375(a) and (b)",
+          "reason": "Paragraphs 37–44, 56 and 61 distinguish Cole’s account, the court’s findings and the ten brief defects.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 public_matter_type only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "b6b15cb4446044588cc565f3743724eb3992d714f9c5045db7b0ef059174c81a",
+          "after_sha256": "f74dc49e831b6f14a249c9b49f14964868287f365e9043322d0a0a7683c82f24",
+          "candidate_content": "The court had to check the citations and review Cole’s response. It denied the request to strike the brief and dismiss the appeal, fined Cole $15,000 and separately affirmed the jurisdictional dismissal.",
+          "reason": "Paragraphs 33, 43–44, 47, 56 and 81–82 separate the denied request, sanctions and jurisdictional affirmance.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 reliance_or_harm only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "867f6d0e6076f907243c92ef5dd4dc852d2639f977bfd6fe45251c10a26af20e",
+          "candidate_content": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, July 28, 2026, paragraphs 18, 23 and 33.",
+          "reason": "Paragraphs 18, 23 and 33 attribute only the two challenged quotations to respondents collectively.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 allegation_locator only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "817b45cd02772218ac9fc0ba75a1ea8b5fec26cabcdbc2e3b4cdf6785775c506",
+          "candidate_content": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
+          "reason": "Paragraphs 18, 23 and 33 attribute only the two challenged quotations to respondents collectively.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 allegation_source only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "958fb071c7dd223f7e8e1492dfed500c7403a62d9fc18bb79ca39e5c3f087427",
+          "candidate_content": "Respondents",
+          "reason": "Paragraphs 18, 23 and 33 attribute only the two challenged quotations to respondents collectively.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 allegation_speaker only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "4fd3da1a1748c81b2cea2bbf5f7ec47c6fc3ee4db348e1e7d5decaa188e2a5db",
+          "candidate_content": "The respondents argued that Kimberly Scott’s opening brief misquoted the Illinois Human Rights Act and the Illinois Administrative Code in violation of Illinois Supreme Court Rule 341(h).",
+          "reason": "Paragraphs 18, 23 and 33 attribute only the two challenged quotations to respondents collectively.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 allegation_summary only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "bc63552de8a6b3d05f0ad144a93e39d72fc2df730dd2040a84cb58f9dac6bb84",
+          "candidate_content": "petitioner counsel",
+          "reason": "Paragraphs 37–44, 56 and 61 distinguish Cole’s account, the court’s findings and the ten brief defects.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 counsel_role only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "fb7b6a40810d29c6e0540568e6e70d3a955e0f6231c7427e96c978e1aa6cd35a",
+          "candidate_content": "The court confirmed the misquotations but declined to strike the brief or dismiss the appeal. It found Cole’s violation of Rule 341(h)(5) willful under Rule 375(a) and his arguments frivolous under Rule 375(b).",
+          "reason": "Paragraphs 33, 43–44, 47, 56 and 81–82 separate the denied request, sanctions and jurisdictional affirmance.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 determination_summary only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "daeee54c46b79b7f129fa17ae60aed694cf5dc18ec34ff80fa92ec7398224e87",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-060-proceeding",
+                "heard_by": [
+                  "appellate-court-of-illinois-first-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-060-determination"
+                ],
+                "filed_date": "2025-07-29",
+                "procedural_stage": "judicial review"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-060-determination",
+                "issued_by": [
+                  "appellate-court-of-illinois-first-district"
+                ],
+                "issued_date": "2026-07-28",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-060-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Paragraph 14 dates the petition. Paragraph 37 dates the response, not the defective brief. Paragraphs 81–82 resolve the appeal and sanctions.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 legal_graph only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "bb2cba47b9468df8779751b85592704b5e4573772757fd990e88bfa4411e134b",
+          "candidate_content": "Cole was ordered to pay the First District appellate clerk $15,000 within 30 days of the July 28, 2026 opinion, calculated at $1,500 for each of ten defects in the briefs. The court directed the clerk to send the opinion to the Illinois Attorney Registration and Disciplinary Commission.",
+          "reason": "Paragraphs 33, 43–44, 47, 56 and 81–82 separate the denied request, sanctions and jurisdictional affirmance.",
+          "qualifications": {
+            "scope": "AIEL-2026-060 remedy_summary only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "July 28, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "scott-opinion"
+          ]
+        }
+      },
+      "unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Respondents’ two objections only. Distinguish sanctions and jurisdictional dismissal.",
+        "reviewed_at": "2026-12-29T05:45:02.033Z",
+        "packet_sha256": "f7744428c22059435c5b987a105648bb2458c9b5dde4df8b7d93aea105c524e0"
+      }
+    },
+    "included/AIEL-2026-067": {
+      "baseline_sha256": "6017bde59ae4c229ad441f7eb133da0dcb0d52b3b16e451ef2e16cb0bdaa3183",
+      "record_sha256": "d3bed669997df6b056c44adfaa2a6cdb8beafe42a0c80f6570f1ac16b2e91532",
+      "evidence": {
+        "capital-standard-opinion": {
+          "path": "data/admission/raw/aiel-2026-067/067.txt",
+          "official_url": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
+          "sha256": "49bb4230331cadf4728597b56e9decfdbcad58e32382181cf4c3da81eb25c162",
+          "document_id": "2D2024-1392",
+          "document_title": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
+          "issuing_body": "District Court of Appeal of Florida, Second District",
+          "document_type": "opinion and order",
+          "version": "August 21, 2026 opinion subject to revision before official publication.",
+          "locator": "Caption and pages 1–10, 14–16, including footnote 4 and revision notice.",
+          "excerpt": "In its answer brief, U.S. Bank pointed out that Gonzalez says",
+          "identity_excerpts": [
+            "No. 2D2024-1392",
+            "August 21, 2026"
+          ],
+          "ai_attribution_excerpt": "generative AI was not merely Attorney Keefe",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:43:17.115Z",
+            "content_type": "application/pdf",
+            "final_url": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
+            "original_path": "data/admission/raw/aiel-2026-067/067.pdf",
+            "original_sha256": "451c16e37b8b74842a3d32bf456016a4e3e6979e4d23860f1f80de605193b7b0"
+          }
+        }
+      },
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "dd292bf06a384c9fad7c3ddc795d89a35187908b40640cb75ab5064236c5976f",
+          "after_sha256": "962da1585a940c142b835abd99ae143c944a47b25da1391ae2b3ad5ad2215651",
+          "candidate_content": "Unnamed generative AI (Keefe reported supplemental research use, court found primary or sole use)",
+          "reason": "Pages 4–9 distinguish the documented instances, Keefe’s account and the signature rules applicable to his filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 ai_system_name only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "d8d99dc155395800b1d65fec9aec371e4b040180edca0f5bc7573165a92c0cbb",
+          "after_sha256": "8c0729936c4a63dfc1f723e55260458451650936b00c6b806acfd551b5dff608",
+          "candidate_content": "The court documented 46 instances, counting recurring authorities across the amended initial brief and reply. Gonzalez did not address a noteholder’s rights and Maciejewski did not discuss ratification. The reply cited the fictitious Board of Regents v. Wilson. The earlier initial brief is outside this count.",
+          "reason": "Pages 4–9 distinguish the documented instances, Keefe’s account and the signature rules applicable to his filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 canonical_source_conflicted only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "Pages 5–7 date the show-cause order and rebriefing, without establishing brief dates. Pages 15–16 distinguish sanctions from affirmance.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 error_date only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "6a18bf5f3186a426d229c86649d1fa4731799996b59ad8c6240d5d7fefdbbfb1",
+          "after_sha256": "5b56c0ef6341cb99c9ed9d36aedbe106a7a411551525eed40861ec4de54d408c",
+          "candidate_content": "In a declaratory judgment appeal, the court documented 46 instances across two briefs. It identified at least 31 instances involving existing authorities in the amended initial brief and 15 more in the reply, including a fictitious case. On February 23, 2026, Kenneth Keefe described AI as a supplemental research tool and said he had not fully understood the risk of inaccurate citations. The court found the unnamed tool was his primary or only research tool.",
+          "reason": "Pages 4–9 distinguish the documented instances, Keefe’s account and the signature rules applicable to his filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 error_description only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "34a87f072a0de0c35ad7935d095cd00ecffb65e2ac0bfa5ed14976ac47eac09e",
+          "after_sha256": "590cc39fd930f1648be267c850d245d705b3280318fb71fb86e75ef0018eee93",
+          "candidate_content": "Florida appellate court documents 46 citation defects across two briefs and sanctions Kenneth Keefe",
+          "reason": "Pages 4–9 distinguish the documented instances, Keefe’s account and the signature rules applicable to his filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 error_title only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:error_type": {
+          "before_sha256": "0052a5cede7604b8aaf1af91eed32d8c8dda9ae7b5a60cda138b404de9a7d649",
+          "after_sha256": "32311cb01ff15a78efdf0e8bca508ff0db4d40a73d69b9207ee2aa8507930f38",
+          "candidate_content": "misrepresented and fabricated authorities",
+          "reason": "Pages 4–9 distinguish the documented instances, Keefe’s account and the signature rules applicable to his filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 error_type only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:filing_status": {
+          "before_sha256": "a21f4134931a806fd4d543c989506806f71a6ac98f800722a3fd1e4753430a5f",
+          "after_sha256": "feddd07b987bccc1161e33de2f53abaf755e232f328e4137f5554ecaccf55121",
+          "candidate_content": "sanctioned",
+          "reason": "Pages 5–10 and 14–16 distinguish striking, monetary sanctions, fee scope, referral and affirmance.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 filing_status only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "2d012eb4ff33953e24e53cdbb4df3c4e09c0b2db61499ac336f2c79dcdf7db35",
+          "after_sha256": "89722d8a288e0409be86741496bc1a814d0b11a5161bd2e6a30adbeea4c41e6c",
+          "candidate_content": "Keefe described supplemental AI research and an incomplete understanding of the risk of unreliable citations without independent verification. The court considered AI his primary or only research tool and found inadequate safeguards. The extent of any independent checking remains uncertain.",
+          "reason": "Pages 4–9 distinguish the documented instances, Keefe’s account and the signature rules applicable to his filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 mitigation_gap only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "764a2329e6fa45b9ef5d6fa949ecb24416e4dfee3d74214526d81b8b19cc877b",
+          "after_sha256": "60c0cf68dcdc2e1afdac1b506c503339a73db2979235770ec5122332e91c576a",
+          "candidate_content": "Keefe reported supplemental AI research and an incomplete understanding of citation risk. The court regarded AI as his primary or only research tool. It applied Rule 9.410(a) and described existing signature duties under Rules 9.045(d) and 2.515(d)(2). The June 15, 2026 amendment postdated the filings. The August 21 opinion was subject to revision before official publication.",
+          "reason": "Pages 4–9 distinguish the documented instances, Keefe’s account and the signature rules applicable to his filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 notes_on_resolution only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:public_matter_type": {
+          "before_sha256": "33d5b72999450f4fcc245bc86bb72e7a1d59ee5c3c6dd47bfd2a33f3fa3c8798",
+          "after_sha256": "9bd593eab0f88c8e7c475bd15d7791c3babc39aa9cda2af5d02484e15c50e774",
+          "candidate_content": "declaratory judgment appeal and sanctions under Florida Rule of Appellate Procedure 9.410(a)",
+          "reason": "Pages 4–9 distinguish the documented instances, Keefe’s account and the signature rules applicable to his filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 public_matter_type only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "c9cce63bbd9fa368b33859229e007b34bc64855c9483f19100772f006eeea9f5",
+          "after_sha256": "2f9db42e3442bd5d50fc6532b20926e008a0225c3ac64d31d9150abbc03d00b9",
+          "candidate_content": "The court struck the amended initial and reply briefs on February 20, 2026 and permitted rebriefing. It affirmed the declaratory judgment on corrected briefs, sanctioned Keefe personally and referred him to The Florida Bar.",
+          "reason": "Pages 5–10 and 14–16 distinguish striking, monetary sanctions, fee scope, referral and affirmance.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 reliance_or_harm only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "601ff3e28faef231713ee71a0a793b710852989202b68c4705a99b3773922e90",
+          "candidate_content": "Capital Standard, LLC v. U.S. Bank National Association, No. 2D2024-1392, August 21, 2026, pages 4–5, describing the answer brief.",
+          "reason": "Pages 4–5 report the trustee’s answer brief before the additional reply errors.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 allegation_locator only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "679418d27084719d88465819b815459c52656e5d5470f00ed21319ebc7735937",
+          "candidate_content": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
+          "reason": "Pages 4–5 report the trustee’s answer brief before the additional reply errors.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 allegation_source only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "3f7ef68599ec8e3f245ba6671fa7ccfbf5f2d79c8273bb098e8da0dadfdfe66e",
+          "candidate_content": "U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9",
+          "reason": "Pages 4–5 report the trustee’s answer brief before the additional reply errors.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 allegation_speaker only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "2159a809be3c134bd09ccbcf2819687f01c8d76a738e0d35c61935aef8821f25",
+          "candidate_content": "U.S. Bank argued that Gonzalez did not address a noteholder’s rights and that Maciejewski did not discuss ratification.",
+          "reason": "Pages 4–5 report the trustee’s answer brief before the additional reply errors.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 allegation_summary only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "6cd8eea3512d4aae389b2374288a298712be239cfccaced6744a1a34f860c167",
+          "candidate_content": "appellant counsel",
+          "reason": "Pages 4–9 distinguish the documented instances, Keefe’s account and the signature rules applicable to his filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 counsel_role only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "da6c59dfcbeb3123dc5b15e7d073d0a7a49b375440e230ab3dcf79907d1bc789",
+          "candidate_content": "The court confirmed the two misrepresentations identified by U.S. Bank and documented additional citation defects. It sanctioned Keefe under Rule 9.410(a) for AI misuse and his late show-cause response.",
+          "reason": "Pages 5–10 and 14–16 distinguish striking, monetary sanctions, fee scope, referral and affirmance.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 determination_summary only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "2e828680a5ee6ac6fbe1ba032c02beb3f9a7e47c470b4b488290cf31327d3e8d",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-067-proceeding",
+                "heard_by": [
+                  "district-court-of-appeal-of-florida-second-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-067-determination"
+                ],
+                "filed_date": null,
+                "procedural_stage": "appeal"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-067-determination",
+                "issued_by": [
+                  "district-court-of-appeal-of-florida-second-district"
+                ],
+                "issued_date": "2026-08-21",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-067-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Pages 5–7 date the show-cause order and rebriefing, without establishing brief dates. Pages 15–16 distinguish sanctions from affirmance.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 legal_graph only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "fdfb0f5cba50363b05ce3352cd141733ea4b878a44aedc7133a9f84c4d33b735",
+          "candidate_content": "The court struck the amended initial and reply briefs on February 20 and allowed rebriefing. It ordered Keefe to pay the appellate clerk $1,500 within 14 days of the August 21 opinion, $500 for the late response and $1,000 for AI misuse. The trial court was to determine reasonable fees for U.S. Bank’s work researching and answering the amended initial brief only. Keefe alone owed both the fine and fees and could not charge his clients. The court referred him to The Florida Bar.",
+          "reason": "Pages 5–10 and 14–16 distinguish striking, monetary sanctions, fee scope, referral and affirmance.",
+          "qualifications": {
+            "scope": "AIEL-2026-067 remedy_summary only.",
+            "exceptions": "No inference of compliance, subsequent discipline or a precise date for the defective brief.",
+            "time": "August 21, 2026 opinion and earlier events only."
+          },
+          "evidence": [
+            "capital-standard-opinion"
+          ]
+        }
+      },
+      "unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Trustee’s two objections only. Separate appellate sanctions from affirmance on corrected briefs.",
+        "reviewed_at": "2026-12-29T05:45:02.034Z",
+        "packet_sha256": "ec24f329186bd29618559fb15485803bb565816fdc9a776d7362fb082afa2b67"
+      }
+    },
+    "included/AIEL-2026-063": {
+      "baseline_sha256": "8c6b47784902bd48e4ffbbc5a0caae1a03d218f498f821eda9efc2e8c660d9bb",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-063/order.txt",
+          "sha256": "d42ca5b0bb34df1c0a733dcdc5320333a790abb30605ee546545dd82c02dc419",
+          "official_url": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
+          "document_id": "SC 21183 and SC 21184, 355 Conn. 902",
+          "document_title": "TOV Realty, LLC v. Suarez and Kosel Equity, LLC v. MacGregor",
+          "issuing_body": "Connecticut Supreme Court",
+          "document_type": "order",
+          "version": "July 31, 2026 per curiam order, Judicial Branch PDF ORD355.3. Dockets, date, ChatGPT, alert, errata and courtesy copy agree with the Justia reproduction of this same order.",
+          "locator": "PDF pages 2–4 (filings, editing, amici, errata and hearing, including note 1), 6–7 (negligence, note 3 and operative terms).",
+          "excerpt": "and counsel of what appeared to be “hallucinated” case\ncitations in the briefs.",
+          "identity_excerpts": [
+            "(SC 21183)",
+            "(SC 21184)",
+            "July 31, 2026"
+          ],
+          "ai_attribution_excerpt": "pasted those drafts into ChatGPT",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "retrieved_at": "2026-12-29T05:43:32.069Z",
+            "final_url": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
+            "original_path": "data/admission/raw/aiel-2026-063/order.pdf",
+            "original_sha256": "e2946e630f4bfaf9d1ea846cc341399ec25eea11e365f0c8d506d5c8c0734f2b"
+          }
+        },
+        "sc21183": {
+          "path": "data/admission/raw/aiel-2026-063/sc21183-extract.txt",
+          "sha256": "e2f462d462da7f0696716d24ab3b450cff0ca22d3b66521c1a883416ef637f2c",
+          "official_url": "https://law.justia.com/cases/connecticut/supreme-court/2026/sc21183.html",
+          "document_id": "SC 21183",
+          "document_title": "TOV Realty, LLC v. Suarez",
+          "issuing_body": "Connecticut Supreme Court",
+          "document_type": "opinion",
+          "version": "Officially released June 9, 2026 per reproduced opinion.",
+          "locator": "Opinion, stay proceedings and note 6",
+          "excerpt": "on November 26, 2025",
+          "identity_excerpts": [
+            "SC 21183",
+            "TOV Realty, LLC v. Suarez"
+          ],
+          "acquisition": "retained_snapshot",
+          "provenance_note": "Justia hosts a reproduction, not the issuing court. Partial extract for chronology only. No issuer byte match asserted."
+        },
+        "sc21184": {
+          "path": "data/admission/raw/aiel-2026-063/sc21184-extract.txt",
+          "sha256": "d2dfd1bc4d476454cd5218ce4903e9be563ce28d2c0c30dacd7010c35ed9fe33",
+          "official_url": "https://law.justia.com/cases/connecticut/supreme-court/2026/sc21184.html",
+          "document_id": "SC 21184",
+          "document_title": "Kosel Equity, LLC v. MacGregor",
+          "issuing_body": "Connecticut Supreme Court",
+          "document_type": "opinion",
+          "version": "Officially released June 30, 2026 per reproduced opinion.",
+          "locator": "Opinion, account of application under section 52-265a",
+          "excerpt": "On November 24, 2025, the plaintiff filed an application",
+          "identity_excerpts": [
+            "SC 21184",
+            "Kosel Equity, LLC v. MacGregor"
+          ],
+          "acquisition": "retained_snapshot",
+          "provenance_note": "Justia hosts a reproduction, not the issuing court. Partial extract for chronology only. No issuer byte match asserted."
+        }
+      },
+      "units": {
+        "field:error_title": {
+          "before_sha256": "1cef0d2eb338d314f32e52eac281525301020cc8c95effd917513eecda89e32b",
+          "after_sha256": "cd5a9539839f70a25b4fafffafc9e0e33bbc5fdb1d76e388a84d2d44bdf6c076",
+          "candidate_content": "Connecticut Supreme Court sanctions Gottlieb and GLG Law over unverified citations after ChatGPT editing",
+          "reason": "PDF pages 2–3 and 6 note 3 attribute ChatGPT use to Gottlieb and separate the firm’s lack of safeguards.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, error_title only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "9dadca3c289dac715d2d9af4644b23bed5d5d92cb681f93600912a86cdf3b7ae",
+          "after_sha256": "ec0d63817242339c26bb5d0b15e0782cefeeb2b5b1885da25082c8a4d078a973",
+          "candidate_content": "ChatGPT (used by Ian G. Gottlieb for editing)",
+          "reason": "PDF pages 2–3 and 6 note 3 attribute ChatGPT use to Gottlieb and separate the firm’s lack of safeguards.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, ai_system_name only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "44510ba07cbfd19f44e6554475fd1bca5b47a7cd5a346b0f0f8ed358aeb34e1b",
+          "after_sha256": "a321aa83b4229a113fe352d583e3b1fd100e162d5062311d24fde9db95441d97",
+          "candidate_content": "Ian G. Gottlieb (attorney for TOV Realty and Kosel Equity)",
+          "reason": "PDF pages 2–3 and 6 note 3 attribute ChatGPT use to Gottlieb and separate the firm’s lack of safeguards.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, deployer only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "6cd8eea3512d4aae389b2374288a298712be239cfccaced6744a1a34f860c167",
+          "candidate_content": "appellant counsel",
+          "reason": "PDF pages 2–3 and 6 note 3 attribute ChatGPT use to Gottlieb and separate the firm’s lack of safeguards.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, counsel_role only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "10f785c6e4f662128181cf1aa7b39172a90d34faa840224dcb8a717019a21224",
+          "candidate_content": "2025",
+          "reason": "PDF pages 2–4 and both merits opinions distinguish the first affected applications in 2025 from later briefs and the 2026 hearing.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, error_date only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order",
+            "sc21183",
+            "sc21184"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "a1a33d1ece974ee412815df43db47ad6fed14d53ef78a551136540b6a5d7013a",
+          "after_sha256": "7d77e0f04e50e3744a9c34882749b152a669e07cb5788624f8e5060d881bb2b7",
+          "candidate_content": "Ian G. Gottlieb and GLG Law, LLC filed public interest appeal applications in 2025. Gottlieb later submitted briefs in both cases. ChatGPT added or changed citations during editing without changing the correct legal propositions. Several amici flagged apparent citation errors in the briefs. Gottlieb corrected both briefs by errata before the court requested an explanation. At the July 7, 2026 hearing, he admitted through counsel to seven erroneous, unverified citations in total.",
+          "reason": "PDF pages 2–4 and both merits opinions distinguish the first affected applications in 2025 from later briefs and the 2026 hearing.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, error_description only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order",
+            "sc21183",
+            "sc21184"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "c8b7fd1813086133a0bff75c7d8b364071e9d7135a926028441c841141d25d7c",
+          "after_sha256": "2d5b1030a5b7a35ceef86db05961b3885b3fd359234ca215705c10a93717d2c7",
+          "candidate_content": "The Connecticut Supreme Court found a violation of the Rule 1.1 duty of competence. It did not decide other professional conduct rules, including candor.",
+          "reason": "PDF pages 2–4 and 6–7 distinguish the combined sanctions ruling from the appeal filings, limit the linked finding to the brief issue and leave other rules undecided.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, canonical_source_conflicted only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "90bafffd48811b7cbdd9d9ae802a1dd4256f993715aaaf5f584aba00e710d335",
+          "after_sha256": "6565f7f0d9795a0bc755c67b86ece0bae59199bd353c1a11dc7a0551755b6402",
+          "candidate_content": "Gottlieb checked early drafts with Shepard’s on LexisNexis, then used ChatGPT for editing. Neither he nor reviewing colleagues repeated the citation checks. GLG Law lacked safeguards for responsible generative AI use.",
+          "reason": "PDF pages 2–3 and 6 note 3 attribute ChatGPT use to Gottlieb and separate the firm’s lack of safeguards.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, mitigation_gap only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "7664aea27a89fcd9102d3c2526fef922123c31125474b4d1fcadc98e3be52fc5",
+          "after_sha256": "4fee35ac29b37847d87b14fda24503262c5503430fc40917a0d0ffa2a189336d",
+          "candidate_content": "hallucinated-citations; attorney-discipline; admitted-ai; named-ai; chatgpt; state-supreme-court; cle-requirement; charitable-donation; grievance-committee; legal-services",
+          "reason": "PDF pages 2–3 and 6 note 3 attribute ChatGPT use to Gottlieb and separate the firm’s lack of safeguards.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, tags only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "8af3b33567940acdfced95277033f91116c0077e2679d6440dc6c949014fa569",
+          "candidate_content": "Several amici represented by the Jerome N. Frank Legal Services Organization alerted the court and counsel that the briefs appeared to contain hallucinated case citations.",
+          "reason": "PDF page 3 identifies the amici through counsel and limits their qualified alert to the briefs.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, allegation_summary only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "5815267cb7fe79324c39f7fc4b363241a5faa9d5913b65a882c376f1cd179872",
+          "candidate_content": "Several amici curiae represented by the Jerome N. Frank Legal Services Organization",
+          "reason": "PDF page 3 identifies the amici through counsel and limits their qualified alert to the briefs.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, allegation_speaker only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "8a63e853deb6d5c08608541bb63d7676099f6ea2ba81d8e114864cb2c625dc14",
+          "candidate_content": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
+          "reason": "PDF page 3 identifies the amici through counsel and limits their qualified alert to the briefs.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, allegation_source only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "1ee4011195d33a80aab80b8bcabb795eff77de6b69c531d3277e3c5c32c6ba5a",
+          "candidate_content": "Connecticut Supreme Court, SC 21183 and SC 21184, July 31, 2026 order, 355 Conn. 902, 903, PDF page 3",
+          "reason": "PDF page 3 identifies the amici through counsel and limits their qualified alert to the briefs.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, allegation_locator only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "377ccbaa0d42e59537c8a054c45512594fdc99096a7041985274aaa025de53ca",
+          "candidate_content": "The court found erroneous citations in both briefs and a Rule 1.1 competence violation. It attributed the errors to negligence, not intentional deception. GLG Law shared responsibility for lacking safeguards. The court did not decide whether other rules were violated.",
+          "reason": "PDF pages 2–4 and 6–7 distinguish the combined sanctions ruling from the appeal filings, limit the linked finding to the brief issue and leave other rules undecided.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, determination_summary only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "87537954040a23ec5680ba8840be99d643d2a092f6073562315ee6b9be6a5b69",
+          "after_sha256": "eb0ec93857efae2f3adba8dbfb044bc27922dbd7b50b37158b5f784fce2c2dd6",
+          "candidate_content": "The July 31, 2026 order covered both applications and briefs. Gottlieb used ChatGPT. The amici’s alert concerned the briefs only. The court distinguished a courtesy copy of its order from a further disciplinary referral.",
+          "reason": "PDF pages 2–3 and 7 distinguish Gottlieb’s use, the two donations, personal duties, reporting and the non-referral.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, notes_on_resolution only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "4766545f8380619b8e845389da144036410eaa82c1d7358dc30ca2e8075e7997",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-063-proceeding",
+                "heard_by": [
+                  "connecticut-supreme-court"
+                ],
+                "determination_ids": [
+                  "aiel-2026-063-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-063-determination",
+                "issued_by": [
+                  "connecticut-supreme-court"
+                ],
+                "issued_date": "2026-07-31",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-063-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "PDF pages 2–4 and 6–7 distinguish the combined sanctions ruling from the appeal filings, limit the linked finding to the brief issue and leave other rules undecided.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, legal_graph only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "48f2d482170e65a397c8412e8035500e5a13de2f8dab077bd6cae261f260bc92",
+          "candidate_content": "The court ordered Gottlieb to complete six additional hours of ethics and law office management education beyond his annual twelve, including three on generative AI. Gottlieb and GLG Law must each donate $1,000 to CT Bar Institute, Inc. Within six months of issuance they must report whether they complied under both dockets through the Appellate Clerk, copying the Statewide Grievance Committee. Gottlieb must comply with reciprocal discipline obligations elsewhere. The court’s courtesy copy to the committee is not a further disciplinary referral.",
+          "reason": "PDF pages 2–3 and 7 distinguish Gottlieb’s use, the two donations, personal duties, reporting and the non-referral.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, remedy_summary only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "4dea7d82137712e43d7756b2c975804e30f6d4ebeb90b656320b32a8387623b8",
+          "after_sha256": "48f2d482170e65a397c8412e8035500e5a13de2f8dab077bd6cae261f260bc92",
+          "candidate_content": "The court ordered Gottlieb to complete six additional hours of ethics and law office management education beyond his annual twelve, including three on generative AI. Gottlieb and GLG Law must each donate $1,000 to CT Bar Institute, Inc. Within six months of issuance they must report whether they complied under both dockets through the Appellate Clerk, copying the Statewide Grievance Committee. Gottlieb must comply with reciprocal discipline obligations elsewhere. The court’s courtesy copy to the committee is not a further disciplinary referral.",
+          "reason": "PDF pages 2–3 and 7 distinguish Gottlieb’s use, the two donations, personal duties, reporting and the non-referral.",
+          "qualifications": {
+            "scope": "SC 21183 and SC 21184, reliance_or_harm only.",
+            "exceptions": "No separate tool use by GLG Law, individual amici, compliance or additional rule violation inferred.",
+            "time": "July 31, 2026 order, September 30 edition. Historical verification unchanged."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "July sanctions order and the application year only. Distinguish amici, counsel, the law firm and the two dockets.",
+        "reviewed_at": "2026-12-29T05:45:36.477Z",
+        "packet_sha256": "9aa74e76e9f4ff3fba8306f913ce994b3a7006b3cd6d69f528d893efb6343df1"
+      },
+      "unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ],
+      "record_sha256": "44550803c0f04965c745ec166d7f714612f9b19e4573cb46f1c3e82c6066f917"
     }
   }
 }
