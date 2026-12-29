@@ -1,17 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "counsel": 7,
-      "deployer": 64
+      "counsel": 8,
+      "deployer": 63
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 9,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 10,
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 20,
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 54,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 277
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 276
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 62,
-        "populated": 9,
-        "present": 9
+        "missing": 61,
+        "populated": 10,
+        "present": 10
       },
       "allegation_source": {
-        "missing": 62,
-        "populated": 9,
-        "present": 9
+        "missing": 61,
+        "populated": 10,
+        "present": 10
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 9,
-        "populated": 62,
-        "present": 62
+        "missing": 10,
+        "populated": 61,
+        "present": 61
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 9,
-        "populated": 62,
-        "present": 62
+        "missing": 10,
+        "populated": 61,
+        "present": 61
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 42,
-        "populated": 29,
-        "present": 29
+        "missing": 41,
+        "populated": 30,
+        "present": 30
       },
       "summary": {
-        "missing": 62,
-        "populated": 9,
-        "present": 9
+        "missing": 61,
+        "populated": 10,
+        "present": 10
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 37,
-        "populated": 25,
-        "present": 25
+        "missing": 36,
+        "populated": 26,
+        "present": 26
       },
       "territorial_scope": {
         "missing": 3,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 9,
-        "populated": 59,
-        "present": 59
+        "missing": 10,
+        "populated": 58,
+        "present": 58
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 42,
-        "populated": 26,
-        "present": 26
+        "missing": 41,
+        "populated": 27,
+        "present": 27
       },
       "summary": {
-        "missing": 59,
-        "populated": 9,
-        "present": 9
+        "missing": 58,
+        "populated": 10,
+        "present": 10
       },
       "verified": {
         "missing": 5,
@@ -3755,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 50,
+        "explicit_unknown": 49,
         "missing": 0,
-        "populated": 21,
+        "populated": 22,
         "present": 71
       },
       "projection_basis": {
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 42,
-        "populated": 29,
-        "present": 29
+        "missing": 41,
+        "populated": 30,
+        "present": 30
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 16,
-        "populated": 57,
-        "present": 57
+        "missing": 17,
+        "populated": 56,
+        "present": 56
       },
       "filing_date_source": {
-        "missing": 10,
-        "populated": 63,
-        "present": 63
+        "missing": 11,
+        "populated": 62,
+        "present": 62
       },
       "filing_status": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 43,
-        "populated": 30,
-        "present": 30
+        "missing": 42,
+        "populated": 31,
+        "present": 31
       },
       "territorial_scope": {
         "missing": 3,
@@ -4287,7 +4287,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-040-determination.json": {
       "remedy": {
-        "notes": "Second standalone sanctions order ($5,000); first order imposed $3,000 on Kachouroff + $3,000 on co-counsel DeMaster. Bar referral confirmed.",
+        "notes": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13).",
         "status": "sanctioned"
       }
     },
@@ -4341,7 +4341,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-049-determination.json": {
       "remedy": {
-        "notes": "$900 on Azar alone; AI tool unnamed (accessed via unnamed AI \"consultant\"); co-counsel Keiter exonerated. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
+        "notes": "Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The sanction was payable to the court clerk within 30 days after the remittitur was filed. The opinion did not identify the AI system. The March 13, 2026 modification concerned a different passage and left the judgment unchanged. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
         "status": "sanctioned"
       }
     },
@@ -4467,7 +4467,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-070-determination.json": {
       "remedy": {
-        "notes": "Order of Judge Cathy Seibel, 14 September 2026, resolving a sua sponte Rule 11 order to show cause. The forward-looking GenAI certification requirement is the distinguishing feature: it binds counsel on any future filing rather than only in this case, and the corpus holds no comparable standing disclosure remedy. The order places the conduct in the middle of a three-part hallucination taxonomy, fabricated quotations attributed to real decisions rather than wholly nonexistent cases. The denial of opposing counsel’s fee requests turns on the procedural posture, not on the gravity of the conduct.",
+        "notes": "The court ordered Higbie to pay $500 to the Clerk of Court, S.D.N.Y., within 30 days of the order and to serve the order on Stuart Tiekert and file proof of service within 14 days of the order. By December 31, 2026, he must submit verification of at least two New York CLE credits in Ethics and Professionalism on AI and its ethical use in practice. Each future filing Higbie submits in that court for which he uses GenAI in research or drafting must certify which portions it assisted, which tools he used, how he used them and how he verified the cases, quotations and legal statements he relied on.",
         "status": "sanctioned"
       }
     },
@@ -4914,13 +4914,17 @@
       "source": "https://github.com/snapsynapse/ai-incident-law/commit/fb770231c81ebeb91004a4bbdfd0f8156af25cdb"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-040-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Accurate legal authority; Fed. R. Civ. P. 11",
+      "canonical_source_conflicted": "Capital Solutions, LLC v. Konica Minolta Business Solutions USA, Inc., 695 F. Supp. 2d 1149 (D. Kan. 2010), addressed who initially determines the amount of punitive damages. It did not establish the finality of the jury’s award under the Reexamination Clause.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
-      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)"
+      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-041-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5011,7 +5015,7 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-049-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Non-existent California appellate authorities cited in opening brief; Cal. Rules of Court",
+      "canonical_source_conflicted": "As the court explained, Lilienthal addressed summary adjudication, not settlement offsets. Riverisland did not address settlements, mediation or arbitration. Leaf involved nuisance, not a contested contract. None contained the attributed language. Dell’Oca declined to resolve the offset issue and a section 877 offset was not at issue in Dillingham. The reply attributed language absent from Rudick and Milstein. Rudick concerned an appellant’s implicit concession, not a respondent’s waiver.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
@@ -5222,8 +5226,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
       "source_locator": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-071-allegation.json": {
@@ -5616,12 +5620,16 @@
       "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179"
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-colorado.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
-      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)"
+      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-connecticut.json": {
       "admission_status": "legacy-unreviewed",
@@ -6300,12 +6308,16 @@
       "source": "https://github.com/snapsynapse/ai-incident-law/commit/fb770231c81ebeb91004a4bbdfd0f8156af25cdb"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-040-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-filing-status-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
-      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)"
+      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-041-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6577,8 +6589,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
       "source_locator": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-071-determination.json": {
@@ -6998,12 +7010,16 @@
       "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
     },
     "https://aiincidentlaw.org/party/aiel-2026-040-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
-      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)"
+      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-041-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7275,8 +7291,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
       "source_locator": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-071-deployer.json": {
@@ -7721,12 +7737,16 @@
       "source": "https://github.com/snapsynapse/ai-incident-law/commit/fb770231c81ebeb91004a4bbdfd0f8156af25cdb"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-040-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-record-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
-      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)"
+      "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-041-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -7998,8 +8018,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
       "source_locator": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-071-proceeding.json": {

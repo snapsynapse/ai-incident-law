@@ -399,7 +399,10 @@ test("approved claims keep attributed allegations separate from decisions and re
     ["2025-006", "U.S. Army Corps of Engineers", /appeared to rely on AI/, "2025-10-23", /denied Huffman leave/],
     ["2026-027", "Bruce Stewart", /opening brief/, "2026-04-24", /double.*costs.*Rule 25A.*State Bar/],
     ["2026-030", "Juli Gumina and STG Divorce Law", /initial appellate brief/, "2026-04-09", /375\(b\).*366.*3,178/],
-    ["2026-052", "Pete Bansen and Mary Ann Bansen", /PLCM Group/, "2026-07-10", /30 days after.*filed.*15 days of issuance/]
+    ["2026-052", "Pete Bansen and Mary Ann Bansen", /PLCM Group/, "2026-07-10", /30 days after.*filed.*15 days of issuance/],
+    ["2026-070", "Counsel for Thomas Murphy and counsel for Charlotte Mountain",
+      /January 9, 2026.*December 26, 2025/, "2026-09-14",
+      /\$500.*30 days.*14 days.*December 31, 2026.*two New York CLE credits.*research or drafting/]
   ];
   for (const [id, speaker, subject, issued, remedy] of expected) {
     const read = async kind => JSON.parse(await readFile(
@@ -420,5 +423,36 @@ test("approved claims keep attributed allegations separate from decisions and re
     assert.equal(ruling.projection_basis, "curated-legal-graph");
     assert.ok(ruling.summary && ruling.summary !== claim.summary);
     assert.match(ruling.remedy.notes, remedy);
+  }
+});
+
+test("bounded wording corrections preserve the distinction between corrected descriptions and curated claims", async () => {
+  const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
+  for (const id of ["034", "040", "049", "071"]) {
+    const row = data.datasets.included.records.find(r => r.error_id === "AIEL-2026-" + id);
+    const claim = JSON.parse(await readFile(path.join(ROOT, "allegation", "aiel-2026-" + id + "-allegation.json"), "utf8"));
+    assert.equal(claim.text, row.error_description);
+    assert.equal(claim.summary, undefined);
+    assert.equal(claim.allegation_source, undefined);
+    if (id === "034") {
+      assert.match(claim.text, /^According to the court, Jalen R\. Harris said/);
+      assert.doesNotMatch(claim.text, /resorting to ChatGPT/);
+    } else if (id === "040") {
+      assert.equal(row.confidence_score, "medium");
+      assert.match(row.tags, /attribution-not-determined/);
+      assert.doesNotMatch(row.tags, /bar-referral|admitted-ai/);
+      assert.match(row.notes_on_resolution, /Virginia Bar and declined to do so/);
+      assert.match(row.notes_on_resolution, /\$5,000 sanction jointly and severally/);
+      assert.match(row.notes_on_resolution, /regardless of whether it was initially AI-generated or not/);
+    } else if (id === "049") {
+      assert.equal(row.error_type, "fabricated quotations and misrepresented holdings");
+      for (const field of [claim.text, row.reliance_or_harm, row.notes_on_resolution]) {
+        assert.doesNotMatch(field, /exonerat/i);
+        assert.match(field, /Keiter signed the reply brief/);
+        assert.match(field, /\$900 sanction on David Azar alone/);
+      }
+    } else {
+      assert.match(claim.text, /Judge Glickman said it was unknown whether Hall also used the tool to draft the brief\.$/);
+    }
   }
 });

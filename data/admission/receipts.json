@@ -1786,7 +1786,7 @@
     },
     "included/AIEL-2026-070": {
       "baseline_sha256": null,
-      "record_sha256": "15a46920d8968b8fb3571a7564e0513e6ff56361720611ab174eb04bdc5f4b11",
+      "record_sha256": "2884a7870269ea3e7729fd152793f2441395774bd87cd5ec0a29671e7204c033",
       "evidence": {
         "sdny-sanctions-order": {
           "path": "data/admission/raw/aiel-2026-070/tiekert-sanctions-order.txt",
@@ -1794,12 +1794,12 @@
           "sha256": "7ff6fa304daa4ac32432bcf0b7705427a8270de7bd1516bf6e27762d0c1d21c2",
           "source_role": "primary record",
           "document_id": "No. 23-CV-8714 (CS), ECF No. 100",
-          "document_title": "Tiekert v. Village of Mamaroneck, Opinion and Order",
+          "document_title": "Tiekert v. Village of Mamaroneck, Order",
           "issuing_body": "U.S. District Court, Southern District of New York",
           "document_type": "order",
           "version": "Filed 2026-09-14; RECAP copy retrieved 2026-09-22",
-          "locator": "Pages 1-2 (caption and posture), 4-14 (citation findings), 16-19 (sanctions)",
-          "excerpt": "Mr. Higbie is ordered to pay a sanction of $500 to the Court. Payment shall be",
+          "locator": "ECF 100, pages 1–2 (counsel, dates and reply objections), 3–6 (citations and Higbie’s account), 8 (fee requests), 11–15 (Rule 11), 17–18 (sanctions and fee denial).",
+          "excerpt": "counsel for Murphy and Mountain both raised issues with certain case\n\ncitations and quotations that Plaintiff’s counsel, Mr. Brian Higbie, included in Plaintiff’s\n\nOppositions.",
           "identity_excerpts": [
             "Tiekert",
             "23-cv-08714",
@@ -1904,13 +1904,13 @@
         },
         "field:error_date": {
           "before_sha256": null,
-          "after_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
-          "candidate_content": "2026",
-          "reason": "Records this source-supported unit of AIEL-2026-070 from the retained order without certifying omitted facts.",
+          "after_sha256": "774190995288b284f8625b218250730dcb728cbe5c72d68b7afdb4e29b0857e3",
+          "candidate_content": "2025-12-26",
+          "reason": "Page 2 dates both oppositions to December 26, 2025, separately from the replies and order.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-070 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "Only error_date of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
           },
           "evidence": [
             "sdny-sanctions-order"
@@ -1918,13 +1918,13 @@
         },
         "field:error_description": {
           "before_sha256": null,
-          "after_sha256": "dc2b80e2bb6d21c3711a3d93e081714fd7730e0465c9b5cf98d56c56207f47dc",
-          "candidate_content": "Responding to a sua sponte order to show cause, plaintiff’s counsel acknowledged that he relied on ChatGPT when researching and drafting his opposition papers. The court identified quotations attributed to real Second Circuit decisions that it could not locate in those decisions, together with characterizations the cited cases did not support. Counsel stated that he verified only that each case existed, was in the right jurisdiction and concerned the general subject matter, and did not verify the characterizations before citing them.",
-          "reason": "Records this source-supported unit of AIEL-2026-070 from the retained order without certifying omitted facts.",
+          "after_sha256": "75f11af24f3f6cdc4b91aa5db990ee2ae7c946142249e6bb5913b5c8c6ec9a38",
+          "candidate_content": "Brian M. Higbie filed two oppositions for Stuart Tiekert on December 26, 2025. In January 9, 2026 replies, counsel for Thomas Murphy and Charlotte Mountain challenged citations and quotations in those papers. Responding to the court’s show-cause order, Higbie acknowledged relying on ChatGPT for research and drafting. The court identified quotations missing from the cited opinions and misrepresentations of their holdings.",
+          "reason": "Pages 2–6 distinguish the filings, defense objections, judicial observations and counsel’s own account.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-070 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "Only error_description of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
           },
           "evidence": [
             "sdny-sanctions-order"
@@ -1946,13 +1946,13 @@
         },
         "field:error_title": {
           "before_sha256": null,
-          "after_sha256": "4a85135e6a705c46a107bfee4142277316d6d7e8fe9f1609b142107a0ef2ae29",
-          "candidate_content": "S.D.N.Y. sanctions counsel over ChatGPT-fabricated quotations and imposes a standing GenAI certification duty",
-          "reason": "Records this source-supported unit of AIEL-2026-070 from the retained order without certifying omitted facts.",
+          "after_sha256": "e704d0a176cd9265370f1a245afef5b2f251f98501f65d66caec68846e0c1f6b",
+          "candidate_content": "Southern District of New York sanctions Higbie for unsupported quotations and holdings and requires certification for future GenAI-assisted filings in that court",
+          "reason": "Pages 11–15 identify the citation defects. Pages 17–18 limit future certification to filings by Higbie in this court involving GenAI research or drafting.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-070 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "Only error_title of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
           },
           "evidence": [
             "sdny-sanctions-order"
@@ -2030,7 +2030,7 @@
         },
         "field:legal_graph": {
           "before_sha256": null,
-          "after_sha256": "9ec70ee9d79fda8a1d0fa32693c2a092c0d2e185b720dd7451dbf867ffe60697",
+          "after_sha256": "c28fbad7e7fc8b9804b020a05c37f9e18123ddb1586910ad8c7f21575faaeb63",
           "candidate_content": {
             "proceedings": [
               {
@@ -2041,7 +2041,8 @@
                 "determination_ids": [
                   "aiel-2026-070-determination"
                 ],
-                "procedural_stage": "trial"
+                "procedural_stage": "trial",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -2051,15 +2052,18 @@
                   "u-s-district-court-southern-district-of-new-york"
                 ],
                 "issued_date": "2026-09-14",
-                "disposition": "confirmed"
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-070-allegation"
+                ]
               }
             ]
           },
-          "reason": "Records this source-supported unit of AIEL-2026-070 from the retained order without certifying omitted facts.",
+          "reason": "Page 2 distinguishes commencement from removal. Pages 11–15 resolve the citation charge. Preserve the order date only on the Determination.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-070 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "Only legal_graph of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
           },
           "evidence": [
             "sdny-sanctions-order"
@@ -2067,13 +2071,13 @@
         },
         "field:mitigation_gap": {
           "before_sha256": null,
-          "after_sha256": "b9adb89685295fa8f193175a519e347c36a39cfec8a24b356959e31f3ea02767",
-          "candidate_content": "Counsel had previously encountered a hallucinated citation from the same tool in an unrelated matter and stopped using AI tools, then resumed after an acquaintance in the AI industry told him the fabrication problem had been fixed. His verification step confirmed only that cases existed, never that the quotations were real.",
-          "reason": "Records this source-supported unit of AIEL-2026-070 from the retained order without certifying omitted facts.",
+          "after_sha256": "0588d175e3d34007e37475d88f30f979552206ae023de23b5f948a754282fad7",
+          "candidate_content": "Higbie said he had stopped using AI research tools after ChatGPT supplied a nonexistent citation in another matter, then resumed after an acquaintance told him the problem had been fixed. He reported checking existence, jurisdiction and general subject matter, but did not independently verify the quotations or characterizations of holdings.",
+          "reason": "Page 6 distinguishes the limited checks Higbie reported from the verification he omitted.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-070 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "Only mitigation_gap of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
           },
           "evidence": [
             "sdny-sanctions-order"
@@ -2095,13 +2099,13 @@
         },
         "field:notes_on_resolution": {
           "before_sha256": null,
-          "after_sha256": "ec6bb09876a3ce4c896e0b75fce4270bbcacd5c68a834f1480d99f5fc33013e0",
-          "candidate_content": "Order of Judge Cathy Seibel, 14 September 2026, resolving a sua sponte Rule 11 order to show cause. The forward-looking GenAI certification requirement is the distinguishing feature: it binds counsel on any future filing rather than only in this case, and the corpus holds no comparable standing disclosure remedy. The order places the conduct in the middle of a three-part hallucination taxonomy, fabricated quotations attributed to real decisions rather than wholly nonexistent cases. The denial of opposing counsel’s fee requests turns on the procedural posture, not on the gravity of the conduct.",
-          "reason": "Records this source-supported unit of AIEL-2026-070 from the retained order without certifying omitted facts.",
+          "after_sha256": "4efbf841a850bedd6780bb84c459a5bac59a857086373d4afa7f9842769dd406",
+          "candidate_content": "The September 14, 2026 order resolved the court’s own Rule 11 inquiry. The court denied requests for $6,500 by counsel for Mountain and Tavolacci and $3,500 by counsel for Murphy because no defendant filed a separate Rule 11 motion. The denial did not resolve the citation charge in Higbie’s favor.",
+          "reason": "The amounts requested on page 8 were denied on procedural grounds on page 18. They are not monetary sanctions.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-070 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "Only notes_on_resolution of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
           },
           "evidence": [
             "sdny-sanctions-order"
@@ -2151,13 +2155,13 @@
         },
         "field:reliance_or_harm": {
           "before_sha256": null,
-          "after_sha256": "c5b6f3facbcab0fa3d7611d0aed13b4ae6de0b7c5400fa9b3d48914eab533359",
-          "candidate_content": "The fabricated quotations reached opposition papers on motions to dismiss. The court found a Rule 11 violation and ordered counsel personally to pay $500 to the Clerk of Court, complete at least two New York CLE credits in Ethics and Professionalism on AI, serve the order on his client, and include a certification on any future filing in which he used GenAI describing which portions it assisted, which tools were used and how he confirmed the output. Defendants’ requests for $6,500 and $3,500 in fees were denied because no party had moved under Rule 11, so a sua sponte sanction could only run to the court.",
-          "reason": "Records this source-supported unit of AIEL-2026-070 from the retained order without certifying omitted facts.",
+          "after_sha256": "0b3a332e0bb22a6119f6223af3ebed55574d9c5b4f64ccd669666a2298990fbe",
+          "candidate_content": "The defects reached both oppositions. The court sanctioned Higbie personally for violating Rule 11 and separately denied the defense fee requests.",
+          "reason": "Pages 11–12 and 17–18 distinguish the violation, sanction and separate denial of fees.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-070 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "Only reliance_or_harm of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
           },
           "evidence": [
             "sdny-sanctions-order"
@@ -2204,24 +2208,122 @@
           "evidence": [
             "sdny-sanctions-order"
           ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "The appearance on page 1 identifies Higbie as counsel for the plaintiff.",
+          "qualifications": {
+            "scope": "Only counsel_role of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
+          },
+          "evidence": [
+            "sdny-sanctions-order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "2e1ad438d2ecba339a5265b02971033f99d28cc0f1f56904a3dd53d53129f4d8",
+          "candidate_content": "Counsel for Thomas Murphy and counsel for Charlotte Mountain",
+          "reason": "Page 2 reports both defense objections in the January 9 replies to the December 26 oppositions. The order is the source for this attribution, not an independent inspection of the replies.",
+          "qualifications": {
+            "scope": "Only allegation_speaker of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
+          },
+          "evidence": [
+            "sdny-sanctions-order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "66b260d216e2561a1d9c5c548a70755b72283d999530b9a5c1e5e560e0242b21",
+          "candidate_content": "In their January 9, 2026 replies, counsel for Murphy and Mountain challenged quotations missing from the cited opinions and misrepresentations of holdings in Higbie’s December 26, 2025 oppositions.",
+          "reason": "Page 2 reports both defense objections in the January 9 replies to the December 26 oppositions. The order is the source for this attribution, not an independent inspection of the replies.",
+          "qualifications": {
+            "scope": "Only allegation_summary of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
+          },
+          "evidence": [
+            "sdny-sanctions-order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "0896b49628a88b81cbd883125627de31397622db7bbdfd607f1dd35a23938864",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
+          "reason": "Page 2 reports both defense objections in the January 9 replies to the December 26 oppositions. The order is the source for this attribution, not an independent inspection of the replies.",
+          "qualifications": {
+            "scope": "Only allegation_source of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
+          },
+          "evidence": [
+            "sdny-sanctions-order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "b52c6922c566c2d12bcbe51b967bd095d740cb1d15e3f08c4cce71d575fdf475",
+          "candidate_content": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS), ECF 100, September 14, 2026, page 2, reporting ECF 82 at 6–8 and ECF 84 at 4–7",
+          "reason": "Page 2 reports both defense objections in the January 9 replies to the December 26 oppositions. The order is the source for this attribution, not an independent inspection of the replies.",
+          "qualifications": {
+            "scope": "Only allegation_locator of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
+          },
+          "evidence": [
+            "sdny-sanctions-order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "5056c25d7df054720529ef60b5aa351d726c4e3831589193668b747ba964663c",
+          "candidate_content": "The court found that Higbie violated Rule 11 by presenting nonexistent quotations and misrepresenting what cited opinions said without a reasonable inquiry. The court found bad faith, considering his conduct after the replies alerted him to the defects.",
+          "reason": "Pages 11–15 identify the Rule 11 violation and the basis for finding bad faith, separately from the fee requests.",
+          "qualifications": {
+            "scope": "Only determination_summary of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
+          },
+          "evidence": [
+            "sdny-sanctions-order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "ba3ff14dc86f1010e7ee3a433438c3fc5957d3da39660967129bcce6f1ade46a",
+          "candidate_content": "The court ordered Higbie to pay $500 to the Clerk of Court, S.D.N.Y., within 30 days of the order and to serve the order on Stuart Tiekert and file proof of service within 14 days of the order. By December 31, 2026, he must submit verification of at least two New York CLE credits in Ethics and Professionalism on AI and its ethical use in practice. Each future filing Higbie submits in that court for which he uses GenAI in research or drafting must certify which portions it assisted, which tools he used, how he used them and how he verified the cases, quotations and legal statements he relied on.",
+          "reason": "Pages 17–18 distinguish the payee, each clock, the verification requirement and the scope and content of future certification.",
+          "qualifications": {
+            "scope": "Only remedy_summary of AIEL-2026-070 within the retained order.",
+            "exceptions": "No separate merits ruling, fee award or later compliance inferred.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
+          },
+          "evidence": [
+            "sdny-sanctions-order"
+          ]
         }
       },
       "unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ],
       "review": {
-        "actor": "claude:find-new-cases-sweep-2026-09-22",
+        "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Complete source-consistency review of the new included record AIEL-2026-070 against the retained primary order named in this packet. No human approval is asserted and no Verified freshness is renewed.",
-        "reviewed_at": "2026-09-22T20:47:55.582Z",
-        "packet_sha256": "f1df52aa8b4904443858ea58745aecd50b691c7df5d459595c40226a064fa0cf"
+        "scope": "Dated opposition objections, counsel role, verification scope, Rule 11 findings, ordered relief and fee denial. Prior units retained from packet f1df52aa8b4904443858ea58745aecd50b691c7df5d459595c40226a064fa0cf. No human verification asserted.",
+        "reviewed_at": "2026-12-29T05:16:09.815Z",
+        "packet_sha256": "eadf8a3e821b34df127f9b9cb25b5501ec35ac0e9d6386f6d18cd2516a8b399e"
       }
     },
     "included/AIEL-2026-071": {
       "baseline_sha256": null,
-      "record_sha256": "7f9d7668bdd18c0191940cf48148d3ca3d1d0c96288988da796b0306466c1a80",
+      "record_sha256": "aa24e248de9910b87a27ce8d1a56233eb3cce08b6f1a24d55c7d39f32ac2684b",
       "evidence": {
         "dcca-order": {
           "path": "data/admission/raw/aiel-2026-071/dcca-order.txt",
@@ -2233,14 +2335,14 @@
           "issuing_body": "District of Columbia Court of Appeals",
           "document_type": "order",
           "version": "Issued 2026-09-03; official copy retrieved 2026-09-22",
-          "locator": "Pages 1-2 (per curiam order, show-cause posture), footnote 2 (the four nonexistent cases), disposition and referral paragraphs",
-          "excerpt": "about the misuse of artificial intelligence (AI) and its consequences for attorneys,",
+          "locator": "Pages 1-2 (per curiam order, show-cause posture), footnote 2 (the four nonexistent cases), disposition and referral paragraphs, PDF page 2 (research and unverified citations) and PDF page 19, printed page 18 (Glickman concurrence, drafting unknown)",
+          "excerpt": "We do not know in this case whether Ms. Hall relied on Google not only to\nfind case citations, but to draft her brief.",
           "identity_excerpts": [
             "Deutsche Bank",
             "24-CV-1099",
             "Loishirl W. Hall"
           ],
-          "ai_attribution_excerpt": "used Google’s generative artificial",
+          "ai_attribution_excerpt": "used Google’s generative artificial\nintelligence search tool to assist in locating case authority” and did not verify the\nexistence or accuracy of those citations before filing the brief.",
           "acquisition": "primary_retrieval",
           "retrieval": {
             "http_status": 200,
@@ -2353,13 +2455,13 @@
         },
         "field:error_description": {
           "before_sha256": null,
-          "after_sha256": "44091a124a1933698ad8e88534c799bd292f15f03b12e9d18273b5d83cbaea32",
-          "candidate_content": "Ordered to show cause why its brief should not be stricken for citing nonexistent cases, appellee’s counsel responded that she had used Google’s generative artificial intelligence search tool to assist in locating case authority and did not verify the existence or accuracy of the citations before filing. The court found four cited decisions do not exist and declined to reproduce the fabricated citations in its own opinion. The order records that counsel relied on the tool not only to find citations but to draft the brief.",
-          "reason": "Records this source-supported unit of AIEL-2026-071 from the retained order without certifying omitted facts.",
+          "after_sha256": "bdc41da2f3b4ae8763e07d04bfb03068125f622d8eb08b7a7226965c0d847b28",
+          "candidate_content": "Ordered to show cause why its brief should not be stricken for citing nonexistent cases, appellee’s counsel responded that she had used Google’s generative artificial intelligence search tool to assist in locating case authority and did not verify the existence or accuracy of the citations before filing. The court found four cited decisions do not exist and declined to reproduce the fabricated citations in its own opinion. In his concurrence, Judge Glickman said it was unknown whether Hall also used the tool to draft the brief.",
+          "reason": "The per curiam order at PDF page 2 reports use for research and no verification. Judge Glickman’s concurrence at PDF page 19 expressly leaves drafting use unknown. Only the last sentence changes.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-071 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "Only error_description of AIEL-2026-071 within the retained order.",
+            "exceptions": "No inference of drafting use or new claim mapping.",
+            "time": "Retained September 2026 order within the September 30 edition. No verification date renewed."
           },
           "evidence": [
             "dcca-order"
@@ -2660,12 +2762,12 @@
         "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
       ],
       "review": {
-        "actor": "claude:find-new-cases-sweep-2026-09-22",
+        "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Complete source-consistency review of the new included record AIEL-2026-071 against the retained primary order named in this packet. No human approval is asserted and no Verified freshness is renewed.",
-        "reviewed_at": "2026-09-22T20:47:55.584Z",
-        "packet_sha256": "ce454439abad232c2a5519949b2fc75426ba1a88bf24a79005240d892eb949ef"
+        "scope": "Last sentence of error_description only. Separate Allegation migration remains open. Prior units retained from packet ce454439abad232c2a5519949b2fc75426ba1a88bf24a79005240d892eb949ef. No human verification asserted.",
+        "reviewed_at": "2026-12-29T05:16:09.817Z",
+        "packet_sha256": "f67c280bad9e8f67d3fe9cef51e921064211cb58b9d1f883ebea4e83752b1e6b"
       }
     },
     "included/AIEL-2026-072": {
@@ -6265,6 +6367,34 @@
             "path": "data/admission/raw/aiel-2026-034/gentry-merits-order.pdf",
             "sha256": "c9015a59920df1e93813ef354c1afd21ea76c9c514b07c6a2c363caf29629df8"
           }
+        },
+        "gentry-25": {
+          "document_id": "2:25-cv-01260-CJB-EJD, ECF 25",
+          "document_title": "Gentry v. Thompson et al., sanctions order",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Eastern District of Louisiana",
+          "source_role": "primary record",
+          "version": "March 20, 2026 filed copy via RECAP, retrieved December 29, 2026",
+          "locator": "Page 1 identifies counsel and the citation count. Page 4 reports Harris’s hearing account. Pages 6–7 address sanctions.",
+          "excerpt": "Harris began by searching for relevant cases on Westlaw",
+          "identity_excerpts": [
+            "2:25-cv-01260-CJB-EJD",
+            "Document 25",
+            "DANIEL GENTRY"
+          ],
+          "ai_attribution_excerpt": "eventually resorted to ChatGPT. Mr. Harris took full responsibility",
+          "acquisition": "primary_retrieval",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+          "path": "data/admission/raw/aiel-2026-034/034.txt",
+          "sha256": "c1a34e4af7ba587e7420ff9eec0bdab93d920cc78ccd0131271a0a1519b5ab4b",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:57Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-034/034.pdf",
+            "original_sha256": "4c90e4dae7bfa07c14dffe627a3ad585cd6d8f4c3c361fc9e360931aa3826c1f"
+          }
         }
       },
       "units": {
@@ -6295,9 +6425,23 @@
           "evidence": [
             "gentry-merits-order"
           ]
+        },
+        "field:error_description": {
+          "before_sha256": "db760062539ad098f048b1a0e0ba00d3fb5a18c3b12db76f43f1a099c6d220a0",
+          "after_sha256": "3475b83d42a610da29f5064321cf017eb3f304fb1950846c1c6054da629bf161",
+          "candidate_content": "According to the court, Jalen R. Harris said he first searched Westlaw for relevant cases, then used ChatGPT and cited nine nonexistent cases in the brief without checking them. The court imposed $250 on Harris and $1,000 on supervising attorney James Roquemore under Rule 11, and formally admonished co-counsel Corwin St. Raymond. Harris took full responsibility and acknowledged he never read the fabricated cases.",
+          "reason": "Page 4 recounts the hearing in the court’s own words. Attribute the paraphrase to the court and preserve the subsequent sanctions sentences.",
+          "qualifications": {
+            "scope": "AIEL-2026-034 error_description only, 2:25-cv-01260-CJB-EJD, ECF 25.",
+            "exceptions": "The hearing account is the court’s paraphrase. The merits order is separate.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "gentry-25"
+          ]
         }
       },
-      "record_sha256": "176e7f9b92c8274fd79edef37c3591550197aedc26a76ce7554200639a2360b6",
+      "record_sha256": "92380103f12086f113228207ac4afd3931ea62b4f7ec7b62fedf254c891eefe6",
       "unresolved": [
         "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
       ],
@@ -6305,9 +6449,9 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "The newly retained record supports only the specific changes in this receipt.",
-        "reviewed_at": "2026-11-22T02:31:10.001Z",
-        "packet_sha256": "80b7a6c6bd01f9d30a7cf9d97b43cfffbd02d58faa3bda37e7aeaf53bff87d8e"
+        "scope": "ECF 25 supports the first-sentence paraphrase only. The two previously accepted ECF 58 field bindings are retained unchanged.",
+        "reviewed_at": "2026-12-29T05:16:21Z",
+        "packet_sha256": "13dff4e85642ae2e38d961f4433c5aab6f3eeffbfdc45279e18acd9ce121829e"
       }
     },
     "included/AIEL-2026-042": {
@@ -6803,20 +6947,77 @@
             "path": "data/admission/raw/aiel-2026-049/efd-petition-conference.pdf",
             "sha256": "600a6c75faaa72321b5260918f34af713b50814c402efcb1495d845901498d65"
           }
+        },
+        "b329314": {
+          "path": "data/admission/raw/aiel-2026-049/b329314.txt",
+          "sha256": "c2e2171787dd80b9ed6534820deb3a132d9a0d67756d31bdff9be9c701e25223",
+          "official_url": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
+          "document_id": "B329314",
+          "document_title": "EFD USA, Inc. v. Band Pro Film and Digital, Inc.",
+          "issuing_body": "California Court of Appeal, Second Appellate District, Division Three",
+          "source_role": "primary record",
+          "document_type": "opinion and order",
+          "version": "Unpublished opinion filed February 18, 2026. Section I and disposition unaffected by the March 13 modification.",
+          "locator": "Page 1 (caption), Discussion I, pages 8–14, including notes 5–7 (authorities, accounts, signature, safeguards and sanction), and page 31 (disposition).",
+          "excerpt": "This quotation does not appear in Lilienthal.",
+          "ai_attribution_excerpt": "Azar asked an artificial intelligence (AI)",
+          "identity_excerpts": [
+            "B329314",
+            "EFD USA, INC.",
+            "BAND PRO FILM AND DIGITAL"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:49.804Z",
+            "content_type": "application/pdf",
+            "final_url": "https://www4.courts.ca.gov/opinions/nonpub/B329314.PDF",
+            "original_path": "data/admission/raw/aiel-2026-049/b329314.pdf",
+            "original_sha256": "cb312c0ed6071349cf85cce190ec12fcf40f7a07eb45358aae4932d1b5c3f0af"
+          }
+        },
+        "b329314m": {
+          "path": "data/admission/raw/aiel-2026-049/b329314m.txt",
+          "sha256": "ce65d07441905b8b847f91a28e34d34aeef8ed319cb6dfe542b4c238bfa370c7",
+          "official_url": "https://courts.ca.gov/opinions/nonpub/B329314M.PDF",
+          "document_id": "B329314",
+          "document_title": "EFD USA, Inc. v. Band Pro Film and Digital, Inc.",
+          "issuing_body": "California Court of Appeal, Second Appellate District, Division Three",
+          "source_role": "primary record",
+          "document_type": "order",
+          "version": "March 13, 2026 modification and denial of rehearing.",
+          "locator": "Pages 1–2. Replaces the first full paragraph on page 29 concerning exhibits 603a and 603b. The citation discussion remains unchanged.",
+          "excerpt": "Order modifying opinion; no change in judgment.",
+          "identity_excerpts": [
+            "B329314",
+            "EFD USA, INC.",
+            "Filed 3/13/26"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:15:04.120Z",
+            "content_type": "application/pdf",
+            "final_url": "https://www4.courts.ca.gov/opinions/nonpub/B329314M.PDF",
+            "original_path": "data/admission/raw/aiel-2026-049/b329314m.pdf",
+            "original_sha256": "6b9ceb1595fbc2ea89e8fda59780e6dd6aa19be80446341b3434a41feb5d2da2"
+          }
         }
       },
       "units": {
         "field:notes_on_resolution": {
           "before_sha256": "05110948839c5b75b0758795aa94d6af075c9afabcd8cf55c575c32235d6d796",
-          "after_sha256": "259bf16ecb02620183ea75318a60fbedc2918f579cccde3a8807fd7f097f85cc",
-          "candidate_content": "$900 on Azar alone; AI tool unnamed (accessed via unnamed AI \"consultant\"); co-counsel Keiter exonerated. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
-          "reason": "Describe the specific procedural event and its limits.",
+          "after_sha256": "76dc086f02e4aaa905f7964a8c5a8716a37b8a99f1c21ab7b63503071828e8b4",
+          "candidate_content": "Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The sanction was payable to the court clerk within 30 days after the remittitur was filed. The opinion did not identify the AI system. The March 13, 2026 modification concerned a different passage and left the judgment unchanged. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
+          "reason": "Bind the sanction and its trigger to the opinion, the amendment to the modification order and only the denial of review to the conference list.",
           "qualifications": {
-            "scope": "Describe the specific procedural event and its limits.",
-            "exceptions": "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified.",
-            "time": "Petition conference June 10, 2026."
+            "scope": "B329314, section I and footnotes 5–7, with the operative sanction on pages 14 and 31. The petition is separate.",
+            "exceptions": "No finding of exoneration, completed initial verification or payment is inferred.",
+            "time": "February 18 opinion as modified March 13, 2026. June 10 petition disposition."
           },
           "evidence": [
+            "b329314",
+            "b329314m",
             "efd-petition-conference"
           ]
         },
@@ -6833,9 +7034,114 @@
           "evidence": [
             "efd-petition-conference"
           ]
+        },
+        "field:error_title": {
+          "before_sha256": "0ab31e59a0b2b490a264bc0447669388463d1bc4e0426c04f69f14fae6d1cc06",
+          "after_sha256": "0a6e455cd96be1792ff3c611752bd7e4c34ae72999eb34dbf6ff183e9bed67bc",
+          "candidate_content": "California Court of Appeal sanctions David Azar $900 over fabricated quotations and misrepresented holdings in AI-assisted briefing",
+          "reason": "Name the sanctioned attorney and the actual defects identified in section I.",
+          "qualifications": {
+            "scope": "B329314, section I and footnotes 5–7, with the operative sanction on pages 14 and 31. The March amendment concerns page 29 only.",
+            "exceptions": "No finding of exoneration, completed initial verification or payment is inferred.",
+            "time": "February 18 opinion as modified March 13, 2026."
+          },
+          "evidence": [
+            "b329314",
+            "b329314m"
+          ]
+        },
+        "field:error_type": {
+          "before_sha256": "0052a5cede7604b8aaf1af91eed32d8c8dda9ae7b5a60cda138b404de9a7d649",
+          "after_sha256": "0f6552223ac23d157348c7924bd6c6b42707736511c2c22088fffe9cfa853b90",
+          "candidate_content": "fabricated quotations and misrepresented holdings",
+          "reason": "Distinguish invented quotations and misrepresented holdings from nonexistent decisions.",
+          "qualifications": {
+            "scope": "B329314, section I and footnotes 5–7, with the operative sanction on pages 14 and 31. The March amendment concerns page 29 only.",
+            "exceptions": "No finding of exoneration, completed initial verification or payment is inferred.",
+            "time": "February 18 opinion as modified March 13, 2026."
+          },
+          "evidence": [
+            "b329314",
+            "b329314m"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "e1195ea36ab07017a232f33539d0b6dc7c37dc95b13139e7ff828626969dceeb",
+          "after_sha256": "b80efdce4e31e4b1b1343ac02d3400c3221f9a3add04505c95d725aed5f9c38d",
+          "candidate_content": "David Azar signed EFD’s opening brief. He reported asking a consultant to prepare an AI-assisted draft. The consultant warned him to check the citations. Azar said he asked a paralegal to check them before an AI system shortened the brief. The court found no indication that Azar checked for citation changes afterward. Azar attributed the opening brief errors to the shortening step. He separately reported asking an appellate specialist to check the reply after AI shortening. The court identified fabricated quotations attributed to real decisions in both briefs and misrepresentations of what the authorities decided. It attributed the errors primarily to Azar’s inadequate safeguards against AI hallucinations. Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone.",
+          "reason": "Separate Azar’s account, the court’s safeguard finding, Keiter’s account and the personal sanction.",
+          "qualifications": {
+            "scope": "B329314, section I and footnotes 5–7, with the operative sanction on pages 14 and 31. The March amendment concerns page 29 only.",
+            "exceptions": "No finding of exoneration, completed initial verification or payment is inferred.",
+            "time": "February 18 opinion as modified March 13, 2026."
+          },
+          "evidence": [
+            "b329314",
+            "b329314m"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "9c8f42c47cabbc334eea423ba6a5e79706f431b8064fcfd3b0a3ff1262f1b8db",
+          "after_sha256": "f6ef240870bf71d22821b43855dcfab160206c1ae2add772eae402ab58efc12c",
+          "candidate_content": "As the court explained, Lilienthal addressed summary adjudication, not settlement offsets. Riverisland did not address settlements, mediation or arbitration. Leaf involved nuisance, not a contested contract. None contained the attributed language. Dell’Oca declined to resolve the offset issue and a section 877 offset was not at issue in Dillingham. The reply attributed language absent from Rudick and Milstein. Rudick concerned an appellant’s implicit concession, not a respondent’s waiver.",
+          "reason": "Identify the actual issues and missing language in the authorities discussed on pages 8–11 and in notes 5–7.",
+          "qualifications": {
+            "scope": "B329314, section I and footnotes 5–7, with the operative sanction on pages 14 and 31. The March amendment concerns page 29 only.",
+            "exceptions": "No finding of exoneration, completed initial verification or payment is inferred.",
+            "time": "February 18 opinion as modified March 13, 2026."
+          },
+          "evidence": [
+            "b329314",
+            "b329314m"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "3c31a1211b861d9fb83813a5a4d1ef17d429ec955144493ebdce51680c6c44f3",
+          "after_sha256": "e51d2ec9a31012fd4cbcd136b3255fe693b6bf41b819826c2114a91c1710d7b3",
+          "candidate_content": "Azar reported asking a paralegal to check the opening brief citations after the consultant warned him to verify them. The court found no indication of renewed verification after AI shortening. The initial request does not establish completion. Azar separately reported requesting a check after shortening the reply, which still contained fabricated quotations.",
+          "reason": "Distinguish the warning, the requested initial check, the lack of evidence of a renewed check and the separate reply.",
+          "qualifications": {
+            "scope": "B329314, section I and footnotes 5–7, with the operative sanction on pages 14 and 31. The March amendment concerns page 29 only.",
+            "exceptions": "No finding of exoneration, completed initial verification or payment is inferred.",
+            "time": "February 18 opinion as modified March 13, 2026."
+          },
+          "evidence": [
+            "b329314",
+            "b329314m"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "7222871b53966e6033789d9ec35a63268c128c4d620bf2281ef3e123161a5634",
+          "after_sha256": "6e127c6660d1e3f644b5edb1543e57e7b458a5bd6a3536c766a2c1730a8b36b9",
+          "candidate_content": "The court spent time trying to locate the purported quotations. Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The court separately affirmed the judgments and the order denying a new trial.",
+          "reason": "Separate the court’s wasted effort, the personal sanction and the underlying appeal.",
+          "qualifications": {
+            "scope": "B329314, section I and footnotes 5–7, with the operative sanction on pages 14 and 31. The March amendment concerns page 29 only.",
+            "exceptions": "No finding of exoneration, completed initial verification or payment is inferred.",
+            "time": "February 18 opinion as modified March 13, 2026."
+          },
+          "evidence": [
+            "b329314",
+            "b329314m"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "b4e77c625e07e1480217893213b5b52a3330a221027528d851582a34fe5b7e1f",
+          "after_sha256": "039b4fd5d10baade578b06059448158b49fcf43934e6c4cde3c14a18867965e9",
+          "candidate_content": "fabricated-quotations; misrepresented-holdings; attorney-discipline; court-finding; unnamed-ai; ai-consultant; appellate; legal-services",
+          "reason": "Replace the citation tag with both documented defects and retain other tags.",
+          "qualifications": {
+            "scope": "B329314, section I and footnotes 5–7, with the operative sanction on pages 14 and 31. The March amendment concerns page 29 only.",
+            "exceptions": "No finding of exoneration, completed initial verification or payment is inferred.",
+            "time": "February 18 opinion as modified March 13, 2026."
+          },
+          "evidence": [
+            "b329314",
+            "b329314m"
+          ]
         }
       },
-      "record_sha256": "a87cf8793367c783122c07e64ec7ec5f95940f9578636dd381b7322a5dbf2ad7",
+      "record_sha256": "01959699a0d84a920ae6bc16d2f51225665aca447d692b0ceb5ef16e1688cd85",
       "unresolved": [
         "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified."
       ],
@@ -6843,9 +7149,9 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "The newly retained record supports only the specific changes in this receipt.",
-        "reviewed_at": "2026-11-22T02:31:10.002Z",
-        "packet_sha256": "d9d60d06ffd71665e43ea42edf880a924d683c7889b7b3ec1c6135af29bd9787"
+        "scope": "B329314 opinion, modification and earlier S295965 petition receipt. Approved verification chronology, error classification and co-counsel characterization only. No new Allegation mapping or verification date.",
+        "reviewed_at": "2026-12-29T05:15:58.891Z",
+        "packet_sha256": "1b33e796e592e32f781875953a6fd4b1c9be204c6c9472c58363b166dcf51226"
       }
     },
     "included/AIEL-2024-003": {
@@ -8388,6 +8694,194 @@
         "scope": "A174647 citation claim, counsel role, opening brief, verification, correction timing, appellate outcome and remedies. No verification date renewed.",
         "reviewed_at": "2026-12-29T05:07:55Z",
         "packet_sha256": "46198b119faa5e02cdee0a25f86ff9957c14867638b2ffd4f3289104b3a6a126"
+      }
+    },
+    "included/AIEL-2026-040": {
+      "baseline_sha256": "7d194b01a54fc0ef873c9b6dde8eb73de3b5edff6b7d150729c52fbfc03867ea",
+      "evidence": {
+        "coomer-424": {
+          "document_id": "1:22-cv-01129-NYW-SBP, Document 424",
+          "document_title": "Coomer v. Lindell et al., second sanctions order",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, District of Colorado",
+          "source_role": "primary record",
+          "version": "May 7, 2026 filed copy via RECAP, retrieved December 29, 2026",
+          "locator": "Page 2, earlier drafting admission. Page 4, prior sanctions. Pages 4–5 and 9–11, Document 404 and Capital Solutions. Page 13, reasonable review and proposed referral. Pages 15–17, referral declined, cumulative amount and operative terms.",
+          "excerpt": "jointly and severally, in the amount of $5,000",
+          "identity_excerpts": [
+            "1:22-cv-01129-NYW-SBP",
+            "Document 424",
+            "ERIC COOMER"
+          ],
+          "ai_attribution_excerpt": "regardless of whether it was initially AI-generated or not",
+          "acquisition": "primary_retrieval",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+          "path": "data/admission/raw/aiel-2026-040/040.txt",
+          "sha256": "252d64e9fd6037edf4fe9adacf5633a4e35d834744a2e02b5b9cfa35d7d801c3",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:57Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-040/040.pdf",
+            "original_sha256": "b1215695f245157df26040f980a419ad5b2d104e126fba742eb3c203d310d405"
+          }
+        }
+      },
+      "units": {
+        "field:error_title": {
+          "before_sha256": "435f4f5042300eabc4569c6594f9c38d04ce6ae4c8c220a46fd5e5cbf58f3a77",
+          "after_sha256": "07d50753afadec9d99ddba3137a1570ddfe9e3b4b2070d76ecfc2f778a74437f",
+          "candidate_content": "D. Colorado sanctions Kachouroff and his firm $5,000 jointly and severally for misattributing a decision and misstating its holding",
+          "reason": "Pages 4–5 and 16–17 identify a real decision, two defects and a single joint and several sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 error_title only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "9dadca3c289dac715d2d9af4644b23bed5d5d92cb681f93600912a86cdf3b7ae",
+          "after_sha256": "c8f2820bed508f8d9b382a8f478e995b738506e5b85769ad51428f64270f096b",
+          "candidate_content": "Unspecified AI (raised in the record; attribution not determined)",
+          "reason": "Pages 2, 9 and 13 distinguish the earlier admission from the later response whose authorship process remains uncertain.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 ai_system_name only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        },
+        "field:error_type": {
+          "before_sha256": "0052a5cede7604b8aaf1af91eed32d8c8dda9ae7b5a60cda138b404de9a7d649",
+          "after_sha256": "989c3ac70b9e2c0d2a55f3f63917e65efd82e49211a21a28b658b61b60fce802",
+          "candidate_content": "Misattributed authority and misrepresented holding",
+          "reason": "Pages 5 and 10–11 distinguish court attribution from the misstated holding of a real case.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 error_type only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "bf06a75fbd3d6d587a1377fa0f63f105102dd028ef4b03999fc9f4843115ebed",
+          "after_sha256": "01df123ac7116d09112ce9c2cbd62c08306a0df7f87d85de926f7f7bcd8bf0c8",
+          "candidate_content": "Christopher Kachouroff admitted using AI to draft an earlier brief. A later response (Document 404) attributed Capital Solutions, a district court decision, to the Tenth Circuit and misstated its holding on punitive damages. The court questioned Kachouroff’s account but did not determine whether AI contributed to the later error. It imposed a single $5,000 sanction jointly and severally on Kachouroff and McSweeney Cynkar & Kachouroff PLLC.",
+          "reason": "Pages 2, 4–5, 9–11, 13 and 16–17 separate the two filings, account of AI use, actual error and sanctioned parties.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 error_description only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "6443c33ce55942ab22cf0086047c93823fd50a67d30a8758ab2200fb9ac39a71",
+          "after_sha256": "d3f9f5442376a4204f99414d9169f1cd83772b951f421293c24bbf7eabf1e154",
+          "candidate_content": "Capital Solutions, LLC v. Konica Minolta Business Solutions USA, Inc., 695 F. Supp. 2d 1149 (D. Kan. 2010), addressed who initially determines the amount of punitive damages. It did not establish the finality of the jury’s award under the Reexamination Clause.",
+          "reason": "Pages 5 and 10–11 identify the district court decision and the question it addressed.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 canonical_source_conflicted only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "40877f1fa3ff371d0e6214d7c03405f173de1c0233ee6e95dbb1304dbe75ef02",
+          "after_sha256": "7ff8b4691d5c56b82cd1501ca597bfc253bb6031382ec97a3dd8b77c992cc631",
+          "candidate_content": "Kachouroff failed to verify the court that issued Capital Solutions and whether the decision supported the claimed finality of the jury’s punitive damages award.",
+          "reason": "Pages 5 and 13 identify the uncorrected attribution and misstatement as verification failures independently of AI use.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 mitigation_gap only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "e9fefdfbab520c09ca99f71a30dab38f7622cee703493d966475b9220ab28d90",
+          "after_sha256": "b90a96005f5a0a81f7cce045d9c4f61590b1b329d6b40a1b43bd00e0649b2675",
+          "candidate_content": "The misattribution of Capital Solutions to the Tenth Circuit and misstatement of its holding led to one $5,000 Rule 11 sanction against Kachouroff and McSweeney Cynkar & Kachouroff PLLC, jointly and severally.",
+          "reason": "Pages 4–5 and 15–17 identify the triggering errors, the two obligors and the single monetary award. No referral is imposed.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 reliance_or_harm only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        },
+        "field:confidence_score": {
+          "before_sha256": "b57c4299afe3cda154124bdb96ceaf618a9d8d9cd8d2c8f6580ff26faa5fe5ca",
+          "after_sha256": "60d4c90eee5e731df8d3ef2891de541d2e755ff8ee9db358e26bdec49f6e0db9",
+          "candidate_content": "medium",
+          "reason": "Page 13 leaves causation unresolved. The undetermined-attribution rule caps confidence at medium.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 confidence_score only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "81032df5f9c8e10b103cc84eda8b708ba5e7e62586629d0a1a59ede271f6ddd1",
+          "after_sha256": "c5a30aee3ca8acb33d4d6002a397c9906a790cbaf7522b55d300f5686969591f",
+          "candidate_content": "misattributed-authority; misrepresented-holdings; attorney-discipline; attribution-not-determined; unnamed-ai; repeat-offense; legal-services",
+          "reason": "Pages 4–5, 13 and 15 distinguish a misattributed real authority, unresolved cause and declined referral.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 tags only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "1b1294cc5e14b8efeab524f51551da78350060e024f02321d35a9350e7918b9f",
+          "after_sha256": "de7543d88f8d1fb277da0c71c7fa7af33b966744ec5a1f403c79e96e56a5d15b",
+          "candidate_content": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13).",
+          "reason": "Pages 4, 13 and 15–17 distinguish the prior amounts, proposed and declined Virginia referral, cumulative figure and operative joint sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 notes_on_resolution only, 1:22-cv-01129-NYW-SBP, Document 424.",
+            "exceptions": "The earlier admission does not establish later AI use. Neither payment nor separate disciplinary action is inferred.",
+            "time": "September 30, 2026 edition boundary. Historical verification dates unchanged."
+          },
+          "evidence": [
+            "coomer-424"
+          ]
+        }
+      },
+      "unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ],
+      "record_sha256": "533d7c75556c12cdd125c2ecb94707b6df496acfde1c170cd8f75e68eb2825f8",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Document 424 supports bounded referral, monetary scope and later citation attribution corrections. The earlier and later responses are distinct.",
+        "reviewed_at": "2026-12-29T05:16:21Z",
+        "packet_sha256": "11fabcdbcea2e697eba5ee2782812589b2561c8955aaf369cfad61f806cc66f6"
       }
     }
   }

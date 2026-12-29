@@ -123,7 +123,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const replayReceipts = structuredClone(receipts);
   const corrections = [
     "AIEL-2024-003", "AIEL-2026-042", "AIEL-2026-072", "AIEL-2026-073",
-    "AIEL-2024-001", "AIEL-2025-006", "AIEL-2026-027", "AIEL-2026-030", "AIEL-2026-052"
+    "AIEL-2024-001", "AIEL-2025-006", "AIEL-2026-027", "AIEL-2026-030", "AIEL-2026-052",
+    "AIEL-2026-034", "AIEL-2026-040", "AIEL-2026-049", "AIEL-2026-070", "AIEL-2026-071"
   ];
   for (const id of corrections) {
     const key = "included/" + id;
@@ -179,6 +180,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const acceptedBases = [
     // Final four-record pilot merged in f1a7cfe.
     "290258a68438b48b05131deefc1c0c8bd3121d1d4b5641478be4c91bdd67f594",
+    // Five approved claim corrections at 0d463c2.
+    "85728df02360623c9e8d19be338786edf91bd8799cb1aeacaa5a7f421531b70a",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)

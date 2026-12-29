@@ -158,3 +158,15 @@ test("Torres Campos search shows affirmance and keeps the AI qualification", () 
   assert.match(card, /payment, State Bar reporting and any later discipline were not verified/);
   assert.doesNotMatch(card + element("tableView").innerHTML, /reversed|AI-hallucinated|admitted-ai|referral confirmed/i);
 });
+
+test("curated remedy and speaker searches return the supporting text on the case card", () => {
+  const { element } = browser();
+  element("searchInput").emit("input", "Higbie $500 December 31");
+  const card = element("cardsView").innerHTML;
+  assert.match(card, /card-case-AIEL-2026-070/);
+  assert.match(card, /Claim by Counsel for Thomas Murphy and counsel for Charlotte Mountain/);
+  assert.match(card, /<strong>Finding<\/strong>.*Rule 11/);
+  assert.match(card, /<strong>Remedy<\/strong>.*\$500.*14 days.*December 31, 2026/);
+  element("searchInput").emit("input", "AIEL-2026-034");
+  assert.doesNotMatch(element("cardsView").innerHTML, /Claim, finding and remedy/);
+});

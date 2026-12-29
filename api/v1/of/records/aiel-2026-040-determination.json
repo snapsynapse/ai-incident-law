@@ -40,16 +40,20 @@
   "disposition": "confirmed",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Second standalone sanctions order ($5,000); first order imposed $3,000 on Kachouroff + $3,000 on co-counsel DeMaster. Bar referral confirmed."
+    "notes": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13)."
   },
-  "notes": "Second standalone sanctions order ($5,000); first order imposed $3,000 on Kachouroff + $3,000 on co-counsel DeMaster. Bar referral confirmed.",
+  "notes": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13).",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
   "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+    "Payment and any separate disciplinary action outside Document 424 remain unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-040",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

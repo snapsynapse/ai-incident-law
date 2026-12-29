@@ -1482,7 +1482,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ]
     },
     {
       "@context": [
@@ -2611,9 +2615,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-070-deployer.json",
       "id": "aiel-2026-070-deployer",
       "name": "Brian M. Higbie, Law Offices of Brian M. Higbie, counsel for plaintiff",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
       "source_locator": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
@@ -2622,8 +2626,8 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ]
     },
     {

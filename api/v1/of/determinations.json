@@ -2066,16 +2066,20 @@
       "disposition": "confirmed",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Second standalone sanctions order ($5,000); first order imposed $3,000 on Kachouroff + $3,000 on co-counsel DeMaster. Bar referral confirmed."
+        "notes": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13)."
       },
-      "notes": "Second standalone sanctions order ($5,000); first order imposed $3,000 on Kachouroff + $3,000 on co-counsel DeMaster. Bar referral confirmed.",
+      "notes": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13).",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
       "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-040",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2594,9 +2598,9 @@
       "disposition": "confirmed",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$900 on Azar alone; AI tool unnamed (accessed via unnamed AI \"consultant\"); co-counsel Keiter exonerated. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314)."
+        "notes": "Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The sanction was payable to the court clerk within 30 days after the remittitur was filed. The opinion did not identify the AI system. The March 13, 2026 modification concerned a different passage and left the judgment unchanged. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314)."
       },
-      "notes": "$900 on Azar alone; AI tool unnamed (accessed via unnamed AI \"consultant\"); co-counsel Keiter exonerated. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
+      "notes": "Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The sanction was payable to the court clerk within 30 days after the remittitur was filed. The opinion did not identify the AI system. The March 13, 2026 modification concerned a different passage and left the judgment unchanged. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
       "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
       "source_locator": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
       "evidence_type": "primary record",
@@ -3788,12 +3792,12 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-070-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Higbie violated Rule 11 by presenting nonexistent quotations and misrepresenting what cited opinions said without a reasonable inquiry. The court found bad faith, considering his conduct after the replies alerted him to the defects.",
       "issued_date": "2026-09-14",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Order of Judge Cathy Seibel, 14 September 2026, resolving a sua sponte Rule 11 order to show cause. The forward-looking GenAI certification requirement is the distinguishing feature: it binds counsel on any future filing rather than only in this case, and the corpus holds no comparable standing disclosure remedy. The order places the conduct in the middle of a three-part hallucination taxonomy, fabricated quotations attributed to real decisions rather than wholly nonexistent cases. The denial of opposing counsel’s fee requests turns on the procedural posture, not on the gravity of the conduct."
+        "notes": "The court ordered Higbie to pay $500 to the Clerk of Court, S.D.N.Y., within 30 days of the order and to serve the order on Stuart Tiekert and file proof of service within 14 days of the order. By December 31, 2026, he must submit verification of at least two New York CLE credits in Ethics and Professionalism on AI and its ethical use in practice. Each future filing Higbie submits in that court for which he uses GenAI in research or drafting must certify which portions it assisted, which tools he used, how he used them and how he verified the cases, quotations and legal statements he relied on."
       },
-      "notes": "Order of Judge Cathy Seibel, 14 September 2026, resolving a sua sponte Rule 11 order to show cause. The forward-looking GenAI certification requirement is the distinguishing feature: it binds counsel on any future filing rather than only in this case, and the corpus holds no comparable standing disclosure remedy. The order places the conduct in the middle of a three-part hallucination taxonomy, fabricated quotations attributed to real decisions rather than wholly nonexistent cases. The denial of opposing counsel’s fee requests turns on the procedural posture, not on the gravity of the conduct.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
       "source_locator": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
       "evidence_type": "primary record",
@@ -3801,8 +3805,8 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ],
       "ai_incident_law_record_id": "AIEL-2026-070"
     },

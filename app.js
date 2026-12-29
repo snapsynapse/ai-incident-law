@@ -113,6 +113,10 @@
           raw.legal_basis,
           raw.authority_type,
           raw.remedy_type,
+          raw.allegation_speaker,
+          raw.allegation_summary,
+          raw.determination_summary,
+          raw.remedy_summary,
           raw.notes_on_resolution,
           raw.next_verification_step,
           raw.best_available_sources,
@@ -432,6 +436,12 @@
         <p class="case-detail"><strong>Review basis:</strong> ${escapeHtml(sourceReviewNotes[record.sourceReview.admission_status] || "Source-review metadata is unavailable; no verification is implied.")}</p>
         <p class="case-detail"><strong>Recorded dates:</strong> verification ${recordDate(raw.last_verified_date)}; check ${recordDate(raw.last_checked_date)}. These dates do not certify current legal status.</p>
         ${record.sourceReview.source_review_unresolved?.length ? `<p class="case-detail"><strong>Open review questions:</strong> ${record.sourceReview.source_review_unresolved.map(escapeHtml).join(" ")}</p>` : ""}
+        ${raw.allegation_summary ? `<details class="case-detail">
+          <summary>Claim, finding and remedy</summary>
+          <p><strong>Claim by ${escapeHtml(raw.allegation_speaker)}</strong> ${escapeHtml(raw.allegation_summary)}</p>
+          ${raw.determination_summary ? `<p><strong>Finding</strong> ${escapeHtml(raw.determination_summary)}</p>` : ""}
+          ${raw.remedy_summary ? `<p><strong>Remedy</strong> ${escapeHtml(raw.remedy_summary)}</p>` : ""}
+        </details>` : ""}
         ${raw.mitigation_gap ? `<p class="case-detail"><strong>Mitigation gap:</strong> ${escapeHtml(raw.mitigation_gap)}</p>` : ""}
         ${raw.next_verification_step ? `<p class="case-detail"><strong>Next verification:</strong> ${escapeHtml(raw.next_verification_step)}</p>` : ""}
         <div class="tags">${record.tags.map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("")}</div>

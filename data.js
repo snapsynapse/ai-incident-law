@@ -1536,7 +1536,7 @@ window.AIEL_DATA = {
           "deployer": "Jalen R. Harris; James Roquemore; Corwin St. Raymond",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Drafting attorney Jalen R. Harris admitted starting a brief on Westlaw then \"resorting to ChatGPT,\" submitting nine hallucinated case citations without checking them. The court imposed $250 on Harris and $1,000 on supervising attorney James Roquemore under Rule 11, and formally admonished co-counsel Corwin St. Raymond. Harris took full responsibility and acknowledged he never read the fabricated cases.",
+          "error_description": "According to the court, Jalen R. Harris said he first searched Westlaw for relevant cases, then used ChatGPT and cited nine nonexistent cases in the brief without checking them. The court imposed $250 on Harris and $1,000 on supervising attorney James Roquemore under Rule 11, and formally admonished co-counsel Corwin St. Raymond. Harris took full responsibility and acknowledged he never read the fabricated cases.",
           "canonical_source_conflicted": "Nine non-existent federal cases cited in the brief; genuine federal law",
           "mitigation_gap": "Drafting attorney used ChatGPT without verifying output; supervising attorney failed to catch the hallucinations.",
           "reliance_or_harm": "$1,250 in monetary sanctions ($250 + $1,000); formal admonishment of co-counsel.",
@@ -1682,15 +1682,15 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-040",
-          "error_title": "D. Colorado attorney sanctioned $5,000 in second AI-hallucination order (Coomer v. MyPillow)",
-          "ai_system_name": "Unnamed generative AI (admitted by counsel)",
+          "error_title": "D. Colorado sanctions Kachouroff and his firm $5,000 jointly and severally for misattributing a decision and misstating its holding",
+          "ai_system_name": "Unspecified AI (raised in the record; attribution not determined)",
           "deployer": "Christopher Kachouroff",
           "domain": "legal services",
-          "error_type": "hallucinated authority",
-          "error_description": "A second Rule 11 sanctions order in the Coomer v. Lindell/MyPillow litigation imposed a $5,000 sanction on attorney Christopher Kachouroff, who had earlier admitted to routinely using AI in drafting and whose prior brief contained approximately 30 defective or hallucinated AI-generated citations. The court also referred Kachouroff to the Colorado State Bar. Cumulative sanctions in the matter reached $8,000.",
-          "canonical_source_conflicted": "Accurate legal authority; Fed. R. Civ. P. 11",
-          "mitigation_gap": "Counsel admitted routine AI use in drafting; failed to verify citations; second violation in same litigation.",
-          "reliance_or_harm": "$5,000 monetary sanction (second order); Bar referral; cumulative $8,000 in sanctions in this matter.",
+          "error_type": "Misattributed authority and misrepresented holding",
+          "error_description": "Christopher Kachouroff admitted using AI to draft an earlier brief. A later response (Document 404) attributed Capital Solutions, a district court decision, to the Tenth Circuit and misstated its holding on punitive damages. The court questioned Kachouroff’s account but did not determine whether AI contributed to the later error. It imposed a single $5,000 sanction jointly and severally on Kachouroff and McSweeney Cynkar & Kachouroff PLLC.",
+          "canonical_source_conflicted": "Capital Solutions, LLC v. Konica Minolta Business Solutions USA, Inc., 695 F. Supp. 2d 1149 (D. Kan. 2010), addressed who initially determines the amount of punitive damages. It did not establish the finality of the jury’s award under the Reexamination Clause.",
+          "mitigation_gap": "Kachouroff failed to verify the court that issued Capital Solutions and whether the decision supported the claimed finality of the jury’s punitive damages award.",
+          "reliance_or_harm": "The misattribution of Capital Solutions to the Tenth Circuit and misstatement of its holding led to one $5,000 Rule 11 sanction against Kachouroff and McSweeney Cynkar & Kachouroff PLLC, jointly and severally.",
           "public_matter_type": "sanctions order (Rule 11) — second order",
           "public_matter_name": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
           "filing_status": "sanctioned",
@@ -1699,9 +1699,9 @@ window.AIEL_DATA = {
           "error_date": "2026",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
           "secondary_source_links": "",
-          "confidence_score": "high",
-          "notes_on_resolution": "Second standalone sanctions order ($5,000); first order imposed $3,000 on Kachouroff + $3,000 on co-counsel DeMaster. Bar referral confirmed.",
-          "tags": "hallucinated-citations; attorney-discipline; admitted-ai; unnamed-ai; repeat-offense; bar-referral; legal-services",
+          "confidence_score": "medium",
+          "notes_on_resolution": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13).",
+          "tags": "misattributed-authority; misrepresented-holdings; attorney-discipline; attribution-not-determined; unnamed-ai; repeat-offense; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-07-24",
@@ -1987,15 +1987,15 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-049",
-          "error_title": "California Court of Appeal sanctions attorney $900 for AI-hallucinated citations drafted by AI consultant",
+          "error_title": "California Court of Appeal sanctions David Azar $900 over fabricated quotations and misrepresented holdings in AI-assisted briefing",
           "ai_system_name": "Unnamed generative AI (court finding; AI \"consultant\" intermediary)",
           "deployer": "David E. Azar (EFD appellate counsel)",
           "domain": "legal services",
-          "error_type": "hallucinated authority",
-          "error_description": "Attorney David E. Azar commissioned an AI \"consultant\" to draft an appellate opening brief using an AI system, then filed the brief without adequately verifying citations despite being warned by the consultant to double-check for hallucinations. The California Court of Appeal found the fabricated citations were caused primarily by Azar's failure to safeguard against AI hallucinations and imposed a $900 sanction on him alone, exonerating co-counsel who only formatted and filed the document.",
-          "canonical_source_conflicted": "Non-existent California appellate authorities cited in opening brief; Cal. Rules of Court",
-          "mitigation_gap": "Attorney outsourced drafting to an AI consultant, ignored the consultant's own warning to verify citations, and filed without review.",
-          "reliance_or_harm": "$900 sanction on Azar; judgment against EFD affirmed; co-counsel exonerated.",
+          "error_type": "fabricated quotations and misrepresented holdings",
+          "error_description": "David Azar signed EFD’s opening brief. He reported asking a consultant to prepare an AI-assisted draft. The consultant warned him to check the citations. Azar said he asked a paralegal to check them before an AI system shortened the brief. The court found no indication that Azar checked for citation changes afterward. Azar attributed the opening brief errors to the shortening step. He separately reported asking an appellate specialist to check the reply after AI shortening. The court identified fabricated quotations attributed to real decisions in both briefs and misrepresentations of what the authorities decided. It attributed the errors primarily to Azar’s inadequate safeguards against AI hallucinations. Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone.",
+          "canonical_source_conflicted": "As the court explained, Lilienthal addressed summary adjudication, not settlement offsets. Riverisland did not address settlements, mediation or arbitration. Leaf involved nuisance, not a contested contract. None contained the attributed language. Dell’Oca declined to resolve the offset issue and a section 877 offset was not at issue in Dillingham. The reply attributed language absent from Rudick and Milstein. Rudick concerned an appellant’s implicit concession, not a respondent’s waiver.",
+          "mitigation_gap": "Azar reported asking a paralegal to check the opening brief citations after the consultant warned him to verify them. The court found no indication of renewed verification after AI shortening. The initial request does not establish completion. Azar separately reported requesting a check after shortening the reply, which still contained fabricated quotations.",
+          "reliance_or_harm": "The court spent time trying to locate the purported quotations. Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The court separately affirmed the judgments and the order denying a new trial.",
           "public_matter_type": "sanctions order (appellate)",
           "public_matter_name": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
           "filing_status": "sanctioned",
@@ -2005,8 +2005,8 @@ window.AIEL_DATA = {
           "public_record_link": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
           "secondary_source_links": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/documents/conference%20results%20-%20061026%20-%20R.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "$900 on Azar alone; AI tool unnamed (accessed via unnamed AI \"consultant\"); co-counsel Keiter exonerated. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
-          "tags": "hallucinated-citations; attorney-discipline; court-finding; unnamed-ai; ai-consultant; appellate; legal-services",
+          "notes_on_resolution": "Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The sanction was payable to the court clerk within 30 days after the remittitur was filed. The opinion did not identify the AI system. The March 13, 2026 modification concerned a different passage and left the judgment unchanged. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
+          "tags": "fabricated-quotations; misrepresented-holdings; attorney-discipline; court-finding; unnamed-ai; ai-consultant; appellate; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-07-24",
@@ -2664,24 +2664,24 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-070",
-          "error_title": "S.D.N.Y. sanctions counsel over ChatGPT-fabricated quotations and imposes a standing GenAI certification duty",
+          "error_title": "Southern District of New York sanctions Higbie for unsupported quotations and holdings and requires certification for future GenAI-assisted filings in that court",
           "ai_system_name": "ChatGPT (named; admitted)",
           "deployer": "Brian M. Higbie, Law Offices of Brian M. Higbie, counsel for plaintiff",
           "domain": "legal services",
           "error_type": "fabricated quotations and misrepresented holdings",
-          "error_description": "Responding to a sua sponte order to show cause, plaintiff’s counsel acknowledged that he relied on ChatGPT when researching and drafting his opposition papers. The court identified quotations attributed to real Second Circuit decisions that it could not locate in those decisions, together with characterizations the cited cases did not support. Counsel stated that he verified only that each case existed, was in the right jurisdiction and concerned the general subject matter, and did not verify the characterizations before citing them.",
+          "error_description": "Brian M. Higbie filed two oppositions for Stuart Tiekert on December 26, 2025. In January 9, 2026 replies, counsel for Thomas Murphy and Charlotte Mountain challenged citations and quotations in those papers. Responding to the court’s show-cause order, Higbie acknowledged relying on ChatGPT for research and drafting. The court identified quotations missing from the cited opinions and misrepresentations of their holdings.",
           "canonical_source_conflicted": "The text and holdings of real Second Circuit decisions, including Back v. Hastings On Hudson Union Free School District, Mangino v. Incorporated Village of Patchogue and Dolan v. Connolly, against quotations and propositions those opinions do not contain",
-          "mitigation_gap": "Counsel had previously encountered a hallucinated citation from the same tool in an unrelated matter and stopped using AI tools, then resumed after an acquaintance in the AI industry told him the fabrication problem had been fixed. His verification step confirmed only that cases existed, never that the quotations were real.",
-          "reliance_or_harm": "The fabricated quotations reached opposition papers on motions to dismiss. The court found a Rule 11 violation and ordered counsel personally to pay $500 to the Clerk of Court, complete at least two New York CLE credits in Ethics and Professionalism on AI, serve the order on his client, and include a certification on any future filing in which he used GenAI describing which portions it assisted, which tools were used and how he confirmed the output. Defendants’ requests for $6,500 and $3,500 in fees were denied because no party had moved under Rule 11, so a sua sponte sanction could only run to the court.",
+          "mitigation_gap": "Higbie said he had stopped using AI research tools after ChatGPT supplied a nonexistent citation in another matter, then resumed after an acquaintance told him the problem had been fixed. He reported checking existence, jurisdiction and general subject matter, but did not independently verify the quotations or characterizations of holdings.",
+          "reliance_or_harm": "The defects reached both oppositions. The court sanctioned Higbie personally for violating Rule 11 and separately denied the defense fee requests.",
           "public_matter_type": "sanctions order (Rule 11)",
           "public_matter_name": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, Southern District of New York",
           "filing_date": "2026-09-14",
-          "error_date": "2026",
+          "error_date": "2025-12-26",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "Order of Judge Cathy Seibel, 14 September 2026, resolving a sua sponte Rule 11 order to show cause. The forward-looking GenAI certification requirement is the distinguishing feature: it binds counsel on any future filing rather than only in this case, and the corpus holds no comparable standing disclosure remedy. The order places the conduct in the middle of a three-part hallucination taxonomy, fabricated quotations attributed to real decisions rather than wholly nonexistent cases. The denial of opposing counsel’s fee requests turns on the procedural posture, not on the gravity of the conduct.",
+          "notes_on_resolution": "The September 14, 2026 order resolved the court’s own Rule 11 inquiry. The court denied requests for $6,500 by counsel for Mountain and Tavolacci and $3,500 by counsel for Murphy because no defendant filed a separate Rule 11 motion. The denial did not resolve the citation charge in Higbie’s favor.",
           "tags": "fabricated-quotations; misrepresented-holdings; rule-11; chatgpt; cle-ordered; genai-certification-duty; no-fee-award; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -2697,7 +2697,8 @@ window.AIEL_DATA = {
                 "determination_ids": [
                   "aiel-2026-070-determination"
                 ],
-                "procedural_stage": "trial"
+                "procedural_stage": "trial",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -2707,10 +2708,20 @@ window.AIEL_DATA = {
                   "u-s-district-court-southern-district-of-new-york"
                 ],
                 "issued_date": "2026-09-14",
-                "disposition": "confirmed"
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-070-allegation"
+                ]
               }
             ]
-          }
+          },
+          "counsel_role": "plaintiff counsel",
+          "allegation_speaker": "Counsel for Thomas Murphy and counsel for Charlotte Mountain",
+          "allegation_summary": "In their January 9, 2026 replies, counsel for Murphy and Mountain challenged quotations missing from the cited opinions and misrepresentations of holdings in Higbie’s December 26, 2025 oppositions.",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
+          "allegation_locator": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS), ECF 100, September 14, 2026, page 2, reporting ECF 82 at 6–8 and ECF 84 at 4–7",
+          "determination_summary": "The court found that Higbie violated Rule 11 by presenting nonexistent quotations and misrepresenting what cited opinions said without a reasonable inquiry. The court found bad faith, considering his conduct after the replies alerted him to the defects.",
+          "remedy_summary": "The court ordered Higbie to pay $500 to the Clerk of Court, S.D.N.Y., within 30 days of the order and to serve the order on Stuart Tiekert and file proof of service within 14 days of the order. By December 31, 2026, he must submit verification of at least two New York CLE credits in Ethics and Professionalism on AI and its ethical use in practice. Each future filing Higbie submits in that court for which he uses GenAI in research or drafting must certify which portions it assisted, which tools he used, how he used them and how he verified the cases, quotations and legal statements he relied on."
         },
         {
           "error_id": "AIEL-2026-071",
@@ -2719,7 +2730,7 @@ window.AIEL_DATA = {
           "deployer": "Loishirl W. Hall, then of McCabe, Weisberg & Conway, LLC, counsel for appellee Deutsche Bank National Trust Company",
           "domain": "legal services",
           "error_type": "fabricated authority",
-          "error_description": "Ordered to show cause why its brief should not be stricken for citing nonexistent cases, appellee’s counsel responded that she had used Google’s generative artificial intelligence search tool to assist in locating case authority and did not verify the existence or accuracy of the citations before filing. The court found four cited decisions do not exist and declined to reproduce the fabricated citations in its own opinion. The order records that counsel relied on the tool not only to find citations but to draft the brief.",
+          "error_description": "Ordered to show cause why its brief should not be stricken for citing nonexistent cases, appellee’s counsel responded that she had used Google’s generative artificial intelligence search tool to assist in locating case authority and did not verify the existence or accuracy of the citations before filing. The court found four cited decisions do not exist and declined to reproduce the fabricated citations in its own opinion. In his concurrence, Judge Glickman said it was unknown whether Hall also used the tool to draft the brief.",
           "canonical_source_conflicted": "District of Columbia case law, against four cited decisions that do not exist: Abadie v. District of Columbia, Cason v. National Consumer Co-op Bank, Osborne v. District of Columbia and Woods v. United States",
           "mitigation_gap": "No verification step stood between a consumer search tool’s generative output and a brief filed on behalf of a major financial institution. Two further attorneys were listed on the brief and the firm responded separately, so the firm’s own review did not catch the fabrications either.",
           "reliance_or_harm": "The brief was stricken and the matter referred to the District of Columbia Office of Disciplinary Counsel for any investigation it deems appropriate. No monetary sanction was imposed. The court separately referred to its own Rules Committee the question of the scope of its sanctions authority in these circumstances, which the concurring opinion describes as unclear.",
@@ -3719,7 +3730,11 @@ window.AIEL_DATA = {
       "admission_status": "legacy-unreviewed"
     },
     "AIEL-2026-040": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ]
     },
     "AIEL-2026-041": {
       "admission_status": "legacy-unreviewed"
@@ -3841,8 +3856,8 @@ window.AIEL_DATA = {
     "AIEL-2026-070": {
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ]
     },
     "AIEL-2026-071": {
