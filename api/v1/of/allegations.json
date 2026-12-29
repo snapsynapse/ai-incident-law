@@ -77,33 +77,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2023-002-allegation.json",
       "id": "aiel-2023-002-allegation",
-      "text": "Counsel filed a brief containing nonexistent cases, false quotations, and false citations generated through ChatGPT. The lawyer then asked ChatGPT whether the cases were real and relied on the chatbot's answer instead of checking legal databases.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Avianca’s counsel said in the March 15, 2023 reply that most authorities in Mata’s March 1 opposition could not be located and the rest did not support the propositions cited.",
+      "summary": "Avianca’s counsel said in the March 15, 2023 reply that most authorities in Mata’s March 1 opposition could not be located and the rest did not support the propositions cited.",
+      "asserted_by": "Avianca’s counsel",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2023-002#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2023-002-deployer.json"
       ],
       "ai_system_name": "ChatGPT",
-      "deployer": "Levidow, Levidow & Oberman PC attorneys",
+      "deployer": "Steven A. Schwartz (research and drafting) and Peter LoDuca (signer), counsel for Mata",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Federal reporters, legal research databases, and actual case law",
-      "mitigation_gap": "No independent cite-checking against legal databases; AI self-verification was substituted for source verification; supervising attorney signed without adequate review.",
-      "reliance_or_harm": "Underlying lawsuit was dismissed and counsel/firm were sanctioned.",
+      "canonical_source_conflicted": "The court identified fictitious decisions and false quotations and citations in the submissions.",
       "ai_incident_law_record_id": "AIEL-2023-002",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
+      "allegation_locator": "Mata v. Avianca, Inc., No. 22-cv-1461, ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
       "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
       "evidence_type": "primary record",
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ]
     },
     {
       "@context": [
@@ -235,33 +244,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-005-allegation.json",
       "id": "aiel-2026-005-allegation",
-      "text": "A reply brief contained fabricated quotations and additional misrepresentations. The Fifth Circuit found that AI-generated material had been filed without adequate verification and that counsel's response to the show-cause order compounded the problem.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The Fifth Circuit charged Heather Hersh on December 18, 2025 with including 16 fabricated quotations and five further serious misrepresentations of law or fact in her appellate reply brief.",
+      "summary": "The Fifth Circuit charged Heather Hersh on December 18, 2025 with including 16 fabricated quotations and five further serious misrepresentations of law or fact in her appellate reply brief.",
+      "asserted_by": "U.S. Court of Appeals for the Fifth Circuit",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-005#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-005-deployer.json"
       ],
-      "ai_system_name": "Casetext/CoCounsel and vLex (named; court-found; court did not conclusively pin which product generated hallucinations)",
-      "deployer": "Heather Hersh / FCRA Attorneys",
+      "ai_system_name": "Generative AI (court finding, product undetermined)",
+      "deployer": "Heather Hersh, appellate counsel and sole signer of the reply brief",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Fifth Circuit record, quoted opinions, served Rule 11 materials",
-      "mitigation_gap": "No independent verification of quotations or propositions before filing; show-cause response was evasive about AI authorship.",
-      "reliance_or_harm": "Attorney sanctioned and ordered to pay $2,500 to the clerk.",
+      "canonical_source_conflicted": "The show-cause order listed 16 fabricated quotations and five further serious misrepresentations of law or fact.",
       "ai_incident_law_record_id": "AIEL-2026-005",
+      "allegation_source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
+      "allegation_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086, February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
       "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
       "evidence_type": "primary record",
       "verified": "2026-06-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ]
     },
     {
       "@context": [
@@ -338,33 +356,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2025-007-allegation.json",
       "id": "aiel-2025-007-allegation",
-      "text": "Class counsel used multiple AI tools to draft and cross-check a class settlement approval brief. The filing contained fabricated quotations from real cases and at least one nonexistent case, and a corrected filing failed to remove the hallucinations.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The court required James Dal Bon to answer for fabricated authority in the corrected motion for preliminary approval of a class settlement.",
+      "summary": "The court required James Dal Bon to answer for fabricated authority in the corrected motion for preliminary approval of a class settlement.",
+      "asserted_by": "U.S. District Court, Northern District of California",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2025-007#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2025-007-deployer.json"
       ],
-      "ai_system_name": "Six unspecified AI tools used concurrently",
-      "deployer": "Plaintiff class counsel in Vuori wage-and-hour case",
+      "ai_system_name": "About six AI tools, according to Dal Bon, products unspecified",
+      "deployer": "James Dal Bon, plaintiff’s counsel",
       "domain": "legal services",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Actual case law and settlement approval standards",
-      "mitigation_gap": "AI tools were used to verify each other instead of checking legal databases; corrected filing did not correct false authority.",
-      "reliance_or_harm": "Settlement motions were struck; counsel was found inadequate as class counsel; class settlement collapsed into individual resolution.",
       "ai_incident_law_record_id": "AIEL-2025-007",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
+      "allegation_locator": "Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
       "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ]
     },
     {
       "@context": [
@@ -1365,33 +1392,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-028-allegation.json",
       "id": "aiel-2026-028-allegation",
-      "text": "A district judge sanctioned defendants’ attorney Raja Rajan $5,000 under Rule 11(c) for his repeated improper use of generative AI in filings — his second such violation. The court rejected his plea for a lighter penalty, noting prior sanctions exceeding $73,000.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Bunce objected that Raja Rajan again cited an invented case and authorities that did not support his arguments in the omnibus motion.",
+      "summary": "Bunce objected that Raja Rajan again cited an invented case and authorities that did not support his arguments in the omnibus motion.",
+      "asserted_by": "Mark Bunce",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-028#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-028-deployer.json"
       ],
-      "ai_system_name": "Unnamed generative AI (ChatGPT referenced in order)",
+      "ai_system_name": "Generative AI (specific product for the challenged filing unverified)",
       "deployer": "Defendants’ counsel Raja Rajan",
       "domain": "legal services",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Genuine case law; Rule 11 duty of inquiry",
-      "mitigation_gap": "Failed to verify AI output despite a prior sanction and the court’s standing order on AI use.",
-      "reliance_or_harm": "Repeat submission of unverified AI-derived filings; escalating sanctions.",
       "ai_incident_law_record_id": "AIEL-2026-028",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
+      "allegation_locator": "Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
       "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ]
     },
     {
       "@context": [
@@ -1823,33 +1859,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-037-allegation.json",
       "id": "aiel-2026-037-allegation",
-      "text": "The Southern District of Alabama publicly reprimanded attorney Franklin Hollis Eaton, Jr. and imposed a $55,597 sanction after he submitted hundreds of pages of gibberish produced directly from Westlaw's CoCounsel AI service. Eaton denied using AI, but the court found his denial \"incredible\" because he had himself attached CoCounsel-generated documents. The order was directed published in the Federal Supplement and referred to the Alabama State Bar.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The defendant alleged that Eaton’s July 15, 2025 opposition to a directed verdict (Doc. 296) misstated the law and cited nonexistent cases.",
+      "summary": "The defendant alleged that Eaton’s July 15, 2025 opposition to a directed verdict (Doc. 296) misstated the law and cited nonexistent cases.",
+      "asserted_by": "Fairhope Motorcoach Resort Condominium Owners Association, Inc.",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-037#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-037-deployer.json"
       ],
-      "ai_system_name": "CoCounsel (Westlaw) (named; court-found; counsel's denial not credited)",
+      "ai_system_name": "Unspecified AI for the disputed citations (Westlaw CoCounsel identified in later attachments)",
       "deployer": "Franklin Hollis Eaton, Jr. (plaintiff's counsel)",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Accurate pleading standards; Court Local Rules; Fed. R. Civ. P. 11",
-      "mitigation_gap": "Counsel attached raw, unreviewed CoCounsel output containing hundreds of pages of erroneous information, then denied AI use.",
-      "reliance_or_harm": "$55,597 attorney-fee sanction; published public reprimand; Bar referral; order-to-file-in-subsequent-cases for 12 months.",
+      "canonical_source_conflicted": "The court identified nonexistent cases and misstatements of precedent in the opposition. It rejected the legal arguments but left the filing in the record.",
       "ai_incident_law_record_id": "AIEL-2026-037",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
+      "allegation_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.), ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
       "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ]
     },
     {
       "@context": [

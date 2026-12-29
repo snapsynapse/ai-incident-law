@@ -136,7 +136,10 @@
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-002",
       "matter_type": "federal civil action with ancillary sanctions proceeding",
       "filing_status": "sanctioned",
@@ -308,8 +311,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-005-proceeding.json",
       "id": "aiel-2026-005-proceeding",
       "title": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
-      "filed_date": "2026-02-18",
-      "filing_date_source": "2026-02-18",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-fifth-circuit.json"
       ],
@@ -342,8 +343,11 @@
       "evidence_type": "primary record",
       "verified": "2026-06-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-005",
       "matter_type": "sanctions order",
       "filing_status": "sanctioned"
@@ -438,15 +442,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2025-007-proceeding.json",
       "id": "aiel-2025-007-proceeding",
       "title": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
-      "filed_date": "2025-11-20",
-      "filing_date_source": "2025-11-20",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-california.json"
       ],
@@ -479,11 +482,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ],
       "ai_incident_law_record_id": "AIEL-2025-007",
       "matter_type": "sanctions order",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -1938,15 +1945,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-028-proceeding.json",
       "id": "aiel-2026-028-proceeding",
       "title": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
-      "filed_date": "2026-04-20",
-      "filing_date_source": "2026-04-20",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-pennsylvania.json"
       ],
@@ -1979,11 +1985,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-028",
       "matter_type": "sanctions order (Rule 11)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -2554,15 +2564,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-037-proceeding.json",
       "id": "aiel-2026-037-proceeding",
       "title": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
-      "filed_date": "2026-03-31",
-      "filing_date_source": "2026-03-31",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-alabama.json"
       ],
@@ -2595,11 +2604,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-037",
       "matter_type": "sanctions order (Rule 11 / inherent power)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [

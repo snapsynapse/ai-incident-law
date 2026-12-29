@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-028-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found that Rajan again violated Rule 11 by submitting unverified, erroneous authority in his omnibus motion.",
+  "issued_date": "2026-04-20",
   "remedy": {
     "status": "sanctioned",
-    "notes": "$5,000 Rule 11(c) sanction plus an AI-ethics CLE requirement; second AI-related sanction against the same attorney (prior sanctions exceeded $73,000)."
+    "notes": "Under ECF 226, within 30 days of docketing Rajan must pay $5,000 to the clerk and provide the court a certified Pennsylvania Continuing Legal Education Board record of all prior CLE courses on AI and legal ethics. Within six months of docketing, he must complete three additional CLE hours on AI and legal ethics."
   },
-  "notes": "$5,000 Rule 11(c) sanction plus an AI-ethics CLE requirement; second AI-related sanction against the same attorney (prior sanctions exceeded $73,000).",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
   "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-028",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

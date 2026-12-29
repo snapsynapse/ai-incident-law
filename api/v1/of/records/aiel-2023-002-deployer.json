@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2023-002-deployer.json",
   "id": "aiel-2023-002-deployer",
-  "name": "Levidow, Levidow & Oberman PC attorneys",
+  "name": "Steven A. Schwartz (research and drafting) and Peter LoDuca (signer), counsel for Mata",
   "party_kind": "unknown",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
   "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
@@ -33,5 +33,8 @@
   "verified": "2026-09-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+  ]
 }

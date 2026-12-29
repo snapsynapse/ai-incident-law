@@ -68,10 +68,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2023-002-deployer.json",
       "id": "aiel-2023-002-deployer",
-      "name": "Levidow, Levidow & Oberman PC attorneys",
+      "name": "Steven A. Schwartz (research and drafting) and Peter LoDuca (signer), counsel for Mata",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
       "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
@@ -79,7 +79,10 @@
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ]
     },
     {
       "@context": [
@@ -187,10 +190,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-005-deployer.json",
       "id": "aiel-2026-005-deployer",
-      "name": "Heather Hersh / FCRA Attorneys",
-      "party_kind": "unknown",
+      "name": "Heather Hersh, appellate counsel and sole signer of the reply brief",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
       "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
@@ -198,7 +201,10 @@
       "verified": "2026-06-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ]
     },
     {
       "@context": [
@@ -266,10 +272,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2025-007-deployer.json",
       "id": "aiel-2025-007-deployer",
-      "name": "Plaintiff class counsel in Vuori wage-and-hour case",
-      "party_kind": "unknown",
+      "name": "James Dal Bon, plaintiff’s counsel",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
       "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
@@ -277,7 +283,10 @@
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ]
     },
     {
       "@context": [
@@ -1054,9 +1063,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-028-deployer.json",
       "id": "aiel-2026-028-deployer",
       "name": "Defendants’ counsel Raja Rajan",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
       "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
@@ -1064,7 +1073,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ]
     },
     {
       "@context": [
@@ -1407,9 +1419,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-037-deployer.json",
       "id": "aiel-2026-037-deployer",
       "name": "Franklin Hollis Eaton, Jr. (plaintiff's counsel)",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
       "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
@@ -1417,7 +1429,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ]
     },
     {
       "@context": [

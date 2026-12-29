@@ -23,9 +23,9 @@
   "@id": "https://aiincidentlaw.org/party/aiel-2026-028-deployer.json",
   "id": "aiel-2026-028-deployer",
   "name": "Defendants’ counsel Raja Rajan",
-  "party_kind": "unknown",
+  "party_kind": "person",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
   "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
@@ -33,5 +33,8 @@
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+  ]
 }

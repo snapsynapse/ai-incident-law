@@ -106,19 +106,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2023-002-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that counsel submitted fictitious authorities and continued to stand by them after warnings. It found Rule 11 violations by Schwartz and LoDuca and held their firm jointly responsible.",
       "issued_date": "2023-06-22",
       "remedy": {
         "status": "sanctioned",
-        "notes": "The June 22, 2023 Opinion and Order on Sanctions imposed a $5,000 sanction jointly and severally on Peter LoDuca, Steven Schwartz, and Levidow, Levidow & Oberman P.C., and ordered notices to affected judges and the client. The indexed filing_date is the sanctions opinion and order filing date; the action entered federal court on removal on February 22, 2022."
+        "notes": "Within 14 days Schwartz, LoDuca and Levidow, Levidow & Oberman P.C. had to pay $5,000 jointly and severally into the court registry. Within that period they also had to mail individual first-class letters to Roberto Mata and each judge falsely named as author, attaching the order, June 8 transcript and April 25 affirmation with all exhibits for Mata and the relevant fabricated opinion for each judge, and file copies of the letters with the court."
       },
-      "notes": "The June 22, 2023 Opinion and Order on Sanctions imposed a $5,000 sanction jointly and severally on Peter LoDuca, Steven Schwartz, and Levidow, Levidow & Oberman P.C., and ordered notices to affected judges and the client. The indexed filing_date is the sanctions opinion and order filing date; the action entered federal court on removal on February 22, 2022.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
       "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
       "evidence_type": "primary record",
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-002",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -288,18 +291,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-005-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The Fifth Circuit found that Hersh filed an unverified AI-assisted reply containing fabricated quotations and unsupported assertions. Her later lack of candor also supported the sanction.",
+      "issued_date": "2026-02-18",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Fifth Circuit Feb 18, 2026 final order: $2,500 sanction on appellate counsel Heather Hersh under inherent power; district-court counsel Shawn Jaffer Rule 11/$1927 sanctions vacated by separate order. Both Casetext/CoCounsel and vLex named as candidate products; Hersh admitted AI use when asked directly."
+        "notes": "The court ordered Hersh to pay $2,500 to the Fifth Circuit clerk within 30 days of the February 18, 2026 opinion."
       },
-      "notes": "Fifth Circuit Feb 18, 2026 final order: $2,500 sanction on appellate counsel Heather Hersh under inherent power; district-court counsel Shawn Jaffer Rule 11/$1927 sanctions vacated by separate order. Both Casetext/CoCounsel and vLex named as candidate products; Hersh admitted AI use when asked directly.",
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
       "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
       "evidence_type": "primary record",
       "verified": "2026-06-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-005",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -408,18 +415,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2025-007-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found Dal Bon violated Rule 11 by failing to conduct a reasonable inquiry and violated Civil Local Rule 11-4.",
+      "issued_date": "2025-11-20",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Court struck settlement motions with prejudice, imposed a monetary fine, and referred counsel for professional conduct review."
+        "notes": "The court struck both motions (ECF 81 and 89) without leave to refile, ordered Dal Bon to pay $250 to the clerk by December 5, 2025 and referred him to the court’s Standing Committee on Professional Conduct."
       },
-      "notes": "Court struck settlement motions with prejudice, imposed a monetary fine, and referred counsel for professional conduct review.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
       "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ],
       "ai_incident_law_record_id": "AIEL-2025-007",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1431,18 +1442,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-028-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Rajan again violated Rule 11 by submitting unverified, erroneous authority in his omnibus motion.",
+      "issued_date": "2026-04-20",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$5,000 Rule 11(c) sanction plus an AI-ethics CLE requirement; second AI-related sanction against the same attorney (prior sanctions exceeded $73,000)."
+        "notes": "Under ECF 226, within 30 days of docketing Rajan must pay $5,000 to the clerk and provide the court a certified Pennsylvania Continuing Legal Education Board record of all prior CLE courses on AI and legal ethics. Within six months of docketing, he must complete three additional CLE hours on AI and legal ethics."
       },
-      "notes": "$5,000 Rule 11(c) sanction plus an AI-ethics CLE requirement; second AI-related sanction against the same attorney (prior sanctions exceeded $73,000).",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
       "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-028",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1969,19 +1984,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-037-allegation.json"
       ],
-      "disposition": "confirmed",
+      "disposition": "partial",
+      "summary": "The court found misstatements of law and rejected the opposition’s legal arguments. It granted the sanctions motions in part but declined to strike Doc. 296, preserving it in the record.",
+      "issued_date": "2026-03-31",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$55,597.00 confirmed; counsel denied AI use but court expressly found he \"clearly used it at some point\"; denial not credited."
+        "notes": "Eaton must pay defense counsel $55,597 in fees. He received a public reprimand and must file the order publicly in all cases where he appeared without final judgment and in any court where he appears for twelve months after the order. He must give copies to all licensing jurisdictions within two business days and file notice of compliance by the third business day. The court referred him for review by the Southern District of Alabama judges and directed the clerk to send the order to Alabama State Bar General Counsel and all three Alabama federal district chief judges and submit it for publication in the Federal Supplement."
       },
-      "notes": "$55,597.00 confirmed; counsel denied AI use but court expressly found he \"clearly used it at some point\"; denial not credited.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
       "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-037",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"

@@ -63,15 +63,15 @@ test("Mata has a working human category route and keeps its machine identifier",
 
 test("legacy review is distinct from inclusion, a review flag and historical dates", () => {
   const { element } = browser();
-  element("searchInput").emit("input", "Mata");
+  element("searchInput").emit("input", "AIEL-2026-023");
   const card = element("cardsView").innerHTML;
   assert.match(card, />Included<\/span>/);
   assert.match(card, /Not flagged/);
   assert.match(card, /Legacy record, no admission receipt/);
   assert.match(card, /No change receipt exists under the current admission contract/);
-  assert.match(card, /verification <time datetime="2026-09-01">2026-09-01<\/time>; check Not recorded/);
+  assert.match(card, /verification <time datetime="2026-07-24">2026-07-24<\/time>; check Not recorded/);
   assert.match(element("tableView").innerHTML, /Legacy record, no admission receipt/);
-  assert.match(element("tableView").innerHTML, /2026-09-01/);
+  assert.match(element("tableView").innerHTML, /2026-07-24/);
   assert.match(card, /Earlier reviews may exist/);
   assert.doesNotMatch(card, /Verified seed|Fields have not been reviewed/);
   const options = element("reviewFilter").options.map(o => [o.text, o.value]);

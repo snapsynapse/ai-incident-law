@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2025-007-deployer.json",
   "id": "aiel-2025-007-deployer",
-  "name": "Plaintiff class counsel in Vuori wage-and-hour case",
-  "party_kind": "unknown",
+  "name": "James Dal Bon, plaintiff’s counsel",
+  "party_kind": "person",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
   "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
@@ -33,5 +33,8 @@
   "verified": "2026-07-25",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+  ]
 }

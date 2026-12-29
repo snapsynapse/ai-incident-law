@@ -172,7 +172,7 @@ test("Mata source projection separates federal removal from sanctions issuance",
   assert.equal(proceeding.filing_date_source, "2022-02-22");
   assert.equal(proceeding.procedural_stage, "federal-civil-action-after-removal");
   assert.equal(proceeding.projection_basis, "curated-legal-graph");
-  assert.equal(proceeding.admission_status, "legacy-unreviewed");
+  assert.equal(proceeding.admission_status, "source-consistency-reviewed-changes");
   assert.equal(proceeding.matter_type, "federal civil action with ancillary sanctions proceeding");
   assert.equal(Object.hasOwn(proceeding, "parties"), false);
   assert.deepEqual(proceeding.hasDetermination, ["https://aiincidentlaw.org/determination/aiel-2023-002-determination.json"]);
@@ -180,16 +180,16 @@ test("Mata source projection separates federal removal from sanctions issuance",
   assert.equal(proceeding.source_locator, matter.public_matter_name);
   assert.equal(proceeding.verified, "2026-09-01");
 
-  assert.equal(allegation.text, matter.error_description);
+  assert.equal(allegation.text, matter.allegation_summary);
   assert.equal(allegation.projection_basis, "native-record-projection");
-  assert.equal(allegation.admission_status, "legacy-unreviewed");
+  assert.equal(allegation.admission_status, "source-consistency-reviewed-changes");
   assert.equal(allegation.source, matter.public_record_link);
   assert.deepEqual(allegation.related_to_party, ["https://aiincidentlaw.org/party/aiel-2023-002-deployer.json"]);
   assert.deepEqual(determination.decides, ["https://aiincidentlaw.org/allegation/aiel-2023-002-allegation.json"]);
   assert.equal(determination.issued_date, "2023-06-22");
   assert.equal(determination.projection_basis, "curated-legal-graph");
-  assert.equal(determination.admission_status, "legacy-unreviewed");
-  assert.match(determination.notes, /Peter LoDuca, Steven Schwartz, and Levidow, Levidow & Oberman P\.C\./);
+  assert.equal(determination.admission_status, "source-consistency-reviewed-changes");
+  assert.match(determination.remedy.notes, /Schwartz, LoDuca and Levidow, Levidow & Oberman P\.C\./);
   assert.equal(determination.source, matter.public_record_link);
   assert.equal(determination.source_locator, matter.public_matter_name);
   assert.equal(determination.verified, "2026-09-01");
@@ -614,6 +614,11 @@ test("reviewed proceedings preserve the scope of each objection and its relief",
     ["2026-033", /restraining order/, /Rule 11/, /personally.*1,000.*April 3.*5 p.m./],
     ["2026-041", /July 8/, /bad faith/, /1,710.*1,000.*30 days/],
     ["2026-046", /one false citation/, /Anderson and Goldin/, /4,000.*Neighborhood Entrepreneur.*Goldin received no fine/],
+    ["2023-002", /Avianca.*March 15/, /Schwartz.*LoDuca/, /14 days.*5,000.*jointly and severally.*each judge/],
+    ["2026-005", /Hersh.*16 fabricated/, /Hersh.*lack of candor/, /Hersh.*2,500.*30 days/],
+    ["2025-007", /Dal Bon.*corrected motion/, /Rule 11/, /struck both motions.*250/],
+    ["2026-028", /Rajan.*invented/, /again violated Rule 11/, /226.*30 days of docketing.*5,000.*six months/],
+    ["2026-037", /July 15, 2025/, /declined to strike/, /55,597.*twelve months.*two business days/],
   ];
   for (const [id, objection, finding, relief] of cases) {
     const native = data.datasets.included.records.find(r => r.error_id === "AIEL-" + id);

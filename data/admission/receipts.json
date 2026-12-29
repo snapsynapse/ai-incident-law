@@ -14050,6 +14050,1386 @@
         "reviewed_at": "2026-12-29T05:53:05Z",
         "packet_sha256": "2948b028279c77fd5b44972d6b5d9ad0d22aabd246b539019a1115c2acbca00b"
       }
+    },
+    "included/AIEL-2023-002": {
+      "baseline_sha256": "5fdda89b2ecf5abe535936a3eac901bed32d6daced63eca7cb0b23ea3986d633",
+      "record_sha256": "25439f33d09567c6499bd816f8336250e0dc56888cf4667c9fecb5a17c572257",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2023-002/002.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
+          "sha256": "b3bf6186ed78e658e960b6af42943a972588685c37a38f52c6410428ff9e7b61",
+          "document_id": "1:22-cv-01461-PKC",
+          "document_title": "Mata v. Avianca, Inc., No. 22-cv-1461",
+          "issuing_body": "U.S. District Court, Southern District of New York",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2023-06-22.",
+          "locator": "ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+          "excerpt": "in opposition to this motion, the undersigned has been unable to locate most of the case law cited",
+          "identity_excerpts": [
+            "1:22-cv-01461-PKC",
+            "Case 1:22-cv-01461-PKC Document 54 Filed 06/22/23 Page 1 of 43"
+          ],
+          "ai_attribution_excerpt": "created by the artificial intelligence tool ChatGPT, then continued to stand by the fake opinions",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:39.985Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
+            "original_path": "data/admission/raw/aiel-2023-002/002.pdf",
+            "original_sha256": "68c7e61823d8dd1540e1b8ce61ce3da99d601f032e4ea22825eba224a78c4d32"
+          }
+        }
+      },
+      "units": {
+        "field:canonical_source_conflicted": {
+          "before_sha256": "46f026d65637657f99e9bac169323b5a3ee10fec29462a18ffc72c13a8ea4e87",
+          "after_sha256": "b776799070d1a1826c45fd55d7329a0693dd2af7c13adc40aa3460bdcab905fb",
+          "candidate_content": "The court identified fictitious decisions and false quotations and citations in the submissions.",
+          "reason": "LoDuca did not check the authorities. The court questioned Schwartz’s conflicting accounts of when and why he asked ChatGPT to verify a case.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 canonical_source_conflicted only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "723988bb2d8a27f167edeb3e926ae3c9420bcd651d51b1d9605f6ae733ca11a9",
+          "after_sha256": "6bc3b077aeb69c46f34be3e97b0624087eceaf35dc3a4da0ea031d18c1509f6d",
+          "candidate_content": "Steven A. Schwartz (research and drafting) and Peter LoDuca (signer), counsel for Mata",
+          "reason": "Limit conduct attribution to the role identified for Steven A. Schwartz (research and drafting) and Peter LoDuca (signer), counsel for Mata.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 deployer only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "3b6e6ea5326c0ddb74eb768dd0e27d72981c1c15bccc5245bbb0ad7ddb1bcb7c",
+          "after_sha256": "bf2aa387ef0905f6f7117db109e6c63f5cc6ecaab755594a8df0b69d0117f36a",
+          "candidate_content": "Schwartz researched and wrote the March 1 opposition using ChatGPT. LoDuca signed without checking the authorities. On May 25 Schwartz presented chatbot assurances as evidence he was misled. On June 6 he said he questioned the chatbot after the first show-cause order and its answers confirmed his suspicions. The court questioned his credibility.",
+          "reason": "LoDuca did not check the authorities. The court questioned Schwartz’s conflicting accounts of when and why he asked ChatGPT to verify a case.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 error_description only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "98d5765f59a44fc51b2d7fccde9aa72bf0a0b6a151d7a072cb32f2e3daf67e0d",
+          "after_sha256": "0cfcb3554b32d1f450cc926c551b67afc32c55dba8cbe6448af86a15536bd35e",
+          "candidate_content": "Court sanctions two lawyers and their firm over fictitious authorities in Mata’s case",
+          "reason": "LoDuca did not check the authorities. The court questioned Schwartz’s conflicting accounts of when and why he asked ChatGPT to verify a case.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 error_title only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "3279ae317d7e1bd3ccbff68af00bbefe47ba26a616f88e78ad11794e24a7021e",
+          "after_sha256": "c4b179cea96b9a0befcee416bb4810afbc49eeddab9a6da841e5d5b516069768",
+          "candidate_content": "LoDuca did not check the authorities. The court questioned Schwartz’s conflicting accounts of when and why he asked ChatGPT to verify a case.",
+          "reason": "LoDuca did not check the authorities. The court questioned Schwartz’s conflicting accounts of when and why he asked ChatGPT to verify a case.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 mitigation_gap only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "04074a4875f025585baba53a76f83193a7a8a801288242ea3f8965b285f13c9b",
+          "after_sha256": "01cba42d9b7efe96ddc0fe891d63ed334b5f4dbdac7ae249739c104af1830aaa",
+          "candidate_content": "Within 14 days Schwartz, LoDuca and Levidow, Levidow & Oberman P.C. had to pay $5,000 jointly and severally into the court registry. Within that period they also had to mail individual first-class letters to Roberto Mata and each judge falsely named as author, attaching the order, June 8 transcript and April 25 affirmation with all exhibits for Mata and the relevant fabricated opinion for each judge, and file copies of the letters with the court.",
+          "reason": "The court found that counsel submitted fictitious authorities and continued to stand by them after warnings. It found Rule 11 violations by Schwartz and LoDuca and held their firm jointly responsible.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 reliance_or_harm only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "5f7a2c8e4b957ed33833caeabe1c1ed2027137c72e7380c2255fe54917a1c424",
+          "candidate_content": "Mata v. Avianca, Inc., No. 22-cv-1461, ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+          "reason": "The court records this challenge separately from its findings. Avianca’s counsel said in the March 15, 2023 reply that most authorities in Mata’s March 1 opposition could not be located and the rest did not support the propositions cited.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 allegation_locator only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "9120040d9baf487017d44bb1dfd29fd2bd78e1d59edc1a56f92aee932129c0fa",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
+          "reason": "The court records this challenge separately from its findings. Avianca’s counsel said in the March 15, 2023 reply that most authorities in Mata’s March 1 opposition could not be located and the rest did not support the propositions cited.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 allegation_source only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "e4ee9071c1b1ab2a2f80dbe8203744b44edcab60bc111dfbfc06a616884475cd",
+          "candidate_content": "Avianca’s counsel",
+          "reason": "The court records this challenge separately from its findings. Avianca’s counsel said in the March 15, 2023 reply that most authorities in Mata’s March 1 opposition could not be located and the rest did not support the propositions cited.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 allegation_speaker only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "10bfd8658c14e46d52bde9180c75c756bd3aaddfb5c887e6b9dcd0d8e6377d8a",
+          "candidate_content": "Avianca’s counsel said in the March 15, 2023 reply that most authorities in Mata’s March 1 opposition could not be located and the rest did not support the propositions cited.",
+          "reason": "The court records this challenge separately from its findings. Avianca’s counsel said in the March 15, 2023 reply that most authorities in Mata’s March 1 opposition could not be located and the rest did not support the propositions cited.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 allegation_summary only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "0b76835f8c5cd06965af80d43ff6ef02e737d1636857c91075b29fc1c2e73dbf",
+          "candidate_content": "joint counsel",
+          "reason": "Limit conduct attribution to the role identified for Steven A. Schwartz (research and drafting) and Peter LoDuca (signer), counsel for Mata.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 counsel_role only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "9f985c11713b40baf4c5346df109fd7b6de6e77b815cb3527993387ce32855e7",
+          "candidate_content": "The court found that counsel submitted fictitious authorities and continued to stand by them after warnings. It found Rule 11 violations by Schwartz and LoDuca and held their firm jointly responsible.",
+          "reason": "The court found that counsel submitted fictitious authorities and continued to stand by them after warnings. It found Rule 11 violations by Schwartz and LoDuca and held their firm jointly responsible.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 determination_summary only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "01cba42d9b7efe96ddc0fe891d63ed334b5f4dbdac7ae249739c104af1830aaa",
+          "candidate_content": "Within 14 days Schwartz, LoDuca and Levidow, Levidow & Oberman P.C. had to pay $5,000 jointly and severally into the court registry. Within that period they also had to mail individual first-class letters to Roberto Mata and each judge falsely named as author, attaching the order, June 8 transcript and April 25 affirmation with all exhibits for Mata and the relevant fabricated opinion for each judge, and file copies of the letters with the court.",
+          "reason": "The court found that counsel submitted fictitious authorities and continued to stand by them after warnings. It found Rule 11 violations by Schwartz and LoDuca and held their firm jointly responsible.",
+          "qualifications": {
+            "scope": "AIEL-2023-002 remedy_summary only. ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
+            "exceptions": "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified.",
+            "time": "Ruling dated 2023-06-22. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by Avianca’s counsel, related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:54:50.863Z",
+        "packet_sha256": "0b399686d8c54dedb316b9b8fa0b880d733649602bf50cafd18504da3aa74f5b"
+      }
+    },
+    "included/AIEL-2026-005": {
+      "baseline_sha256": "c92ea36071f04fdb1235e957769963a53c8ad5d942366a2509f5e1537376e452",
+      "record_sha256": "07c89af8ef8b33d98784b4fcf264667deb1d114a579534a461e4f55e34e03481",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-005/005.txt",
+          "official_url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
+          "sha256": "fb7a82e5c60e3f87f6d5c352dca3df3a3d64255e2278541ffa9955dcd1399a38",
+          "document_id": "25-20086",
+          "document_title": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
+          "issuing_body": "U.S. Court of Appeals for the Fifth Circuit",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2026-02-18.",
+          "locator": "February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+          "excerpt": "fact. 5 We issued a show-cause order, enumerating 16 instances of fabricated",
+          "identity_excerpts": [
+            "25-20086",
+            "No. 25-20086                  February 18, 2026"
+          ],
+          "ai_attribution_excerpt": "have determined that counsel used artificial intelligence to draft a substantial",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:39.875Z",
+            "content_type": "application/pdf",
+            "final_url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-005/005.pdf",
+            "original_sha256": "5e5c200bfc40b0b7b09ea785b6dfb3b892013a92ffb466818067b8ccecd30ed9"
+          }
+        }
+      },
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "54409c185e81e9bcea5bfcd687824d9529dd714f444c5b9dc4c1f46b49902515",
+          "after_sha256": "56f530bdf9f60bc2275928f4361bd6173e665ce717e39b8026851cb83a394603",
+          "candidate_content": "Generative AI (court finding, product undetermined)",
+          "reason": "The court found inadequate verification and questioned Hersh’s account of the source of the errors. It did not conclusively attribute them to a specific product.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 ai_system_name only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "69876f9330be42b958737d6983c59e33170c794ddafbb664ddfcb868aa5fef95",
+          "after_sha256": "ed54cfade11eee31e433a1485b24c13d5dafd6f57bf117309cfcf6d3a8cf969b",
+          "candidate_content": "The show-cause order listed 16 fabricated quotations and five further serious misrepresentations of law or fact.",
+          "reason": "The court found inadequate verification and questioned Hersh’s account of the source of the errors. It did not conclusively attribute them to a specific product.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 canonical_source_conflicted only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "b380fa1e5524d676920cff27848e1d49a50cce3250c1d5dea66e1e041699f17c",
+          "after_sha256": "754cdb35791ea05c6b13b3aa4d05b5a1a0af37adf3593c41a0da7e69da0e97a5",
+          "candidate_content": "Heather Hersh, appellate counsel and sole signer of the reply brief",
+          "reason": "Limit conduct attribution to the role identified for Heather Hersh, appellate counsel and sole signer of the reply brief.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 deployer only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "c35a43c4bae8c19e7166408146aba1ce6132a25e4f3fc767fecc3b6db31b6499",
+          "after_sha256": "b740f30a54dadeec100d822c1390a0bb0e8c7ccb4d094bebb451cc2ead12209d",
+          "candidate_content": "The court found that Hersh used AI to draft a substantial portion, possibly all, of her reply and failed to verify its content. It separately found she was not forthcoming when responding to the show-cause order.",
+          "reason": "The court found inadequate verification and questioned Hersh’s account of the source of the errors. It did not conclusively attribute them to a specific product.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 error_description only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "8fa3b06419817bdfb33bf88483d88a3e7ffcfca1f67914010e75ea2409a9a739",
+          "after_sha256": "2c0e2bf0df600014a9d1b1c426cbd7c78dd1a68b7dc0d728ae7deaea4984c499",
+          "candidate_content": "Fifth Circuit sanctions Heather Hersh over fabricated quotations and lack of candor",
+          "reason": "The court found inadequate verification and questioned Hersh’s account of the source of the errors. It did not conclusively attribute them to a specific product.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 error_title only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "fdeeaa6db19e0e8f1b50f5188d70122a317b6091116795ecfd120adc940a3635",
+          "after_sha256": "d18a2965a06b508050e85f64919e4e3670264b6b6727ec3ff4a691ad5dbdb2c0",
+          "candidate_content": "The court found inadequate verification and questioned Hersh’s account of the source of the errors. It did not conclusively attribute them to a specific product.",
+          "reason": "The court found inadequate verification and questioned Hersh’s account of the source of the errors. It did not conclusively attribute them to a specific product.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 mitigation_gap only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "5b1fd1ad9fc2f3d49e03623e36a4fb3d02c09960935fed80fac23ec85b9ddb8e",
+          "after_sha256": "3157ea623640e4eba525a5ec780c8272818f20ecfa95db245f761002ddce36bb",
+          "candidate_content": "The separate vacatur concerned district counsel Shawn Jaffer. It did not vacate Hersh’s sanction.",
+          "reason": "The Fifth Circuit found that Hersh filed an unverified AI-assisted reply containing fabricated quotations and unsupported assertions. Her later lack of candor also supported the sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 notes_on_resolution only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "6cbd594b5314178e1fc8c951a101370393dfaab8909bd06365b970b4c322ece2",
+          "after_sha256": "cf918fa4841058d6e12165d888fdcf3c991b7a9a05b11dae01ec0ad5f968f1d4",
+          "candidate_content": "The court ordered Hersh to pay $2,500 to the Fifth Circuit clerk within 30 days of the February 18, 2026 opinion.",
+          "reason": "The Fifth Circuit found that Hersh filed an unverified AI-assisted reply containing fabricated quotations and unsupported assertions. Her later lack of candor also supported the sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 reliance_or_harm only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "a9a91b222eddae5561b92f9c2e0295944863f86762032e6b2d475476b9cc8d57",
+          "candidate_content": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086, February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+          "reason": "The court records this challenge separately from its findings. The Fifth Circuit charged Heather Hersh on December 18, 2025 with including 16 fabricated quotations and five further serious misrepresentations of law or fact in her appellate reply brief.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 allegation_locator only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "caa3eb9ec09739b634f50a8307c1e1a091ca3e7bf1a90bbfc063b59130e67865",
+          "candidate_content": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
+          "reason": "The court records this challenge separately from its findings. The Fifth Circuit charged Heather Hersh on December 18, 2025 with including 16 fabricated quotations and five further serious misrepresentations of law or fact in her appellate reply brief.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 allegation_source only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "1ea08a815531ae4146c65ad0ea98d8a28eea2dd3edead877b1ec9c0a8b91058e",
+          "candidate_content": "U.S. Court of Appeals for the Fifth Circuit",
+          "reason": "The court records this challenge separately from its findings. The Fifth Circuit charged Heather Hersh on December 18, 2025 with including 16 fabricated quotations and five further serious misrepresentations of law or fact in her appellate reply brief.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 allegation_speaker only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "f83ebf38b981d440c26cf8a3db2d6ddc72aaa7ea4960fdec4ff72dd305950bfc",
+          "candidate_content": "The Fifth Circuit charged Heather Hersh on December 18, 2025 with including 16 fabricated quotations and five further serious misrepresentations of law or fact in her appellate reply brief.",
+          "reason": "The court records this challenge separately from its findings. The Fifth Circuit charged Heather Hersh on December 18, 2025 with including 16 fabricated quotations and five further serious misrepresentations of law or fact in her appellate reply brief.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 allegation_summary only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "6cd8eea3512d4aae389b2374288a298712be239cfccaced6744a1a34f860c167",
+          "candidate_content": "appellant counsel",
+          "reason": "Limit conduct attribution to the role identified for Heather Hersh, appellate counsel and sole signer of the reply brief.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 counsel_role only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "340b1d3346c1090b5947d9d5ef36ac1302affeebcc6a348697c9b5e29cb97cf7",
+          "candidate_content": "The Fifth Circuit found that Hersh filed an unverified AI-assisted reply containing fabricated quotations and unsupported assertions. Her later lack of candor also supported the sanction.",
+          "reason": "The Fifth Circuit found that Hersh filed an unverified AI-assisted reply containing fabricated quotations and unsupported assertions. Her later lack of candor also supported the sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 determination_summary only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "d2a4e855615a8484acd9e28b6aed089485c6bff5377bd5d6568e213c77585472",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-005-proceeding",
+                "heard_by": [
+                  "u-s-court-of-appeals-for-the-fifth-circuit"
+                ],
+                "determination_ids": [
+                  "aiel-2026-005-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-005-determination",
+                "issued_by": [
+                  "u-s-court-of-appeals-for-the-fifth-circuit"
+                ],
+                "issued_date": "2026-02-18",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-005-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "The supported event precision is 2025. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 legal_graph only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "cf918fa4841058d6e12165d888fdcf3c991b7a9a05b11dae01ec0ad5f968f1d4",
+          "candidate_content": "The court ordered Hersh to pay $2,500 to the Fifth Circuit clerk within 30 days of the February 18, 2026 opinion.",
+          "reason": "The Fifth Circuit found that Hersh filed an unverified AI-assisted reply containing fabricated quotations and unsupported assertions. Her later lack of candor also supported the sanction.",
+          "qualifications": {
+            "scope": "AIEL-2026-005 remedy_summary only. February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
+            "exceptions": "The specific product, possible firm renaming, appeal filing date and payment remain unverified.",
+            "time": "Ruling dated 2026-02-18. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by U.S. Court of Appeals for the Fifth Circuit, related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:54:50.889Z",
+        "packet_sha256": "59fa589128bc6d00552997d471cc9a77fb8f4d2c4911b5d07cb1bcbd42d948a7"
+      }
+    },
+    "included/AIEL-2025-007": {
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "c88aa79b2a416b6cf4abbd49209408695af9c5b8f3e4dad21b38d77885f8c4cd",
+          "after_sha256": "d287b0d224584f426b7e9048feb14b4c396ce20cca97f9c541210cf50b41f170",
+          "candidate_content": "About six AI tools, according to Dal Bon, products unspecified",
+          "reason": "Align ai_system_name with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 ai_system_name only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:deployer": {
+          "before_sha256": "11b3cdd8a90f3fcbccddc060907708d999ad2ca9eadd4872ac089c95200c0780",
+          "after_sha256": "6954a81ccb85faffa362a3d0d9e0f670c19d78962afcdb14928f2e523fa3dca5",
+          "candidate_content": "James Dal Bon, plaintiff’s counsel",
+          "reason": "Align deployer with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 deployer only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "994466e12c46d7f3047c3f3be063e32eaf05dcdeedb042d303bfefab8c10d6c1",
+          "after_sha256": "27282f2b6ac81ff4b33a72d4085d316496cc75fbcf6887b8501ad2ccf23fbc46",
+          "candidate_content": "Dal Bon filed a second motion for preliminary approval on October 3, 2025 and a corrected motion on October 28. The corrected filing still contained eight false quotations and a nonexistent case. Dal Bon reported using about six AI tools to draft and cross-check the motion. He said he inadvertently filed an earlier version predating verification.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 error_description only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_title": {
+          "before_sha256": "687b6f49e6aa8492d68ec97de20deb719dee077e2d86168b57ea620efece8324",
+          "after_sha256": "4425f90899143a2f5eed91dc76b604a9300b0a0a916a5d74f1536bdb4bf8fefb",
+          "candidate_content": "Court strikes two class settlement motions and sanctions James Dal Bon over fabricated authority",
+          "reason": "Align error_title with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 error_title only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "4a70400a3bf2e3ec2e5ff2631f0b6c8b94cab828c980ad3deb49187701794798",
+          "after_sha256": "adadf20213630a1466195d8712e952b94d747daf1aebf2cd9dd612598ab9614b",
+          "candidate_content": "Dal Bon acknowledged that the tools did not catch one another’s errors. The corrected filing still contained fabricated law.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 mitigation_gap only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "f7d321be1993329bb0f24e5e138e377e9971cdf70b75b3fd727f83932f9d25cf",
+          "after_sha256": "40b1e0ca38089efd149301e8d36b7bece94056804d8bc5a9fd77615877af3a31",
+          "candidate_content": "The court separately found Dal Bon inadequate as class counsel based on his representation to date.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 notes_on_resolution only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "56da60ed0b20cf0bb79693ba26f0599bd261ecd4e953cbe13b3e54610d4c5c71",
+          "after_sha256": "a861b0522914e00b9589fc6857c3a103fbdb37790ab3d05ce616e897eb477227",
+          "candidate_content": "The court struck both motions (ECF 81 and 89) without leave to refile, ordered Dal Bon to pay $250 to the clerk by December 5, 2025 and referred him to the court’s Standing Committee on Professional Conduct.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 reliance_or_harm only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "cd88558cd3ce399ab86ca8d4308796ccee331d85287f296c0b3ac32b6f9be17d",
+          "candidate_content": "Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Northern District of California and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 allegation_locator only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "c0052313fc3c82bec7934b22e02b1c0471247a393975162d14a29a29a8486d07",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Northern District of California and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 allegation_source only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "8c2243761241873aafc40fe3e299fdc35cfd8a15cb8f15c6b9abc9d6bae97a03",
+          "candidate_content": "U.S. District Court, Northern District of California",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Northern District of California and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 allegation_speaker only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "4409a82d8c2f033ac7073ff3c9808b3b9298b494292f89ea221ce1df7ad1faaf",
+          "candidate_content": "The court required James Dal Bon to answer for fabricated authority in the corrected motion for preliminary approval of a class settlement.",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Northern District of California and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 allegation_summary only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Align counsel_role with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 counsel_role only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "0c0c9044a74aaf94d7a8354e523b12f235ef9923811ffd16e219e9ae3de6bf14",
+          "candidate_content": "The court found Dal Bon violated Rule 11 by failing to conduct a reasonable inquiry and violated Civil Local Rule 11-4.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 determination_summary only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "1e5ad9b79c2760be3d940df30c1277ef1cb49aeda327b00232ba95825f42d6ac",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2025-007-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-california"
+                ],
+                "determination_ids": [
+                  "aiel-2025-007-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2025-007-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-california"
+                ],
+                "issued_date": "2025-11-20",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2025-007-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 legal_graph only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "a861b0522914e00b9589fc6857c3a103fbdb37790ab3d05ce616e897eb477227",
+          "candidate_content": "The court struck both motions (ECF 81 and 89) without leave to refile, ordered Dal Bon to pay $250 to the clerk by December 5, 2025 and referred him to the court’s Standing Committee on Professional Conduct.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2025-007 remedy_summary only. Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+            "exceptions": "The order does not verify payment, disciplinary outcome, individual resolution or date the action began.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2025-007/order.txt",
+          "sha256": "9521f60945b3aa381c4b2f5ca1b2c80f319775aa17623855429206a936889d15",
+          "original": {
+            "path": "data/admission/raw/aiel-2025-007/order.pdf",
+            "sha256": "ad486efd71bb21f3c8ca523b650a20006ab07a3ededb329000fbd08caf7fce0f"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
+          "document_id": "5:23-cv-01121-NC, Document 96",
+          "document_title": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Northern District of California",
+          "version": "Court-stamped public copy",
+          "locator": "Buchanan, ECF 96, November 20, 2025, pages 1, 3–4 and 6–8, concerning ECF 81 and 89",
+          "excerpt": "providing fabricated caselaw to the Court.",
+          "identity_excerpts": [
+            "5:23-cv-01121-NC",
+            "Document 96"
+          ],
+          "ai_attribution_excerpt": "about six different AI tools to prepare his motion.",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ],
+      "baseline_sha256": "5925780cd4666192ca0625c06273331fe05ad1a8c9323dea27eae8e37f01cfb2",
+      "record_sha256": "93cf5b8083753125d5ae3030e8cb3d36a1952ef0176bb2d02b1afba2bed74b1d",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC.",
+        "reviewed_at": "2026-12-29T05:55:05.507Z",
+        "packet_sha256": "7e8a148895c868a12a363937e0d5fcca9a97a1e8530de396d95433b6a2b3f53e"
+      }
+    },
+    "included/AIEL-2026-028": {
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "93c0f51a9850dfa2462b1f51184b531ce6f6dd7ee74869668b336e040981bb2c",
+          "after_sha256": "72dd3ce36443bd571be6a81d1024ac81b48bf9ff72ec4dd5f7728074ff1cde42",
+          "candidate_content": "Generative AI (specific product for the challenged filing unverified)",
+          "reason": "Align ai_system_name with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 ai_system_name only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 error_date only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "5a4b881a697ab8762bbe422fc9f9ae04e8d8e63a62dece0b59eb45de21b1bcf8",
+          "after_sha256": "07ee0abfdf2f40980446edc24558d667ffc01f7fda798cbb27c3ca1367113dab",
+          "candidate_content": "Rajan sought sanctions and opposed Bunce’s travel costs in an omnibus motion. Bunce raised renewed citation defects. The court found Rajan had not verified the AI-generated filing.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 error_description only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "573931b5ad79c7372e9c5f48f6c6d350373963994b587dccd56064102cb62ab0",
+          "after_sha256": "922d1c1b742a465690bf7724e1f7560d090ad2ea95ef6f660c2f03248e05dc89",
+          "candidate_content": "Rajan failed to verify the challenged citations despite an earlier Rule 11 sanction.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 mitigation_gap only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "aa9232711597478e7f58b745ca14b344fd35f87a98b9ce330716a9efc15cb594",
+          "after_sha256": "b203fe6a94f565a90c17c64949317636d8bf9c51f425edf8187bf54f73e3650b",
+          "candidate_content": "Rajan requested a $950 penalty and reported paying over $73,000 in sanctions. The prior Rule 11 penalty here was $2,500. The April 20, 2026 order addresses renewed misconduct.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 notes_on_resolution only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "f57ff4fee6b518fb7dbe78af415b262e1a7292b310fd7d3d5dede8ad2a53eab0",
+          "after_sha256": "e858b5d175f8019e3661396225c597a5125d25d375180eb400519ebae35b2178",
+          "candidate_content": "Under ECF 226, within 30 days of docketing Rajan must pay $5,000 to the clerk and provide the court a certified Pennsylvania Continuing Legal Education Board record of all prior CLE courses on AI and legal ethics. Within six months of docketing, he must complete three additional CLE hours on AI and legal ethics.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order",
+            "terms"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 reliance_or_harm only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "7bb0e795ef3812e69d17600a6f885c11379e37a94ece14e1ae72f36128319230",
+          "candidate_content": "Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+          "reason": "Attribute the specific predecision challenge to Mark Bunce and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 allegation_locator only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "27817f9b831818586bb9b3132d0f901c60716e22e52a7f887ae9e0e05c042cf5",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
+          "reason": "Attribute the specific predecision challenge to Mark Bunce and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 allegation_source only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "adcacad9a97f14ef9c3576842a51c45dea7e6cbb76a2bfbcd77126de8aba9c8b",
+          "candidate_content": "Mark Bunce",
+          "reason": "Attribute the specific predecision challenge to Mark Bunce and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 allegation_speaker only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "4cdcfb9d1347633ec6d57c25821c172799b2f5244b10d578609fbcfadc411006",
+          "candidate_content": "Bunce objected that Raja Rajan again cited an invented case and authorities that did not support his arguments in the omnibus motion.",
+          "reason": "Attribute the specific predecision challenge to Mark Bunce and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 allegation_summary only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1fa6f714e91b250f1458432d1f8a2f2afad4685e8cf0cbc46c5d3aa2c56b2450",
+          "candidate_content": "defense counsel",
+          "reason": "Align counsel_role with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 counsel_role only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "6729f97e24a2f69af6e6d56fcf29bda4828ddcdf17b3a1cee449a878244ecaf7",
+          "candidate_content": "The court found that Rajan again violated Rule 11 by submitting unverified, erroneous authority in his omnibus motion.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 determination_summary only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "fd30b035589d85e2923b6a1c51d5408033097e334786903c0afca84db9a83240",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-028-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-pennsylvania"
+                ],
+                "determination_ids": [
+                  "aiel-2026-028-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-028-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-pennsylvania"
+                ],
+                "issued_date": "2026-04-20",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-028-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order",
+            "terms"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 legal_graph only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "e858b5d175f8019e3661396225c597a5125d25d375180eb400519ebae35b2178",
+          "candidate_content": "Under ECF 226, within 30 days of docketing Rajan must pay $5,000 to the clerk and provide the court a certified Pennsylvania Continuing Legal Education Board record of all prior CLE courses on AI and legal ethics. Within six months of docketing, he must complete three additional CLE hours on AI and legal ethics.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order",
+            "terms"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-028 remedy_summary only. Bunce, ECF 225, April 20, 2026, page 1, recounting ECF 212 in response to ECF 210",
+            "exceptions": "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-028/order.txt",
+          "sha256": "8e19e70b220c76bd95ebb1c7d25e7eb9383b4af0c36a3f47554721d1ee5f25ca",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-028/order.pdf",
+            "sha256": "ff124616157b205d0ebbefe9d2885f2131424587517feba406554dae0607cae7"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
+          "document_id": "2:23-cv-01740-KNS, Document 225",
+          "document_title": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
+          "document_type": "opinion and order",
+          "issuing_body": "U.S. District Court, Eastern District of Pennsylvania",
+          "version": "Court-stamped public copy",
+          "locator": "Memorandum, pages 1 and 4–6, OCR with page 1 visually checked against the scan.",
+          "excerpt": "has once again used a made-up case",
+          "identity_excerpts": [
+            "2:23-cv-01740-KNS",
+            "Document 225"
+          ],
+          "ai_attribution_excerpt": "improper use of AI in this case in violation of Rule 11(b)",
+          "acquisition": "retained_snapshot"
+        },
+        "terms": {
+          "path": "data/admission/raw/aiel-2026-028/terms.txt",
+          "sha256": "608f4d668d9f21952bc87e7dda70d1f9e0b6e7b2aec8911fe7d01ae08f4b0a90",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-028/terms.pdf",
+            "sha256": "e6f1da035d3543b6c2f5ad3a58196047e6ce2f7ac11af0d2d6c9334451e563af"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.226.0.pdf",
+          "document_id": "2:23-cv-01740-KNS, Document 226",
+          "document_title": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Eastern District of Pennsylvania",
+          "version": "Court-stamped public copy",
+          "locator": "Operative order page 1, clauses 1–3, OCR checked against scan.",
+          "excerpt": "Pay a $5,000 penalty to the Clerk of Court",
+          "identity_excerpts": [
+            "2:23-cv-01740-KNS",
+            "Document 226"
+          ],
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ],
+      "baseline_sha256": "78a27c65042878b769654a5067681c7f0e9458ba0de870e749bcd4674a0aaae2",
+      "record_sha256": "42ce7914c0e231da3314a735c8f26f2d62ced6b74c2c46dbaaeb571bc088bb5d",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS.",
+        "reviewed_at": "2026-12-29T05:55:05.519Z",
+        "packet_sha256": "7cdae30c6d9b7bbe7eea672c70c4559489ecac37999886be91c572fcf32fad85"
+      }
+    },
+    "included/AIEL-2026-037": {
+      "evidence": {
+        "0370": {
+          "path": "data/admission/raw/aiel-2026-037/0370.txt",
+          "sha256": "6a1dd96ff0b20245c39e7ace456cc21bf108b1545798beaecad97533548214ad",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
+          "document_id": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+          "document_title": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
+          "issuing_body": "U.S. District Court, Southern District of Alabama",
+          "document_type": "order",
+          "version": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+          "locator": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+          "excerpt": "misrepresentations of the law and citations to cases that do not exist",
+          "identity_excerpts": [
+            "Case 1:22-cv-00448-TFM-N            Doc# 353 Filed 03/31/26            Page 1 of 36        PageID#",
+            "IN THE UNITED STATES DISTRICT COURT"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-037/0370.pdf",
+            "sha256": "1ffd9c8dc4976f57f3422725e5d9bb5eea21cf89ccd6bbbd8ce327344126a4bf"
+          },
+          "ai_attribution_excerpt": "though he clearly used it at some point"
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "5b27cd57513c77fd5cba05ec41898df1c3db6858d2797683a0763a188175b586",
+          "candidate_content": "Fairhope Motorcoach Resort Condominium Owners Association, Inc.",
+          "reason": "Attribute the narrow challenge independently of relief to Fairhope Motorcoach Resort Condominium Owners Association, Inc..",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "9f6f1955196987d7398996cd374280f38a9dc646ddda4cbfa71c49ed72120072",
+          "candidate_content": "The defendant alleged that Eaton’s July 15, 2025 opposition to a directed verdict (Doc. 296) misstated the law and cited nonexistent cases.",
+          "reason": "Attribute the narrow challenge independently of relief to Fairhope Motorcoach Resort Condominium Owners Association, Inc..",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "1e85ce06477de6f267cce89611280a5037fcd0902a91231b5790dfc79919c122",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
+          "reason": "Attribute the narrow challenge independently of relief to Fairhope Motorcoach Resort Condominium Owners Association, Inc..",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "c1338ae75388766b94b325fd5759f9c9f28c38eeba88aa9a0e80f089d3e87b61",
+          "candidate_content": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.), ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+          "reason": "Attribute the narrow challenge independently of relief to Fairhope Motorcoach Resort Condominium Owners Association, Inc..",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Keep the supported actor, event and verification scope for counsel_role distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "9fff74231fb95d5e94519169af9db465968d0108006c5e6eb1fd994635f1c1e2",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-037-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-alabama"
+                ],
+                "determination_ids": [
+                  "aiel-2026-037-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-037-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-alabama"
+                ],
+                "issued_date": "2026-03-31",
+                "disposition": "partial",
+                "decides": [
+                  "aiel-2026-037-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "f32c169bf5651beaf1f83edbc0f2a957e11919ce9d22cac38842db40e325f9d6",
+          "after_sha256": "29f20d4cf657e1cb8cfdbea7999813976a56985a2425ea1c6f6f5a78df7f982a",
+          "candidate_content": "Alabama federal court reprimands Eaton and awards $55,597 in defense fees over misstatements of law",
+          "reason": "Keep the supported actor, event and verification scope for error_title distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "97b3e7a295e7c7c7fc0e18f2ed14d31309aeacc8c29dbe58e6c0e1fb6f3c08b4",
+          "candidate_content": "2025-07-15",
+          "reason": "Keep the supported actor, event and verification scope for error_date distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "4138c39822d4e2079e61a9e7eaecce2331da7709db16db0312a8eae1a22709d5",
+          "after_sha256": "64fa04e2f8844878b057bfe56ba9c57aedc7a4dee65e70ccc4ea41e55bc883a8",
+          "candidate_content": "Unspecified AI for the disputed citations (Westlaw CoCounsel identified in later attachments)",
+          "reason": "Keep the supported actor, event and verification scope for ai_system_name distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "0986cb118202c2ba93d2b78458214222feae0036cdbbcc24b0eddc0f2cf09144",
+          "after_sha256": "d6d40c0a59af80c19a309449e728d9b23bc75ebaa6bc4adedcd01cf07eb92c7d",
+          "candidate_content": "Fairhope challenged Franklin Hollis Eaton, Jr.’s July 15 opposition. Eaton denied using AI to draft the papers at issue, citing copying and typing errors. The court found some AI use in his responses and identified CoCounsel documents attached later. It separately reasoned that if his denial were true, he had deliberately represented the citations as precedent.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "16a93477b6bb5b98e50dec267d305886ca3bac7d6d132c9020f8c1d01ebda5ac",
+          "after_sha256": "cdfc8be3b89ba308f9a02b1ee43e06d812394c4e3c7e209a312b8860e904ebf4",
+          "candidate_content": "The court identified nonexistent cases and misstatements of precedent in the opposition. It rejected the legal arguments but left the filing in the record.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "df87e85d40b5bca46bd6bddc23a39fe11f293ce847d05e17dce56b4f11245edd",
+          "after_sha256": "9d3b3a32c6a9733d797259b0a7b2601694ceafc18f7760accefc340a7127dea4",
+          "candidate_content": "Eaton failed to correct legal misstatements after notice. The court considered the lapse regardless of how the errors originated.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "50da7a97b4d6ebcfb99c36ae252f9ce2415d2bc89d09934ea656527ea9f1cf98",
+          "candidate_content": "The court found misstatements of law and rejected the opposition’s legal arguments. It granted the sanctions motions in part but declined to strike Doc. 296, preserving it in the record.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "831cd04280382d2636ab7942b8c7eb7863323bff0dbf3cbf6114070b074a1b59",
+          "candidate_content": "Eaton must pay defense counsel $55,597 in fees. He received a public reprimand and must file the order publicly in all cases where he appeared without final judgment and in any court where he appears for twelve months after the order. He must give copies to all licensing jurisdictions within two business days and file notice of compliance by the third business day. The court referred him for review by the Southern District of Alabama judges and directed the clerk to send the order to Alabama State Bar General Counsel and all three Alabama federal district chief judges and submit it for publication in the Federal Supplement.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "673397dcb5fedfb82a14fd91f62658b53a4fccfdb7038819926b12b42d87c6fe",
+          "after_sha256": "831cd04280382d2636ab7942b8c7eb7863323bff0dbf3cbf6114070b074a1b59",
+          "candidate_content": "Eaton must pay defense counsel $55,597 in fees. He received a public reprimand and must file the order publicly in all cases where he appeared without final judgment and in any court where he appears for twelve months after the order. He must give copies to all licensing jurisdictions within two business days and file notice of compliance by the third business day. The court referred him for review by the Southern District of Alabama judges and directed the clerk to send the order to Alabama State Bar General Counsel and all three Alabama federal district chief judges and submit it for publication in the Federal Supplement.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "bec7c605ecf9074517206a92b07131ddfff2122412bb4e72adcd478bce95036b",
+          "after_sha256": "831cd04280382d2636ab7942b8c7eb7863323bff0dbf3cbf6114070b074a1b59",
+          "candidate_content": "Eaton must pay defense counsel $55,597 in fees. He received a public reprimand and must file the order publicly in all cases where he appeared without final judgment and in any court where he appears for twelve months after the order. He must give copies to all licensing jurisdictions within two business days and file notice of compliance by the third business day. The court referred him for review by the Southern District of Alabama judges and directed the clerk to send the order to Alabama State Bar General Counsel and all three Alabama federal district chief judges and submit it for publication in the Federal Supplement.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+            "exceptions": "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0370"
+          ]
+        }
+      },
+      "unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ],
+      "baseline_sha256": "c6eff7ab24bbbf12670b7987b0cea73f8591f02761b88e15f676c94c4e85cf63",
+      "record_sha256": "6c910e1c026b60c88514f2f8e37fe6c580debbd6f430a3e5855581b40ffc2a76",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-037 changed fields only. ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
+        "reviewed_at": "2026-12-29T05:53:54Z",
+        "packet_sha256": "b1960ca581f658a5790882ca99a5d0ce5bc3e5bda7687d2d19845536f288adc1"
+      }
     }
   }
 }

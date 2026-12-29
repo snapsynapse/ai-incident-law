@@ -37,19 +37,23 @@
   "decides": [
     "https://aiincidentlaw.org/allegation/aiel-2026-037-allegation.json"
   ],
-  "disposition": "confirmed",
+  "disposition": "partial",
+  "summary": "The court found misstatements of law and rejected the opposition’s legal arguments. It granted the sanctions motions in part but declined to strike Doc. 296, preserving it in the record.",
+  "issued_date": "2026-03-31",
   "remedy": {
     "status": "sanctioned",
-    "notes": "$55,597.00 confirmed; counsel denied AI use but court expressly found he \"clearly used it at some point\"; denial not credited."
+    "notes": "Eaton must pay defense counsel $55,597 in fees. He received a public reprimand and must file the order publicly in all cases where he appeared without final judgment and in any court where he appears for twelve months after the order. He must give copies to all licensing jurisdictions within two business days and file notice of compliance by the third business day. The court referred him for review by the Southern District of Alabama judges and directed the clerk to send the order to Alabama State Bar General Counsel and all three Alabama federal district chief judges and submit it for publication in the Federal Supplement."
   },
-  "notes": "$55,597.00 confirmed; counsel denied AI use but court expressly found he \"clearly used it at some point\"; denial not credited.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
   "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-037",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

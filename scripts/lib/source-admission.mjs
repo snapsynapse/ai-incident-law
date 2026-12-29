@@ -77,9 +77,10 @@ function officialUrl(value) {
     throw new Error("Evidence official_url must be HTTPS");
   }
   requireValue(url.protocol === "https:" && !url.username && !url.password, "Evidence official_url must be HTTPS without credentials");
-  // The Board publishes on a distinct host. The bare domain has no DNS record.
-  const board = url.hostname === "www.asbca.mil" && WWW_REQUIRED_HOSTS.has("asbca.mil");
-  requireValue(board || !url.hostname.startsWith("www."), "Evidence official_url must use the bare domain");
+  // Only issuing servers with documented bare-host failures qualify.
+  const bare = url.hostname.slice(4);
+  const issuer = ["asbca.mil", "ca5.uscourts.gov", "oscn.net"].includes(bare) && WWW_REQUIRED_HOSTS.has(bare);
+  requireValue(issuer || !url.hostname.startsWith("www."), "Evidence official_url must use the bare domain");
   requireValue(url.hostname !== "aiincidentlaw.org", "Generated AI Incident Law surfaces cannot serve as primary admission evidence");
 }
 

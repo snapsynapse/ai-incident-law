@@ -1,17 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "counsel": 22,
-      "deployer": 49
+      "counsel": 27,
+      "deployer": 44
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 30,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 33,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 41,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 256
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 35,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 36,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 38,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 251
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 41,
-        "populated": 30,
-        "present": 30
+        "missing": 36,
+        "populated": 35,
+        "present": 35
       },
       "allegation_source": {
-        "missing": 41,
-        "populated": 30,
-        "present": 30
+        "missing": 36,
+        "populated": 35,
+        "present": 35
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 30,
-        "populated": 41,
-        "present": 41
+        "missing": 35,
+        "populated": 36,
+        "present": 36
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 30,
-        "populated": 41,
-        "present": 41
+        "missing": 35,
+        "populated": 36,
+        "present": 36
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 33,
-        "populated": 38,
-        "present": 38
+        "missing": 28,
+        "populated": 43,
+        "present": 43
       },
       "summary": {
-        "missing": 41,
-        "populated": 30,
-        "present": 30
+        "missing": 36,
+        "populated": 35,
+        "present": 35
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 31,
-        "populated": 31,
-        "present": 31
+        "missing": 26,
+        "populated": 36,
+        "present": 36
       },
       "territorial_scope": {
         "missing": 3,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 34,
-        "populated": 34,
-        "present": 34
+        "missing": 30,
+        "populated": 38,
+        "present": 38
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 29,
-        "populated": 39,
-        "present": 39
+        "missing": 34,
+        "populated": 34,
+        "present": 34
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 33,
-        "populated": 35,
-        "present": 35
+        "missing": 28,
+        "populated": 40,
+        "present": 40
       },
       "summary": {
-        "missing": 39,
-        "populated": 29,
-        "present": 29
+        "missing": 34,
+        "populated": 34,
+        "present": 34
       },
       "verified": {
         "missing": 5,
@@ -3755,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 41,
+        "explicit_unknown": 37,
         "missing": 0,
-        "populated": 30,
+        "populated": 34,
         "present": 71
       },
       "projection_basis": {
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 33,
-        "populated": 38,
-        "present": 38
+        "missing": 28,
+        "populated": 43,
+        "present": 43
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 28,
-        "populated": 45,
-        "present": 45
+        "missing": 32,
+        "populated": 41,
+        "present": 41
       },
       "filing_date_source": {
-        "missing": 27,
-        "populated": 46,
-        "present": 46
+        "missing": 31,
+        "populated": 42,
+        "present": 42
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 40,
-        "populated": 33,
-        "present": 33
+        "missing": 37,
+        "populated": 36,
+        "present": 36
       },
       "projection_basis": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 34,
-        "populated": 39,
-        "present": 39
+        "missing": 29,
+        "populated": 44,
+        "present": 44
       },
       "territorial_scope": {
         "missing": 3,
@@ -4095,7 +4095,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2023-002-determination.json": {
       "remedy": {
-        "notes": "The June 22, 2023 Opinion and Order on Sanctions imposed a $5,000 sanction jointly and severally on Peter LoDuca, Steven Schwartz, and Levidow, Levidow & Oberman P.C., and ordered notices to affected judges and the client. The indexed filing_date is the sanctions opinion and order filing date; the action entered federal court on removal on February 22, 2022.",
+        "notes": "Within 14 days Schwartz, LoDuca and Levidow, Levidow & Oberman P.C. had to pay $5,000 jointly and severally into the court registry. Within that period they also had to mail individual first-class letters to Roberto Mata and each judge falsely named as author, attaching the order, June 8 transcript and April 25 affirmation with all exhibits for Mata and the relevant fabricated opinion for each judge, and file copies of the letters with the court.",
         "status": "sanctioned"
       }
     },
@@ -4163,7 +4163,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2025-007-determination.json": {
       "remedy": {
-        "notes": "Court struck settlement motions with prejudice, imposed a monetary fine, and referred counsel for professional conduct review.",
+        "notes": "The court struck both motions (ECF 81 and 89) without leave to refile, ordered Dal Bon to pay $250 to the clerk by December 5, 2025 and referred him to the court’s Standing Committee on Professional Conduct.",
         "status": "sanctioned"
       }
     },
@@ -4175,7 +4175,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-005-determination.json": {
       "remedy": {
-        "notes": "Fifth Circuit Feb 18, 2026 final order: $2,500 sanction on appellate counsel Heather Hersh under inherent power; district-court counsel Shawn Jaffer Rule 11/$1927 sanctions vacated by separate order. Both Casetext/CoCounsel and vLex named as candidate products; Hersh admitted AI use when asked directly.",
+        "notes": "The court ordered Hersh to pay $2,500 to the Fifth Circuit clerk within 30 days of the February 18, 2026 opinion.",
         "status": "sanctioned"
       }
     },
@@ -4223,7 +4223,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-028-determination.json": {
       "remedy": {
-        "notes": "$5,000 Rule 11(c) sanction plus an AI-ethics CLE requirement; second AI-related sanction against the same attorney (prior sanctions exceeded $73,000).",
+        "notes": "Under ECF 226, within 30 days of docketing Rajan must pay $5,000 to the clerk and provide the court a certified Pennsylvania Continuing Legal Education Board record of all prior CLE courses on AI and legal ethics. Within six months of docketing, he must complete three additional CLE hours on AI and legal ethics.",
         "status": "sanctioned"
       }
     },
@@ -4277,7 +4277,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-037-determination.json": {
       "remedy": {
-        "notes": "$55,597.00 confirmed; counsel denied AI use but court expressly found he \"clearly used it at some point\"; denial not credited.",
+        "notes": "Eaton must pay defense counsel $55,597 in fees. He received a public reprimand and must file the order publicly in all cases where he appeared without final judgment and in any court where he appears for twelve months after the order. He must give copies to all licensing jurisdictions within two business days and file notice of compliance by the third business day. The court referred him for review by the Southern District of Alabama judges and directed the clerk to send the order to Alabama State Bar General Counsel and all three Alabama federal district chief judges and submit it for publication in the Federal Supplement.",
         "status": "sanctioned"
       }
     },
@@ -4512,13 +4512,16 @@
       "source_locator": "Bauserman v. Unemployment Insurance Agency"
     },
     "https://aiincidentlaw.org/allegation/aiel-2023-002-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Federal reporters, legal research databases, and actual case law",
+      "canonical_source_conflicted": "The court identified fictitious decisions and false quotations and citations in the submissions.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
-      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461"
+      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2023-009-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -4660,13 +4663,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2025-007-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Actual case law and settlement approval standards",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
-      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC"
+      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2025-016-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -4694,13 +4700,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-005-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Fifth Circuit record, quoted opinions, served Rule 11 materials",
+      "canonical_source_conflicted": "The show-cause order listed 16 fabricated quotations and five further serious misrepresentations of law or fact.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
-      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086"
+      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-019-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -4801,13 +4810,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-028-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Genuine case law; Rule 11 duty of inquiry",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
-      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS"
+      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-029-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -4902,13 +4914,16 @@
       "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-037-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Accurate pleading standards; Court Local Rules; Fed. R. Civ. P. 11",
+      "canonical_source_conflicted": "The court identified nonexistent cases and misstatements of precedent in the opposition. It rejected the legal arguments but left the filing in the record.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
-      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)"
+      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-038-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5591,12 +5606,15 @@
       "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)"
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-fifth-circuit.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
-      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086"
+      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-second-circuit.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5796,12 +5814,15 @@
       "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565"
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-pennsylvania.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
-      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS"
+      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-middle-district-of-florida-florida-supreme-court.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5840,12 +5861,15 @@
       "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-california.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
-      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC"
+      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-georgia.json": {
       "admission_status": "legacy-unreviewed",
@@ -5880,12 +5904,15 @@
       "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)"
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-alabama.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
-      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)"
+      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-indiana.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5910,12 +5937,15 @@
       "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28"
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
-      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461"
+      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-texas.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6013,12 +6043,15 @@
       "source_locator": "Bauserman v. Unemployment Insurance Agency"
     },
     "https://aiincidentlaw.org/determination/aiel-2023-002-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
-      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461"
+      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2023-009-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6137,12 +6170,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2025-007-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
-      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC"
+      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2025-016-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6157,12 +6193,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-005-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
-      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086"
+      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-019-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6255,12 +6294,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-028-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
-      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS"
+      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-029-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6347,12 +6389,15 @@
       "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-037-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
-      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)"
+      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-038-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6726,12 +6771,15 @@
       "source_locator": "Bauserman v. Unemployment Insurance Agency"
     },
     "https://aiincidentlaw.org/party/aiel-2023-002-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
-      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461"
+      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2023-009-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -6862,12 +6910,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2025-007-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
-      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC"
+      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2025-016-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6893,12 +6944,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-005-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
-      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086"
+      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-019-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -6991,12 +7045,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-028-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
-      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS"
+      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-029-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7083,12 +7140,15 @@
       "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)"
     },
     "https://aiincidentlaw.org/party/aiel-2026-037-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
-      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)"
+      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-038-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7465,12 +7525,15 @@
       "source_locator": "Bauserman v. Unemployment Insurance Agency"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2023-002-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
-      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461"
+      "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2023-009-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -7613,12 +7676,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2025-007-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
-      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC"
+      "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2025-016-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7644,12 +7710,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-005-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
-      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086"
+      "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-019-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -7742,12 +7811,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-028-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
-      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS"
+      "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-029-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -7834,12 +7906,15 @@
       "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-037-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
-      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)"
+      "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-038-proceeding.json": {
       "admission_status": "legacy-unreviewed",

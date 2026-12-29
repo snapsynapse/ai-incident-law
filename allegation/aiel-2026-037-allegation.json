@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-037-allegation.json",
   "id": "aiel-2026-037-allegation",
-  "text": "The Southern District of Alabama publicly reprimanded attorney Franklin Hollis Eaton, Jr. and imposed a $55,597 sanction after he submitted hundreds of pages of gibberish produced directly from Westlaw's CoCounsel AI service. Eaton denied using AI, but the court found his denial \"incredible\" because he had himself attached CoCounsel-generated documents. The order was directed published in the Federal Supplement and referred to the Alabama State Bar.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The defendant alleged that Eaton’s July 15, 2025 opposition to a directed verdict (Doc. 296) misstated the law and cited nonexistent cases.",
+  "summary": "The defendant alleged that Eaton’s July 15, 2025 opposition to a directed verdict (Doc. 296) misstated the law and cited nonexistent cases.",
+  "asserted_by": "Fairhope Motorcoach Resort Condominium Owners Association, Inc.",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-037#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-037-deployer.json"
   ],
-  "ai_system_name": "CoCounsel (Westlaw) (named; court-found; counsel's denial not credited)",
+  "ai_system_name": "Unspecified AI for the disputed citations (Westlaw CoCounsel identified in later attachments)",
   "deployer": "Franklin Hollis Eaton, Jr. (plaintiff's counsel)",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Accurate pleading standards; Court Local Rules; Fed. R. Civ. P. 11",
-  "mitigation_gap": "Counsel attached raw, unreviewed CoCounsel output containing hundreds of pages of erroneous information, then denied AI use.",
-  "reliance_or_harm": "$55,597 attorney-fee sanction; published public reprimand; Bar referral; order-to-file-in-subsequent-cases for 12 months.",
+  "canonical_source_conflicted": "The court identified nonexistent cases and misstatements of precedent in the opposition. It rejected the legal arguments but left the filing in the record.",
   "ai_incident_law_record_id": "AIEL-2026-037",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
+  "allegation_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.), ECF 353, March 31, 2026, pages 5–6 (Doc. 304), 11, 21 and 35–36",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
   "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+  ]
 }
