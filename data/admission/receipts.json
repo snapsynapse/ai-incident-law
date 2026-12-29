@@ -2758,7 +2758,7 @@
     },
     "included/AIEL-2026-071": {
       "baseline_sha256": null,
-      "record_sha256": "aa24e248de9910b87a27ce8d1a56233eb3cce08b6f1a24d55c7d39f32ac2684b",
+      "record_sha256": "b047b5e9e2c1af32a171ba051f1b2379d0584338101dc0e89cf8b635e674e744",
       "evidence": {
         "dcca-order": {
           "path": "data/admission/raw/aiel-2026-071/dcca-order.txt",
@@ -2772,6 +2772,62 @@
           "version": "Issued 2026-09-03; official copy retrieved 2026-09-22",
           "locator": "Pages 1-2 (per curiam order, show-cause posture), footnote 2 (the four nonexistent cases), disposition and referral paragraphs, PDF page 2 (research and unverified citations) and PDF page 19, printed page 18 (Glickman concurrence, drafting unknown)",
           "excerpt": "We do not know in this case whether Ms. Hall relied on Google not only to\nfind case citations, but to draft her brief.",
+          "identity_excerpts": [
+            "Deutsche Bank",
+            "24-CV-1099",
+            "Loishirl W. Hall"
+          ],
+          "ai_attribution_excerpt": "used Google’s generative artificial\nintelligence search tool to assist in locating case authority” and did not verify the\nexistence or accuracy of those citations before filing the brief.",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-09-22T20:45:04Z",
+            "content_type": "application/pdf",
+            "final_url": "https://www.dccourts.gov/sites/default/files/2026-09/Douglas%20v.%20Deutsche%20Bank%20Nat%27l%20Trt%20Co.%2024-CV-1099%20ORDER.pdf",
+            "original_path": "data/admission/raw/aiel-2026-071/dcca-order.pdf",
+            "original_sha256": "e69cfc9a0871eeace25dbcf259a2fd6ca276d1d6f3519a4d7407c720d14fc538"
+          }
+        },
+        "dcca-order-challenge": {
+          "path": "data/admission/raw/aiel-2026-071/dcca-order.txt",
+          "official_url": "https://dccourts.gov/sites/default/files/2026-09/Douglas%20v.%20Deutsche%20Bank%20Nat%27l%20Trt%20Co.%2024-CV-1099%20ORDER.pdf",
+          "sha256": "360256272246ddcf56cf508386c8ba30846bca7c05e8b9db2ed65fd9c92e9f47",
+          "source_role": "primary record",
+          "document_id": "No. 24-CV-1099",
+          "document_title": "Douglas v. Deutsche Bank National Trust Company, Order",
+          "issuing_body": "District of Columbia Court of Appeals",
+          "document_type": "order",
+          "version": "Issued 2026-09-03; official copy retrieved 2026-09-22",
+          "locator": "September 3 order, page 2, reporting the June 22 show-cause order",
+          "excerpt": "without argument on March 11, 2026. While reviewing appellee’s brief, the court\ndiscovered that it contained multiple citations to cases that the court was unable to\nlocate or confirm as legitimate. On June 22, we issued an order requiring appellee to\nshow cause “why the court should not strike its brief for citing nonexistent cases that\nare possibly the product of artificial intelligence (AI) hallucinations.” The next day,\none of appellee’s attorneys at the firm, Loishirl W. Hall, filed a response in her own\ncapacity. 1 Ms. Hall confirmed that four of the brief’s cited authorities did not exist. 2\nShe acknowledged that these citations were “not legitimate legal authority” and\n“should not have appeared in a brief filed with this Court.”\n\n       Ms. Hall explained that she had “used Google’s generative artificial\nintelligence search tool to assist in locating case authority” and did not verify the\nexistence or accuracy of those citations before filing the brief. She recognized that",
+          "identity_excerpts": [
+            "Deutsche Bank",
+            "24-CV-1099",
+            "Loishirl W. Hall"
+          ],
+          "ai_attribution_excerpt": "used Google’s generative artificial\nintelligence search tool to assist in locating case authority” and did not verify the\nexistence or accuracy of those citations before filing the brief.",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-09-22T20:45:04Z",
+            "content_type": "application/pdf",
+            "final_url": "https://www.dccourts.gov/sites/default/files/2026-09/Douglas%20v.%20Deutsche%20Bank%20Nat%27l%20Trt%20Co.%2024-CV-1099%20ORDER.pdf",
+            "original_path": "data/admission/raw/aiel-2026-071/dcca-order.pdf",
+            "original_sha256": "e69cfc9a0871eeace25dbcf259a2fd6ca276d1d6f3519a4d7407c720d14fc538"
+          }
+        },
+        "dcca-order-order": {
+          "path": "data/admission/raw/aiel-2026-071/dcca-order.txt",
+          "official_url": "https://dccourts.gov/sites/default/files/2026-09/Douglas%20v.%20Deutsche%20Bank%20Nat%27l%20Trt%20Co.%2024-CV-1099%20ORDER.pdf",
+          "sha256": "360256272246ddcf56cf508386c8ba30846bca7c05e8b9db2ed65fd9c92e9f47",
+          "source_role": "primary record",
+          "document_id": "No. 24-CV-1099",
+          "document_title": "Douglas v. Deutsche Bank National Trust Company, Order",
+          "issuing_body": "District of Columbia Court of Appeals",
+          "document_type": "order",
+          "version": "Issued 2026-09-03; official copy retrieved 2026-09-22",
+          "locator": "Order, pages 6–7 and footnote 4, strike and separate referrals.",
+          "excerpt": "We are referring this issue to the court’s Rules Committee for analysis and\npotential clarification of the full scope of our sanctions authority in these\ncircumstances, which, as the concurring opinion notes, is unclear.\n\f                                          7\n\n\nclients that they fall short or advise them to hire another lawyer—not file obviously\ninsufficient pleadings and briefs generated by AI tools.” Akerlund, 181 F.4th at 1208.\n\n       It is axiomatic that our rules exist to ensure the orderly, prompt, and just\ndisposition of appeals. These rules exist not for the convenience of the court but for\nthe benefit of litigants and counsel who have a right to rely on them and must comply\nwith them. See Phucas v. Washington-Virginia-Maryland Coach Co., 76 A.2d 59,\n59-60 (D.C. 1950). We cannot condone disregard of court rules, whether willful or\nnegligent. Id. As such, we deem it appropriate to strike appellee’s brief. 5 We also\nrefer this matter to the Office of Disciplinary Counsel for any investigation it deems\nappropriate.",
           "identity_excerpts": [
             "Deutsche Bank",
             "24-CV-1099",
@@ -3002,7 +3058,7 @@
         },
         "field:legal_graph": {
           "before_sha256": null,
-          "after_sha256": "01ea37cad55bff5731bbdf09b3d515e66dfbf64a7cfa264bc002c14efc0946d1",
+          "after_sha256": "8b77dd722d5b4b1478732ebd1bb416b6dd341310699ef53bc849623c38061358",
           "candidate_content": {
             "proceedings": [
               {
@@ -3013,7 +3069,8 @@
                 "determination_ids": [
                   "aiel-2026-071-determination"
                 ],
-                "procedural_stage": "appeal"
+                "procedural_stage": "appeal",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -3027,13 +3084,15 @@
               }
             ]
           },
-          "reason": "Records this source-supported unit of AIEL-2026-071 from the retained order without certifying omitted facts.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-071 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-071 legal_graph only.",
+            "exceptions": "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
           },
           "evidence": [
+            "dcca-order-challenge",
+            "dcca-order-order",
             "dcca-order"
           ]
         },
@@ -3190,19 +3249,106 @@
           "evidence": [
             "dcca-order"
           ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "0cd95ee1df75491fb9528174c133c27af9f853e6dc7745c4d1e16d80d6681787",
+          "candidate_content": "District of Columbia Court of Appeals",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-071 allegation_speaker only.",
+            "exceptions": "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "dcca-order-challenge"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "c674df41e061aedceb709598ccd4a92c508573670b56434a41a604b3346a706d",
+          "candidate_content": "The court asked why it should not strike the appellee’s brief for citing nonexistent cases possibly produced by AI.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-071 allegation_summary only.",
+            "exceptions": "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "dcca-order-challenge"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "bba277a0a2d337d50a1604af6a90acb3ed9c14a9d9f689ce012705530e670998",
+          "candidate_content": "https://dccourts.gov/sites/default/files/2026-09/Douglas%20v.%20Deutsche%20Bank%20Nat%27l%20Trt%20Co.%2024-CV-1099%20ORDER.pdf",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-071 allegation_source only.",
+            "exceptions": "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "dcca-order-challenge"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "4e56ad8e379ccd5c370725f627f115ffce41e33270b55860253d70533fb10174",
+          "candidate_content": "September 3 order, page 2, reporting the June 22 show-cause order",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-071 allegation_locator only.",
+            "exceptions": "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "dcca-order-challenge"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "b25dcba9e3be4b318ab0c033f120e84b9a2fc4718e6b430407bc58f37b8697cd",
+          "candidate_content": "The court concluded that the appellee’s brief violated its rules. Hall acknowledged using a generative AI search tool to locate authorities and failing to verify four nonexistent cases.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-071 determination_summary only.",
+            "exceptions": "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "dcca-order-order",
+            "dcca-order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "d98c6319174a0a217aafe3195cb52265e40ce0d026d1a0aba432abddc8f1c005",
+          "candidate_content": "The court struck the appellee’s brief and referred the matter to the Office of Disciplinary Counsel for any investigation it deemed appropriate.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-071 remedy_summary only.",
+            "exceptions": "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "dcca-order-order",
+            "dcca-order"
+          ]
         }
       },
       "unresolved": [
         "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The filing date of the brief is unknown. The native incident year does not establish when the appeal was filed.",
+        "The concurrence left AI drafting unresolved. The separate Rules Committee referral concerned the scope of sanctions authority. No filing date is assigned to the appeal."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Last sentence of error_description only. Separate Allegation migration remains open. Prior units retained from packet ce454439abad232c2a5519949b2fc75426ba1a88bf24a79005240d892eb949ef. No human verification asserted.",
-        "reviewed_at": "2026-12-29T05:16:09.817Z",
-        "packet_sha256": "f67c280bad9e8f67d3fe9cef51e921064211cb58b9d1f883ebea4e83752b1e6b"
+        "scope": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage. Prior unchanged units retained from f67c280bad9e8f67d3fe9cef51e921064211cb58b9d1f883ebea4e83752b1e6b. No human verification asserted.",
+        "reviewed_at": "2026-12-29T17:28:58.030Z",
+        "packet_sha256": "42435818f9057e9c2e0837e42cb519fca5b5fa4d0eead986d4a84d78c04333b5"
       }
     },
     "included/AIEL-2026-072": {
@@ -9344,6 +9490,62 @@
             "original_path": "data/admission/raw/aiel-2026-034/034.pdf",
             "original_sha256": "4c90e4dae7bfa07c14dffe627a3ad585cd6d8f4c3c361fc9e360931aa3826c1f"
           }
+        },
+        "gentry-25-challenge": {
+          "document_id": "2:25-cv-01260-CJB-EJD, ECF 25",
+          "document_title": "Gentry v. Thompson et al., sanctions order",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Eastern District of Louisiana",
+          "source_role": "primary record",
+          "version": "March 20, 2026 filed copy via RECAP, retrieved December 29, 2026",
+          "locator": "ECF 25, pages 1–2, reporting the March 5 Rule 11 order",
+          "excerpt": "On March 5, 2026, the Court ordered counsel for Defendants in the above-\n\ncaptioned matter, Jalen R. Harris, James M. Roquemore, Corwin St. Raymond, and\n\nCharline K. Gipson, to show cause why they should not be sanctioned for failure to\n\ncomply with Federal Rule of Civil Procedure 11. Specifically, the brief that defense\n\ncounsel signed and filed in support of their Rule 12(b)(6) Motion to Dismiss (Rec. Doc.\n\n16) contained nine nonexistent (i.e., “hallucinated”) case citations. Harris,\n\nRoquemore, St. Raymond, and Gipson appeared before the Court on Thursday, March\n\n19, 2026, at 9:30 a.m.\n\n                  FACTS AND PROCEDURAL BACKGROUND\n\n      On June 18, 2025, Plaintiff Daniel Gentry brought claims against the City of\n\nNew Orleans, then-Mayor LaToya Cantrell, the New Orleans Police Department\n\n(“NOPD”), and individual NOPD officers (hereinafter “the City Defendants”) for\n\nviolations of his civil and constitutional rights and for tortious conduct. In January of\n\n2026, the City Defendants filed a motion, along with a supporting memorandum, to\n\ndismiss Mr. Gentry’s claims pursuant to Rule 12(b)(6) and based on qualified\n\n\n                                           1\n\f    Case 2:25-cv-01260-CJB-EJD        Document 25      Filed 03/20/26   Page 2 of 7\n\n\n\n\nimmunity. (Rec. Doc. 16). When reviewing the motion, the Court realized that nine of\n\nthe case citations Defendants provided in the supporting brief did not exist as cited\n\nand were likely “hallucinated” by artificial intelligence (“A.I.”). On March 5, the Court\n\nissued an Order to Show Cause why defense counsel should not be sanctioned under",
+          "identity_excerpts": [
+            "2:25-cv-01260-CJB-EJD",
+            "Document 25",
+            "DANIEL GENTRY"
+          ],
+          "ai_attribution_excerpt": "eventually resorted to ChatGPT. Mr. Harris took full responsibility",
+          "acquisition": "primary_retrieval",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+          "path": "data/admission/raw/aiel-2026-034/034.txt",
+          "sha256": "c1a34e4af7ba587e7420ff9eec0bdab93d920cc78ccd0131271a0a1519b5ab4b",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:57Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-034/034.pdf",
+            "original_sha256": "4c90e4dae7bfa07c14dffe627a3ad585cd6d8f4c3c361fc9e360931aa3826c1f"
+          }
+        },
+        "gentry-25-order": {
+          "document_id": "2:25-cv-01260-CJB-EJD, ECF 25",
+          "document_title": "Gentry v. Thompson et al., sanctions order",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Eastern District of Louisiana",
+          "source_role": "primary record",
+          "version": "March 20, 2026 filed copy via RECAP, retrieved December 29, 2026",
+          "locator": "ECF 25, pages 4–7, supervisory responsibility, Gipson’s role, Rule 11 finding and personal sanctions.",
+          "excerpt": "finds that defense counsel in this case violated Rule 11.\n\n\n\n                                           6\n\f    Case 2:25-cv-01260-CJB-EJD      Document 25      Filed 03/20/26   Page 7 of 7\n\n\n\n\n                                  CONCLUSION\n\n      Accordingly,\n\n      IT IS HEREBY ORDERED that under Federal Rule of Civil Procedure Rule\n\n11, Jalen Harris is personally sanctioned for his conduct in this case in the amount\n\nof $250.00.\n\n      IT IS FURTHER ORDERED that James Roquemore is personally\n\nsanctioned in the amount of $1,000.00.\n\n      IT IS FURTHER ORDERED that the sanctions are to be paid by 5:00 p.m.\n\non Wednesday, April 22, 2026, to\n\n                Clerk of Court\n                U.S. District Court for the Eastern District of Louisiana\n                500 Poydras Street, Room C151\n                New Orleans, Louisiana 70130\n\n      The Court has chosen not to impose a sanction on Corwin St. Raymond, but\n\nthis Order should serve as a formal admonishment concerning the improper use of\n\nA.I. by the attorneys in his department.",
+          "identity_excerpts": [
+            "2:25-cv-01260-CJB-EJD",
+            "Document 25",
+            "DANIEL GENTRY"
+          ],
+          "ai_attribution_excerpt": "eventually resorted to ChatGPT. Mr. Harris took full responsibility",
+          "acquisition": "primary_retrieval",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+          "path": "data/admission/raw/aiel-2026-034/034.txt",
+          "sha256": "c1a34e4af7ba587e7420ff9eec0bdab93d920cc78ccd0131271a0a1519b5ab4b",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:57Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-034/034.pdf",
+            "original_sha256": "4c90e4dae7bfa07c14dffe627a3ad585cd6d8f4c3c361fc9e360931aa3826c1f"
+          }
         }
       },
       "units": {
@@ -9351,14 +9553,16 @@
           "before_sha256": "0c9d29f27aeaa7a8ab3cf328568ea2cc0ab40417c4ffd1fbb162519d3c059c25",
           "after_sha256": "fc75595e894edc2d5fd11efca7f4d35d7156cfc9b971a958e4a7058696d663fc",
           "candidate_content": "$250 Harris + $1,000 Roquemore; St. Raymond admonished only; Harris fully admitted ChatGPT use. In a separate September 2, 2026 merits order (ECF 58), the court dismissed Gentry’s federal claims against all defendants with prejudice and his state-law claims without prejudice.",
-          "reason": "Describe the specific procedural event and its limits.",
+          "reason": "Describe the specific procedural event and its limits. ECF 25 independently supports the sanctions and admonishment. Keep ECF 58 for the separate merits disposition.",
           "qualifications": {
             "scope": "Describe the specific procedural event and its limits.",
             "exceptions": "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
             "time": "Filed September 2, 2026."
           },
           "evidence": [
-            "gentry-merits-order"
+            "gentry-merits-order",
+            "gentry-25-order",
+            "gentry-25"
           ]
         },
         "field:secondary_source_links": {
@@ -9388,19 +9592,146 @@
           "evidence": [
             "gentry-25"
           ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "e13fb27557065f68e018c1b950215feddde8b12c20f72440d74dff4b501d77a2",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-034-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-louisiana"
+                ],
+                "determination_ids": [
+                  "aiel-2026-034-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-034-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-louisiana"
+                ],
+                "issued_date": "2026-03-20",
+                "disposition": "confirmed"
+              }
+            ]
+          },
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-034 legal_graph only.",
+            "exceptions": "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "gentry-25-challenge",
+            "gentry-25-order",
+            "gentry-25"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "cd6858a59dd9b31c463a441f0487af00c47d0f961e37c827467b624b8538bd75",
+          "candidate_content": "U.S. District Court for the Eastern District of Louisiana",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-034 allegation_speaker only.",
+            "exceptions": "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "gentry-25-challenge"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "c442294b43c11c7442aa980bd8d82b89b89a3953565c9022f742e592c9a39c34",
+          "candidate_content": "The court directed Harris, Roquemore, St. Raymond and Gipson to show cause under Rule 11 over nine citations that did not exist as cited in the defense memorandum supporting the motion to dismiss.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-034 allegation_summary only.",
+            "exceptions": "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "gentry-25-challenge"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "b6e67743a1dc23b511b8d33abde122ff03ad8a4c7f309b2b266ad756321441cc",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-034 allegation_source only.",
+            "exceptions": "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "gentry-25-challenge"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "82f7faeefeb1dcde780eedd97e5a8dfe414eddced8792d791e54c6c5c0a6428c",
+          "candidate_content": "ECF 25, pages 1–2, reporting the March 5 Rule 11 order",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-034 allegation_locator only.",
+            "exceptions": "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "gentry-25-challenge"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "4c3bb89d3dda2fab5c6efdad05d901c7b1f38c0667d0f2615ec1484230099be2",
+          "candidate_content": "The court found a Rule 11 violation and distinguished Harris’s failure to check the authorities from Roquemore’s supervisory responsibility.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-034 determination_summary only.",
+            "exceptions": "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "gentry-25-order",
+            "gentry-25"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "a3d4330d2df1b1eff979da2bd5997c5f82e0dd5e6fe6f3171712bcb176151364",
+          "candidate_content": "The court ordered Harris to pay $250 and Roquemore $1,000 to the clerk by 5 p.m. on April 22, 2026. It formally admonished St. Raymond without imposing a sanction on him.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-034 remedy_summary only.",
+            "exceptions": "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "gentry-25-order",
+            "gentry-25"
+          ]
         }
       },
-      "record_sha256": "92380103f12086f113228207ac4afd3931ea62b4f7ec7b62fedf254c891eefe6",
+      "record_sha256": "2a02b543c628c18fa623c2ed26350cc68f4bfe295f0fb79dc5809bc787631391",
       "unresolved": [
-        "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
+        "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
+        "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "ECF 25 supports the first-sentence paraphrase only. The two previously accepted ECF 58 field bindings are retained unchanged.",
-        "reviewed_at": "2026-12-29T05:16:21Z",
-        "packet_sha256": "13dff4e85642ae2e38d961f4433c5aab6f3eeffbfdc45279e18acd9ce121829e"
+        "scope": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage. Prior unchanged units retained from 13dff4e85642ae2e38d961f4433c5aab6f3eeffbfdc45279e18acd9ce121829e. No human verification asserted.",
+        "reviewed_at": "2026-12-29T17:28:58.030Z",
+        "packet_sha256": "1b302477cfe193c396849491f1053cabbff6cb95128bd6363b1ab140bc62d8f2"
       }
     },
     "included/AIEL-2026-042": {
@@ -9951,6 +10282,62 @@
             "original_path": "data/admission/raw/aiel-2026-049/b329314m.pdf",
             "original_sha256": "6b9ceb1595fbc2ea89e8fda59780e6dd6aa19be80446341b3434a41feb5d2da2"
           }
+        },
+        "b329314-challenge": {
+          "path": "data/admission/raw/aiel-2026-049/b329314.txt",
+          "sha256": "c2e2171787dd80b9ed6534820deb3a132d9a0d67756d31bdff9be9c701e25223",
+          "official_url": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
+          "document_id": "B329314",
+          "document_title": "EFD USA, Inc. v. Band Pro Film and Digital, Inc.",
+          "issuing_body": "California Court of Appeal, Second Appellate District, Division Three",
+          "source_role": "primary record",
+          "document_type": "opinion and order",
+          "version": "Unpublished opinion filed February 18, 2026. Section I and disposition unaffected by the March 13 modification.",
+          "locator": "B329314, Discussion I, preargument order to show cause",
+          "excerpt": "Prior to oral argument, we issued an order to show cause\n(OSC) why this court should not sanction EFD’s attorneys, David\nAzar and Mitchell Keiter, for pursuing a frivolous appeal. The\nOSC noted that several quotations in EFD’s briefing in the “R”\nappeal appear to be fabricated. Azar, who signed the opening\nbrief, and Keiter, who signed the reply, both filed written\nresponses to the OSC.\n       According to his response to the OSC, Azar was EFD’s trial\ncounsel. Azar hired Keiter, a Certified Appellate Law Specialist,\nto assist with the appeal. Azar ultimately prepared the opening\nbrief and most of the reply brief. Keiter formatted and filed the\nreply brief.",
+          "ai_attribution_excerpt": "Azar asked an artificial intelligence (AI)",
+          "identity_excerpts": [
+            "B329314",
+            "EFD USA, INC.",
+            "BAND PRO FILM AND DIGITAL"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:49.804Z",
+            "content_type": "application/pdf",
+            "final_url": "https://www4.courts.ca.gov/opinions/nonpub/B329314.PDF",
+            "original_path": "data/admission/raw/aiel-2026-049/b329314.pdf",
+            "original_sha256": "cb312c0ed6071349cf85cce190ec12fcf40f7a07eb45358aae4932d1b5c3f0af"
+          }
+        },
+        "b329314-order": {
+          "path": "data/admission/raw/aiel-2026-049/b329314.txt",
+          "sha256": "c2e2171787dd80b9ed6534820deb3a132d9a0d67756d31bdff9be9c701e25223",
+          "official_url": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
+          "document_id": "B329314",
+          "document_title": "EFD USA, Inc. v. Band Pro Film and Digital, Inc.",
+          "issuing_body": "California Court of Appeal, Second Appellate District, Division Three",
+          "source_role": "primary record",
+          "document_type": "opinion and order",
+          "version": "Unpublished opinion filed February 18, 2026. Section I and disposition unaffected by the March 13 modification.",
+          "locator": "B329314, Discussion I, pages 13–14, basis, payee and deadline.",
+          "excerpt": "Sanctions may be awarded to compensate “the clerk of the\ncourt for conduct that unnecessarily burdens the court and the\ntaxpayers.”8 (Noland, supra, 114 Cal.App.5th at p. 447.) The\nfabricated citations in EFD’s briefing required this court to spend\nunnecessary time attempting to locate nonexistent quotations\nand legal propositions and independently researching the issues\npresented. Under these circumstances, an award of sanctions\n\n8     Sanctions may also be awarded to compensate a party for\nthe costs of responding to a frivolous appeal. Respondents did\nnot request a sanctions award on this basis.\n\n\n\n                                13\n\fpayable to this court is appropriate. Because the errors were\ncaused primarily by Azar’s failure to adequately safeguard\nagainst AI hallucinations, the sanctions will be imposed against\nAzar alone.\n       As for the amount of sanctions, this court recently\nexplained that as of 2013, “appellate sanctions for frivolous\nappeals recently had ranged from $6,000 to $12,500, ‘generally,\nbut not exclusively, based on the estimated cost to the court of\nprocessing a frivolous appeal.’ ” (Noland, supra, 114 Cal.App.5th\nat p. 448.) In Noland, we imposed a sanction of $10,000 because\n“nearly all of the quotations in plaintiff’s opening brief, and many\nof the quotations in plaintiff’s reply brief, [were] fabricated.” (Id.\nat pp. 430, 448.) The deficiencies in this case, while similar in\nkind, are far less widespread. And Azar accepts responsibility for\nthe errors, which he asserts were inadvertent. We will impose a\nsanction of $900, which shall be payable by Azar to the clerk of\nthis court within 30 days after the remittitur is filed.",
+          "ai_attribution_excerpt": "Azar asked an artificial intelligence (AI)",
+          "identity_excerpts": [
+            "B329314",
+            "EFD USA, INC.",
+            "BAND PRO FILM AND DIGITAL"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:49.804Z",
+            "content_type": "application/pdf",
+            "final_url": "https://www4.courts.ca.gov/opinions/nonpub/B329314.PDF",
+            "original_path": "data/admission/raw/aiel-2026-049/b329314.pdf",
+            "original_sha256": "cb312c0ed6071349cf85cce190ec12fcf40f7a07eb45358aae4932d1b5c3f0af"
+          }
         }
       },
       "units": {
@@ -10088,19 +10475,146 @@
             "b329314",
             "b329314m"
           ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "ffbf2e71d097d6baeb8e9edc2dbdc4f0684e78a65ff58401fd4849af04c19119",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-049-proceeding",
+                "heard_by": [
+                  "california-court-of-appeal-second-appellate-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-049-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-049-determination",
+                "issued_by": [
+                  "california-court-of-appeal-second-appellate-district"
+                ],
+                "issued_date": "2026-02-18",
+                "disposition": "confirmed"
+              }
+            ]
+          },
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-049 legal_graph only.",
+            "exceptions": "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "b329314-challenge",
+            "b329314-order",
+            "b329314"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "a74b4143178c0055887355ab87cb94b48eaf1374d74cd5e601405beca2d9fa2b",
+          "candidate_content": "California Court of Appeal, Second Appellate District, Division Three",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-049 allegation_speaker only.",
+            "exceptions": "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "b329314-challenge"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "276816e16f0d69d6a68829fb31787da4bfae0976b03487fe6bd550474e1152c0",
+          "candidate_content": "The court asked why Azar and Keiter should not be sanctioned for pursuing a frivolous appeal, pointing to apparently fabricated quotations in EFD’s briefing in the R appeal.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-049 allegation_summary only.",
+            "exceptions": "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "b329314-challenge"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "77df84b6570d9a36fa098eae1bdb3c07797f978ba4de0a7e6057fdfa7809e656",
+          "candidate_content": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-049 allegation_source only.",
+            "exceptions": "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "b329314-challenge"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "af7997011757fec0a6b00aee5ffff1659e6f2b433cfe00ce13dd6547daacec7c",
+          "candidate_content": "B329314, Discussion I, preargument order to show cause",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-049 allegation_locator only.",
+            "exceptions": "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "b329314-challenge"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "d7cb9e843cf38bb12b8a3bda5b1409b07eeff060cad2961fc7ced0da85d1682f",
+          "candidate_content": "The court said it spent unnecessary time looking for nonexistent quotations and independently researching the issues. It attributed the errors primarily to Azar’s inadequate safeguards against AI hallucinations. Azar signed the opening brief and Keiter signed the reply.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-049 determination_summary only.",
+            "exceptions": "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "b329314-order",
+            "b329314"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "027530271ced46a69939fb008229a9a33b4fe4ebd0cef755199d586c999b4a5c",
+          "candidate_content": "The court ordered Azar alone to pay $900 to the clerk within 30 days after filing of the remittitur.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-049 remedy_summary only.",
+            "exceptions": "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "b329314-order",
+            "b329314"
+          ]
         }
       },
-      "record_sha256": "01959699a0d84a920ae6bc16d2f51225665aca447d692b0ceb5ef16e1688cd85",
+      "record_sha256": "2afc3b3e1b00d750c6d7f72f77e7ed7c246f6aac83d6510498d5308599ee6bd3",
       "unresolved": [
-        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified."
+        "The conference result establishes denial of review only. Payment, later proceedings and compliance were not verified.",
+        "The sanction against Azar alone does not exonerate Keiter. The later modification and denial of review are separate. No filing date is assigned to the appeal."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "B329314 opinion, modification and earlier S295965 petition receipt. Approved verification chronology, error classification and co-counsel characterization only. No new Allegation mapping or verification date.",
-        "reviewed_at": "2026-12-29T05:15:58.891Z",
-        "packet_sha256": "1b33e796e592e32f781875953a6fd4b1c9be204c6c9472c58363b166dcf51226"
+        "scope": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage. Prior unchanged units retained from 1b33e796e592e32f781875953a6fd4b1c9be204c6c9472c58363b166dcf51226. No human verification asserted.",
+        "reviewed_at": "2026-12-29T17:28:58.030Z",
+        "packet_sha256": "121dff2759800d0e001ebf92838bb45e060854b73e501c29d9a415019bbafbbb"
       }
     },
     "included/AIEL-2024-003": {
@@ -11675,6 +12189,90 @@
             "original_path": "data/admission/raw/aiel-2026-040/040.pdf",
             "original_sha256": "b1215695f245157df26040f980a419ad5b2d104e126fba742eb3c203d310d405"
           }
+        },
+        "coomer-424-challenge": {
+          "document_id": "1:22-cv-01129-NYW-SBP, Document 424",
+          "document_title": "Coomer v. Lindell et al., second sanctions order",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, District of Colorado",
+          "source_role": "primary record",
+          "version": "May 7, 2026 filed copy via RECAP, retrieved December 29, 2026",
+          "locator": "Document 424, pages 4–5, reporting Document 413 at 26–28",
+          "excerpt": "citation is defective for two reasons. [Doc. 413 at 26–27 & n.5]. First, Capital Solutions\n\nis a district court decision, even though Frankspeech erroneously referred to it as a Tenth\n\nCircuit case. [Id. at 26]; see also Cap. Sols., LLC v. Konica Minolta Bus. Sols. U.S.A.,\n\nInc., 695 F. Supp. 2d 1149, 1152 (D. Kan. 2010). Second, Capital Solutions does not\n\nsupport the proposition that a jury’s determination of the amount of punitive damages is\n\n“entitled to finality” under the Reexamination Clause. [Doc. 413 at 26 n.5]. The Court\n\nexplained that a reasonable review should have alerted defense counsel to this mistake.\n\n[Id. at 27]. And given that counsel had already been sanctioned for “this exact type of\n\nerror,” the Court ordered Mr. Kachouroff, Ms. DeMaster, and Frankspeech to show cause\n\nwhy they should not be sanctioned again under Rule 11. [Id. at 27–28]. The Court",
+          "identity_excerpts": [
+            "1:22-cv-01129-NYW-SBP",
+            "Document 424",
+            "ERIC COOMER"
+          ],
+          "ai_attribution_excerpt": "regardless of whether it was initially AI-generated or not",
+          "acquisition": "primary_retrieval",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+          "path": "data/admission/raw/aiel-2026-040/040.txt",
+          "sha256": "252d64e9fd6037edf4fe9adacf5633a4e35d834744a2e02b5b9cfa35d7d801c3",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:57Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-040/040.pdf",
+            "original_sha256": "b1215695f245157df26040f980a419ad5b2d104e126fba742eb3c203d310d405"
+          }
+        },
+        "coomer-424-order": {
+          "document_id": "1:22-cv-01129-NYW-SBP, Document 424",
+          "document_title": "Coomer v. Lindell et al., second sanctions order",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, District of Colorado",
+          "source_role": "primary record",
+          "version": "May 7, 2026 filed copy via RECAP, retrieved December 29, 2026",
+          "locator": "Document 424, pages 16–17, numbered orders 1–4.",
+          "excerpt": "For the reasons set forth herein, IT IS ORDERED that:\n\n       (1)    The Second Order to Show Cause [Doc. 413] is DISCHARGED as to\n\n              Jennifer DeMaster and Frankspeech LLC;\n\n       (2)    The Second Order to Show Cause [Doc. 413] is MADE ABSOLUTE as to\n\n              Christopher Kachouroff;\n\n       (3)    Pursuant to Rule 11(c)(1), the Court hereby SANCTIONS Christopher\n\n              Kachouroff and the law firm of McSweeney Cynkar & Kachouroff PLLC,",
+          "identity_excerpts": [
+            "1:22-cv-01129-NYW-SBP",
+            "Document 424",
+            "ERIC COOMER"
+          ],
+          "ai_attribution_excerpt": "regardless of whether it was initially AI-generated or not",
+          "acquisition": "primary_retrieval",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+          "path": "data/admission/raw/aiel-2026-040/040.txt",
+          "sha256": "252d64e9fd6037edf4fe9adacf5633a4e35d834744a2e02b5b9cfa35d7d801c3",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:57Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-040/040.pdf",
+            "original_sha256": "b1215695f245157df26040f980a419ad5b2d104e126fba742eb3c203d310d405"
+          }
+        },
+        "coomer-424-payment": {
+          "document_id": "1:22-cv-01129-NYW-SBP, Document 424",
+          "document_title": "Coomer v. Lindell et al., second sanctions order",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, District of Colorado",
+          "source_role": "primary record",
+          "version": "May 7, 2026 filed copy via RECAP, retrieved December 29, 2026",
+          "locator": "Document 424, page 17, joint liability, payee and due date.",
+          "excerpt": "jointly and severally, in the amount of $5,000;\n\n      (4)   Such sanctions are DUE and PAYABLE to the Registry of the United States\n\n            District Court for the District of Colorado no later than May 21, 2026;",
+          "identity_excerpts": [
+            "1:22-cv-01129-NYW-SBP",
+            "Document 424",
+            "ERIC COOMER"
+          ],
+          "ai_attribution_excerpt": "regardless of whether it was initially AI-generated or not",
+          "acquisition": "primary_retrieval",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+          "path": "data/admission/raw/aiel-2026-040/040.txt",
+          "sha256": "252d64e9fd6037edf4fe9adacf5633a4e35d834744a2e02b5b9cfa35d7d801c3",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:14:57Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-040/040.pdf",
+            "original_sha256": "b1215695f245157df26040f980a419ad5b2d104e126fba742eb3c203d310d405"
+          }
         }
       },
       "units": {
@@ -11817,20 +12415,150 @@
           "evidence": [
             "coomer-424"
           ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "98baa92f5bd695b221d8c6e95c5f156a36965d9b60e4b86611d38a44f9e21fb7",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-040-proceeding",
+                "heard_by": [
+                  "u-s-district-court-district-of-colorado"
+                ],
+                "determination_ids": [
+                  "aiel-2026-040-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-040-determination",
+                "issued_by": [
+                  "u-s-district-court-district-of-colorado"
+                ],
+                "issued_date": "2026-05-07",
+                "disposition": "confirmed"
+              }
+            ]
+          },
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 legal_graph only.",
+            "exceptions": "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "coomer-424-challenge",
+            "coomer-424-order",
+            "coomer-424",
+            "coomer-424-payment"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "38595fe77034672e07630e5bc2017565d36a359811d127a5dcb8034db45b8e59",
+          "candidate_content": "U.S. District Court for the District of Colorado",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 allegation_speaker only.",
+            "exceptions": "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "coomer-424-challenge"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "83bba5eb89c35d370b5bdb46e555a8b640141c89e1959a9e7415f12df0b89f54",
+          "candidate_content": "The court directed Kachouroff, DeMaster and Frankspeech to show cause under Rule 11 because response 404 described Capital Solutions as a Tenth Circuit decision and cited it for a proposition it did not support.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 allegation_summary only.",
+            "exceptions": "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "coomer-424-challenge"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "6acea128b6a19fcc22aae08342c83bb0e647736c16c915ee50191c7cb3672e17",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 allegation_source only.",
+            "exceptions": "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "coomer-424-challenge"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "7f6372aeb58baf35a6982f5198ddea4d277a72845f87d29426210e283bec5a08",
+          "candidate_content": "Document 424, pages 4–5, reporting Document 413 at 26–28",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 allegation_locator only.",
+            "exceptions": "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "coomer-424-challenge"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "37c3a8bbcb8c53100a4308c4ac900f31a5d505cc69c5e27d7c2eab4f3debca04",
+          "candidate_content": "The court discharged the second show-cause order as to DeMaster and Frankspeech and made it absolute as to Kachouroff. It found that reasonable review should have caught the error regardless of its origin.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 determination_summary only.",
+            "exceptions": "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "coomer-424-order",
+            "coomer-424",
+            "coomer-424-payment"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "2890d4e161a789890aeb7f51f0c6bfdc6660b46183f294a54f3f0ca2944d8b06",
+          "candidate_content": "The court ordered Kachouroff and McSweeney Cynkar & Kachouroff PLLC to pay one $5,000 sanction jointly and severally to the district court registry by May 21, 2026.",
+          "reason": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-040 remedy_summary only.",
+            "exceptions": "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage.",
+            "time": "Events through September 30, 2026. No verification date renewed."
+          },
+          "evidence": [
+            "coomer-424-order",
+            "coomer-424",
+            "coomer-424-payment"
+          ]
         }
       },
       "unresolved": [
         "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
-        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+        "Payment and any separate disciplinary action outside Document 424 remain unverified.",
+        "The earlier sanctions and AI account remain separate. No later AI causation or referral is inferred. No filing date is assigned to this stage."
       ],
-      "record_sha256": "533d7c75556c12cdd125c2ecb94707b6df496acfde1c170cd8f75e68eb2825f8",
+      "record_sha256": "0720009e3d9dffefac932d0962fc70cad2fd599d7457931fab50546ab2cdf656",
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Document 424 supports bounded referral, monetary scope and later citation attribution corrections. The earlier and later responses are distinct.",
-        "reviewed_at": "2026-12-29T05:16:21Z",
-        "packet_sha256": "11fabcdbcea2e697eba5ee2782812589b2561c8955aaf369cfad61f806cc66f6"
+        "scope": "The court reports its own pre-decision challenge. Separate the question, ruling and ordered relief. The published ruling date is not a verified filing date for this stage. Prior unchanged units retained from 11fabcdbcea2e697eba5ee2782812589b2561c8955aaf369cfad61f806cc66f6. No human verification asserted.",
+        "reviewed_at": "2026-12-29T17:28:58.030Z",
+        "packet_sha256": "df4d0063612dda6284f047f23b14c7b10338a00221b27d645be6c8ac771efc2c"
       }
     },
     "included/AIEL-2026-060": {

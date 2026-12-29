@@ -70,7 +70,7 @@ test("policy decisions resolve only the two identified questions, leaving eviden
   const report = reviewEdition(data, receipts, events);
   const questions = report.records.flatMap(r => r.receipt_questions ?? []);
   assert.equal(questions.filter(q => q.status === "policy-decided").length, 2);
-  assert.equal(questions.filter(q => q.status === "preserve-qualification").length, 114);
+  assert.equal(questions.filter(q => q.status === "preserve-qualification").length, 118);
   for (const [id, gap] of [["AIEL-2026-023", /February 23/], ["AIEL-2026-054", /distinct charge/]]) {
     const [question] = report.records.find(row => row.id === id).receipt_questions;
     assert.equal(question.status, "preserve-qualification");

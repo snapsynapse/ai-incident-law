@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-034-proceeding.json",
   "id": "aiel-2026-034-proceeding",
   "title": "Gentry v. Thompson, No. 2:25-cv-01260-CJB-EJD (E.D. La.)",
-  "filed_date": "2026-03-20",
-  "filing_date_source": "2026-03-20",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-louisiana.json"
   ],
@@ -58,12 +57,14 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
+  "projection_basis": "curated-legal-graph",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
+    "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
+    "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage."
   ],
   "ai_incident_law_record_id": "AIEL-2026-034",
   "matter_type": "sanctions order (Rule 11)",
-  "filing_status": "sanctioned"
+  "filing_status": "sanctioned",
+  "procedural_stage": "sanctions"
 }

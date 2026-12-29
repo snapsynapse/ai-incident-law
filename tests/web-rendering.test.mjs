@@ -167,7 +167,7 @@ test("curated remedy and speaker searches return the supporting text on the case
   assert.match(card, /Claim by Counsel for Thomas Murphy and counsel for Charlotte Mountain/);
   assert.match(card, /<strong>Outcome<\/strong>.*Rule 11/);
   assert.match(card, /<strong>Remedy<\/strong>.*\$500.*14 days.*December 31, 2026/);
-  element("searchInput").emit("input", "AIEL-2026-034");
+  element("searchInput").emit("input", "AIEL-2026-023");
   assert.doesNotMatch(element("cardsView").innerHTML, /<summary>Claim/);
 });
 

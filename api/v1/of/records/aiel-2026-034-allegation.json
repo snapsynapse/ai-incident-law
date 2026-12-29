@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-034-allegation.json",
   "id": "aiel-2026-034-allegation",
-  "text": "According to the court, Jalen R. Harris said he first searched Westlaw for relevant cases, then used ChatGPT and cited nine nonexistent cases in the brief without checking them. The court imposed $250 on Harris and $1,000 on supervising attorney James Roquemore under Rule 11, and formally admonished co-counsel Corwin St. Raymond. Harris took full responsibility and acknowledged he never read the fabricated cases.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The court directed Harris, Roquemore, St. Raymond and Gipson to show cause under Rule 11 over nine citations that did not exist as cited in the defense memorandum supporting the motion to dismiss.",
+  "summary": "The court directed Harris, Roquemore, St. Raymond and Gipson to show cause under Rule 11 over nine citations that did not exist as cited in the defense memorandum supporting the motion to dismiss.",
+  "asserted_by": "U.S. District Court for the Eastern District of Louisiana",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-034#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-034-deployer.json"
@@ -33,9 +39,9 @@
   "domain": "legal services",
   "error_type": "hallucinated authority",
   "canonical_source_conflicted": "Nine non-existent federal cases cited in the brief; genuine federal law",
-  "mitigation_gap": "Drafting attorney used ChatGPT without verifying output; supervising attorney failed to catch the hallucinations.",
-  "reliance_or_harm": "$1,250 in monetary sanctions ($250 + $1,000); formal admonishment of co-counsel.",
   "ai_incident_law_record_id": "AIEL-2026-034",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+  "allegation_locator": "ECF 25, pages 1–2, reporting the March 5 Rule 11 order",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
   "source_locator": "Gentry v. Thompson, No. 2:25-cv-01260-CJB-EJD (E.D. La.)",
   "evidence_type": "primary record",
@@ -44,6 +50,7 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The merits order does not establish payment, appeal or any subsequent change to the sanctions."
+    "The merits order does not establish payment, appeal or any subsequent change to the sanctions.",
+    "Gipson was not enrolled when the motion was filed. The court called her because her name was in the signature block and it wanted to hear about office safeguards. The separate ECF 58 merits order supplies no filing date for the sanctions stage."
   ]
 }

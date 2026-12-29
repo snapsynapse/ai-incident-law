@@ -10,8 +10,7 @@ const receipts = read("data/admission/receipts.json").records;
 const kinds = ["parties", "authorities", "proceedings", "allegations", "determinations", "tombstones"];
 const graph = Object.fromEntries(kinds.map(kind => [kind, read("api/v1/of/" + kind + ".json")[kind]]));
 const held = ["023", "031", "045", "054", "057", "069"];
-const deferred = ["034", "040", "049", "071"];
-const blocked = new Set([...held, ...deferred].map(n => "AIEL-2026-" + n));
+const blocked = new Set(held.map(n => "AIEL-2026-" + n));
 const uri = (kind, id) => "https://aiincidentlaw.org/" + kind + "/" + id + ".json";
 const day = date => /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : undefined;
 
@@ -23,8 +22,8 @@ const baseline = {
   "retirements": "6244dc8b32152eb39e2f1eddbc34ffc509afbebb692141954488953bfd9cc7db",
   "dates": "cabafbdd60ffc71d038adc431f15354c4639c1298c668ff6cc96b71f9d9141e2",
   "anchors": "273546d3f03c62c0a10602e9b737666de5898d96e665b04e790f5b7e121377ac",
-  "stages": "4aa3461741ece59b4a2cc668c8bb582ea9afd0242d59ef32abe01849540276fc",
-  "claims": "9864daf9aaa72ed5bd80866f5f1a300433bfea553e8b6632d612eaefbaff9df4"
+  "stages": "4c2ca571c930e91233bed2253b37362d6809ea960040caddd6955793463caa20",
+  "claims": "3ddab63e45aa54b2e71c5e58e25271e5bea1cc7174b6d165fdf3503db483dc4f"
 };
 
 function snapshots(data, graph) {
@@ -153,14 +152,14 @@ test("Q3 identity, link, retirement, chronology, anchor and claim baselines hold
   checkBaseline(data, graph);
 });
 
-test("61 reviewed claims preserve speakers, stages and relief with six holds and four deferrals", () => {
+test("65 reviewed claims preserve speakers, stages and relief with six holds", () => {
   const records = data.datasets.included.records;
-  assert.equal(records.filter(r => r.allegation_summary).length, 61);
-  assert.equal(records.filter(r => blocked.has(r.error_id)).length, 10);
+  assert.equal(records.filter(r => r.allegation_summary).length, 65);
+  assert.equal(records.filter(r => blocked.has(r.error_id)).length, 6);
   for (const r of records) checkMatter(r, graph);
 });
 
-test("a new claim on any held or deferred matter needs an explicit decision", () => {
+test("a new claim on any held matter needs an explicit decision", () => {
   for (const id of blocked) {
     const r = data.datasets.included.records.find(x => x.error_id === id);
     assert.throws(() => checkMatter({ ...r, allegation_summary: "Promoted" }, graph), /blocked allegation_summary/);

@@ -455,12 +455,18 @@ test("bounded wording corrections preserve the distinction between corrected des
   for (const id of ["034", "040", "049", "071"]) {
     const row = data.datasets.included.records.find(r => r.error_id === "AIEL-2026-" + id);
     const claim = JSON.parse(await readFile(path.join(ROOT, "allegation", "aiel-2026-" + id + "-allegation.json"), "utf8"));
-    assert.equal(claim.text, row.error_description);
-    assert.equal(claim.summary, undefined);
-    assert.equal(claim.allegation_source, undefined);
+    assert.equal(claim.text, row.allegation_summary);
+    assert.notEqual(claim.text, row.error_description);
+    assert.equal(claim.summary, row.allegation_summary);
+    assert.equal(claim.allegation_source, row.public_record_link);
+    assert.equal(row.legal_graph.proceedings[0].filed_date, null);
+    assert.equal(row.legal_graph.determinations[0].issued_date, row.filing_date);
+    assert.equal(row.legal_graph.determinations[0].disposition, "confirmed");
+    assert.match(claim.summary, { "034": /nine citations/, "040": /Capital Solutions/, "049": /apparently fabricated/, "071": /nonexistent cases/ }[id]);
+    assert.doesNotMatch(claim.summary, /\$|discharged|ordered .* to pay|referred the matter/);
     if (id === "034") {
-      assert.match(claim.text, /^According to the court, Jalen R\. Harris said/);
-      assert.doesNotMatch(claim.text, /resorting to ChatGPT/);
+      assert.match(row.error_description, /^According to the court, Jalen R\. Harris said/);
+      assert.doesNotMatch(row.error_description, /resorting to ChatGPT/);
     } else if (id === "040") {
       assert.equal(row.confidence_score, "medium");
       assert.match(row.tags, /attribution-not-determined/);
@@ -470,13 +476,13 @@ test("bounded wording corrections preserve the distinction between corrected des
       assert.match(row.notes_on_resolution, /regardless of whether it was initially AI-generated or not/);
     } else if (id === "049") {
       assert.equal(row.error_type, "fabricated quotations and misrepresented holdings");
-      for (const field of [claim.text, row.reliance_or_harm, row.notes_on_resolution]) {
+      for (const field of [row.error_description, row.reliance_or_harm, row.notes_on_resolution]) {
         assert.doesNotMatch(field, /exonerat/i);
         assert.match(field, /Keiter signed the reply brief/);
         assert.match(field, /\$900 sanction on David Azar alone/);
       }
     } else {
-      assert.match(claim.text, /Judge Glickman said it was unknown whether Hall also used the tool to draft the brief\.$/);
+      assert.match(row.error_description, /Judge Glickman said it was unknown whether Hall also used the tool to draft the brief\.$/);
     }
   }
 });

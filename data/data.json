@@ -2150,7 +2150,38 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-034-proceeding",
+                "heard_by": [
+                  "u-s-district-court-eastern-district-of-louisiana"
+                ],
+                "determination_ids": [
+                  "aiel-2026-034-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-034-determination",
+                "issued_by": [
+                  "u-s-district-court-eastern-district-of-louisiana"
+                ],
+                "issued_date": "2026-03-20",
+                "disposition": "confirmed"
+              }
+            ]
+          },
+          "allegation_speaker": "U.S. District Court for the Eastern District of Louisiana",
+          "allegation_summary": "The court directed Harris, Roquemore, St. Raymond and Gipson to show cause under Rule 11 over nine citations that did not exist as cited in the defense memorandum supporting the motion to dismiss.",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.laed.273860/gov.uscourts.laed.273860.25.0.pdf",
+          "allegation_locator": "ECF 25, pages 1–2, reporting the March 5 Rule 11 order",
+          "determination_summary": "The court found a Rule 11 violation and distinguished Harris’s failure to check the authorities from Roquemore’s supervisory responsibility.",
+          "remedy_summary": "The court ordered Harris to pay $250 and Roquemore $1,000 to the clerk by 5 p.m. on April 22, 2026. It formally admonished St. Raymond without imposing a sanction on him."
         },
         {
           "error_id": "AIEL-2026-035",
@@ -2439,7 +2470,38 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-040-proceeding",
+                "heard_by": [
+                  "u-s-district-court-district-of-colorado"
+                ],
+                "determination_ids": [
+                  "aiel-2026-040-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-040-determination",
+                "issued_by": [
+                  "u-s-district-court-district-of-colorado"
+                ],
+                "issued_date": "2026-05-07",
+                "disposition": "confirmed"
+              }
+            ]
+          },
+          "allegation_speaker": "U.S. District Court for the District of Colorado",
+          "allegation_summary": "The court directed Kachouroff, DeMaster and Frankspeech to show cause under Rule 11 because response 404 described Capital Solutions as a Tenth Circuit decision and cited it for a proposition it did not support.",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
+          "allegation_locator": "Document 424, pages 4–5, reporting Document 413 at 26–28",
+          "determination_summary": "The court discharged the second show-cause order as to DeMaster and Frankspeech and made it absolute as to Kachouroff. It found that reasonable review should have caught the error regardless of its origin.",
+          "remedy_summary": "The court ordered Kachouroff and McSweeney Cynkar & Kachouroff PLLC to pay one $5,000 sanction jointly and severally to the district court registry by May 21, 2026."
         },
         {
           "error_id": "AIEL-2026-041",
@@ -2950,7 +3012,38 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-049-proceeding",
+                "heard_by": [
+                  "california-court-of-appeal-second-appellate-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-049-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-049-determination",
+                "issued_by": [
+                  "california-court-of-appeal-second-appellate-district"
+                ],
+                "issued_date": "2026-02-18",
+                "disposition": "confirmed"
+              }
+            ]
+          },
+          "allegation_speaker": "California Court of Appeal, Second Appellate District, Division Three",
+          "allegation_summary": "The court asked why Azar and Keiter should not be sanctioned for pursuing a frivolous appeal, pointing to apparently fabricated quotations in EFD’s briefing in the R appeal.",
+          "allegation_source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
+          "allegation_locator": "B329314, Discussion I, preargument order to show cause",
+          "determination_summary": "The court said it spent unnecessary time looking for nonexistent quotations and independently researching the issues. It attributed the errors primarily to Azar’s inadequate safeguards against AI hallucinations. Azar signed the opening brief and Keiter signed the reply.",
+          "remedy_summary": "The court ordered Azar alone to pay $900 to the clerk within 30 days after filing of the remittitur."
         },
         {
           "error_id": "AIEL-2026-050",
@@ -4250,7 +4343,8 @@
                 "determination_ids": [
                   "aiel-2026-071-determination"
                 ],
-                "procedural_stage": "appeal"
+                "procedural_stage": "appeal",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -4263,7 +4357,13 @@
                 "disposition": "confirmed"
               }
             ]
-          }
+          },
+          "allegation_speaker": "District of Columbia Court of Appeals",
+          "allegation_summary": "The court asked why it should not strike the appellee’s brief for citing nonexistent cases possibly produced by AI.",
+          "allegation_source": "https://dccourts.gov/sites/default/files/2026-09/Douglas%20v.%20Deutsche%20Bank%20Nat%27l%20Trt%20Co.%2024-CV-1099%20ORDER.pdf",
+          "allegation_locator": "September 3 order, page 2, reporting the June 22 show-cause order",
+          "determination_summary": "The court concluded that the appellee’s brief violated its rules. Hall acknowledged using a generative AI search tool to locate authorities and failing to verify four nonexistent cases.",
+          "remedy_summary": "The court struck the appellee’s brief and referred the matter to the Office of Disciplinary Counsel for any investigation it deemed appropriate."
         },
         {
           "error_id": "AIEL-2026-072",
