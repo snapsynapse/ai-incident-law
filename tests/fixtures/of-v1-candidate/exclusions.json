@@ -1,0 +1,110 @@
+[
+  {
+    "subject": "https://aiincidentlaw.org/allegation/aiel-2026-023-allegation.json",
+    "predicate": "@type",
+    "object": "of:Allegation",
+    "reason": "distinct-claim"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/allegation/aiel-2026-031-allegation.json",
+    "predicate": "@type",
+    "object": "of:Allegation",
+    "reason": "distinct-claim"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/allegation/aiel-2026-045-allegation.json",
+    "predicate": "@type",
+    "object": "of:Allegation",
+    "reason": "distinct-claim"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/allegation/aiel-2026-054-allegation.json",
+    "predicate": "@type",
+    "object": "of:Allegation",
+    "reason": "distinct-claim"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/allegation/aiel-2026-057-allegation.json",
+    "predicate": "@type",
+    "object": "of:Allegation",
+    "reason": "distinct-claim"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/allegation/aiel-2026-069-allegation.json",
+    "predicate": "@type",
+    "object": "of:Allegation",
+    "reason": "distinct-claim"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/determination/aiel-2026-023-determination.json",
+    "predicate": "decides",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-023-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/determination/aiel-2026-031-determination.json",
+    "predicate": "decides",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-031-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/determination/aiel-2026-045-determination.json",
+    "predicate": "decides",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-045-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/determination/aiel-2026-054-determination.json",
+    "predicate": "decides",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-054-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/determination/aiel-2026-057-determination.json",
+    "predicate": "decides",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-057-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/determination/aiel-2026-069-determination.json",
+    "predicate": "decides",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-069-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/proceeding/aiel-2026-023-proceeding.json",
+    "predicate": "hasAllegation",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-023-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/proceeding/aiel-2026-031-proceeding.json",
+    "predicate": "hasAllegation",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-031-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/proceeding/aiel-2026-045-proceeding.json",
+    "predicate": "hasAllegation",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-045-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/proceeding/aiel-2026-054-proceeding.json",
+    "predicate": "hasAllegation",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-054-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/proceeding/aiel-2026-057-proceeding.json",
+    "predicate": "hasAllegation",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-057-allegation.json",
+    "reason": "dependent-link"
+  },
+  {
+    "subject": "https://aiincidentlaw.org/proceeding/aiel-2026-069-proceeding.json",
+    "predicate": "hasAllegation",
+    "object": "https://aiincidentlaw.org/allegation/aiel-2026-069-allegation.json",
+    "reason": "dependent-link"
+  }
+]
