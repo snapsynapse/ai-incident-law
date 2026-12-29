@@ -18806,7 +18806,7 @@
         },
         "field:legal_graph": {
           "before_sha256": null,
-          "after_sha256": "284296fa3c2b13449c5dae52d9f05753fae3469f2f398025a9ee4a8f4e77b856",
+          "after_sha256": "93801c99d2e8bcf961bf52fe1dea49e426fd169654ff8a0eaa7fc1b7dc114679",
           "candidate_content": {
             "proceedings": [
               {
@@ -18818,7 +18818,7 @@
                   "aiel-2026-056-determination"
                 ],
                 "procedural_stage": "sanctions",
-                "filed_date": "2025-04-29"
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -18835,9 +18835,10 @@
               }
             ]
           },
-          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "reason": "April 29, 2025 is the complaint date. The September opposition and the later opposing motion do not establish commencement of the modeled sanctions stage. Preserve the March 10, 2026 order.",
           "evidence": [
-            "order"
+            "order",
+            "history"
           ],
           "qualifications": {
             "scope": "AIEL-2026-056 legal_graph only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
@@ -18882,20 +18883,42 @@
           ],
           "ai_attribution_excerpt": "using the AI legal research platform Protégé in LexisNexis.",
           "acquisition": "retained_snapshot"
+        },
+        "history": {
+          "path": "data/admission/raw/aiel-2026-056/order.txt",
+          "sha256": "41c8c896fd9df55a5fc7f7c18f4c0bc79bd5903a611064747e5b59ab1b0cdd65",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-056/order.pdf",
+            "sha256": "2859a48d96020d4c58f9d4e9beb9a5e0427aea050e01dba9bde9269826fb6468"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
+          "document_id": "1:25-cv-03552-JLR, Document 161",
+          "document_title": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Southern District of New York",
+          "version": "Court-stamped public copy",
+          "locator": "Document 161, procedural history, complaint and motions, retained lines 390–418",
+          "excerpt": "As noted, Cartagena commenced this action on April 29, 2025, bringing claims for\n\ndefamation against Dixon and IIED against Dixon, Blackburn, and Blackburn Law. Compl. On\n\nMay 1, 2025, Cartagena filed his First Amended Complaint. Dkt. 14 (“FAC”). Defendants filed\n\na motion to dismiss the First Amended Complaint on June 23, 2025. Dkt. 28. Plaintiffs\n\nthereafter filed a Second Amended Complaint on July 21, 2025, adding a defamation claim\n\nagainst Defendants Blackburn and Blackburn Law for statements made in social media posts and\n\ninterviews after the suit was initially filed. SAC ¶¶ 131-41. On August 11, 2025, Defendants\n\nmoved to dismiss the Second Amended Complaint. Dkt. 45 (“Mot.”); Dkt. 46 (“Br.”); Dkt. 47\n\n(“Dixon Decl.”). Cartagena filed his opposition on September 5, 2025, Dkt. 53 (“Opp.”), and\n\nDefendants filed their reply on September 13, 2025, Dkt. 56 (“Reply”). Defendants later filed a\n\nnotice of supplemental authority on October 9, 2025, citing Graham v. UMG Recordings, Inc.,\n\n806 F. Supp. 3d 454 (S.D.N.Y. 2025). See Dkt. 74. Cartagena responded to the supplemental\n\nauthority on October 22, 2025. See Dkt. 77.\n\n       On December 4, 2025, Defendants filed a motion for Rule 11 sanctions against\n\nCartagena. Dkt. 98; Dkt. 99 (“Sanctions Br.”); Dkt. 100 (“Blackburn Aff.”). Defendants argued",
+          "identity_excerpts": [
+            "1:25-cv-03552-JLR",
+            "Document 161"
+          ],
+          "ai_attribution_excerpt": "using the AI legal research platform Protégé in LexisNexis.",
+          "acquisition": "retained_snapshot"
         }
       },
       "unresolved": [
         "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
       ],
       "baseline_sha256": "5166ca37179a6da8d0ff2efac6b89776b16a0ada8aff52033236c4bc000f3d4a",
-      "record_sha256": "a3af64bd2e548c66b45203e7fcbc51e83f7293ad12e67daf5a7439a4c0848e79",
+      "record_sha256": "b331927b0b679e5b24256cf27058494ba115d6a9ccecf1999fcca6883f55a261",
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.).",
-        "reviewed_at": "2026-12-29T05:58:16.980Z",
-        "packet_sha256": "2d643df1faec969bd7ac815452fc1da7b4694f058a4b3d5d4e302d8b24ed861b"
+        "reviewed_at": "2026-12-29T18:10:58.687Z",
+        "scope": "AIEL-2026-056 legal_graph proceeding date only. April 29, 2025 is the complaint date. The September opposition and the later opposing motion do not establish commencement of the modeled sanctions stage. Preserve the March 10, 2026 order. Other units retained from 2d643df1faec969bd7ac815452fc1da7b4694f058a4b3d5d4e302d8b24ed861b. No verification date renewed.",
+        "packet_sha256": "1b038865ca689da666293e10cee210df9522dd55c699c5812ea19dc06030f555"
       }
     },
     "included/AIEL-2026-061": {

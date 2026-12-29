@@ -260,6 +260,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "ebd2ba9c64592c80d708c53ec1f86d9276bd1c71163366152999d8982a886bf2",
     // Completed 13-batch inventory at 8311068.
     "d1d974ada8e3cfc63413abd5be5a2a808e411e8b4a11dff053cb3892158f43bb",
+    // Four separated claims before the Cartagena stage correction at c8d633d.
+    "c839ac5318cb2e47314f3a0b0fc53acd6bfee7e515d3b38611723e6f0c767832",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)
