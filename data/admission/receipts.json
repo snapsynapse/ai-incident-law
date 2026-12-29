@@ -16896,6 +16896,1617 @@
         "reviewed_at": "2026-12-29T05:54:21Z",
         "packet_sha256": "87663c6faeb2b7047301d9b93f15a7624267824f054ae4d9142899f544fb7fc3"
       }
+    },
+    "included/AIEL-2026-050": {
+      "baseline_sha256": "14079cbb3581a7f086078a17c49332f1d27922b631c27ebda466364969105b36",
+      "record_sha256": "b18ce50ff686178d681fb0a25ad7014f15e6ebb71167f690b768e81931703c72",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-050/050.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
+          "sha256": "f335716f35f3baa00ea892e7e60501ba6a38bfc2c56f16acf94a389a044ab9b0",
+          "document_id": "1:25-cv-00454-HAB-ALT",
+          "document_title": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
+          "issuing_body": "U.S. District Court, Northern District of Indiana",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2026-04-01.",
+          "locator": "ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+          "excerpt": "Additionally, the Court issued a Show Cause Order on February 27, 2026 (ECF No. 23)",
+          "identity_excerpts": [
+            "1:25-cv-00454-HAB-ALT",
+            "USDC IN/ND case 1:25-cv-00454-HAB-ALT                   document 26         filed 04/01/26   page 1 of 16"
+          ],
+          "ai_attribution_excerpt": "to suspect counsel used generative AI to produce these filings, in part or in full, and it issued a",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:39.337Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-050/050.pdf",
+            "original_sha256": "5d03b757db64fb29321a507ae1b2c26d667d2b508393bba311507060b88874ec"
+          }
+        }
+      },
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "4dfbd5e070e191e598819561bc52a4b5edcb058e8601c8c388434c55199e5fe3",
+          "after_sha256": "b9579e60cecf412d7a61681c8cc4585e71b748314526aae3aac0ba4cd6a3c1be",
+          "candidate_content": "Unspecified AI assistance (inferred by court)",
+          "reason": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 ai_system_name only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "bd8579f71dc04d0bcd23e7250c28c26e7c1f1025889d74a19e153b13e21d6bdf",
+          "after_sha256": "42bee27282016eb996106fb74dfc8012cdfd41679f73779a185a715c38087e3f",
+          "candidate_content": "The court identified incorrect citations and authorities that did not support the propositions asserted.",
+          "reason": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 canonical_source_conflicted only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:confidence_score": {
+          "before_sha256": "b57c4299afe3cda154124bdb96ceaf618a9d8d9cd8d2c8f6580ff26faa5fe5ca",
+          "after_sha256": "60d4c90eee5e731df8d3ef2891de541d2e755ff8ee9db358e26bdec49f6e0db9",
+          "candidate_content": "medium",
+          "reason": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 confidence_score only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "31ca4a8ead7a07a4708236045931aa2f77f5740561ba58e8d7404a04d6099018",
+          "after_sha256": "0c04859e08ad5676b52d9cc293a0749ef960abef69c22840b24555f0b92c011d",
+          "candidate_content": "Roger Roots, counsel for Joseph Maldonado",
+          "reason": "Limit conduct attribution to the role identified for Roger Roots, counsel for Joseph Maldonado.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 deployer only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "263a834982a7758e0b0c69fe6297831ccf82c204d7be2c2219db8ae0e94e4294",
+          "candidate_content": "2025-08-29",
+          "reason": "The supported event precision is 2025-08-29. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 error_date only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "a407e8ff7e41e0cdcf17e77e95173ee23207ad20a3200077d22269778dacbbac",
+          "after_sha256": "ccf54457e3b0273b614fa6a7761877d79baeffeadb7cbeff96cb6b0a36db9417",
+          "candidate_content": "Maldonado filed the complaint on August 29, 2025. The court inferred AI assistance from the response to its show-cause order. Paralegal Lambert discussed research materials in earlier drafts. Roots pledged to verify authorities independently before relying on automated research suggestions in future submissions.",
+          "reason": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 error_description only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "a918bca926c4b0507f6049785797338dff11fd25d1c03e151b34692a9bff95e5",
+          "after_sha256": "d2dcb71db69594f4e19f4fd08625b4587d2e17fc71d9be5f5058b86b5f53a844",
+          "candidate_content": "Court sanctions Roots for inaccurate citations and unsupported propositions",
+          "reason": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 error_title only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_type": {
+          "before_sha256": "0052a5cede7604b8aaf1af91eed32d8c8dda9ae7b5a60cda138b404de9a7d649",
+          "after_sha256": "163cab00d0a5c43505fb8ade9d89c61954c554b8555cf3b3eecb0c1055de2291",
+          "candidate_content": "inaccurate citations and unsupported propositions",
+          "reason": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 error_type only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:filing_date": {
+          "before_sha256": "43f55f901fde58f5f77dd15f6aae0ed577d6f9e9f7684cac08d9a68b89b6f861",
+          "after_sha256": "263a834982a7758e0b0c69fe6297831ccf82c204d7be2c2219db8ae0e94e4294",
+          "candidate_content": "2025-08-29",
+          "reason": "The supported event precision is 2025-08-29. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 filing_date only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "c01c674dc9a644787415449b925ba69a28f57ff1d9b0cd06d362dec365fdd241",
+          "after_sha256": "214139941817e58eccf03ff6733dc49e069e17cdae5f33aadee0b1ae92075604",
+          "candidate_content": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "reason": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 mitigation_gap only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "e69807524d6e8aba30ce5065424e8349c8d5e042b6db195a9d74a59139a6775c",
+          "after_sha256": "5d556d39f2e8cf6c96accbb331e62bb5d7b66ce6262511f33c78a5111fe2de70",
+          "candidate_content": "The dismissal for lack of standing was separate from the sanction. Transmission does not establish discipline.",
+          "reason": "The court found that Roots violated Rule 11(b)(3) by submitting inaccurate and unsupported representations.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 notes_on_resolution only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "a119fbea0bbaa4b3b4307fb3c058f128c5e8a0a87610596302249f568405e50a",
+          "after_sha256": "3c8da19c330cc5da319e8bddafe86545249cb14484adfb92c25c06e819d83b37",
+          "candidate_content": "The court ordered Roots to pay $1,500 to the clerk and directed the clerk to send the opinion and show-cause order to Rhode Island’s attorney-disciplinary authority.",
+          "reason": "The court found that Roots violated Rule 11(b)(3) by submitting inaccurate and unsupported representations.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 reliance_or_harm only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "e5da629c64c90ceea98b05222081162defa2eb396c6aa49f949e1d2933995840",
+          "after_sha256": "34c896d4fd6e531eb82c8d246289f82889d88681c34b8b0fd09b413653c2768c",
+          "candidate_content": "inaccurate-citations; attorney-discipline; court-inferred-ai; unnamed-ai; dismissed; legal-services",
+          "reason": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 tags only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "d58ad42eaa24d84a97476484864a9efd94bcb4045e79691431daae2c16011eef",
+          "candidate_content": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.), ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+          "reason": "The court records this challenge separately from its findings. On February 27, 2026 the court called on Roger Roots to explain inaccuracies and misrepresentations in filings for Joseph Maldonado.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 allegation_locator only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "9b3cd3589bac4da58769540440213a6fbcaf081f0859ba1cca53fcaf201c14bd",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
+          "reason": "The court records this challenge separately from its findings. On February 27, 2026 the court called on Roger Roots to explain inaccuracies and misrepresentations in filings for Joseph Maldonado.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 allegation_source only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "048dc7805bde64adf9a365e3b809b8657ef16f51e78d753a361c8059f0d37269",
+          "candidate_content": "U.S. District Court, Northern District of Indiana",
+          "reason": "The court records this challenge separately from its findings. On February 27, 2026 the court called on Roger Roots to explain inaccuracies and misrepresentations in filings for Joseph Maldonado.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 allegation_speaker only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "7ceb43fe84872d26f0fe95a1c7b5930d075c601a2b3757153d9796c317d002ec",
+          "candidate_content": "On February 27, 2026 the court called on Roger Roots to explain inaccuracies and misrepresentations in filings for Joseph Maldonado.",
+          "reason": "The court records this challenge separately from its findings. On February 27, 2026 the court called on Roger Roots to explain inaccuracies and misrepresentations in filings for Joseph Maldonado.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 allegation_summary only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Limit conduct attribution to the role identified for Roger Roots, counsel for Joseph Maldonado.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 counsel_role only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "5dcef0422908b3bdb41c9e29d5fc898260000627269ef3f138408aa6852ba4db",
+          "candidate_content": "The court found that Roots violated Rule 11(b)(3) by submitting inaccurate and unsupported representations.",
+          "reason": "The court found that Roots violated Rule 11(b)(3) by submitting inaccurate and unsupported representations.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 determination_summary only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "1dc27361a059b77b6e9fa01dad87acd922ccaf2326f768af34c22a0eec23081b",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-050-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-indiana"
+                ],
+                "determination_ids": [
+                  "aiel-2026-050-determination"
+                ],
+                "filed_date": "2025-08-29"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-050-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-indiana"
+                ],
+                "issued_date": "2026-04-01",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-050-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "The supported event precision is 2025-08-29. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 legal_graph only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "3c8da19c330cc5da319e8bddafe86545249cb14484adfb92c25c06e819d83b37",
+          "candidate_content": "The court ordered Roots to pay $1,500 to the clerk and directed the clerk to send the opinion and show-cause order to Rhode Island’s attorney-disciplinary authority.",
+          "reason": "The court found that Roots violated Rule 11(b)(3) by submitting inaccurate and unsupported representations.",
+          "qualifications": {
+            "scope": "AIEL-2026-050 remedy_summary only. ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+            "exceptions": "No specific product, fabricated case, payment or disciplinary outcome is established.",
+            "time": "Ruling dated 2026-04-01. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by U.S. District Court, Northern District of Indiana, related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:58:12.073Z",
+        "packet_sha256": "a65becc623270a71f77fe9dbef9839cc923767aac19577687478c56f9c037ce9"
+      }
+    },
+    "included/AIEL-2026-053": {
+      "baseline_sha256": "55ea9f620df28dacc6188011e772fa02fad4ececf7ecaccaeaeb67527bcea1e4",
+      "record_sha256": "712a3a6bbef2da20952e4f8ee74e7450179f4a001b78afee56ef4a6469e9ca74",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-053/053.txt",
+          "official_url": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
+          "sha256": "140e7d4353fbb2df012ed6f0df051020348f65363e411cc05f0155d6234bd3f1",
+          "document_id": "24-11033",
+          "document_title": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
+          "issuing_body": "U.S. Court of Appeals for the Eleventh Circuit",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2026-07-10.",
+          "locator": "Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+          "excerpt": "Court.5 After the defendants identified this problem, Sabatini",
+          "identity_excerpts": [
+            "24-11033",
+            "USCA11 Case: 24-11033    Document: 72-1       Date Filed: 07/10/2026      Page: 1 of 14"
+          ],
+          "ai_attribution_excerpt": "generated by AI tools. In a separate order, this Court, through the",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:40.092Z",
+            "content_type": "application/pdf",
+            "final_url": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
+            "original_path": "data/admission/raw/aiel-2026-053/053.pdf",
+            "original_sha256": "16d82e33609f29f1614da106f31294b6411c01d95737d773c20341eecdef3d57"
+          }
+        }
+      },
+      "units": {
+        "field:canonical_source_conflicted": {
+          "before_sha256": "b8e720fb5733412813c5c63eb20b0fad75a0309ab45cfd89b1f5b505d0af0135",
+          "after_sha256": "96dbef004a7052354b5b8f729711b43f146157f0fd679bd4e425dba8883425fe",
+          "candidate_content": "The eight purported withdrawals did not match the eight opening citations identified by the panel. One caption recurred with a different court attributed. The panel described the proposed withdrawals as fictitious too.",
+          "reason": "The panel criticized reliance on AI without checking authorities. Sabatini’s concession concerned citation reliability and did not specify a product or repeated research workflow.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 canonical_source_conflicted only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "1f2c10f5895534795577f7da214d016fc0cbd31ab18b99a5bd9399515e249b61",
+          "after_sha256": "834dcd75b1ef55172c469f531025bf753f16e0714e7f5b1345abbe70054943d2",
+          "candidate_content": "Anthony F. Sabatini, counsel for appellants",
+          "reason": "Limit conduct attribution to the role identified for Anthony F. Sabatini, counsel for appellants.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 deployer only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": null,
+          "candidate_content": null,
+          "reason": "No filing year is established for the challenged submission. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 error_date only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "506c58592026c4af673a54f6e0a58649d58e055470abc474ba202ea439b12cae",
+          "after_sha256": "f22bfa10c13055e48cccf246c386573f62e4550760b1948e463bf88b26b64f3e",
+          "candidate_content": "The panel identified at least eight nonexistent cases in the opening brief. In an untimely proposed reply Sabatini acknowledged citation problems and sought to withdraw eight different citations. The panel attributed the defects to AI.",
+          "reason": "The panel criticized reliance on AI without checking authorities. Sabatini’s concession concerned citation reliability and did not specify a product or repeated research workflow.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 error_description only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "dada94c1de2564e7c43fb1ff855c38085036fddc47e99c09c1dc65efd796f33a",
+          "after_sha256": "09687ea5f1f7a6c1c3d78c99ece67403b41e2a5d445809321ddab4c5abaa87ad",
+          "candidate_content": "Eleventh Circuit identifies nonexistent cases in Sabatini’s opening brief and proposed reply",
+          "reason": "The panel criticized reliance on AI without checking authorities. Sabatini’s concession concerned citation reliability and did not specify a product or repeated research workflow.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 error_title only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:filing_status": {
+          "before_sha256": "102847f6b8e561fcf5beb70bde42e2ed7b1ed6e471c5f9195f40c3ddac3efce0",
+          "after_sha256": "ac6b0a25ecf52df2fcdb0d05ba45ec0c7c7865ce52c34a626cf23299211abe56",
+          "candidate_content": "referral announced",
+          "reason": "The panel confirmed that the opening brief cited nonexistent cases and found Sabatini violated professional obligations.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 filing_status only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "f0b7fb6f33f491e023893daae9552065921ed2368b48f8a47ae38dc8558f0197",
+          "after_sha256": "a650318739e446fac27c91f2bee6833a996fc983be292de4c899847b4b8b0830",
+          "candidate_content": "The panel criticized reliance on AI without checking authorities. Sabatini’s concession concerned citation reliability and did not specify a product or repeated research workflow.",
+          "reason": "The panel criticized reliance on AI without checking authorities. Sabatini’s concession concerned citation reliability and did not specify a product or repeated research workflow.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 mitigation_gap only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "fd9e03ed53f504f94f7bf2686b110d3bc49d067941cfb7119c694a638a461b51",
+          "after_sha256": "f649d00088e70e1ba90dc3b2c97d48cddfc91cf36c873db2b688e021fabf10c3",
+          "candidate_content": "The panel separately affirmed dismissal of the third amended complaint. The proposed reply was untimely.",
+          "reason": "The panel confirmed that the opening brief cited nonexistent cases and found Sabatini violated professional obligations.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 notes_on_resolution only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "be1e3a6e994f2dfa4bc14a173499db3d91440339b58d14892e2dc22c90fb8ca8",
+          "after_sha256": "8c1d5f7a0e96aeb6b566305564d2a4b4f6be19d04f628bfa5b194626b0bf36f1",
+          "candidate_content": "The panel announced that the Chief Judge would refer the matter to the Committee on Lawyer Qualifications and Conduct by separate order.",
+          "reason": "The panel confirmed that the opening brief cited nonexistent cases and found Sabatini violated professional obligations.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 reliance_or_harm only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "5305efc19782c5b50e3896ae8fe8a42a9ccf25e16112a6efc1426e2e6b5258e0",
+          "after_sha256": "908a5605fe1caf4f7526840cac7b6069a4807b9d006465a06e61dcb20605ca2d",
+          "candidate_content": "hallucinated-citations; attorney-discipline; court-found-ai; unnamed-ai; published-opinion; referral-announced; appellate; legal-services",
+          "reason": "The panel criticized reliance on AI without checking authorities. Sabatini’s concession concerned citation reliability and did not specify a product or repeated research workflow.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 tags only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "d3f2c2964453c3eacd313359e81de755a6fca83604580b3243a608931e0a7f47",
+          "candidate_content": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.), Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+          "reason": "The court records this challenge separately from its findings. Defendants challenged citations to nonexistent cases in Anthony Sabatini’s opening brief for the appellants.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 allegation_locator only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "4cea7eaf9a9b873c01ef10815feb4581231faf29b40052cff028f5c74c6aacc1",
+          "candidate_content": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
+          "reason": "The court records this challenge separately from its findings. Defendants challenged citations to nonexistent cases in Anthony Sabatini’s opening brief for the appellants.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 allegation_source only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "ad2627a7be6e1fb78999bafe0a73e62b2ff28f8cf9a74973822a73104e8e080b",
+          "candidate_content": "Defendants",
+          "reason": "The court records this challenge separately from its findings. Defendants challenged citations to nonexistent cases in Anthony Sabatini’s opening brief for the appellants.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 allegation_speaker only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "053f4de4da7451223e42cb437508f5da74d111cc2d8c812b202d885664273f55",
+          "candidate_content": "Defendants challenged citations to nonexistent cases in Anthony Sabatini’s opening brief for the appellants.",
+          "reason": "The court records this challenge separately from its findings. Defendants challenged citations to nonexistent cases in Anthony Sabatini’s opening brief for the appellants.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 allegation_summary only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "6cd8eea3512d4aae389b2374288a298712be239cfccaced6744a1a34f860c167",
+          "candidate_content": "appellant counsel",
+          "reason": "Limit conduct attribution to the role identified for Anthony F. Sabatini, counsel for appellants.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 counsel_role only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "08d537d1b77dfcdc3d7915b300f9e8a8e39cd185a8b4268f00d0f93de98f7c8e",
+          "candidate_content": "The panel confirmed that the opening brief cited nonexistent cases and found Sabatini violated professional obligations.",
+          "reason": "The panel confirmed that the opening brief cited nonexistent cases and found Sabatini violated professional obligations.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 determination_summary only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "565841773bc1a974c9aef4d88e47b9de10c3ef3f6061170ed9f10b81fc3fc212",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-053-proceeding",
+                "heard_by": [
+                  "u-s-court-of-appeals-for-the-eleventh-circuit"
+                ],
+                "determination_ids": [
+                  "aiel-2026-053-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-053-determination",
+                "issued_by": [
+                  "u-s-court-of-appeals-for-the-eleventh-circuit"
+                ],
+                "issued_date": "2026-07-10",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-053-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "No filing year is established for the challenged submission. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 legal_graph only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "8c1d5f7a0e96aeb6b566305564d2a4b4f6be19d04f628bfa5b194626b0bf36f1",
+          "candidate_content": "The panel announced that the Chief Judge would refer the matter to the Committee on Lawyer Qualifications and Conduct by separate order.",
+          "reason": "The panel confirmed that the opening brief cited nonexistent cases and found Sabatini violated professional obligations.",
+          "qualifications": {
+            "scope": "AIEL-2026-053 remedy_summary only. Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+            "exceptions": "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified.",
+            "time": "Ruling dated 2026-07-10. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by Defendants, related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:58:12.084Z",
+        "packet_sha256": "bbb6630d53bb84cabcab945ba9908f8567826615de55b9eb91ff0b49af299cb6"
+      }
+    },
+    "included/AIEL-2026-056": {
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "bf32e986dd992b25fab7fa3406a639f6c2462faa584f3a98dd4bfe9efbc2944c",
+          "after_sha256": "5fed7b338d6220bbc4d7c8f0b32e0ba80cee322fe373fd7714accff77f48d806",
+          "candidate_content": "Protégé attributed by Blackburn, subscription disputed by LexisNexis",
+          "reason": "Align ai_system_name with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 ai_system_name only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:confidence_score": {
+          "before_sha256": "b57c4299afe3cda154124bdb96ceaf618a9d8d9cd8d2c8f6580ff26faa5fe5ca",
+          "after_sha256": "60d4c90eee5e731df8d3ef2891de541d2e755ff8ee9db358e26bdec49f6e0db9",
+          "candidate_content": "medium",
+          "reason": "Align confidence_score with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 confidence_score only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "a89220ece85bd724b516985704ada263e74bb60b171f06ddb8da135562d9523c",
+          "candidate_content": "2025-08-11",
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 error_date only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "0b7595973f3258366a7ec4b55c38ee0b6cb95f531524669a3dcf62c9522e877c",
+          "after_sha256": "e63b8f6b65bae302df3bf81320dfa86561b6c6e89023923a0c52fa6bd9648ade",
+          "candidate_content": "Tyrone Blackburn did not dispute the citation defects. He attributed them to LexisNexis Protégé. LexisNexis denied that he had a subscription to Lexis+ AI or Protégé. The court expressed concern about his account of the source.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 error_description only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_title": {
+          "before_sha256": "f1c54664627d116005b2da5c7381147e5b26dfb422b56dd2c67c8c87b14741c4",
+          "after_sha256": "839be97f4ac63d39615dcf5921b84672943b5585c1bc71b481d12a7168992b5e",
+          "candidate_content": "Court publicly admonishes Blackburn for nonexistent authority and misstatements of law",
+          "reason": "Align error_title with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 error_title only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:filing_date": {
+          "before_sha256": "5c77a0e16c256158047f6288d0a53f6620a6e8d69d44ba50cf79e21cb2b9b015",
+          "after_sha256": "041ed073764860c8664586df54e22cd3fbbb21b6032c921c36a79a5af4de4800",
+          "candidate_content": "2025-04-29",
+          "reason": "Align filing_date with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 filing_date only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "82224fb14b4a3f71ae475ac181f91ee7bafc0351ce65bea8f6bdefa772c03369",
+          "after_sha256": "a90886b9a3b641422408500fa04250464e71b3c2a27620eb28b98399b268b746",
+          "candidate_content": "The defective authorities reached the filed brief. The record does not resolve which product supplied them or what verification Blackburn performed.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 mitigation_gap only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "1812340e16e53a938be9e729cec6dc31310e422fe377123811c580cec9cb42e6",
+          "after_sha256": "d8545fee9b50228c3a8b61aab01e78ee66c5743099c23028862fdf50b6557faf",
+          "candidate_content": "The admonition concerns the citation objection. The court separately ruled on dismissal and denied defendants’ sanctions motion against Cartagena.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 notes_on_resolution only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "c61a9e5f6c7ba933852cc2cafcc94814f550721ea663c4dbce5d6d0814883e4f",
+          "after_sha256": "f3c22ab43c387f2f1e2da941b6ac86afec32de03b4b305bfc415f6ef63b6aa61",
+          "candidate_content": "The court publicly admonished Blackburn. It declined to strike defendants’ submissions or award Cartagena fees for these defects. Further misconduct could lead to sanctions or disciplinary referral.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 reliance_or_harm only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:tags": {
+          "before_sha256": "44046497b05f1d1c22d5082b470908a075070847fe48a217c5bc6c7948d13175",
+          "after_sha256": "d46b6933cc1fe5fb1d658ad2171c658adcb675345fb53b4cf2c241a72f8a68da",
+          "candidate_content": "hallucinated-citations; attorney-discipline; product-attribution-disputed; vendor-denied-subscription; public-admonition; legal-services",
+          "reason": "Align tags with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 tags only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "96f95c4d1907996bfbee61df18461b9df545461dc85207b78e253dc4e0f46535",
+          "candidate_content": "Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+          "reason": "Attribute the specific predecision challenge to Joseph Cartagena and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 allegation_locator only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "f383a1e5fa6cd132001275d793fbc90e75d1809eb2c7f457d5b4a8126ab0a594",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
+          "reason": "Attribute the specific predecision challenge to Joseph Cartagena and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 allegation_source only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "01df353842f19b889be19ce9396402096e211829b0cf6d5fb6bc86f56308b59f",
+          "candidate_content": "Joseph Cartagena",
+          "reason": "Attribute the specific predecision challenge to Joseph Cartagena and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 allegation_speaker only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "db1948ab0cb2f69a4b0a971ce5a1f104f31db2863b62fc252e058b5d31430931",
+          "candidate_content": "Cartagena challenged invented authorities and misstatements of law in defendants’ August 11, 2025 brief supporting dismissal.",
+          "reason": "Attribute the specific predecision challenge to Joseph Cartagena and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 allegation_summary only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1fa6f714e91b250f1458432d1f8a2f2afad4685e8cf0cbc46c5d3aa2c56b2450",
+          "candidate_content": "defense counsel",
+          "reason": "Align counsel_role with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 counsel_role only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "4d944c3bcc7fb1520782101d5adeb6a93b12caf1fe9ccbfb0d2313c33375b26a",
+          "candidate_content": "The court confirmed that Blackburn’s dismissal briefing cited nonexistent authority and misstated the law.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 determination_summary only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "284296fa3c2b13449c5dae52d9f05753fae3469f2f398025a9ee4a8f4e77b856",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-056-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "determination_ids": [
+                  "aiel-2026-056-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": "2025-04-29"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-056-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "issued_date": "2026-03-10",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-056-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 legal_graph only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "f3c22ab43c387f2f1e2da941b6ac86afec32de03b4b305bfc415f6ef63b6aa61",
+          "candidate_content": "The court publicly admonished Blackburn. It declined to strike defendants’ submissions or award Cartagena fees for these defects. Further misconduct could lead to sanctions or disciplinary referral.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-056 remedy_summary only. Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+            "exceptions": "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-056/order.txt",
+          "sha256": "41c8c896fd9df55a5fc7f7c18f4c0bc79bd5903a611064747e5b59ab1b0cdd65",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-056/order.pdf",
+            "sha256": "2859a48d96020d4c58f9d4e9beb9a5e0427aea050e01dba9bde9269826fb6468"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
+          "document_id": "1:25-cv-03552-JLR, Document 161",
+          "document_title": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Southern District of New York",
+          "version": "Court-stamped public copy",
+          "locator": "Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+          "excerpt": "Defendants’ brief contains several fake authorities and misrepresentations of the law.",
+          "identity_excerpts": [
+            "1:25-cv-03552-JLR",
+            "Document 161"
+          ],
+          "ai_attribution_excerpt": "using the AI legal research platform Protégé in LexisNexis.",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ],
+      "baseline_sha256": "5166ca37179a6da8d0ff2efac6b89776b16a0ada8aff52033236c4bc000f3d4a",
+      "record_sha256": "a3af64bd2e548c66b45203e7fcbc51e83f7293ad12e67daf5a7439a4c0848e79",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.).",
+        "reviewed_at": "2026-12-29T05:58:16.980Z",
+        "packet_sha256": "2d643df1faec969bd7ac815452fc1da7b4694f058a4b3d5d4e302d8b24ed861b"
+      }
+    },
+    "included/AIEL-2026-061": {
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "18b45dc1eec2a9ed3135e6742cc3e4635c066a5a613401a4516185f73c0db75f",
+          "after_sha256": "4706ccef3de5ca9ab600a17aa00ac5dc3b23e372a6d0b54bac78af3bac7ce235",
+          "candidate_content": "Open Law, Claude and ChatGPT (reported by Miller, individual causation unresolved)",
+          "reason": "Align ai_system_name with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 ai_system_name only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "76150cb95e65f6b9611e162478656d2b1706e83e2470850a1b1514fbd9d84c0e",
+          "candidate_content": "2026-04-21",
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 error_date only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "35387347d3aefd89f92c21e414d113c8f759f331ff5ebfeb71f6aff413e92f3b",
+          "after_sha256": "8ab92c36704613657596e65783fb107179ec02077c43a938078f8a619c3088a5",
+          "candidate_content": "Hilary Miller accepted responsibility for defective authority in two defense motions. He reported consulting Open Law, Claude and ChatGPT for suggestions and Shepardizing cases through Lexis. The record does not identify which tool caused each defect.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 error_description only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_title": {
+          "before_sha256": "f795519013ca5cfafc3c6a7edf10ab7a6fec9a22d025dffab76b3976dfd5a5d2",
+          "after_sha256": "157dc49ef8d3f17b672babb2658e355e611978f481a8186098e1d2ffdf7e61dc",
+          "candidate_content": "Connecticut district court imposes $3,500 Rule 11 sanction on Miller for unverified authority in defense motions",
+          "reason": "Align error_title with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 error_title only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "ee2a44c47448d45c36fd64962ff0ff3fd0808d5231c1d7b76b6f0c8606d8fd33",
+          "after_sha256": "6bbbb7a3e4c941f111290f4849ecfea0204939c8aa04da79e16cd193f46d6b3e",
+          "candidate_content": "Miller’s checks did not adequately verify pinpoint citations, quotations or the propositions attributed to cited cases.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 mitigation_gap only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "373e34f39748fb4867dc9965571c950512dbac0a3dd33c07dde22eac002f1c2a",
+          "after_sha256": "6bc433efccef3b8ee85b5d099b3746e64354bec592e671de69114aa232d6367c",
+          "candidate_content": "The April 21 date identifies the first challenged motion. The May 20 exclusion motion is a separate filing. The ruling did not decide the underlying merits.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 notes_on_resolution only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "7a71dbc9aeb4d006587cf513791501bd5f3d26023097095445f9f2f26cefea2c",
+          "after_sha256": "051b7c312e4689099ec63d376d87d53416c661f60b23411743516c18935394b8",
+          "candidate_content": "The court imposed $3,500 on Miller for deposit with the clerk by August 14, 2026 and referred the matter to the Grievance Committee under Local Rule 83(c)(2). The exclusion motion was withdrawn and the dismissal motion terminated. Defendants could file a corrected dismissal motion by August 14. Plaintiffs could respond by September 4 and defendants reply by September 18. Every legal authority defendants cite in future filings must link to its Westlaw or Lexis entry.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 reliance_or_harm only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "564632288091322838f4f9f0447be5711ae36992c008d90db15d991360728841",
+          "candidate_content": "Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, District of Connecticut and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 allegation_locator only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "d19faba22446c3d0750c39b93d3c4de4e3441dd9ff87b35cd9cd21e3ae41d710",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, District of Connecticut and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 allegation_source only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "cea8331119031cd588f25ade53ace5e833758dcbf1ddb82fe702008f37d45e9b",
+          "candidate_content": "U.S. District Court, District of Connecticut",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, District of Connecticut and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 allegation_speaker only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "9b2ba92d0db89a4b117d51c59002d47070b6e6d6823b8483d8da85565c688f1b",
+          "candidate_content": "On June 12, 2026, the court challenged nonexistent quotations, citation errors and misstatements in defendants’ April 21 dismissal motion and May 20 motion to exclude extrinsic evidence.",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, District of Connecticut and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 allegation_summary only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1fa6f714e91b250f1458432d1f8a2f2afad4685e8cf0cbc46c5d3aa2c56b2450",
+          "candidate_content": "defense counsel",
+          "reason": "Align counsel_role with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 counsel_role only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "73ffd9b31236c7a76709a042c2bd414c705a8623b9fd613392d48ca50992040a",
+          "candidate_content": "The court found that Miller’s submission of unverified AI-generated legal authorities warranted Rule 11 sanctions.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 determination_summary only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "2e96ca1ded41d47c298a0d547c88452d2e9e839d8b107c266bbdc1572b2ab738",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-061-proceeding",
+                "heard_by": [
+                  "u-s-district-court-district-of-connecticut"
+                ],
+                "determination_ids": [
+                  "aiel-2026-061-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-061-determination",
+                "issued_by": [
+                  "u-s-district-court-district-of-connecticut"
+                ],
+                "issued_date": "2026-08-04",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-061-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 legal_graph only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "051b7c312e4689099ec63d376d87d53416c661f60b23411743516c18935394b8",
+          "candidate_content": "The court imposed $3,500 on Miller for deposit with the clerk by August 14, 2026 and referred the matter to the Grievance Committee under Local Rule 83(c)(2). The exclusion motion was withdrawn and the dismissal motion terminated. Defendants could file a corrected dismissal motion by August 14. Plaintiffs could respond by September 4 and defendants reply by September 18. Every legal authority defendants cite in future filings must link to its Westlaw or Lexis entry.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-061 remedy_summary only. Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+            "exceptions": "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-061/order.txt",
+          "sha256": "962c7fff683e396d097def8944582ae9052e62b41a058c20825087c8a4e9b225",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-061/order.pdf",
+            "sha256": "f8a2fc4239dccf8fdd27913d6d756ad6a9ce91df9a5fa05c06f1eb1671ba0235"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
+          "document_id": "3:26-cv-00250-VDO, Document 43",
+          "document_title": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, District of Connecticut",
+          "version": "Court-stamped public copy",
+          "locator": "Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+          "excerpt": "On June 12, 2026, having discovered the above hallucinations",
+          "identity_excerpts": [
+            "3:26-cv-00250-VDO",
+            "Document 43"
+          ],
+          "ai_attribution_excerpt": "He also used Claude and Chat GPT for additional suggestions.",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ],
+      "baseline_sha256": "625f5944eed04a1e3f405244fae55424cd68ed02dd7b00725826ea028f74fb8e",
+      "record_sha256": "096897266cbec9ce2d956d2963722dad19b3a48729dd433763944879f36c090d",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43.",
+        "reviewed_at": "2026-12-29T05:58:16.991Z",
+        "packet_sha256": "681aa750e392144971e5573583480f9b66f8c460f8b81bc4fc772a97354db1ac"
+      }
+    },
+    "included/AIEL-2026-062": {
+      "evidence": {
+        "0620": {
+          "path": "data/admission/raw/aiel-2026-062/0620.txt",
+          "sha256": "f60f61a5bec452e4b7f46f10104f8b89360c57f068798125d108202a0f9193dc",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
+          "document_id": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+          "document_title": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
+          "issuing_body": "U.S. District Court, Western District of Washington",
+          "document_type": "order",
+          "version": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+          "locator": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+          "excerpt": "citations Defendants believed to be false",
+          "identity_excerpts": [
+            "Case 3:24-cv-05808-TMC               Document 265    Filed 07/24/26      Page 1 of 11",
+            "UNITED STATES DISTRICT COURT"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-062/0620.pdf",
+            "sha256": "734eb1fc4bdd05d0844f13e2a7e48c98b8d4108c5f4ae332df4294dfc2c2c5ee"
+          },
+          "ai_attribution_excerpt": "used Claude and ChatGPT"
+        },
+        "0621": {
+          "path": "data/admission/raw/aiel-2026-062/0621.txt",
+          "sha256": "914c1ab8e39a2993fcd1449fedbb0e14d60e0f01873ac7a89b32734bb2e4efc4",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.269.0.pdf",
+          "document_id": "ECF 269, August 18, 2026, pages 11–12 and 18",
+          "document_title": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
+          "issuing_body": "U.S. District Court, Western District of Washington",
+          "document_type": "order",
+          "version": "ECF 269, August 18, 2026, pages 11–12 and 18",
+          "locator": "ECF 269, August 18, 2026, pages 11–12 and 18",
+          "excerpt": "remaining claims are DISMISSED WITH PREJUDICE",
+          "identity_excerpts": [
+            "Case 3:24-cv-05808-TMC            Document 269     Filed 08/18/26     Page 1 of 19",
+            "UNITED STATES DISTRICT COURT"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-062/0621.pdf",
+            "sha256": "e5098ff93fc925099a3bfa7b654fc9ae0c899ff9279b6cfc19e3bc45a15c845d"
+          }
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "55084848532660a411475e30c0028761353dfd9a5b18d5868a96fd9d94a787b0",
+          "candidate_content": "Defendants in LeDoux v. Outliers, Inc.",
+          "reason": "Attribute the narrow challenge independently of relief to Defendants in LeDoux v. Outliers, Inc..",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "0d302124d7357e7f6428e906ff6106b86b423265612ac40129526c4921deace5",
+          "candidate_content": "At oral argument on December 2, 2025, the defendants questioned citations in LeDoux’s Daubert motion (Dkt. 176) that they believed were false and generated by AI.",
+          "reason": "Attribute the narrow challenge independently of relief to Defendants in LeDoux v. Outliers, Inc..",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "a26aae97ee397a75afb47d39394b91f80e5e5d83db945a22b184f4f7da9f7318",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
+          "reason": "Attribute the narrow challenge independently of relief to Defendants in LeDoux v. Outliers, Inc..",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "91051411a3c8f1b09d059ee80b58837e90b913c528f066a26120f268eb34a5ce",
+          "candidate_content": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265, ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+          "reason": "Attribute the narrow challenge independently of relief to Defendants in LeDoux v. Outliers, Inc..",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Keep the supported actor, event and verification scope for counsel_role distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "283d69a4adf67b9ec5db8e127bd940fca7b3acda045ca5e0d44e54a9d14794f8",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-062-proceeding",
+                "heard_by": [
+                  "u-s-district-court-western-district-of-washington"
+                ],
+                "determination_ids": [
+                  "aiel-2026-062-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-062-determination",
+                "issued_by": [
+                  "u-s-district-court-western-district-of-washington"
+                ],
+                "issued_date": "2026-07-24",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-062-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "e97c276c6b882e85a48d2734cedb5d9030fd0e778b37caf6fd364e3467df1711",
+          "after_sha256": "abe6fcb2ba313c6a84bdd6134ff562d0c00a1e94ba86e709510f8177cd38d629",
+          "candidate_content": "Federal court sanctions Jocelyn Stewart personally for unverified citations in LeDoux litigation",
+          "reason": "Keep the supported actor, event and verification scope for error_title distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:filing_status": {
+          "before_sha256": "6a57808a76f90216b1c5130d8794e019873e7819b3e477379beda229f70ee158",
+          "after_sha256": "feddd07b987bccc1161e33de2f53abaf755e232f328e4137f5554ecaccf55121",
+          "candidate_content": "sanctioned",
+          "reason": "Keep the supported actor, event and verification scope for filing_status distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "77ad3e53871cdd118bfd5cce9c9224a99bddcac70ed87bcb59ce635fe79f8613",
+          "after_sha256": "cfeb31376c4c7d0ce0b3d3c99f150bc68bd971c465e8efc0400bba48b424a23d",
+          "candidate_content": "hallucinated-citations; attorney-discipline; admitted-ai; named-ai; chatgpt; claude; rule-11; monetary-sanction; closed-system-misconception; legal-services",
+          "reason": "Keep the supported actor, event and verification scope for tags distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "9e4357fd02fc05160c5be65a10144dfe543c77e63b459b923bb726db89c6a5f1",
+          "after_sha256": "8c96279dd4ee976d4be0e7f285df2f3d058911a2f1aeabf4fb948559c704d201",
+          "candidate_content": "Defendants raised concerns about LeDoux’s Daubert motion on December 2, 2025. Stewart later reported using Claude and ChatGPT and assuming they would reliably cite materials she supplied in a closed system. The court identified a separate erroneous citation filed December 18 after the initial warning.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "f0c8a36ae254500675b1cc487b7efe0afe2c7e7453ed46461d9d3540cb58a498",
+          "after_sha256": "3ef2c9d36b79fbfd0d5596779093e63a2c08ef8f56e7c3833cbbab17dbff2cba",
+          "candidate_content": "The court identified false factual and legal citations across multiple filings, including the Daubert motion. The August 18 order (ECF 269) separately addressed expert reliability and summary judgment.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "142a10f935c9713ee13c4d09d7b71289b6853f9030f1e6e496d6ef7f49aba3e4",
+          "after_sha256": "9692f80096257ef91fbcf20a0514e44c79213c5c7c0103b51bbfbb33ae9a9192",
+          "candidate_content": "Stewart acknowledged that she did not verify outputs against the sources. The court found that a corrected motion still contained defects.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "302d0f92eca859b54716d35f8154869c361a4029662b64e2b1449d1bd3062658",
+          "candidate_content": "The court found false citations in LeDoux’s Daubert motion and held Stewart responsible under Rule 11(b) for failing to verify citations across multiple filings.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "b1325d83615b59a5865e6d693ef3fe762b21179e56fb32ac1c5a7f4ff03a6539",
+          "candidate_content": "Stewart must personally pay $3,000 to the clerk within 21 days of the order, give Joann LeDoux a copy of the order and certify delivery to the court by July 28, 2026. She must certify in all subsequent briefing in this case that all citations were verified and accurately support the propositions stated.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "5c22372cc19b0f194a9adff7630cec55c33b00722ae38a8b3c189d86ec63d6a1",
+          "after_sha256": "60e63d109453eb0068b07a74bbf7a53f37cec1812ba211ba8a29a81ff804291f",
+          "candidate_content": "The July 24 order sanctioned Stewart. The separate August 18 order (ECF 269) excluded expert evidence on reliability grounds and dismissed the remaining claims with prejudice on summary judgment.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "e6278d60dc393d003b6d3ae7b9fb980cd405df2d17d9207d5d409df10129a177",
+          "after_sha256": "b1325d83615b59a5865e6d693ef3fe762b21179e56fb32ac1c5a7f4ff03a6539",
+          "candidate_content": "Stewart must personally pay $3,000 to the clerk within 21 days of the order, give Joann LeDoux a copy of the order and certify delivery to the court by July 28, 2026. She must certify in all subsequent briefing in this case that all citations were verified and accurately support the propositions stated.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+            "exceptions": "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0620",
+            "0621"
+          ]
+        }
+      },
+      "unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ],
+      "baseline_sha256": "72f7d0188343db8eef6bff50e17006014336a915a61c8ed07e017000b2fad70b",
+      "record_sha256": "7069d7bf07913148c828d3a4410b5aa66c98ccbb4645b9dd4e5251e9087909a6",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-062 changed fields only. ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+        "reviewed_at": "2026-12-29T05:54:48Z",
+        "packet_sha256": "e9e2f1a6e8aa582535a89ed023213708a712e6cfe3dd340a4ab5cb9c1c3b2c93"
+      }
     }
   }
 }

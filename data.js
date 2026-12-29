@@ -2682,33 +2682,67 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-050",
-          "error_title": "N.D. Indiana sanctions Joe Exotic's attorney $1,500 for AI-assisted fabricated citations",
-          "ai_system_name": "Unnamed generative AI (admitted by counsel; Lexis AI-assisted research features referenced)",
-          "deployer": "Roger Roots (counsel for Joseph Maldonado / Joe Exotic)",
+          "error_title": "Court sanctions Roots for inaccurate citations and unsupported propositions",
+          "ai_system_name": "Unspecified AI assistance (inferred by court)",
+          "deployer": "Roger Roots, counsel for Joseph Maldonado",
           "domain": "legal services",
-          "error_type": "hallucinated authority",
-          "error_description": "Attorney Roger Roots, representing the imprisoned Joseph Maldonado (known as \"Joe Exotic\" of Tiger King), submitted filings containing fabricated and inaccurate citations. Roots' paralegal admitted in a sworn declaration that earlier drafts included \"AI-assisted research features\" from Lexis tools. Roots himself pledged to no longer rely on AI-assisted research summaries. The court imposed a $1,500 Rule 11 sanction and dismissed the case for lack of standing.",
-          "canonical_source_conflicted": "Non-existent or misrepresented federal civil rights and animal-law authorities; Fed. R. Civ. P. 11",
-          "mitigation_gap": "Counsel used AI-assisted research tools without adequate verification; admitted through pledged remedial measures and paralegal declaration.",
-          "reliance_or_harm": "$1,500 Rule 11 sanction; case dismissed for lack of Article III standing.",
+          "error_type": "inaccurate citations and unsupported propositions",
+          "error_description": "Maldonado filed the complaint on August 29, 2025. The court inferred AI assistance from the response to its show-cause order. Paralegal Lambert discussed research materials in earlier drafts. Roots pledged to verify authorities independently before relying on automated research suggestions in future submissions.",
+          "canonical_source_conflicted": "The court identified incorrect citations and authorities that did not support the propositions asserted.",
+          "mitigation_gap": "The court inferred AI assistance. References to Lexis research and AI-assisted features in earlier drafts do not establish which tool caused an error in the filings.",
+          "reliance_or_harm": "The court ordered Roots to pay $1,500 to the clerk and directed the clerk to send the opinion and show-cause order to Rhode Island’s attorney-disciplinary authority.",
           "public_matter_type": "sanctions order (Rule 11)",
           "public_matter_name": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, Northern District of Indiana",
-          "filing_date": "2026-04-01",
-          "error_date": "2026",
+          "filing_date": "2025-08-29",
+          "error_date": "2025-08-29",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
           "secondary_source_links": "",
-          "confidence_score": "high",
-          "notes_on_resolution": "Charlotin tracker date (Feb 27) is the Show Cause Order; actual sanctions order is April 1, 2026. Case involves Joseph Maldonado-Passage (Joe Exotic), federally incarcerated.",
-          "tags": "hallucinated-citations; attorney-discipline; admitted-ai; unnamed-ai; lexis-ai-features; dismissed; legal-services",
+          "confidence_score": "medium",
+          "notes_on_resolution": "The dismissal for lack of standing was separate from the sanction. Transmission does not establish discipline.",
+          "tags": "inaccurate-citations; attorney-discipline; court-inferred-ai; unnamed-ai; dismissed; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-07-24",
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-050-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-indiana"
+                ],
+                "determination_ids": [
+                  "aiel-2026-050-determination"
+                ],
+                "filed_date": "2025-08-29"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-050-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-indiana"
+                ],
+                "issued_date": "2026-04-01",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-050-allegation"
+                ]
+              }
+            ]
+          },
+          "allegation_speaker": "U.S. District Court, Northern District of Indiana",
+          "allegation_summary": "On February 27, 2026 the court called on Roger Roots to explain inaccuracies and misrepresentations in filings for Joseph Maldonado.",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
+          "allegation_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.), ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
+          "counsel_role": "plaintiff counsel",
+          "determination_summary": "The court found that Roots violated Rule 11(b)(3) by submitting inaccurate and unsupported representations.",
+          "remedy_summary": "The court ordered Roots to pay $1,500 to the clerk and directed the clerk to send the opinion and show-cause order to Rhode Island’s attorney-disciplinary authority."
         },
         {
           "error_id": "AIEL-2026-051",
@@ -2842,33 +2876,66 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-053",
-          "error_title": "Eleventh Circuit refers counsel for discipline after eight hallucinated citations were replaced by eight more",
+          "error_title": "Eleventh Circuit identifies nonexistent cases in Sabatini’s opening brief and proposed reply",
           "ai_system_name": "Unnamed generative AI (court finding)",
-          "deployer": "Anthony F. Sabatini (counsel for plaintiffs and appellants)",
+          "deployer": "Anthony F. Sabatini, counsel for appellants",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Counsel filed an opening brief in the Eleventh Circuit containing eight hallucinated cases, one of which was falsely attributed to the Eleventh Circuit itself. He then filed an untimely proposed reply brief purporting to withdraw eight cases, none of which matched the original eight, and all eight substitutes were also hallucinated. The court made its own finding of AI use in the published opinion, stating that counsel had outsourced his legal work to an AI algorithm; no product is named and counsel made no admission, conceding only that his citations were erroneous or unverifiable. The conduct continued after a warning.",
-          "canonical_source_conflicted": "Sixteen non-existent judicial decisions, including one falsely attributed to the Eleventh Circuit; counsel’s duties of competence and candor to the court",
-          "mitigation_gap": "Counsel delegated brief-writing to a generative-AI tool without verification, then attempted to cure the defect using the same unverified process, producing a second complete set of fabrications.",
-          "reliance_or_harm": "Dismissal of the third amended complaint affirmed; published finding that counsel violated his ethical duties to his clients and the court; referral to the Eleventh Circuit’s Committee on Lawyer Qualifications and Conduct by separate order of the Chief Judge under 11th Cir. R., Addendum 8, r. 2(C).",
+          "error_description": "The panel identified at least eight nonexistent cases in the opening brief. In an untimely proposed reply Sabatini acknowledged citation problems and sought to withdraw eight different citations. The panel attributed the defects to AI.",
+          "canonical_source_conflicted": "The eight purported withdrawals did not match the eight opening citations identified by the panel. One caption recurred with a different court attributed. The panel described the proposed withdrawals as fictitious too.",
+          "mitigation_gap": "The panel criticized reliance on AI without checking authorities. Sabatini’s concession concerned citation reliability and did not specify a product or repeated research workflow.",
+          "reliance_or_harm": "The panel announced that the Chief Judge would refer the matter to the Committee on Lawyer Qualifications and Conduct by separate order.",
           "public_matter_type": "published appellate opinion with disciplinary referral",
           "public_matter_name": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
-          "filing_status": "referred for discipline",
+          "filing_status": "referral announced",
           "jurisdiction": "U.S. Court of Appeals for the Eleventh Circuit",
           "filing_date": "2026-07-10",
-          "error_date": "2026",
           "public_record_link": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
           "secondary_source_links": "https://govinfo.gov/content/pkg/USCOURTS-ca11-24-11033/pdf/USCOURTS-ca11-24-11033-0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "Marked FOR PUBLICATION; appeal from S.D. Fla. No. 1:22-cv-23519-KMM; panel Rosenbaum, Grant, and Kidd, opinion by Grant. Gate 1 rests on the court’s own finding, not an admission: \"By outsourcing his legal work to an AI algorithm, Sabatini violated his ethical duties to both his clients and this Court.\" Charlotin tags the tool \"Implied,\" which understates the record. No monetary sanction. The referral itself issues by a separate order through the Chief Judge, which is a distinct primary document not yet obtained. Tracker PDF filename misspells the defendant as \"Altas Air\" and omits co-defendant Flight Services International, LLC.",
-          "tags": "hallucinated-citations; attorney-discipline; court-found-ai; unnamed-ai; published-opinion; disciplinary-referral; repeat-conduct; appellate; legal-services",
+          "notes_on_resolution": "The panel separately affirmed dismissal of the third amended complaint. The proposed reply was untimely.",
+          "tags": "hallucinated-citations; attorney-discipline; court-found-ai; unnamed-ai; published-opinion; referral-announced; appellate; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-07-24",
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-053-proceeding",
+                "heard_by": [
+                  "u-s-court-of-appeals-for-the-eleventh-circuit"
+                ],
+                "determination_ids": [
+                  "aiel-2026-053-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-053-determination",
+                "issued_by": [
+                  "u-s-court-of-appeals-for-the-eleventh-circuit"
+                ],
+                "issued_date": "2026-07-10",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-053-allegation"
+                ]
+              }
+            ]
+          },
+          "allegation_speaker": "Defendants",
+          "allegation_summary": "Defendants challenged citations to nonexistent cases in Anthony Sabatini’s opening brief for the appellants.",
+          "allegation_source": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
+          "allegation_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.), Document 72-1, July 10, 2026, pages 11–14 and notes 5–6",
+          "counsel_role": "appellant counsel",
+          "determination_summary": "The panel confirmed that the opening brief cited nonexistent cases and found Sabatini violated professional obligations.",
+          "remedy_summary": "The panel announced that the Chief Judge would refer the matter to the Committee on Lawyer Qualifications and Conduct by separate order."
         },
         {
           "error_id": "AIEL-2026-054",
@@ -2967,33 +3034,68 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-056",
-          "error_title": "S.D.N.Y. publicly admonishes counsel for hallucinated citations after LexisNexis denied he had the AI tool he blamed",
-          "ai_system_name": "Protégé / Lexis+ AI (named by counsel; vendor denied he had access)",
+          "error_title": "Court publicly admonishes Blackburn for nonexistent authority and misstatements of law",
+          "ai_system_name": "Protégé attributed by Blackburn, subscription disputed by LexisNexis",
           "deployer": "Tyrone A. Blackburn (T.A. Blackburn Law, PLLC), defence counsel and himself a named defendant",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Counsel’s brief supporting a motion to dismiss cited several non-existent authorities and misstated the law. He did not dispute this and explained that the miscitations came from using the LexisNexis AI research platform Protégé. LexisNexis then provided the court a letter refuting that he held any subscription to Lexis+ AI or Protégé, so the court recorded concern both about the hallucinated authority and about the attorney’s misrepresentation of where his research came from.",
+          "error_description": "Tyrone Blackburn did not dispute the citation defects. He attributed them to LexisNexis Protégé. LexisNexis denied that he had a subscription to Lexis+ AI or Protégé. The court expressed concern about his account of the source.",
           "canonical_source_conflicted": "Non-existent judicial authority and misstatements of law in briefing on a Rule 12(b)(6) motion",
-          "mitigation_gap": "Counsel filed AI-derived research without verification and then attributed it to a product he did not have, so the account of the failure was itself unreliable.",
-          "reliance_or_harm": "Public admonition recorded in a published opinion and order, expressly intended to deter future misconduct, with a warning that further misconduct may lead to sanctions or a disciplinary referral; the court declined to strike the submissions or award fees.",
+          "mitigation_gap": "The defective authorities reached the filed brief. The record does not resolve which product supplied them or what verification Blackburn performed.",
+          "reliance_or_harm": "The court publicly admonished Blackburn. It declined to strike defendants’ submissions or award Cartagena fees for these defects. Further misconduct could lead to sanctions or disciplinary referral.",
           "public_matter_type": "opinion and order with public admonition",
           "public_matter_name": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
           "filing_status": "admonished",
           "jurisdiction": "U.S. District Court, Southern District of New York",
-          "filing_date": "2026-03-10",
-          "error_date": "2026",
+          "filing_date": "2025-04-29",
+          "error_date": "2025-08-11",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
           "secondary_source_links": "",
-          "confidence_score": "high",
-          "notes_on_resolution": "Opinion and Order, Dkt. 161, by Judge Jennifer L. Rochon; the AI discussion is a threshold section preceding the merits. This is the first AI-related judicial finding in this matter and the one that carries gate-1 weight: two later orders (Dkt. 206 of 2026-06-23 and an order of 2026-07-10) reference AI only as allegation, denial, or recitation of sanctions in other matters, and the Grievance Committee referral that followed rests on deposition conduct rather than AI use. Record the vendor attribution as claimed-and-denied, not as established. Related matters involving the same attorney, none yet in the corpus: Jakes v. Youngblood (W.D. Pa.), Facey v. Fisher (N.Y. Sup. Ct.), and Flycatcher Corp. v. Affable Ave. LLC (S.D.N.Y.).",
-          "tags": "hallucinated-citations; attorney-discipline; named-ai; legal-ai-vendor-tool; vendor-denied-access; misrepresentation-to-court; public-admonition; legal-services",
+          "confidence_score": "medium",
+          "notes_on_resolution": "The admonition concerns the citation objection. The court separately ruled on dismissal and denied defendants’ sanctions motion against Cartagena.",
+          "tags": "hallucinated-citations; attorney-discipline; product-attribution-disputed; vendor-denied-subscription; public-admonition; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-07-24",
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "Joseph Cartagena",
+          "allegation_summary": "Cartagena challenged invented authorities and misstatements of law in defendants’ August 11, 2025 brief supporting dismissal.",
+          "allegation_locator": "Cartagena v. Dixon, Document 161, March 10, 2026, pages 1 and 10–11, opposition and Dkt. 57",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
+          "determination_summary": "The court confirmed that Blackburn’s dismissal briefing cited nonexistent authority and misstated the law.",
+          "remedy_summary": "The court publicly admonished Blackburn. It declined to strike defendants’ submissions or award Cartagena fees for these defects. Further misconduct could lead to sanctions or disciplinary referral.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-056-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "determination_ids": [
+                  "aiel-2026-056-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": "2025-04-29"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-056-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "issued_date": "2026-03-10",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-056-allegation"
+                ]
+              }
+            ]
+          },
+          "counsel_role": "defense counsel"
         },
         {
           "error_id": "AIEL-2026-057",
@@ -3221,25 +3323,25 @@ window.AIEL_DATA = {
         },
         {
           "error_id": "AIEL-2026-061",
-          "error_title": "D. Connecticut imposes $3,500 Rule 11 sanction over Open Law, Claude and ChatGPT hallucinations",
-          "ai_system_name": "Open Law, Claude and ChatGPT (named; admitted)",
+          "error_title": "Connecticut district court imposes $3,500 Rule 11 sanction on Miller for unverified authority in defense motions",
+          "ai_system_name": "Open Law, Claude and ChatGPT (reported by Miller, individual causation unresolved)",
           "deployer": "Hilary Miller, defense counsel for Tacobarn Newtown LLC and Tacobarn Greenwich LLC",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Defense counsel Hilary Miller filed a motion to dismiss and a motion to exclude extrinsic evidence containing fabricated citations and fabricated quotations from real cases. At the show-cause hearing he stated that this was the first and only matter in which he used artificial intelligence, that he used a paid tool called Open Law for argument and case suggestions, and that he also used Claude and ChatGPT for additional suggestions. He Shepardized every case through Lexis but did not verify that pin cites referred to the correct page or that quotations were accurate.",
+          "error_description": "Hilary Miller accepted responsibility for defective authority in two defense motions. He reported consulting Open Law, Claude and ChatGPT for suggestions and Shepardizing cases through Lexis. The record does not identify which tool caused each defect.",
           "canonical_source_conflicted": "Fabricated quotations attributed to Ashcroft v. Iqbal and other real decisions, together with nonexistent supporting authority, against counsel's certification duties under Fed. R. Civ. P. 11(b)(2)",
-          "mitigation_gap": "Counsel's verification step confirmed that the cited cases existed and remained good law but did not check whether the quoted language or pin cites were real, which is precisely the failure mode generative AI produces; the court found the inadequate inquiry weighed in favour of sanctions.",
-          "reliance_or_harm": "The court imposed a $3,500 monetary sanction and referred the matter to the Grievance Committee under its local rules. The court set out a three-category definition of AI hallucination in legal research and warned that hallucinated or severely misstated law will often result in sanctions regardless of whether AI tools were used.",
+          "mitigation_gap": "Miller’s checks did not adequately verify pinpoint citations, quotations or the propositions attributed to cited cases.",
+          "reliance_or_harm": "The court imposed $3,500 on Miller for deposit with the clerk by August 14, 2026 and referred the matter to the Grievance Committee under Local Rule 83(c)(2). The exclusion motion was withdrawn and the dismissal motion terminated. Defendants could file a corrected dismissal motion by August 14. Plaintiffs could respond by September 4 and defendants reply by September 18. Every legal authority defendants cite in future filings must link to its Westlaw or Lexis entry.",
           "public_matter_type": "sanctions order (Rule 11, sua sponte)",
           "public_matter_name": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
           "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, District of Connecticut",
           "filing_date": "2026-08-04",
-          "error_date": "2026",
+          "error_date": "2026-04-21",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
           "secondary_source_links": "",
           "confidence_score": "high",
-          "notes_on_resolution": "Order Imposing Sanctions by Judge Vernon D. Oliver. The native order was resolved through the CourtListener RECAP API using the PACER case id (ctd.169303) and the filepath_local value for entry 43, then verified against its caption, docket number, entry number and 08/04/26 filing stamp. Open Law is a paid legal-research tool distinct from the general-purpose assistants; the order names all three.",
+          "notes_on_resolution": "The April 21 date identifies the first challenged motion. The May 20 exclusion motion is a separate filing. The ruling did not decide the underlying merits.",
           "tags": "hallucinated-citations; attorney-discipline; admitted-ai; named-ai; claude; chatgpt; open-law; rule-11; monetary-sanction; grievance-referral; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
@@ -3247,37 +3349,107 @@ window.AIEL_DATA = {
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "U.S. District Court, District of Connecticut",
+          "allegation_summary": "On June 12, 2026, the court challenged nonexistent quotations, citation errors and misstatements in defendants’ April 21 dismissal motion and May 20 motion to exclude extrinsic evidence.",
+          "allegation_locator": "Barteca Holdings, ECF 43, August 4, 2026, pages 1–8 and 19–20, recounting ECF 33",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
+          "determination_summary": "The court found that Miller’s submission of unverified AI-generated legal authorities warranted Rule 11 sanctions.",
+          "remedy_summary": "The court imposed $3,500 on Miller for deposit with the clerk by August 14, 2026 and referred the matter to the Grievance Committee under Local Rule 83(c)(2). The exclusion motion was withdrawn and the dismissal motion terminated. Defendants could file a corrected dismissal motion by August 14. Plaintiffs could respond by September 4 and defendants reply by September 18. Every legal authority defendants cite in future filings must link to its Westlaw or Lexis entry.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-061-proceeding",
+                "heard_by": [
+                  "u-s-district-court-district-of-connecticut"
+                ],
+                "determination_ids": [
+                  "aiel-2026-061-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-061-determination",
+                "issued_by": [
+                  "u-s-district-court-district-of-connecticut"
+                ],
+                "issued_date": "2026-08-04",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-061-allegation"
+                ]
+              }
+            ]
+          },
+          "counsel_role": "defense counsel"
         },
         {
           "error_id": "AIEL-2026-062",
-          "error_title": "W.D. Washington sanctions counsel $3,000 for ChatGPT and Claude citations after repeated warnings",
+          "error_title": "Federal court sanctions Jocelyn Stewart personally for unverified citations in LeDoux litigation",
           "ai_system_name": "ChatGPT and Claude (named; admitted)",
           "deployer": "Jocelyn Stewart, counsel for plaintiff Joann LeDoux",
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_description": "Between November and December 2025 plaintiff's counsel Jocelyn Stewart filed multiple submissions containing dozens of inaccurate factual and legal citations. She later averred that she used Claude and ChatGPT to draft the submissions, that the programs generated the false citations, and that she did not review their outputs because she believed the tools operated in a closed system limited to documents she supplied. She continued to submit a hallucinated citation in December, after opposing counsel had first raised AI concerns at oral argument.",
-          "canonical_source_conflicted": "Dozens of nonexistent or materially altered case citations and quotations whose meaning had been changed, against counsel's certification duties under Fed. R. Civ. P. 11(b)",
-          "mitigation_gap": "Counsel adopted a mistaken belief that a closed-system retrieval setup could not hallucinate and therefore performed no verification of AI output, despite having previously heard of an attorney sanctioned for the same conduct and despite numerous Ninth Circuit courts having issued or threatened comparable sanctions before her filings.",
-          "reliance_or_harm": "The court found the conduct akin to contempt, imposed a $3,000 personal sanction on counsel payable within 21 days, and required her to provide a copy of the order to her client and certify that she had done so. Counsel had earlier been required to withdraw or amend the affected motions and ceased using AI to generate quotations or citations for filings. On 18 August 2026 the court granted Defendants' Daubert motions, excluding both of Plaintiff's remaining experts. It found that multiple hallucinated citations to academic articles in Dr. Gabriel Holguin's report irreparably undermined his credibility and that Plaintiff had not met her burden to show the opinion was based on sufficient facts or data, citing among other things the AI-generated list of materials supposedly relied upon and Dr. Holguin's lack of diligence. The court then granted summary judgment and dismissed Plaintiff's remaining claims with prejudice.",
+          "error_description": "Defendants raised concerns about LeDoux’s Daubert motion on December 2, 2025. Stewart later reported using Claude and ChatGPT and assuming they would reliably cite materials she supplied in a closed system. The court identified a separate erroneous citation filed December 18 after the initial warning.",
+          "canonical_source_conflicted": "The court identified false factual and legal citations across multiple filings, including the Daubert motion. The August 18 order (ECF 269) separately addressed expert reliability and summary judgment.",
+          "mitigation_gap": "Stewart acknowledged that she did not verify outputs against the sources. The court found that a corrected motion still contained defects.",
+          "reliance_or_harm": "Stewart must personally pay $3,000 to the clerk within 21 days of the order, give Joann LeDoux a copy of the order and certify delivery to the court by July 28, 2026. She must certify in all subsequent briefing in this case that all citations were verified and accurately support the propositions stated.",
           "public_matter_type": "sanctions order (Rule 11, sua sponte)",
           "public_matter_name": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
-          "filing_status": "sanctioned; case dismissed with prejudice",
+          "filing_status": "sanctioned",
           "jurisdiction": "U.S. District Court, Western District of Washington",
           "filing_date": "2026-07-24",
           "error_date": "2025",
           "public_record_link": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
           "secondary_source_links": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.269.0.pdf",
           "confidence_score": "high",
-          "notes_on_resolution": "Order on Sanctions by Judge Tiffany M. Cartwright, discharging the 4 February 2026 show-cause order at ECF No. 209. The native order was resolved through the CourtListener RECAP API using the PACER case id (wawd.339711) and the filepath_local value for entry 265, then verified against caption, docket number, entry number and 07/24/26 filing stamp. The closed-system belief is recorded by the court as counsel's explanation, not as a finding that such systems cannot hallucinate. Updated 19 August 2026 for the Order Granting Defendants' Motion for Summary Judgment at ECF No. 269, filed 18 August 2026, resolved through the RECAP path for entry 269 and byte-identical to the tracker's copy at 304,135 bytes. That order extends the incident from counsel-side to expert-side AI use: the fabricated citations reached an expert report, the expert was excluded, and the case ended. It is the corpus's first record in which AI-hallucinated authority is the stated basis for excluding an expert witness.",
-          "tags": "hallucinated-citations; attorney-discipline; admitted-ai; named-ai; chatgpt; claude; rule-11; monetary-sanction; closed-system-misconception; legal-services; expert-witness; daubert-exclusion; dismissed-with-prejudice",
+          "notes_on_resolution": "The July 24 order sanctioned Stewart. The separate August 18 order (ECF 269) excluded expert evidence on reliability grounds and dismissed the remaining claims with prejudice on summary judgment.",
+          "tags": "hallucinated-citations; attorney-discipline; admitted-ai; named-ai; chatgpt; claude; rule-11; monetary-sanction; closed-system-misconception; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-08-19",
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "Defendants in LeDoux v. Outliers, Inc.",
+          "allegation_summary": "At oral argument on December 2, 2025, the defendants questioned citations in LeDoux’s Daubert motion (Dkt. 176) that they believed were false and generated by AI.",
+          "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
+          "allegation_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265, ECF 265, July 24, 2026, pages 1–3, 8 and 11, reporting Dkt. 187 at 48",
+          "counsel_role": "plaintiff counsel",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-062-proceeding",
+                "heard_by": [
+                  "u-s-district-court-western-district-of-washington"
+                ],
+                "determination_ids": [
+                  "aiel-2026-062-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-062-determination",
+                "issued_by": [
+                  "u-s-district-court-western-district-of-washington"
+                ],
+                "issued_date": "2026-07-24",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-062-allegation"
+                ]
+              }
+            ]
+          },
+          "determination_summary": "The court found false citations in LeDoux’s Daubert motion and held Stewart responsible under Rule 11(b) for failing to verify citations across multiple filings.",
+          "remedy_summary": "Stewart must personally pay $3,000 to the clerk within 21 days of the order, give Joann LeDoux a copy of the order and certify delivery to the court by July 28, 2026. She must certify in all subsequent briefing in this case that all citations were verified and accurately support the propositions stated."
         },
         {
           "error_id": "AIEL-2026-063",
@@ -4726,7 +4898,10 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-050": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ]
     },
     "AIEL-2026-051": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -4743,7 +4918,10 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-053": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ]
     },
     "AIEL-2026-054": {
       "admission_status": "legacy-unreviewed"
@@ -4755,7 +4933,10 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-056": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ]
     },
     "AIEL-2026-057": {
       "admission_status": "legacy-unreviewed"
@@ -4780,10 +4961,16 @@ window.AIEL_DATA = {
       ]
     },
     "AIEL-2026-061": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ]
     },
     "AIEL-2026-062": {
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ]
     },
     "AIEL-2026-063": {
       "admission_status": "source-consistency-reviewed-changes",

@@ -1,17 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "counsel": 32,
-      "deployer": 39
+      "counsel": 37,
+      "deployer": 34
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 40,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 39,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 35,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 246
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 45,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 42,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 32,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 241
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 31,
-        "populated": 40,
-        "present": 40
+        "missing": 26,
+        "populated": 45,
+        "present": 45
       },
       "allegation_source": {
-        "missing": 31,
-        "populated": 40,
-        "present": 40
+        "missing": 26,
+        "populated": 45,
+        "present": 45
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 40,
-        "populated": 31,
-        "present": 31
+        "missing": 45,
+        "populated": 26,
+        "present": 26
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 40,
-        "populated": 31,
-        "present": 31
+        "missing": 45,
+        "populated": 26,
+        "present": 26
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 23,
-        "populated": 48,
-        "present": 48
+        "missing": 18,
+        "populated": 53,
+        "present": 53
       },
       "summary": {
-        "missing": 31,
-        "populated": 40,
-        "present": 40
+        "missing": 26,
+        "populated": 45,
+        "present": 45
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 23,
-        "populated": 39,
-        "present": 39
+        "missing": 19,
+        "populated": 43,
+        "present": 43
       },
       "territorial_scope": {
         "missing": 3,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 25,
-        "populated": 43,
-        "present": 43
+        "missing": 20,
+        "populated": 48,
+        "present": 48
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 39,
-        "populated": 29,
-        "present": 29
+        "missing": 44,
+        "populated": 24,
+        "present": 24
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 23,
-        "populated": 45,
-        "present": 45
+        "missing": 18,
+        "populated": 50,
+        "present": 50
       },
       "summary": {
-        "missing": 29,
-        "populated": 39,
-        "present": 39
+        "missing": 24,
+        "populated": 44,
+        "present": 44
       },
       "verified": {
         "missing": 5,
@@ -3755,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 36,
+        "explicit_unknown": 32,
         "missing": 0,
-        "populated": 35,
+        "populated": 39,
         "present": 71
       },
       "projection_basis": {
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 23,
-        "populated": 48,
-        "present": 48
+        "missing": 18,
+        "populated": 53,
+        "present": 53
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 36,
-        "populated": 37,
-        "present": 37
+        "missing": 39,
+        "populated": 34,
+        "present": 34
       },
       "filing_date_source": {
-        "missing": 35,
-        "populated": 38,
-        "present": 38
+        "missing": 38,
+        "populated": 35,
+        "present": 35
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 34,
-        "populated": 39,
-        "present": 39
+        "missing": 31,
+        "populated": 42,
+        "present": 42
       },
       "projection_basis": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 24,
-        "populated": 49,
-        "present": 49
+        "missing": 19,
+        "populated": 54,
+        "present": 54
       },
       "territorial_scope": {
         "missing": 3,
@@ -4349,7 +4349,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-050-determination.json": {
       "remedy": {
-        "notes": "Charlotin tracker date (Feb 27) is the Show Cause Order; actual sanctions order is April 1, 2026. Case involves Joseph Maldonado-Passage (Joe Exotic), federally incarcerated.",
+        "notes": "The court ordered Roots to pay $1,500 to the clerk and directed the clerk to send the opinion and show-cause order to Rhode Island’s attorney-disciplinary authority.",
         "status": "sanctioned"
       }
     },
@@ -4367,8 +4367,8 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-053-determination.json": {
       "remedy": {
-        "notes": "Marked FOR PUBLICATION; appeal from S.D. Fla. No. 1:22-cv-23519-KMM; panel Rosenbaum, Grant, and Kidd, opinion by Grant. Gate 1 rests on the court’s own finding, not an admission: \"By outsourcing his legal work to an AI algorithm, Sabatini violated his ethical duties to both his clients and this Court.\" Charlotin tags the tool \"Implied,\" which understates the record. No monetary sanction. The referral itself issues by a separate order through the Chief Judge, which is a distinct primary document not yet obtained. Tracker PDF filename misspells the defendant as \"Altas Air\" and omits co-defendant Flight Services International, LLC.",
-        "status": "referred for discipline"
+        "notes": "The panel announced that the Chief Judge would refer the matter to the Committee on Lawyer Qualifications and Conduct by separate order.",
+        "status": "referral announced"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2026-054-determination.json": {
@@ -4385,7 +4385,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-056-determination.json": {
       "remedy": {
-        "notes": "Opinion and Order, Dkt. 161, by Judge Jennifer L. Rochon; the AI discussion is a threshold section preceding the merits. This is the first AI-related judicial finding in this matter and the one that carries gate-1 weight: two later orders (Dkt. 206 of 2026-06-23 and an order of 2026-07-10) reference AI only as allegation, denial, or recitation of sanctions in other matters, and the Grievance Committee referral that followed rests on deposition conduct rather than AI use. Record the vendor attribution as claimed-and-denied, not as established. Related matters involving the same attorney, none yet in the corpus: Jakes v. Youngblood (W.D. Pa.), Facey v. Fisher (N.Y. Sup. Ct.), and Flycatcher Corp. v. Affable Ave. LLC (S.D.N.Y.).",
+        "notes": "The court publicly admonished Blackburn. It declined to strike defendants’ submissions or award Cartagena fees for these defects. Further misconduct could lead to sanctions or disciplinary referral.",
         "status": "admonished"
       }
     },
@@ -4415,14 +4415,14 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-061-determination.json": {
       "remedy": {
-        "notes": "Order Imposing Sanctions by Judge Vernon D. Oliver. The native order was resolved through the CourtListener RECAP API using the PACER case id (ctd.169303) and the filepath_local value for entry 43, then verified against its caption, docket number, entry number and 08/04/26 filing stamp. Open Law is a paid legal-research tool distinct from the general-purpose assistants; the order names all three.",
+        "notes": "The court imposed $3,500 on Miller for deposit with the clerk by August 14, 2026 and referred the matter to the Grievance Committee under Local Rule 83(c)(2). The exclusion motion was withdrawn and the dismissal motion terminated. Defendants could file a corrected dismissal motion by August 14. Plaintiffs could respond by September 4 and defendants reply by September 18. Every legal authority defendants cite in future filings must link to its Westlaw or Lexis entry.",
         "status": "sanctioned"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2026-062-determination.json": {
       "remedy": {
-        "notes": "Order on Sanctions by Judge Tiffany M. Cartwright, discharging the 4 February 2026 show-cause order at ECF No. 209. The native order was resolved through the CourtListener RECAP API using the PACER case id (wawd.339711) and the filepath_local value for entry 265, then verified against caption, docket number, entry number and 07/24/26 filing stamp. The closed-system belief is recorded by the court as counsel's explanation, not as a finding that such systems cannot hallucinate. Updated 19 August 2026 for the Order Granting Defendants' Motion for Summary Judgment at ECF No. 269, filed 18 August 2026, resolved through the RECAP path for entry 269 and byte-identical to the tracker's copy at 304,135 bytes. That order extends the incident from counsel-side to expert-side AI use: the fabricated citations reached an expert report, the expert was excluded, and the case ended. It is the corpus's first record in which AI-hallucinated authority is the stated basis for excluding an expert witness.",
-        "status": "sanctioned; case dismissed with prejudice"
+        "notes": "Stewart must personally pay $3,000 to the clerk within 21 days of the order, give Joann LeDoux a copy of the order and certify delivery to the court by July 28, 2026. She must certify in all subsequent briefing in this case that all citations were verified and accurately support the propositions stated.",
+        "status": "sanctioned"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2026-063-determination.json": {
@@ -5064,13 +5064,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-050-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Non-existent or misrepresented federal civil rights and animal-law authorities; Fed. R. Civ. P. 11",
+      "canonical_source_conflicted": "The court identified incorrect citations and authorities that did not support the propositions asserted.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
-      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
+      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-051-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5099,13 +5102,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-053-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Sixteen non-existent judicial decisions, including one falsely attributed to the Eleventh Circuit; counsel’s duties of competence and candor to the court",
+      "canonical_source_conflicted": "The eight purported withdrawals did not match the eight opening citations identified by the panel. One caption recurred with a different court attributed. The panel described the proposed withdrawals as fictitious too.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
-      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)"
+      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-054-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5129,13 +5135,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-056-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Non-existent judicial authority and misstatements of law in briefing on a Rule 12(b)(6) motion",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
-      "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)"
+      "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-057-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5184,22 +5193,28 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-061-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Fabricated quotations attributed to Ashcroft v. Iqbal and other real decisions, together with nonexistent supporting authority, against counsel's certification duties under Fed. R. Civ. P. 11(b)(2)",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
-      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43"
+      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-062-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Dozens of nonexistent or materially altered case citations and quotations whose meaning had been changed, against counsel's certification duties under Fed. R. Civ. P. 11(b)",
+      "canonical_source_conflicted": "The court identified false factual and legal citations across multiple filings, including the Daubert motion. The August 18 order (ECF 269) separately addressed expert reliability and summary judgment.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
-      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265"
+      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-063-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5616,12 +5631,15 @@
       "source_locator": "In re Wise, No. 25-51132 (Bankr. W.D. La.)"
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-eleventh-circuit.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
-      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)"
+      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-fifth-circuit.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5715,12 +5733,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-connecticut.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
-      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43"
+      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-kansas.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5909,12 +5930,15 @@
       "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-indiana.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
-      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
+      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-mississippi.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6014,12 +6038,15 @@
       "source_locator": "Swanson v. International Business Machines Corporation, No. 1:26-cv-01382"
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-washington.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
-      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265"
+      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-federal-trade-commission.json": {
       "admission_status": "legacy-unreviewed",
@@ -6551,12 +6578,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-050-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
-      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
+      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-051-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6583,12 +6613,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-053-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
-      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)"
+      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-054-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6610,12 +6643,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-056-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
-      "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)"
+      "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-057-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6660,20 +6696,26 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-061-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
-      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43"
+      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-062-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
-      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265"
+      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-063-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7312,12 +7354,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-050-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
-      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
+      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-051-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7344,12 +7389,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-053-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
-      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)"
+      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-054-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7371,12 +7419,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-056-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
-      "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)"
+      "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-057-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7421,20 +7472,26 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-061-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
-      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43"
+      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-062-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
-      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265"
+      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-063-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8098,12 +8155,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-050-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
-      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
+      "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-051-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8130,12 +8190,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-053-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
-      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)"
+      "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-054-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -8157,12 +8220,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-056-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
-      "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)"
+      "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-057-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -8207,20 +8273,26 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-061-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
-      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43"
+      "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-062-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
-      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265"
+      "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-063-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",

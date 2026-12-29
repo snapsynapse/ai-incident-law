@@ -2713,18 +2713,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-050-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Roots violated Rule 11(b)(3) by submitting inaccurate and unsupported representations.",
+      "issued_date": "2026-04-01",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Charlotin tracker date (Feb 27) is the Show Cause Order; actual sanctions order is April 1, 2026. Case involves Joseph Maldonado-Passage (Joe Exotic), federally incarcerated."
+        "notes": "The court ordered Roots to pay $1,500 to the clerk and directed the clerk to send the opinion and show-cause order to Rhode Island’s attorney-disciplinary authority."
       },
-      "notes": "Charlotin tracker date (Feb 27) is the Show Cause Order; actual sanctions order is April 1, 2026. Case involves Joseph Maldonado-Passage (Joe Exotic), federally incarcerated.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
       "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-050",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2893,19 +2897,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-053-allegation.json"
       ],
-      "disposition": "partial",
+      "disposition": "confirmed",
+      "summary": "The panel confirmed that the opening brief cited nonexistent cases and found Sabatini violated professional obligations.",
+      "issued_date": "2026-07-10",
       "remedy": {
-        "status": "referred for discipline",
-        "notes": "Marked FOR PUBLICATION; appeal from S.D. Fla. No. 1:22-cv-23519-KMM; panel Rosenbaum, Grant, and Kidd, opinion by Grant. Gate 1 rests on the court’s own finding, not an admission: \"By outsourcing his legal work to an AI algorithm, Sabatini violated his ethical duties to both his clients and this Court.\" Charlotin tags the tool \"Implied,\" which understates the record. No monetary sanction. The referral itself issues by a separate order through the Chief Judge, which is a distinct primary document not yet obtained. Tracker PDF filename misspells the defendant as \"Altas Air\" and omits co-defendant Flight Services International, LLC."
+        "status": "referral announced",
+        "notes": "The panel announced that the Chief Judge would refer the matter to the Committee on Lawyer Qualifications and Conduct by separate order."
       },
-      "notes": "Marked FOR PUBLICATION; appeal from S.D. Fla. No. 1:22-cv-23519-KMM; panel Rosenbaum, Grant, and Kidd, opinion by Grant. Gate 1 rests on the court’s own finding, not an admission: \"By outsourcing his legal work to an AI algorithm, Sabatini violated his ethical duties to both his clients and this Court.\" Charlotin tags the tool \"Implied,\" which understates the record. No monetary sanction. The referral itself issues by a separate order through the Chief Judge, which is a distinct primary document not yet obtained. Tracker PDF filename misspells the defendant as \"Altas Air\" and omits co-defendant Flight Services International, LLC.",
       "source": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
       "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-053",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3065,19 +3073,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-056-allegation.json"
       ],
-      "disposition": "partial",
+      "disposition": "confirmed",
+      "summary": "The court confirmed that Blackburn’s dismissal briefing cited nonexistent authority and misstated the law.",
+      "issued_date": "2026-03-10",
       "remedy": {
         "status": "admonished",
-        "notes": "Opinion and Order, Dkt. 161, by Judge Jennifer L. Rochon; the AI discussion is a threshold section preceding the merits. This is the first AI-related judicial finding in this matter and the one that carries gate-1 weight: two later orders (Dkt. 206 of 2026-06-23 and an order of 2026-07-10) reference AI only as allegation, denial, or recitation of sanctions in other matters, and the Grievance Committee referral that followed rests on deposition conduct rather than AI use. Record the vendor attribution as claimed-and-denied, not as established. Related matters involving the same attorney, none yet in the corpus: Jakes v. Youngblood (W.D. Pa.), Facey v. Fisher (N.Y. Sup. Ct.), and Flycatcher Corp. v. Affable Ave. LLC (S.D.N.Y.)."
+        "notes": "The court publicly admonished Blackburn. It declined to strike defendants’ submissions or award Cartagena fees for these defects. Further misconduct could lead to sanctions or disciplinary referral."
       },
-      "notes": "Opinion and Order, Dkt. 161, by Judge Jennifer L. Rochon; the AI discussion is a threshold section preceding the merits. This is the first AI-related judicial finding in this matter and the one that carries gate-1 weight: two later orders (Dkt. 206 of 2026-06-23 and an order of 2026-07-10) reference AI only as allegation, denial, or recitation of sanctions in other matters, and the Grievance Committee referral that followed rests on deposition conduct rather than AI use. Record the vendor attribution as claimed-and-denied, not as established. Related matters involving the same attorney, none yet in the corpus: Jakes v. Youngblood (W.D. Pa.), Facey v. Fisher (N.Y. Sup. Ct.), and Flycatcher Corp. v. Affable Ave. LLC (S.D.N.Y.).",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
       "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-056",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3364,18 +3376,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-061-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Miller’s submission of unverified AI-generated legal authorities warranted Rule 11 sanctions.",
+      "issued_date": "2026-08-04",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Order Imposing Sanctions by Judge Vernon D. Oliver. The native order was resolved through the CourtListener RECAP API using the PACER case id (ctd.169303) and the filepath_local value for entry 43, then verified against its caption, docket number, entry number and 08/04/26 filing stamp. Open Law is a paid legal-research tool distinct from the general-purpose assistants; the order names all three."
+        "notes": "The court imposed $3,500 on Miller for deposit with the clerk by August 14, 2026 and referred the matter to the Grievance Committee under Local Rule 83(c)(2). The exclusion motion was withdrawn and the dismissal motion terminated. Defendants could file a corrected dismissal motion by August 14. Plaintiffs could respond by September 4 and defendants reply by September 18. Every legal authority defendants cite in future filings must link to its Westlaw or Lexis entry."
       },
-      "notes": "Order Imposing Sanctions by Judge Vernon D. Oliver. The native order was resolved through the CourtListener RECAP API using the PACER case id (ctd.169303) and the filepath_local value for entry 43, then verified against its caption, docket number, entry number and 08/04/26 filing stamp. Open Law is a paid legal-research tool distinct from the general-purpose assistants; the order names all three.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
       "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-061",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3420,19 +3436,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-062-allegation.json"
       ],
-      "disposition": "dismissed",
+      "disposition": "confirmed",
+      "summary": "The court found false citations in LeDoux’s Daubert motion and held Stewart responsible under Rule 11(b) for failing to verify citations across multiple filings.",
+      "issued_date": "2026-07-24",
       "remedy": {
-        "status": "sanctioned; case dismissed with prejudice",
-        "notes": "Order on Sanctions by Judge Tiffany M. Cartwright, discharging the 4 February 2026 show-cause order at ECF No. 209. The native order was resolved through the CourtListener RECAP API using the PACER case id (wawd.339711) and the filepath_local value for entry 265, then verified against caption, docket number, entry number and 07/24/26 filing stamp. The closed-system belief is recorded by the court as counsel's explanation, not as a finding that such systems cannot hallucinate. Updated 19 August 2026 for the Order Granting Defendants' Motion for Summary Judgment at ECF No. 269, filed 18 August 2026, resolved through the RECAP path for entry 269 and byte-identical to the tracker's copy at 304,135 bytes. That order extends the incident from counsel-side to expert-side AI use: the fabricated citations reached an expert report, the expert was excluded, and the case ended. It is the corpus's first record in which AI-hallucinated authority is the stated basis for excluding an expert witness."
+        "status": "sanctioned",
+        "notes": "Stewart must personally pay $3,000 to the clerk within 21 days of the order, give Joann LeDoux a copy of the order and certify delivery to the court by July 28, 2026. She must certify in all subsequent briefing in this case that all citations were verified and accurately support the propositions stated."
       },
-      "notes": "Order on Sanctions by Judge Tiffany M. Cartwright, discharging the 4 February 2026 show-cause order at ECF No. 209. The native order was resolved through the CourtListener RECAP API using the PACER case id (wawd.339711) and the filepath_local value for entry 265, then verified against caption, docket number, entry number and 07/24/26 filing stamp. The closed-system belief is recorded by the court as counsel's explanation, not as a finding that such systems cannot hallucinate. Updated 19 August 2026 for the Order Granting Defendants' Motion for Summary Judgment at ECF No. 269, filed 18 August 2026, resolved through the RECAP path for entry 269 and byte-identical to the tracker's copy at 304,135 bytes. That order extends the incident from counsel-side to expert-side AI use: the fabricated citations reached an expert report, the expert was excluded, and the case ended. It is the corpus's first record in which AI-hallucinated authority is the stated basis for excluding an expert witness.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
       "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
       "evidence_type": "primary record",
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-062",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"

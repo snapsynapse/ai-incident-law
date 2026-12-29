@@ -624,6 +624,11 @@ test("reviewed proceedings preserve the scope of each objection and its relief",
     ["2026-051", /Byman.*three/, /9011/, /six hours.*August 31/],
     ["2026-055", /both Withers and the City/, /oversight/, /2,500.*3,500.*1,000.*60 days/],
     ["2026-059", /Watson.*Norris/, /supervisory/, /two years.*30 days.*audit/],
+    ["2026-050", /Roots.*inaccuracies/, /Rule 11/, /1,500.*clerk.*Rhode Island/],
+    ["2026-053", /Defendants.*opening brief/, /nonexistent cases/, /would refer.*separate order/],
+    ["2026-056", /Cartagena challenged/, /Blackburn.*nonexistent/, /admonished.*declined.*fees/],
+    ["2026-061", /April 21.*May 20/, /Miller.*Rule 11/, /3,500.*August 14.*Westlaw or Lexis/],
+    ["2026-062", /December 2.*Daubert/, /Stewart.*Rule 11/, /personally.*21 days.*July 28.*subsequent briefing/],
   ];
   for (const [id, objection, finding, relief] of cases) {
     const native = data.datasets.included.records.find(r => r.error_id === "AIEL-" + id);

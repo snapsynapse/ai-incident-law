@@ -3398,8 +3398,8 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-050-proceeding.json",
       "id": "aiel-2026-050-proceeding",
       "title": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
-      "filed_date": "2026-04-01",
-      "filing_date_source": "2026-04-01",
+      "filed_date": "2025-08-29",
+      "filing_date_source": "2025-08-29",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-indiana.json"
       ],
@@ -3432,8 +3432,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-050",
       "matter_type": "sanctions order (Rule 11)",
       "filing_status": "sanctioned"
@@ -3604,8 +3607,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-053-proceeding.json",
       "id": "aiel-2026-053-proceeding",
       "title": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
-      "filed_date": "2026-07-10",
-      "filing_date_source": "2026-07-10",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-eleventh-circuit.json"
       ],
@@ -3638,11 +3639,14 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-053",
       "matter_type": "published appellate opinion with disciplinary referral",
-      "filing_status": "referred for discipline"
+      "filing_status": "referral announced"
     },
     {
       "@context": [
@@ -3792,15 +3796,16 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-056-proceeding.json",
       "id": "aiel-2026-056-proceeding",
       "title": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
-      "filed_date": "2026-03-10",
-      "filing_date_source": "2026-03-10",
+      "filed_date": "2025-04-29",
+      "filing_date_source": "2025-04-29",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json"
       ],
@@ -3833,11 +3838,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-056",
       "matter_type": "opinion and order with public admonition",
-      "filing_status": "admonished"
+      "filing_status": "admonished",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -4134,15 +4143,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-061-proceeding.json",
       "id": "aiel-2026-061-proceeding",
       "title": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
-      "filed_date": "2026-08-04",
-      "filing_date_source": "2026-08-04",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-connecticut.json"
       ],
@@ -4175,11 +4183,15 @@
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-061",
       "matter_type": "sanctions order (Rule 11, sua sponte)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -4200,15 +4212,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-062-proceeding.json",
       "id": "aiel-2026-062-proceeding",
       "title": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
-      "filed_date": "2026-07-24",
-      "filing_date_source": "2026-07-24",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-washington.json"
       ],
@@ -4241,11 +4252,15 @@
       "evidence_type": "primary record",
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-062",
       "matter_type": "sanctions order (Rule 11, sua sponte)",
-      "filing_status": "sanctioned; case dismissed with prejudice"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [

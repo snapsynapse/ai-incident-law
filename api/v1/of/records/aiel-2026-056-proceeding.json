@@ -17,15 +17,16 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-056-proceeding.json",
   "id": "aiel-2026-056-proceeding",
   "title": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
-  "filed_date": "2026-03-10",
-  "filing_date_source": "2026-03-10",
+  "filed_date": "2025-04-29",
+  "filing_date_source": "2025-04-29",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json"
   ],
@@ -58,9 +59,13 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-056",
   "matter_type": "opinion and order with public admonition",
-  "filing_status": "admonished"
+  "filing_status": "admonished",
+  "procedural_stage": "sanctions"
 }
