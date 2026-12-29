@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-038-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court granted sanctions for filing issues and improper generative AI use. It publicly reprimanded Watkins and Burrill Watkins LLC and disqualified both from the case.",
+  "issued_date": "2026-03-31",
   "remedy": {
     "status": "sanctioned",
-    "notes": "$47,056.90 total ($35,603.90 + $11,453); ChatGPT workspace forensically examined; both admission and court finding confirmed."
+    "notes": "Burrill Watkins LLC alone owed the Triad defendants $11,453. Watkins and the firm owed the Fite defendants $35,603.90 jointly and severally. Both had to distribute the order to clients, opposing counsel and presiding judges in each pending state or federal case in which they were counsel of record and to all firm attorneys within ten days, then certify compliance within 24 hours. Watkins had to list his licensing jurisdictions within 24 hours of the order. The clerk was directed to submit the order for publication and serve Alabama State Bar General Counsel and other applicable licensing authorities."
   },
-  "notes": "$47,056.90 total ($35,603.90 + $11,453); ChatGPT workspace forensically examined; both admission and court finding confirmed.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
   "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-038",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

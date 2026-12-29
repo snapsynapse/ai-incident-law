@@ -15430,6 +15430,1472 @@
         "reviewed_at": "2026-12-29T05:53:54Z",
         "packet_sha256": "b1960ca581f658a5790882ca99a5d0ce5bc3e5bda7687d2d19845536f288adc1"
       }
+    },
+    "included/AIEL-2026-026": {
+      "baseline_sha256": "c2b9132e9536f3b5b6ef7ecf907640cd003f35b492f47a10cc45746b1585f85e",
+      "record_sha256": "e3a32a1e7e68d5b19cc738023effa46a4a5d610f5b68c2eb063f6fb0f74ae440",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-026/026.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
+          "sha256": "31c469fd6b58fb1ba53828dbea0cfead637e6335e000cceb22bada7bf4686459",
+          "document_id": "1:24-cv-08705-JLR-GWG",
+          "document_title": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
+          "issuing_body": "U.S. District Court, Southern District of New York",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2026-04-29.",
+          "locator": "ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+          "excerpt": "First alerted to some of these errors by the reply brief of Eisenpress and Zugibe, see",
+          "identity_excerpts": [
+            "1:24-cv-08705-JLR-GWG",
+            "Case 1:24-cv-08705-JLR-GWG                  Document 192       Filed 04/29/26   Page 1 of 20"
+          ],
+          "ai_attribution_excerpt": "think of only two explanations for how they were generated: by a human or by an AI program.",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:39.348Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-026/026.pdf",
+            "original_sha256": "5a0ce14b154659a03dc7c57f61a16a38a880b338667c27ebb2d80260d7a9737b"
+          }
+        }
+      },
+      "units": {
+        "field:canonical_source_conflicted": {
+          "before_sha256": "e47d26d6e176a9451735489536eb047edd7ef2daf9d17bff7eb6d2a8206fd4eb",
+          "after_sha256": "989e2ec84516a476f9767f0c5e058e4e80101f74719bf460b889c8247d94608d",
+          "candidate_content": "The court identified nonexistent authorities and unsupported propositions. It found no decision at the cited Koulkina identifier and no support in the similarly named cases.",
+          "reason": "Lindsay presented unverified authorities as valid. The court inferred AI use without accepting her attribution to LexisNexis.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 canonical_source_conflicted only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "41ce3923a2a7d539122bdeda298c33e42efe41207fcd66070e18ce9b667f64a9",
+          "after_sha256": "517e2233ff88ebc5673a998ab8b073bd3c2287264b2262bd9267b4c2279d2a83",
+          "candidate_content": "Tricia S. Lindsay, counsel for Jimenez-Fogarty",
+          "reason": "Limit conduct attribution to the role identified for Tricia S. Lindsay, counsel for Jimenez-Fogarty.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 deployer only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "f8def0ce390ed80abaf0dedab4d8ac3db37a3c0fb3977ce1ae3206bbd97f8c51",
+          "candidate_content": "2025-06-20",
+          "reason": "The supported event precision is 2025-06-20. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 error_date only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "a4224d6dc92dd54d464628e2bd794dab5db8c92181d9b7ab7762c7f56315cf7d",
+          "after_sha256": "71866f424ae986ad0a340fe661485b9d4c0d230a51bd3ca7656caa92622830ff",
+          "candidate_content": "Lindsay filed two opposition memoranda on June 20, 2025. The court found false citations across the memoranda and inferred use of an unspecified AI program. It rejected the suggestion that LexisNexis supplied the program.",
+          "reason": "Lindsay presented unverified authorities as valid. The court inferred AI use without accepting her attribution to LexisNexis.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 error_description only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "71a15e52e676ad874f3d3138758fb9df1ba6e8376c9b846df78f2b8a5a4c9627",
+          "after_sha256": "eeac3b7a6dbc537b86f595bc5a81bc2946b2953dac371a35ba8773e29be3f7cc",
+          "candidate_content": "Court sanctions Lindsay for fabricated authorities in two June 2025 oppositions",
+          "reason": "Lindsay presented unverified authorities as valid. The court inferred AI use without accepting her attribution to LexisNexis.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 error_title only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "02ab137b8c14b2e2920338701d5f96038138a076a8a921509cffe44604edfdc7",
+          "after_sha256": "ecbf5231d9a3eac963393ed244b2b1fde6a388c7f0b7285a4d7e05f533b3a450",
+          "candidate_content": "Lindsay presented unverified authorities as valid. The court inferred AI use without accepting her attribution to LexisNexis.",
+          "reason": "Lindsay presented unverified authorities as valid. The court inferred AI use without accepting her attribution to LexisNexis.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 mitigation_gap only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "0deb945fe42b7a43222f4fc6900f51cb522ea84ab9eef15a6e470bc549f83176",
+          "after_sha256": "4d3d48e3388138ffbb2b050c11f88ad88938370cc7ea4c04f68ed4297ed3a3e5",
+          "candidate_content": "Any separate appellate referral falls outside this district court order. The opposition filings are distinct from the later sanctions proceeding.",
+          "reason": "The court confirmed the citation defects and found clear and convincing evidence of bad faith. It sanctioned Lindsay under Rule 11.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 notes_on_resolution only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "547bffd8309e53eab7f0918a5dc60c0f1737d4cbad1537a72f50774cd19d0a69",
+          "after_sha256": "472884a6fb31ce24439232ccae13dc4c0001da5e8e0e6dcdae5970e46d601f88",
+          "candidate_content": "By May 14, 2026 Lindsay had to deliver a $2,500 check payable to the S.D.N.Y. clerk to the cashier, give her client the order, notify the judge by docket letter in every pending case in which she was counsel of record, serve those letters on opposing counsel and file a sworn compliance statement. Timely Rule 72 objections automatically extended the deadlines to seven days after disposition if the order was affirmed.",
+          "reason": "The court confirmed the citation defects and found clear and convincing evidence of bad faith. It sanctioned Lindsay under Rule 11.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 reliance_or_harm only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "57b96d4f89a66013243e728b36853d02bdd16314eb1bff7ff540f9a817cc91f0",
+          "candidate_content": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.), ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+          "reason": "The court records this challenge separately from its findings. In their June 27, 2025 reply, Eisenpress and Zugibe flagged citation errors in Lindsay’s opposition to their motion to dismiss.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 allegation_locator only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "f7255bd4f60bbea983e518913e45cd67f427874a11828a30eb5c3ebf9df7fe3e",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
+          "reason": "The court records this challenge separately from its findings. In their June 27, 2025 reply, Eisenpress and Zugibe flagged citation errors in Lindsay’s opposition to their motion to dismiss.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 allegation_source only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "fe16f34e96df25854ea7c7f0f059acb0343dd64b63e48cbc19d582296af8663b",
+          "candidate_content": "Sherri Eisenpress and Thomas Zugibe",
+          "reason": "The court records this challenge separately from its findings. In their June 27, 2025 reply, Eisenpress and Zugibe flagged citation errors in Lindsay’s opposition to their motion to dismiss.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 allegation_speaker only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "a46b181af30d425e3a8f1249e94557bab300b9f23289ecf1238e35d2979c2a98",
+          "candidate_content": "In their June 27, 2025 reply, Eisenpress and Zugibe flagged citation errors in Lindsay’s opposition to their motion to dismiss.",
+          "reason": "The court records this challenge separately from its findings. In their June 27, 2025 reply, Eisenpress and Zugibe flagged citation errors in Lindsay’s opposition to their motion to dismiss.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 allegation_summary only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Limit conduct attribution to the role identified for Tricia S. Lindsay, counsel for Jimenez-Fogarty.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 counsel_role only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "1e3bbeb16c5a94a2e6b863819749b9d4108341bdee872cdd22e6d6d6baf661a7",
+          "candidate_content": "The court confirmed the citation defects and found clear and convincing evidence of bad faith. It sanctioned Lindsay under Rule 11.",
+          "reason": "The court confirmed the citation defects and found clear and convincing evidence of bad faith. It sanctioned Lindsay under Rule 11.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 determination_summary only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "d131dfb36768687c79c849e2a95c72dfe88d25c9b7a1276eb5f6223f2cb37c35",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-026-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "determination_ids": [
+                  "aiel-2026-026-determination"
+                ],
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-026-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "issued_date": "2026-04-29",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-026-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "The supported event precision is 2025-06-20. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 legal_graph only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "472884a6fb31ce24439232ccae13dc4c0001da5e8e0e6dcdae5970e46d601f88",
+          "candidate_content": "By May 14, 2026 Lindsay had to deliver a $2,500 check payable to the S.D.N.Y. clerk to the cashier, give her client the order, notify the judge by docket letter in every pending case in which she was counsel of record, serve those letters on opposing counsel and file a sworn compliance statement. Timely Rule 72 objections automatically extended the deadlines to seven days after disposition if the order was affirmed.",
+          "reason": "The court confirmed the citation defects and found clear and convincing evidence of bad faith. It sanctioned Lindsay under Rule 11.",
+          "qualifications": {
+            "scope": "AIEL-2026-026 remedy_summary only. ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
+            "exceptions": "The AI product, commencement date, any objections and compliance remain unverified.",
+            "time": "Ruling dated 2026-04-29. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "The AI product, commencement date, any objections and compliance remain unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by Sherri Eisenpress and Thomas Zugibe, related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:56:49.620Z",
+        "packet_sha256": "60ca6ea3c074d74a05cd2d4e149c2033b128b5bc351decaad275a73fee9fefa9"
+      }
+    },
+    "included/AIEL-2026-038": {
+      "baseline_sha256": "d9ddca3e81bec45ca8ac20374162e4385f1dc8457a87afbb1ce86d6567116ab8",
+      "record_sha256": "df2f2af015158b4a1165184c885a9ad2a925c14463b9fd98983119f48a57d698",
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-038/038.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
+          "sha256": "e98044e24d630316ea8372f57bccf60eb6c2ed3582944e0e4d952f142766c61e",
+          "document_id": "2:24-cv-01802-AMM",
+          "document_title": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
+          "issuing_body": "U.S. District Court, Northern District of Alabama",
+          "document_type": "opinion and order",
+          "version": "Court document dated 2026-03-31.",
+          "locator": "ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+          "excerpt": "The Fite Defendants contended that sanctions are proper in this case because,",
+          "identity_excerpts": [
+            "2:24-cv-01802-AMM",
+            "Case 2:24-cv-01802-AMM       Document 116     Filed 03/31/26   Page 1 of 162            FILED"
+          ],
+          "ai_attribution_excerpt": "generated by ChatGPT and that he alone inadvertently filed an outdated draft",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:51:40.769Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-038/038.pdf",
+            "original_sha256": "2f20b9e05d08fb790b80fe96bbb996a1037f7f8bdfad5f872f3dcf60810689b6"
+          }
+        }
+      },
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "fdd6299776e5dbd096e5bb93c1b5024f1d07de68c6de695bacf2a9ff4f2003be",
+          "after_sha256": "5b5fbdab691ce0b5eeddb53147deebfba0e0f707f315162f7ff0972df18289ce",
+          "candidate_content": "ChatGPT (attributed by Watkins)",
+          "reason": "The filings reached the court with unverified authorities. The examiner’s inference from the sparse account does not by itself establish who deleted any records.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 ai_system_name only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "37cffd46367f68efdccc1d2e5d5f4a53dd34ed9f97d49c7ec2fbbf0f046a4813",
+          "after_sha256": "f04290021efab7d2e233cbf220e331886d6978b10b86c24988c4aec738de8830",
+          "candidate_content": "The plaintiffs’ May 2025 submissions included citations and quotations that opposing counsel could not verify.",
+          "reason": "The filings reached the court with unverified authorities. The examiner’s inference from the sparse account does not by itself establish who deleted any records.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 canonical_source_conflicted only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "cc0f6222181d270a4b30a4b6d281fb7b1c74fc3ccc0980dd83f188daf7565ddf",
+          "after_sha256": "7ddf7c01943c9e727e112c65671dc528523729e0eb78a2c0fd7150a8aa390a27",
+          "candidate_content": "Joshua Watkins, then with Burrill Watkins LLC, counsel for plaintiffs",
+          "reason": "Limit conduct attribution to the role identified for Joshua Watkins, then with Burrill Watkins LLC, counsel for plaintiffs.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 deployer only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "98347dcadcdec0827c7ffceed830033ad953e8b09a2b39089b482da76786f3ed",
+          "candidate_content": "2025-05",
+          "reason": "The supported event precision is 2025-05. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 error_date only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "3b85d49a83f6677862bf2e4e54a521c4b02a1240eb8af090dd463537cb5a827d",
+          "after_sha256": "c87ef491a59a3f1013a107894e386dcaf07c8f06e1ad6b15326b69ce3e9c1cfb",
+          "candidate_content": "Watkins attributed erroneous citations to ChatGPT and said he inadvertently filed an outdated draft. Examiner Burke inferred systematic deletion from sparse account history. Watkins disputed deleting records to hide his use. The court addressed filing errors and improper use of generative AI.",
+          "reason": "The filings reached the court with unverified authorities. The examiner’s inference from the sparse account does not by itself establish who deleted any records.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 error_description only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "c7b89b0620a4992bfee80e06f5a8b227677d5cb6ea239223617f207f6b762dd5",
+          "after_sha256": "94c943f8daab4af6764220726c4fea384f8678117ccac1dc1441cfc6f06d54b1",
+          "candidate_content": "Court disqualifies and reprimands Watkins and Burrill Watkins over May 2025 filings",
+          "reason": "The filings reached the court with unverified authorities. The examiner’s inference from the sparse account does not by itself establish who deleted any records.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 error_title only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:filing_date": {
+          "before_sha256": "08995538f85524fbd3e9f4e53ecd6e4382035383a78f4161dbd637e71462b4cc",
+          "after_sha256": "da726601f23d6c310b04d5917ac1c043509743523f5d4a231b8213f970f2c4a5",
+          "candidate_content": "2024-11-20",
+          "reason": "The supported event precision is 2025-05. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 filing_date only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "b05cfc95b4d8681d01894434b6318a2f40252b4f8b76f43ff47657f580339f3c",
+          "after_sha256": "5114b7080a588ef85f685fd921067a55a4323fbb412a37de1e872bf10da51dc6",
+          "candidate_content": "The filings reached the court with unverified authorities. The examiner’s inference from the sparse account does not by itself establish who deleted any records.",
+          "reason": "The filings reached the court with unverified authorities. The examiner’s inference from the sparse account does not by itself establish who deleted any records.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 mitigation_gap only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "237fd40c91114658a85c1c48269de1008832b1d37304893f395e49cb9feb043f",
+          "after_sha256": "756d577b34616b3b1644cee07a57d77faee798e3b39ac2d2a55b0659d8b78dcb",
+          "candidate_content": "The court stayed the case to allow replacement counsel. The clerk’s publication submission and service directions do not establish publication or subsequent discipline.",
+          "reason": "The court granted sanctions for filing issues and improper generative AI use. It publicly reprimanded Watkins and Burrill Watkins LLC and disqualified both from the case.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 notes_on_resolution only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "77eeec5dcb09121910090fbeeef2bae516ac1da3e6bf9e061504c7a774b06abd",
+          "after_sha256": "9ac742a82c3572f982ec9553c714fa89cdd50cc0113a7527e045bf6a52f4f155",
+          "candidate_content": "Burrill Watkins LLC alone owed the Triad defendants $11,453. Watkins and the firm owed the Fite defendants $35,603.90 jointly and severally. Both had to distribute the order to clients, opposing counsel and presiding judges in each pending state or federal case in which they were counsel of record and to all firm attorneys within ten days, then certify compliance within 24 hours. Watkins had to list his licensing jurisdictions within 24 hours of the order. The clerk was directed to submit the order for publication and serve Alabama State Bar General Counsel and other applicable licensing authorities.",
+          "reason": "The court granted sanctions for filing issues and improper generative AI use. It publicly reprimanded Watkins and Burrill Watkins LLC and disqualified both from the case.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 reliance_or_harm only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "842b0461bd7809a7f3b5e05cb8fde11200e3a3b18aebc54f2e152c6fdd0fea63",
+          "candidate_content": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.), ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+          "reason": "The court records this challenge separately from its findings. In July 2025 the Fite defendants alleged that Watkins had improperly used AI and had not been candid about the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 allegation_locator only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "23ff2daff1cb3cb222f3bcb02018b99cbdc857177289d78aac1044e3668bba7b",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
+          "reason": "The court records this challenge separately from its findings. In July 2025 the Fite defendants alleged that Watkins had improperly used AI and had not been candid about the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 allegation_source only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "598339d61ff4c60abd08474cea8ac6775fd5ff48673916b18c590968d2c5cf0d",
+          "candidate_content": "Fite defendants",
+          "reason": "The court records this challenge separately from its findings. In July 2025 the Fite defendants alleged that Watkins had improperly used AI and had not been candid about the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 allegation_speaker only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "f3365510a24bfcde936ce6e55fdd7b9e790d31405c95e873f85c8b7dd06cef77",
+          "candidate_content": "In July 2025 the Fite defendants alleged that Watkins had improperly used AI and had not been candid about the filings.",
+          "reason": "The court records this challenge separately from its findings. In July 2025 the Fite defendants alleged that Watkins had improperly used AI and had not been candid about the filings.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 allegation_summary only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Limit conduct attribution to the role identified for Joshua Watkins, then with Burrill Watkins LLC, counsel for plaintiffs.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 counsel_role only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "3d69db924f5dcdf82da1b6f01297c77e645389fda73d9ef4fe1184e4fb2b669b",
+          "candidate_content": "The court granted sanctions for filing issues and improper generative AI use. It publicly reprimanded Watkins and Burrill Watkins LLC and disqualified both from the case.",
+          "reason": "The court granted sanctions for filing issues and improper generative AI use. It publicly reprimanded Watkins and Burrill Watkins LLC and disqualified both from the case.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 determination_summary only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "7efdf0979c2f65eda555e15d9c8a53a3c775e269ce824f52e1fcba459e33eee5",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-038-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-alabama"
+                ],
+                "determination_ids": [
+                  "aiel-2026-038-determination"
+                ],
+                "filed_date": "2024-11-20"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-038-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-alabama"
+                ],
+                "issued_date": "2026-03-31",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-038-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "The supported event precision is 2025-05. The ruling date is distinct from commencement of the proceeding.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 legal_graph only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "9ac742a82c3572f982ec9553c714fa89cdd50cc0113a7527e045bf6a52f4f155",
+          "candidate_content": "Burrill Watkins LLC alone owed the Triad defendants $11,453. Watkins and the firm owed the Fite defendants $35,603.90 jointly and severally. Both had to distribute the order to clients, opposing counsel and presiding judges in each pending state or federal case in which they were counsel of record and to all firm attorneys within ten days, then certify compliance within 24 hours. Watkins had to list his licensing jurisdictions within 24 hours of the order. The clerk was directed to submit the order for publication and serve Alabama State Bar General Counsel and other applicable licensing authorities.",
+          "reason": "The court granted sanctions for filing issues and improper generative AI use. It publicly reprimanded Watkins and Burrill Watkins LLC and disqualified both from the case.",
+          "qualifications": {
+            "scope": "AIEL-2026-038 remedy_summary only. ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
+            "exceptions": "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified.",
+            "time": "Ruling dated 2026-03-31. No later compliance or human verification inferred."
+          },
+          "evidence": [
+            "order"
+          ]
+        }
+      },
+      "unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Only the source-bound claim by Fite defendants, related findings, roles, dates and orders. No attestation of later compliance.",
+        "reviewed_at": "2026-12-29T05:56:49.633Z",
+        "packet_sha256": "00e23ecd2dbe561a672e3e362cc2a7365ac46d77f290b28825f24924d0b83107"
+      }
+    },
+    "included/AIEL-2026-051": {
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "8e601a80ac60f0528f270c96fde95e18b21c94950e08b073e547bdf6c1636dc5",
+          "after_sha256": "1a2303d62b379595a6e6b4a538c743ce257b9f989ea0d8dd542402017df96d2d",
+          "candidate_content": "Westlaw Precision (Mitchell reported Westlaw AI use in practice, origin of the template undetermined)",
+          "reason": "Align ai_system_name with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 ai_system_name only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "0ac613da8ca0604c124fc03dce4c022b0cf3e9f64d13299b7935387e23712e24",
+          "candidate_content": "2026-04-15",
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 error_date only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "5a93bbe9f80947b1d5fde24a9652d545c8360f932b8352b70528cf19ecb56a2e",
+          "after_sha256": "031fad47d4268ba3edd358bbdd24134c853772beeb436ef7b3d38c3b3eeaecec",
+          "candidate_content": "Gregory W. Mitchell filed motions to quash on April 15, 2026. He attributed the citation defects to a prior template whose origin he could not recall. He reported using Westlaw AI tools in his practice and identified Westlaw Precision. The court found that the motions contained false quotations and citations.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 error_description only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_title": {
+          "before_sha256": "3d4bdb58793752aafcf2776b171d189231380e1f88d6e24169f9921219da8c63",
+          "after_sha256": "9e439a32a6a83033c76a83e0e860bd1ef4b64e6126911904c00b82f81b148fc7",
+          "candidate_content": "Bankruptcy court orders Mitchell to complete six hours of training after unverified citations in motions to quash",
+          "reason": "Align error_title with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 error_title only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "cb07a54d6eeb3a650f16381530311b55783b412bd93172088ba038a8104458a8",
+          "after_sha256": "8959318836947ef33d3789a265e0f3a93353ebd46c6b54039d07e60544e40bf8",
+          "candidate_content": "Mitchell acknowledged he did not verify the citations in the motions to quash.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 mitigation_gap only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "25157a9fa6e6e99f27d4c436ab088e47afd93fea47ce50117586b9e3141176ce",
+          "after_sha256": "c915fc5082ee50245e82348ca778b954aedbffdd53bb622b5b8771f0e859f95b",
+          "candidate_content": "The court separately found Mitchell and the petitioning creditors in civil contempt for violating the turnover order. Under its inherent power and Bankruptcy Code § 105, it made them jointly and severally liable for $29,877 in fees and costs for bad faith, payable to the trustee by August 31, 2026. The fee award was separate from Rule 11 training.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 notes_on_resolution only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "261ce2de50f6a86b21377f290f773afb1c72eb10f95e095c4e74278de7b62e48",
+          "after_sha256": "ed239fc9bdae70c365b0a621771e6509e4ce9097ee9286eacd15186260a0071a",
+          "candidate_content": "Mitchell must register for and complete six hours of State Bar of Texas continuing legal education on generative AI in courts and file a compliance certificate with the court clerk by August 31, 2026.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 reliance_or_harm only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "d67a4f63834c04a17aef684f97c51e12ba87c5373e395196053a0b2913e14e22",
+          "candidate_content": "In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+          "reason": "Attribute the specific predecision challenge to Allison D. Byman, Chapter 7 trustee and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 allegation_locator only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "bd03a56b1ebae1ba0ab1c6846927dce3f93f1e13d062ad457055a27cbaca6535",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
+          "reason": "Attribute the specific predecision challenge to Allison D. Byman, Chapter 7 trustee and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 allegation_source only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "705ffef60cd090a9c643b2406910dd33587fd8a3d8899438fd3eb8c725b5799a",
+          "candidate_content": "Allison D. Byman, Chapter 7 trustee",
+          "reason": "Attribute the specific predecision challenge to Allison D. Byman, Chapter 7 trustee and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 allegation_speaker only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "fe76c3cd6d146a4fc5eb0f6f4008d8906949ed3eee4ebd1d698e1a7c4b8e9ddb",
+          "candidate_content": "Trustee Allison D. Byman flagged three purported quotations in the motions to quash as absent from the cited authorities and suspected AI hallucinations.",
+          "reason": "Attribute the specific predecision challenge to Allison D. Byman, Chapter 7 trustee and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 allegation_summary only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "bc63552de8a6b3d05f0ad144a93e39d72fc2df730dd2040a84cb58f9dac6bb84",
+          "candidate_content": "petitioner counsel",
+          "reason": "Align counsel_role with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 counsel_role only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "5385190dcc078d6a98a739798002fb6fcf7c20284da2e0ae965824ba30f497b4",
+          "candidate_content": "The court found Mitchell violated Rule 11(b), applicable through Bankruptcy Rule 9011, by submitting the motions to quash with unverified and inaccurate authority.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 determination_summary only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "da8f30c594eb023fc4b504545a9b61d6e63640350709c12add624346202a7ac5",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-051-proceeding",
+                "heard_by": [
+                  "u-s-bankruptcy-court-southern-district-of-texas"
+                ],
+                "determination_ids": [
+                  "aiel-2026-051-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-051-determination",
+                "issued_by": [
+                  "u-s-bankruptcy-court-southern-district-of-texas"
+                ],
+                "issued_date": "2026-07-14",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-051-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 legal_graph only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "ed239fc9bdae70c365b0a621771e6509e4ce9097ee9286eacd15186260a0071a",
+          "candidate_content": "Mitchell must register for and complete six hours of State Bar of Texas continuing legal education on generative AI in courts and file a compliance certificate with the court clerk by August 31, 2026.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-051 remedy_summary only. In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+            "exceptions": "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-051/order.txt",
+          "sha256": "92fbc52b86cc6cbc9f41845639fcc5650709da4e83b01707d6bc8bca260f8972",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-051/order.pdf",
+            "sha256": "2daf26d7be925e782ce2f9b76bd3dcc5f877543aa1bf751a36e6b20063efcde6"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
+          "document_id": "Case 25-34507, Document 312",
+          "document_title": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
+          "document_type": "order",
+          "issuing_body": "U.S. Bankruptcy Court, Southern District of Texas",
+          "version": "Court-stamped public copy",
+          "locator": "In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
+          "excerpt": "The Trustee identified these quotations as",
+          "identity_excerpts": [
+            "Case 25-34507",
+            "Document 312"
+          ],
+          "ai_attribution_excerpt": "he does not use ChatGPT but acknowledged that he used AI tools available through Westlaw",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ],
+      "baseline_sha256": "d5b5091cf940783d8f1a2cbb658b03ba9dc947874f3c61fb2bc23b84c006d327",
+      "record_sha256": "e6c6d8efd6cc0a8f08a60ae09509130597bdc765de255ca7c417abc0906c81f4",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.).",
+        "reviewed_at": "2026-12-29T05:56:45.941Z",
+        "packet_sha256": "26200cdd2c7a98340922cc87fd383c360d128a870c5ec47d0cca7b0449c78d64"
+      }
+    },
+    "included/AIEL-2026-055": {
+      "units": {
+        "field:deployer": {
+          "before_sha256": "1283dfbc57e21ea55f56236d8a5c3b1f8543fad0a54325e7563cb6dd90221411",
+          "after_sha256": "1edd9155016eda812dd004b0967156f4694a8062079c06a39d5b5d102acfe6cf",
+          "candidate_content": "Kathleen M. Wilson for Withers and Kathryn Y. Williams for the City of Aberdeen (lead lawyers)",
+          "reason": "Align deployer with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 deployer only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "10f785c6e4f662128181cf1aa7b39172a90d34faa840224dcb8a717019a21224",
+          "candidate_content": "2025",
+          "reason": "Separate the challenged conduct from the ruling date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 error_date only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:error_description": {
+          "before_sha256": "24170fc717e6447e88ac7427f9791c18b4ed1897399fdd73a0027f7cf24d23ee",
+          "after_sha256": "cb209553a27a68578e661d5b6bd7d952acc2cf4aeb8faff7b67ea82511acbcfa",
+          "candidate_content": "In 2025, both sides submitted memoranda containing fictitious authority. Withers’s lead lawyer Kathleen M. Wilson reported using First Drafts. The City’s lead lawyer Kathryn Y. Williams described unnamed in-house legal research software. Resident counsel Shauncey Hunter Ridgeway and Mark C. McClinton had separate supervisory responsibilities.",
+          "reason": "Align error_description with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 error_description only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "b8fc506efc8cc48e4825171fcaa3e6de19431f34e2b3fe34c6e41ac85e3812ae",
+          "after_sha256": "ebac8908185af5da1fa71afd127e5bbfc0ac31f51f33763db1220e42d6888bfd",
+          "candidate_content": "The lead lawyers failed to check the authorities. The court separately faulted Ridgeway and McClinton for inadequate oversight.",
+          "reason": "Align mitigation_gap with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 mitigation_gap only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "e194e00935a5d1b4a4edc69e228394723fe8ec77bdc515b36923ddbfe07cd1dd",
+          "after_sha256": "33fa57e99f6c3924e57346236b243aefb90b360eb38c87fa961cbce8902738ce",
+          "candidate_content": "The court directed termination of all four appearances and immediate provision of client mailing addresses. It terminated the correction motions as moot and maintained the stay for 60 days. New counsel was to appear by August 7, 2026. Withers could instead file written notice by then that he would proceed pro se. The court warned it would dismiss without further notice if he did neither.",
+          "reason": "Align notes_on_resolution with the source account and the limits on attribution and relief.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 notes_on_resolution only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "33cf0a4dc1c3673d78c5d8308e00d279c2ec8a7e26596bd3eed234b018695da0",
+          "after_sha256": "eb37cada34a9fa5a86e672c9f0e3cbbf3d22a865b204fa8e42cc99a23e28cd8c",
+          "candidate_content": "The court revoked Wilson’s and Williams’s pro hac vice admissions and barred each from appearing in the district for two years. It disqualified Ridgeway and McClinton. Fines payable to the court registry within 30 days of the June 8 order were $2,500 for Wilson, $3,500 for Williams and $1,000 each for Ridgeway and McClinton. Wilson must attend AI training with an ethics component and submit proof within 60 days. The clerk must send the order to the Mississippi, Louisiana and Texas bars and through court clerks to the judges handling Wise and Marinesi.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 reliance_or_harm only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "df46a5dc9ed880d5e8a8499fcddd4242210d8bf48a873da4e0310dec8560e74f",
+          "candidate_content": "Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Northern District of Mississippi and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 allegation_locator only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "4111706e27032acf1aeef149db82a6f63d89308419c4312364b0ce9e70655e77",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Northern District of Mississippi and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 allegation_source only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "87f2168712e316432b81df812d4428e9c81b36c21c66dad65132bda98463e5fe",
+          "candidate_content": "U.S. District Court, Northern District of Mississippi",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Northern District of Mississippi and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 allegation_speaker only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "2faf3d427cfa6d2475380455c4f3140ee281db30f5c030cd18fd1b2de00325d0",
+          "candidate_content": "The court charged counsel for both Withers and the City of Aberdeen on December 10, 2025 with filing memoranda containing hallucinated case citations.",
+          "reason": "Attribute the specific predecision challenge to U.S. District Court, Northern District of Mississippi and keep it separate from later explanations and rulings.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 allegation_summary only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "5aa7151a8e299cdea830312f764ac7f3e0c75f918a677f42a974e60fbef9047b",
+          "candidate_content": "opposing counsel",
+          "reason": "Wilson and Williams represented opposing sides. Neither was co-counsel for the other.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 counsel_role only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "168ffd1d6f775933ea905067985df0b262115517dfb8e3a8f9106f23a17016eb",
+          "candidate_content": "The court found that both sides filed hallucinated citations. It found bad faith by Wilson and Williams and negligent oversight by Ridgeway and McClinton, without finding bad faith by resident counsel.",
+          "reason": "Limit the ruling to the scope of the identified objection.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 determination_summary only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "21391385506c439fbbf2f8bad6783d62f47bfc5fe6e6845973e7d39f580f6d26",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-055-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-mississippi"
+                ],
+                "determination_ids": [
+                  "aiel-2026-055-determination"
+                ],
+                "procedural_stage": "sanctions",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-055-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-mississippi"
+                ],
+                "issued_date": "2026-06-08",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-055-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Bind the ruling to the supported charge and withhold an unverified commencement date.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 legal_graph only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "eb37cada34a9fa5a86e672c9f0e3cbbf3d22a865b204fa8e42cc99a23e28cd8c",
+          "candidate_content": "The court revoked Wilson’s and Williams’s pro hac vice admissions and barred each from appearing in the district for two years. It disqualified Ridgeway and McClinton. Fines payable to the court registry within 30 days of the June 8 order were $2,500 for Wilson, $3,500 for Williams and $1,000 each for Ridgeway and McClinton. Wilson must attend AI training with an ethics component and submit proof within 60 days. The clerk must send the order to the Mississippi, Louisiana and Texas bars and through court clerks to the judges handling Wise and Marinesi.",
+          "reason": "Preserve each operative term, responsible actor and deadline.",
+          "evidence": [
+            "order"
+          ],
+          "qualifications": {
+            "scope": "AIEL-2026-055 remedy_summary only. Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+            "exceptions": "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified.",
+            "time": "September 30, 2026 inclusive edition. No verification date renewed."
+          }
+        }
+      },
+      "evidence": {
+        "order": {
+          "path": "data/admission/raw/aiel-2026-055/order.txt",
+          "sha256": "c7e750caaceae6a2755c3b21547b095abb49ef42dad9de7c5af31768f54185f0",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-055/order.pdf",
+            "sha256": "ce52b4c4dce50e9304d116479da98c61f37443dab6b3ba3f957af3a2ea7fe6c7"
+          },
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
+          "document_id": "1:24-cv-00218-SA-RP, Doc #: 123",
+          "document_title": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
+          "document_type": "order",
+          "issuing_body": "U.S. District Court, Northern District of Mississippi",
+          "version": "Court-stamped public copy",
+          "locator": "Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
+          "excerpt": "memoranda containing hallucinated case citations.",
+          "identity_excerpts": [
+            "1:24-cv-00218-SA-RP",
+            "Doc #: 123"
+          ],
+          "ai_attribution_excerpt": "She explained that she used “First Drafts,”",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ],
+      "baseline_sha256": "6471e12744aa1fdf57851df7288cc1d6927e111b04bce1160c5c1033df499fd3",
+      "record_sha256": "7f27d12b309c9010aa110c2cb6e54790bdbe56c74ceae54b4094ffc886d50f1a",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "Named fields only. Separate the reported allegation, finding, relief and limits in Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.).",
+        "reviewed_at": "2026-12-29T05:56:45.951Z",
+        "packet_sha256": "88c29c57814d0482a51f5462835d57b407e6659af52026999f99b91224a02ea6"
+      }
+    },
+    "included/AIEL-2026-059": {
+      "evidence": {
+        "0590": {
+          "path": "data/admission/raw/aiel-2026-059/0590.txt",
+          "sha256": "cc0669ddcfc35d1ae6dea0210303875e8a6bc8d141686ac4ec5cd0808206a964",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
+          "document_id": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+          "document_title": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
+          "issuing_body": "U.S. District Court, Northern District of Mississippi",
+          "document_type": "order",
+          "version": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+          "locator": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+          "excerpt": "entered an Order to Show Cause",
+          "identity_excerpts": [
+            "Case: 1:24-cv-00074-SA-DAS Doc #: 79 Filed: 12/19/25 1 of 21 PageID #: 492",
+            "IN THE UNITED STATES DISTRICT COURT"
+          ],
+          "acquisition": "retained_snapshot",
+          "original": {
+            "path": "data/admission/raw/aiel-2026-059/0590.pdf",
+            "sha256": "5aa4aec407f9393408e739b56506d47e29ca30a36c9c4cf8a52d928e2bac1b6e"
+          },
+          "ai_attribution_excerpt": "admitted that she used “Grok”"
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "87f2168712e316432b81df812d4428e9c81b36c21c66dad65132bda98463e5fe",
+          "candidate_content": "U.S. District Court, Northern District of Mississippi",
+          "reason": "Attribute the narrow challenge independently of relief to U.S. District Court, Northern District of Mississippi.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "dadd2b65550b8455739f5c3427c2ca8c9abba4615058271dd54773234c709634",
+          "candidate_content": "On September 11, 2025, the court directed Jane Watson, Louis Watson and Nick Norris to answer the charge of submitting fictitious authorities and misrepresenting case holdings in Billups’s response memorandum.",
+          "reason": "Attribute the narrow challenge independently of relief to U.S. District Court, Northern District of Mississippi.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "437b17b4dfb4a6519771c642233a8de0f588e7c4cc5d6a0d510a17e8ac96b424",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
+          "reason": "Attribute the narrow challenge independently of relief to U.S. District Court, Northern District of Mississippi.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "48fc295c753eed2c5f02b021718d8a4c9bc552643405ac128b33fd06c82f06d7",
+          "candidate_content": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.), ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+          "reason": "Attribute the narrow challenge independently of relief to U.S. District Court, Northern District of Mississippi.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "0b76835f8c5cd06965af80d43ff6ef02e737d1636857c91075b29fc1c2e73dbf",
+          "candidate_content": "joint counsel",
+          "reason": "Keep the supported actor, event and verification scope for counsel_role distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "6287db756a253fbe7788deed28ca454c30b3eef170ec1166cb2bf1b657a0cdb0",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-059-proceeding",
+                "heard_by": [
+                  "u-s-district-court-northern-district-of-mississippi"
+                ],
+                "determination_ids": [
+                  "aiel-2026-059-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-059-determination",
+                "issued_by": [
+                  "u-s-district-court-northern-district-of-mississippi"
+                ],
+                "issued_date": "2025-12-19",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-059-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "8371255e2da84e0f574053d09a98968ef19378b3731cc57c87474052c8e28869",
+          "after_sha256": "bec67df40d4b5b3343fa1aacd79f13d18f320fb9ac89bf99301c93ea0f21d35e",
+          "candidate_content": "Mississippi federal court disqualifies three Billups attorneys over fabricated authorities and orders firm audit",
+          "reason": "Keep the supported actor, event and verification scope for error_title distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "10f785c6e4f662128181cf1aa7b39172a90d34faa840224dcb8a717019a21224",
+          "after_sha256": "dd94f2ebb11631b514ae7a5350b8dba8dbb6136db6d1eab76b7ed27f8fcc7227",
+          "candidate_content": "2025-06-12",
+          "reason": "Keep the supported actor, event and verification scope for error_date distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "48c500c3ac9307c3206877bafbda9a190cd0ea1f580252aace439966a0f3c2af",
+          "after_sha256": "fc0c3128423712acc197013a19b0c1296765fc3ee3fd6a0b7c020b70ab6beda4",
+          "candidate_content": "Jane Watson (reported Grok use and signed), Nick Norris (signed and supervised) and Louis Watson (supervisory role), Watson & Norris, PLLC",
+          "reason": "Keep the supported actor, event and verification scope for deployer distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "bf6d03f3ceb5c86f4e79c1d7969bac2f13ae5d199c6980c14167fb81257c76f5",
+          "after_sha256": "d5836829656f8e8f725c86e1270933dae2c4c635f4dfbd8152e6cdad4c57434d",
+          "candidate_content": "Grok (reported by Jane Watson)",
+          "reason": "Keep the supported actor, event and verification scope for ai_system_name distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "7b6e9a0ba7ab828f7f4958bec62c32f650ed019df2825f5626df1eef8a1997f8",
+          "after_sha256": "4da1b6f2c7cca624e3dd02442d7a3c858f442299b9a05162b98a714a9b1f1ef7",
+          "candidate_content": "Jane Watson and Nick Norris signed Billups’s June 12, 2025 response memorandum (ECF 65). Jane Watson reported using Grok for drafting and research. The court initiated the sanctions inquiry. Louis Watson did not sign the memorandum but acknowledged his supervisory role.",
+          "reason": "Keep the supported actor, event and verification scope for error_description distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "e50b3bccad96292aa940f3b6e880ad89b70d4e9462bd15390168de524c49571a",
+          "after_sha256": "49f2973b9ed4c36ef478931ced8ea5e7cac433a295c92f0d2cdd51d00f88fabb",
+          "candidate_content": "The court identified fictitious authorities and inaccurate accounts of real case holdings in ECF 65.",
+          "reason": "Keep the supported actor, event and verification scope for canonical_source_conflicted distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "3cec3c1e6c2d1ec5a9ba2c1057cc3f49ab7eeb5766148118bd5ab37c64e7b21c",
+          "after_sha256": "c2eec5ba450c5093dc7795acbdbf9fe4a32bb49e164730a05fdcbc344256bf2c",
+          "candidate_content": "Jane Watson did not verify the generated authorities. Norris relied on her work without independently checking the citations. The court separately considered Louis Watson’s supervisory responsibility.",
+          "reason": "Keep the supported actor, event and verification scope for mitigation_gap distinct from the disposition.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "9e90700dcf8465df83254d92fd4a26acf08a987eb2653107321de45a0cf4b84c",
+          "candidate_content": "The court found Rule 11 violations by signers Jane Watson and Nick Norris, held Watson & Norris, PLLC jointly responsible and sanctioned Louis Watson in his supervisory capacity.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "a92ba60a8382315b181267b8158f44a4bb4ac7a48e32bc43599df5544d618f8a",
+          "candidate_content": "The court disqualified all three attorneys and their respective firms from this case. Jane Watson must seek withdrawal from cases assigned to Judge Aycock and may not appear in other cases assigned to her for two years. All three lawyers must notify all presiding judges in their pending state and federal cases by providing the order within 30 days, a continuing duty for those cases, and certify by docket notice within seven days of completion. The clerk must send the order to the Mississippi Bar. Within 60 days the firm must report an audit of substantive filings Jane Watson signed since becoming an associate, identifying cases, errors and corrective actions, with sworn certifications by all three lawyers. Separately, the court stayed the case for 60 days for new counsel and directed Norris to provide Billups’s contact information.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "da012e701689d863d8c52af86062761814b2e8b4e1a9d146b1d0c49e3a3355a8",
+          "after_sha256": "a92ba60a8382315b181267b8158f44a4bb4ac7a48e32bc43599df5544d618f8a",
+          "candidate_content": "The court disqualified all three attorneys and their respective firms from this case. Jane Watson must seek withdrawal from cases assigned to Judge Aycock and may not appear in other cases assigned to her for two years. All three lawyers must notify all presiding judges in their pending state and federal cases by providing the order within 30 days, a continuing duty for those cases, and certify by docket notice within seven days of completion. The clerk must send the order to the Mississippi Bar. Within 60 days the firm must report an audit of substantive filings Jane Watson signed since becoming an associate, identifying cases, errors and corrective actions, with sworn certifications by all three lawyers. Separately, the court stayed the case for 60 days for new counsel and directed Norris to provide Billups’s contact information.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "b8b58c188e0d63c14a99e460f19ef9babb28f7b87fde20880843a2ae66044906",
+          "after_sha256": "a92ba60a8382315b181267b8158f44a4bb4ac7a48e32bc43599df5544d618f8a",
+          "candidate_content": "The court disqualified all three attorneys and their respective firms from this case. Jane Watson must seek withdrawal from cases assigned to Judge Aycock and may not appear in other cases assigned to her for two years. All three lawyers must notify all presiding judges in their pending state and federal cases by providing the order within 30 days, a continuing duty for those cases, and certify by docket notice within seven days of completion. The clerk must send the order to the Mississippi Bar. Within 60 days the firm must report an audit of substantive filings Jane Watson signed since becoming an associate, identifying cases, errors and corrective actions, with sworn certifications by all three lawyers. Separately, the court stayed the case for 60 days for new counsel and directed Norris to provide Billups’s contact information.",
+          "reason": "Separate the finding and directions from the original assertion and any later compliance.",
+          "qualifications": {
+            "scope": "ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+            "exceptions": "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred.",
+            "time": "September 30, 2026 edition. Historical verification dates preserved."
+          },
+          "evidence": [
+            "0590"
+          ]
+        }
+      },
+      "unresolved": [
+        "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+      ],
+      "baseline_sha256": "011f5fc570d80274d481ea959ce7eb1e66880ce65082fb3283f1f3dcd64a7c69",
+      "record_sha256": "a3546e5bf8f33f239dc509e54c097bef92f9f45a310be34fa792d6004d7aaf29",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-059 changed fields only. ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
+        "reviewed_at": "2026-12-29T05:54:21Z",
+        "packet_sha256": "87663c6faeb2b7047301d9b93f15a7624267824f054ae4d9142899f544fb7fc3"
+      }
     }
   }
 }

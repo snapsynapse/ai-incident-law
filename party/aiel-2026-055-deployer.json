@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2026-055-deployer.json",
   "id": "aiel-2026-055-deployer",
-  "name": "Kathleen M. Wilson (Wilson Law Firm LLC) and Kathryn Y. Williams (Daniel, Williams & Associates PLLC), with resident counsel Shauncey Hunter Ridgeway and Mark C. McClinton",
-  "party_kind": "organization",
+  "name": "Kathleen M. Wilson for Withers and Kathryn Y. Williams for the City of Aberdeen (lead lawyers)",
+  "party_kind": "unknown",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
   "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
@@ -33,5 +33,8 @@
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+  ]
 }

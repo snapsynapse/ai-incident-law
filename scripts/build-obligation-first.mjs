@@ -294,7 +294,7 @@ function buildPartyRecords(records, admissions) {
       "@id": uri,
       id,
       name: record.deployer,
-      party_kind: record.counsel_role === "joint counsel" ? "unknown"
+      party_kind: ["joint counsel", "opposing counsel"].includes(record.counsel_role) ? "unknown"
         : record.counsel_role ? "person" : partyKind(record.deployer),
       roles: record.counsel_role ? ["counsel"] : ["deployer"],
       describesSameEntityAs: prior ? [prior] : undefined,

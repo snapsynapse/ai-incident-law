@@ -130,7 +130,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "AIEL-2024-010", "AIEL-2024-014", "AIEL-2024-015", "AIEL-2025-016", "AIEL-2026-020",
     "AIEL-2026-022", "AIEL-2026-058", "AIEL-2026-060", "AIEL-2026-063", "AIEL-2026-067",
     "AIEL-2026-024", "AIEL-2026-025", "AIEL-2026-033", "AIEL-2026-041", "AIEL-2026-046",
-    "AIEL-2023-002", "AIEL-2026-005", "AIEL-2025-007", "AIEL-2026-028", "AIEL-2026-037"
+    "AIEL-2023-002", "AIEL-2026-005", "AIEL-2025-007", "AIEL-2026-028", "AIEL-2026-037",
+    "AIEL-2026-026", "AIEL-2026-038", "AIEL-2026-051", "AIEL-2026-055", "AIEL-2026-059"
   ];
   for (const id of corrections) {
     const key = "included/" + id;
@@ -218,6 +219,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     "6541ba57cb27c0b9c672b8895676addb8f58a9ed919d653f7f8c998f2c5a2b70",
     // Batch 6 at 7ff7e90.
     "802ad831b262e65825096550d5842c9b1c861909d2128315f9aa4e09b23d4771",
+    // Batch 7 at 3afb283.
+    "fde236e1ab14d8002d03ec9a0abe531168dd29e5ff72ccd6025b395c9751dc0f",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)

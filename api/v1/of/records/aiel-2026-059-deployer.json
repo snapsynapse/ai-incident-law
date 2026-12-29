@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2026-059-deployer.json",
   "id": "aiel-2026-059-deployer",
-  "name": "Jane Ashley Watson, with supervising attorneys Nick Norris and Louis H. Watson Jr. and Watson & Norris, PLLC",
+  "name": "Jane Watson (reported Grok use and signed), Nick Norris (signed and supervised) and Louis Watson (supervisory role), Watson & Norris, PLLC",
   "party_kind": "unknown",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
   "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
@@ -33,5 +33,8 @@
   "verified": "2026-07-25",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+  ]
 }

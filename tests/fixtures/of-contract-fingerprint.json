@@ -1,17 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "counsel": 27,
-      "deployer": 44
+      "counsel": 32,
+      "deployer": 39
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 35,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 36,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 38,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 251
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 40,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 39,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 35,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 246
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 36,
-        "populated": 35,
-        "present": 35
+        "missing": 31,
+        "populated": 40,
+        "present": 40
       },
       "allegation_source": {
-        "missing": 36,
-        "populated": 35,
-        "present": 35
+        "missing": 31,
+        "populated": 40,
+        "present": 40
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 35,
-        "populated": 36,
-        "present": 36
+        "missing": 40,
+        "populated": 31,
+        "present": 31
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 35,
-        "populated": 36,
-        "present": 36
+        "missing": 40,
+        "populated": 31,
+        "present": 31
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 28,
-        "populated": 43,
-        "present": 43
+        "missing": 23,
+        "populated": 48,
+        "present": 48
       },
       "summary": {
-        "missing": 36,
-        "populated": 35,
-        "present": 35
+        "missing": 31,
+        "populated": 40,
+        "present": 40
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 26,
-        "populated": 36,
-        "present": 36
+        "missing": 23,
+        "populated": 39,
+        "present": 39
       },
       "territorial_scope": {
         "missing": 3,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 30,
-        "populated": 38,
-        "present": 38
+        "missing": 25,
+        "populated": 43,
+        "present": 43
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 34,
-        "populated": 34,
-        "present": 34
+        "missing": 39,
+        "populated": 29,
+        "present": 29
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 28,
-        "populated": 40,
-        "present": 40
+        "missing": 23,
+        "populated": 45,
+        "present": 45
       },
       "summary": {
-        "missing": 34,
-        "populated": 34,
-        "present": 34
+        "missing": 29,
+        "populated": 39,
+        "present": 39
       },
       "verified": {
         "missing": 5,
@@ -3755,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 37,
+        "explicit_unknown": 36,
         "missing": 0,
-        "populated": 34,
+        "populated": 35,
         "present": 71
       },
       "projection_basis": {
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 28,
-        "populated": 43,
-        "present": 43
+        "missing": 23,
+        "populated": 48,
+        "present": 48
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 32,
-        "populated": 41,
-        "present": 41
+        "missing": 36,
+        "populated": 37,
+        "present": 37
       },
       "filing_date_source": {
-        "missing": 31,
-        "populated": 42,
-        "present": 42
+        "missing": 35,
+        "populated": 38,
+        "present": 38
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 37,
-        "populated": 36,
-        "present": 36
+        "missing": 34,
+        "populated": 39,
+        "present": 39
       },
       "projection_basis": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 29,
-        "populated": 44,
-        "present": 44
+        "missing": 24,
+        "populated": 49,
+        "present": 49
       },
       "territorial_scope": {
         "missing": 3,
@@ -4211,7 +4211,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-026-determination.json": {
       "remedy": {
-        "notes": "$2,500 Rule 11 sanction; ordered to notify the judge in every pending case where she appears; separately referred (with co-counsel Jo Saint-George) to the Second Circuit Grievance Panel per Ioio v. City of New York (2d Cir. Mar. 16, 2026). NOTE: the Charlotin \"LexisNexis\" tool tag is NOT supported — the court declined to credit LexisNexis as the source. Merged 2026-07-24 with the duplicate record AIEL-2026-039, which described the same order in the same docket on the same date; AIEL-2026-039 is retired and must not be reused.",
+        "notes": "By May 14, 2026 Lindsay had to deliver a $2,500 check payable to the S.D.N.Y. clerk to the cashier, give her client the order, notify the judge by docket letter in every pending case in which she was counsel of record, serve those letters on opposing counsel and file a sworn compliance statement. Timely Rule 72 objections automatically extended the deadlines to seven days after disposition if the order was affirmed.",
         "status": "sanctioned"
       }
     },
@@ -4283,7 +4283,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-038-determination.json": {
       "remedy": {
-        "notes": "$47,056.90 total ($35,603.90 + $11,453); ChatGPT workspace forensically examined; both admission and court finding confirmed.",
+        "notes": "Burrill Watkins LLC alone owed the Triad defendants $11,453. Watkins and the firm owed the Fite defendants $35,603.90 jointly and severally. Both had to distribute the order to clients, opposing counsel and presiding judges in each pending state or federal case in which they were counsel of record and to all firm attorneys within ten days, then certify compliance within 24 hours. Watkins had to list his licensing jurisdictions within 24 hours of the order. The clerk was directed to submit the order for publication and serve Alabama State Bar General Counsel and other applicable licensing authorities.",
         "status": "sanctioned"
       }
     },
@@ -4355,7 +4355,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-051-determination.json": {
       "remedy": {
-        "notes": "Memorandum Opinion (ECF 312) by Chief Judge Eduardo V. Rodriguez; a conforming separate order was entered simultaneously and is a second primary document. The court did not find that Westlaw Precision produced the fabrications and expressly held causation immaterial, so the AI-establishment basis is counsel’s admission of use, not a judicial finding of tool output. The fee award is compensatory and joint and several with the Petitioning Creditors, not a penalty against counsel alone; the Fifth Circuit bars fee awards for court-initiated Rule 11(c)(1)(B) sanctions, which is why it rests on inherent power and § 105(a). Fee total verified by itemized arithmetic.",
+        "notes": "Mitchell must register for and complete six hours of State Bar of Texas continuing legal education on generative AI in courts and file a compliance certificate with the court clerk by August 31, 2026.",
         "status": "sanctioned"
       }
     },
@@ -4379,7 +4379,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-055-determination.json": {
       "remedy": {
-        "notes": "Sanctions Order, Doc. 123, by Senior U.S. District Judge Sharion Aycock. The $8,000 is an aggregate of four separate per-attorney fines, not a single award. Bad faith was found only as to the two lead attorneys; the resident attorneys were found negligent and careless but not in bad faith. Do not attribute the defence tool to “First Drafts” — the order treats them as two distinct tools and names no vendor for either. Related but distinct corpus record: AIEL-2026-031 (In re Wise, Bankr. W.D. La.) involves the same plaintiff-side attorney; this order discusses that matter as later repeat conduct, and the Withers conduct predates it.",
+        "notes": "The court revoked Wilson’s and Williams’s pro hac vice admissions and barred each from appearing in the district for two years. It disqualified Ridgeway and McClinton. Fines payable to the court registry within 30 days of the June 8 order were $2,500 for Wilson, $3,500 for Williams and $1,000 each for Ridgeway and McClinton. Wilson must attend AI training with an ethics component and submit proof within 60 days. The clerk must send the order to the Mississippi, Louisiana and Texas bars and through court clerks to the judges handling Wise and Marinesi.",
         "status": "sanctioned"
       }
     },
@@ -4403,7 +4403,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-059-determination.json": {
       "remedy": {
-        "notes": "Sanctions Order, ECF No. 79, by Senior Judge Sharion Aycock. The native order was verified through RECAP against its caption, docket, filing date, entry number, and PACER case ID. The order names Grok as Watson's external AI tool and separately describes the firm's permitted Smokeball tool, Archie; do not attribute the defective filing to Archie. The court found a monetary fine would not provide meaningful deterrence and imposed structural and practice restrictions instead.",
+        "notes": "The court disqualified all three attorneys and their respective firms from this case. Jane Watson must seek withdrawal from cases assigned to Judge Aycock and may not appear in other cases assigned to her for two years. All three lawyers must notify all presiding judges in their pending state and federal cases by providing the order within 30 days, a continuing duty for those cases, and certify by docket notice within seven days of completion. The clerk must send the order to the Mississippi Bar. Within 60 days the firm must report an audit of substantive filings Jane Watson signed since becoming an associate, identifying cases, errors and corrective actions, with sworn certifications by all three lawyers. Separately, the court stayed the case for 60 days for new counsel and directed Norris to provide Billups’s contact information.",
         "status": "sanctioned"
       }
     },
@@ -4788,13 +4788,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-026-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Genuine case law; Rule 11 duty of reasonable inquiry",
+      "canonical_source_conflicted": "The court identified nonexistent authorities and unsupported propositions. It found no decision at the cited Koulkina identifier and no support in the similarly named cases.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
-      "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)"
+      "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
+      "source_review_unresolved": [
+        "The AI product, commencement date, any objections and compliance remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-027-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -4926,13 +4929,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-038-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Non-existent federal case citations; genuine federal civil rights and landlord-tenant law",
+      "canonical_source_conflicted": "The plaintiffs’ May 2025 submissions included citations and quotations that opposing counsel could not verify.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
-      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
+      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-039-allegation.json": {
       "asserted_by_adopter": "https://aiincidentlaw.org/",
@@ -5067,13 +5073,16 @@
       "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-051-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Non-existent bankruptcy authorities and fabricated quotations concerning Fed. R. Bankr. P. 2004; Fed. R. Civ. P. 11(b) via Bankr. R. 9011",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
-      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)"
+      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-052-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5108,13 +5117,16 @@
       "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-055-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Citations to non-existent decisions, including a fabricated citation attributed to the same district; Fed. R. Civ. P. 11; Local Rule 83.1(c) and (d)(8)",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
-      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)"
+      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-056-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5147,13 +5159,16 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-059-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "One nonexistent decision, three materially misrepresented holdings, and counsel's duties under Fed. R. Civ. P. 11",
+      "canonical_source_conflicted": "The court identified fictitious authorities and inaccurate accounts of real case holdings in ECF 65.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
-      "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)"
+      "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
+      "source_review_unresolved": [
+        "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-060-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5582,12 +5597,15 @@
       "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37"
     },
     "https://aiincidentlaw.org/authority/u-s-bankruptcy-court-southern-district-of-texas.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
-      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)"
+      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-bankruptcy-court-western-district-of-louisiana.json": {
       "admission_status": "legacy-unreviewed",
@@ -5853,12 +5871,15 @@
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-alabama.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
-      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
+      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-california.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5896,12 +5917,15 @@
       "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-mississippi.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
-      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)"
+      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-alabama.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6274,12 +6298,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-026-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
-      "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)"
+      "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
+      "source_review_unresolved": [
+        "The AI product, commencement date, any objections and compliance remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-027-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6400,12 +6427,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-038-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
-      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
+      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-039-determination.json": {
       "asserted_by_adopter": "https://aiincidentlaw.org/",
@@ -6529,12 +6559,15 @@
       "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-051-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
-      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)"
+      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-052-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6566,12 +6599,15 @@
       "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-055-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
-      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)"
+      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-056-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6601,12 +6637,15 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-059-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
-      "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)"
+      "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
+      "source_review_unresolved": [
+        "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-060-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7025,12 +7064,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-026-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
-      "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)"
+      "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
+      "source_review_unresolved": [
+        "The AI product, commencement date, any objections and compliance remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-027-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7151,12 +7193,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-038-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
-      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
+      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-040-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7275,12 +7320,15 @@
       "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
     },
     "https://aiincidentlaw.org/party/aiel-2026-051-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
-      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)"
+      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-052-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7312,12 +7360,15 @@
       "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
     },
     "https://aiincidentlaw.org/party/aiel-2026-055-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
-      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)"
+      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-056-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7347,12 +7398,15 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-059-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
-      "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)"
+      "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
+      "source_review_unresolved": [
+        "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-060-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7791,12 +7845,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-026-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
-      "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)"
+      "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
+      "source_review_unresolved": [
+        "The AI product, commencement date, any objections and compliance remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-027-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7917,12 +7974,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-038-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
-      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)"
+      "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-039-proceeding.json": {
       "asserted_by_adopter": "https://aiincidentlaw.org/",
@@ -8046,12 +8106,15 @@
       "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-051-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
-      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)"
+      "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-052-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -8083,12 +8146,15 @@
       "source_locator": "Hannah Renea Payne v. The State, No. S26A0459 (Ga.), 324 Ga. 305"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-055-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
-      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)"
+      "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-056-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -8118,12 +8184,15 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-059-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
-      "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)"
+      "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
+      "source_review_unresolved": [
+        "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-060-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",

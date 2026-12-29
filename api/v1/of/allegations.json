@@ -1290,33 +1290,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-026-allegation.json",
       "id": "aiel-2026-026-allegation",
-      "text": "A magistrate judge sanctioned attorney Tricia S. Lindsay after she filed two opposition memoranda citing numerous nonexistent cases. By process of elimination (no human drafter claimed), the court found the citations \"were generated as a result of the use of some kind of AI program,\" expressly declining to credit Lindsay’s belated suggestion that LexisNexis was the source. The court found subjective bad faith.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "In their June 27, 2025 reply, Eisenpress and Zugibe flagged citation errors in Lindsay’s opposition to their motion to dismiss.",
+      "summary": "In their June 27, 2025 reply, Eisenpress and Zugibe flagged citation errors in Lindsay’s opposition to their motion to dismiss.",
+      "asserted_by": "Sherri Eisenpress and Thomas Zugibe",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-026#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-026-deployer.json"
       ],
       "ai_system_name": "Unspecified generative-AI program (court finding; attorney’s LexisNexis attribution not credited)",
-      "deployer": "Tricia S. Lindsay (plaintiff’s counsel)",
+      "deployer": "Tricia S. Lindsay, counsel for Jimenez-Fogarty",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Genuine case law; Rule 11 duty of reasonable inquiry",
-      "mitigation_gap": "No citation verification; obfuscation about the source of the fabricated citations.",
-      "reliance_or_harm": "$2,500 Rule 11 monetary sanction against plaintiff’s counsel; numerous fabricated citations across multiple filings; counsel referred, with co-counsel, to the Second Circuit Grievance Panel.",
+      "canonical_source_conflicted": "The court identified nonexistent authorities and unsupported propositions. It found no decision at the cited Koulkina identifier and no support in the similarly named cases.",
       "ai_incident_law_record_id": "AIEL-2026-026",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
+      "allegation_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.), ECF 192, April 29, 2026, background on Dkt. 130 and pages 13 and 20",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
       "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The AI product, commencement date, any objections and compliance remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1914,33 +1923,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-038-allegation.json",
       "id": "aiel-2026-038-allegation",
-      "text": "Attorney Joshua B. Watkins of Burrill Watkins LLC was publicly reprimanded, disqualified from the case, and sanctioned a combined $47,056.90 after forensic examination of his firm's ChatGPT Business Plan workspace confirmed hallucinated citations in filings. Counsel admitted generative-AI use and the court made an independent finding of false statements of law. The order was published in the Federal Supplement; the Bar was notified.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "In July 2025 the Fite defendants alleged that Watkins had improperly used AI and had not been candid about the filings.",
+      "summary": "In July 2025 the Fite defendants alleged that Watkins had improperly used AI and had not been candid about the filings.",
+      "asserted_by": "Fite defendants",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-038#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-038-deployer.json"
       ],
-      "ai_system_name": "ChatGPT (named; court-found)",
-      "deployer": "Joshua B. Watkins (Burrill Watkins LLC)",
+      "ai_system_name": "ChatGPT (attributed by Watkins)",
+      "deployer": "Joshua Watkins, then with Burrill Watkins LLC, counsel for plaintiffs",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Non-existent federal case citations; genuine federal civil rights and landlord-tenant law",
-      "mitigation_gap": "Attorney used ChatGPT to draft legal briefs and filed without verifying citations; forensic examination of the firm's ChatGPT workspace confirmed the AI origin.",
-      "reliance_or_harm": "$35,603.90 to Fite Defendants + $11,453 to Triad Defendants = $47,056.90; public reprimand; disqualification; Bar referral; order published.",
+      "canonical_source_conflicted": "The plaintiffs’ May 2025 submissions included citations and quotations that opposing counsel could not verify.",
       "ai_incident_law_record_id": "AIEL-2026-038",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
+      "allegation_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.), ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
       "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ]
     },
     {
       "@context": [
@@ -2518,33 +2536,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-051-allegation.json",
       "id": "aiel-2026-051-allegation",
-      "text": "Attorney Gregory W. Mitchell filed motions to quash containing three non-existent direct quotations about Bankruptcy Rule 2004 and citations to non-existent cases. At the show-cause hearing he acknowledged using AI tools available through Westlaw, and his written response admitted his firm has the \"Precision\" version of Westlaw, which the court described as \"a generative AI tool offered by Westlaw.\" Mitchell attributed the text to an unidentifiable prior template whose origin he could not recall, and admitted he had verified none of the citations. The court held causation immaterial: the violation was submitting unverified citations however they were produced.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Trustee Allison D. Byman flagged three purported quotations in the motions to quash as absent from the cited authorities and suspected AI hallucinations.",
+      "summary": "Trustee Allison D. Byman flagged three purported quotations in the motions to quash as absent from the cited authorities and suspected AI hallucinations.",
+      "asserted_by": "Allison D. Byman, Chapter 7 trustee",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-051#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-051-deployer.json"
       ],
-      "ai_system_name": "Westlaw Precision (named; admitted)",
+      "ai_system_name": "Westlaw Precision (Mitchell reported Westlaw AI use in practice, origin of the template undetermined)",
       "deployer": "Gregory W. Mitchell (counsel for the Petitioning Creditors)",
       "domain": "legal services",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Non-existent bankruptcy authorities and fabricated quotations concerning Fed. R. Bankr. P. 2004; Fed. R. Civ. P. 11(b) via Bankr. R. 9011",
-      "mitigation_gap": "Counsel reused an unattributed template and submitted generative-AI-assisted research without verifying a single citation; the court rejected his argument that legal-specific AI tools warrant more lenient treatment than general-purpose ones under its General Orders.",
-      "reliance_or_harm": "Rule 11(b) violation found; six hours of State Bar of Texas continuing legal education on generative AI in the courts ordered, with certificate of compliance due 2026-08-31; civil contempt of the April 30, 2026 turnover order; $29,877.00 in the Chapter 7 Trustee’s attorneys’ fees and costs imposed jointly and severally against counsel and the Petitioning Creditors under the court’s inherent power and 11 U.S.C. § 105(a).",
       "ai_incident_law_record_id": "AIEL-2026-051",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
+      "allegation_locator": "In re Rosslyn2016, ECF 312, July 14, 2026, pages 5–6, 9–10, 26–27 and 35–36, recounting ECF 229 Exhibit 1",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
       "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ]
     },
     {
       "@context": [
@@ -2713,33 +2740,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-055-allegation.json",
       "id": "aiel-2026-055-allegation",
-      "text": "Counsel for both the plaintiff and the defendant city filed briefs containing citations to non-existent cases. Plaintiff’s counsel admitted using “First Drafts”, an AI-powered legal drafting program, without verifying its output, and admitted using it in filings in other cases. Defence counsel admitted relying on a separate in-house AI research tool, which the order expressly calls “this unnamed software”, also without verification. Both resident attorneys let filings go out under their electronic signatures without review.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The court charged counsel for both Withers and the City of Aberdeen on December 10, 2025 with filing memoranda containing hallucinated case citations.",
+      "summary": "The court charged counsel for both Withers and the City of Aberdeen on December 10, 2025 with filing memoranda containing hallucinated case citations.",
+      "asserted_by": "U.S. District Court, Northern District of Mississippi",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-055#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-055-deployer.json"
       ],
       "ai_system_name": "\"First Drafts\" (named; admitted) and a second, expressly unnamed in-house legal-research tool",
-      "deployer": "Kathleen M. Wilson (Wilson Law Firm LLC) and Kathryn Y. Williams (Daniel, Williams & Associates PLLC), with resident counsel Shauncey Hunter Ridgeway and Mark C. McClinton",
+      "deployer": "Kathleen M. Wilson for Withers and Kathryn Y. Williams for the City of Aberdeen (lead lawyers)",
       "domain": "legal services",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Citations to non-existent decisions, including a fabricated citation attributed to the same district; Fed. R. Civ. P. 11; Local Rule 83.1(c) and (d)(8)",
-      "mitigation_gap": "Two independent AI research tools were used with no verification step, and the local-counsel review layer that exists precisely to catch this failed on both sides of the case simultaneously.",
-      "reliance_or_harm": "Pro hac vice admission revoked for both lead attorneys, each additionally barred from entering an appearance in any case before the district for two years; both resident attorneys disqualified from further participation; fines totalling $8,000 payable to the court registry ($2,500, $3,500, $1,000, $1,000); AI-ethics CLE ordered for the attorney who had not previously attended one; the order transmitted to the Mississippi, Louisiana, and Texas bars, and to the judges presiding over two other matters involving the same counsel; all four attorneys terminated as counsel of record, leaving both litigants unrepresented under a deadline to obtain new counsel or face dismissal.",
       "ai_incident_law_record_id": "AIEL-2026-055",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
+      "allegation_locator": "Withers v. City of Aberdeen, Doc. 123, June 8, 2026, pages 1–3, 9, 14–15 and 21–23, recounting Doc. 110",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
       "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ]
     },
     {
       "@context": [
@@ -2906,33 +2942,42 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-059-allegation.json",
       "id": "aiel-2026-059-allegation",
-      "text": "Jane Ashley Watson admitted using Grok, an external AI tool, for legal research and drafting without verifying its output. Her summary-judgment memorandum contained one nonexistent case and three misrepresented holdings. The court found Rule 11 violations by Watson and reviewing signatory Nick Norris, held Watson & Norris, PLLC jointly responsible, and sanctioned supervisory attorney Louis H. Watson Jr. after finding that the firm failed to contain a broader pattern of tainted filings despite prior notice and an internal policy restricting external AI use.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "On September 11, 2025, the court directed Jane Watson, Louis Watson and Nick Norris to answer the charge of submitting fictitious authorities and misrepresenting case holdings in Billups’s response memorandum.",
+      "summary": "On September 11, 2025, the court directed Jane Watson, Louis Watson and Nick Norris to answer the charge of submitting fictitious authorities and misrepresenting case holdings in Billups’s response memorandum.",
+      "asserted_by": "U.S. District Court, Northern District of Mississippi",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-059#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-059-deployer.json"
       ],
-      "ai_system_name": "Grok (named; admitted)",
-      "deployer": "Jane Ashley Watson, with supervising attorneys Nick Norris and Louis H. Watson Jr. and Watson & Norris, PLLC",
+      "ai_system_name": "Grok (reported by Jane Watson)",
+      "deployer": "Jane Watson (reported Grok use and signed), Nick Norris (signed and supervised) and Louis Watson (supervisory role), Watson & Norris, PLLC",
       "domain": "legal services",
       "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "One nonexistent decision, three materially misrepresented holdings, and counsel's duties under Fed. R. Civ. P. 11",
-      "mitigation_gap": "The drafting attorney used unverified Grok output despite prior warning and a firm policy against external AI tools; supervising and signing attorneys did not verify the authorities, and the firm's later audit initially failed to identify the full scope of affected filings.",
-      "reliance_or_harm": "The court disqualified all three attorneys from the case, barred Jane Watson from new appearances before the judge for two years, required notice to every judge in their pending matters, referred the order to the Mississippi Bar, ordered a firm-wide audit, and stayed the client's case for 60 days after the citation failures delayed summary judgment and caused cancellation of the trial setting.",
+      "canonical_source_conflicted": "The court identified fictitious authorities and inaccurate accounts of real case holdings in ECF 65.",
       "ai_incident_law_record_id": "AIEL-2026-059",
+      "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
+      "allegation_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.), ECF 79, December 19, 2025, pages 1–3 (quoting ECF 69), 8–14 and 18–21",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
       "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+      ]
     },
     {
       "@context": [
