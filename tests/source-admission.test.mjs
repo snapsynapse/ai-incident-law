@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { cp, mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
+import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -877,5 +877,42 @@ test("an order and a separate settlement cannot substitute for one another", asy
     assert.equal(check().status, "failed");
   } finally {
     await rm(f.root, { recursive: true, force: true });
+  }
+});
+
+test("Q3 document identities, event cutoff and field evidence survive packet rehashing", async () => {
+  const load = async name => JSON.parse(await readFile(path.join(ROOT, "data", name + ".json"), "utf8"));
+  const [data, legacy, priorAdmissions] = await Promise.all(
+    ["data", "admission/legacy", "admission/receipts"].map(load));
+  const check = (id, change) => {
+    const admissions = structuredClone(priorAdmissions);
+    const receipt = admissions.records["included/AIEL-" + id];
+    change(receipt);
+    receipt.review.packet_sha256 = packetDigest(receipt);
+    return validateAdmission({ data, legacy, admissions, root: ROOT, priorAdmissions }).errors;
+  };
+  // December retrieval of earlier conduct and the four qualified later
+  // references remain valid. Reusing those references as Q3 proof fails.
+  assert.deepEqual(check("2025-018", () => {}), []);
+  for (const [id, source] of [["2025-018", "ecf-445"], ["2025-016", "appeal"],
+    ["2026-020", "perplexity-argument-letter"], ["2026-022", "reconsideration"]]) {
+    assert.match(check(id, r => {
+      r.units["field:error_description"].evidence.push(source);
+    }).join(" "), /Post-cutoff evidence/);
+  }
+  for (const name of ["locator", "document_title"]) {
+    assert.match(check("2026-064", r => {
+      r.evidence.notice[name] = "Amarsingh, Doc. 30-1";
+    }).join(" "), /Unreviewed Q3 document identity/);
+  }
+  assert.match(check("2026-062", r => {
+    r.evidence["0621"].document_title = r.evidence["0620"].document_title;
+  }).join(" "), /Unreviewed Q3 document identity/);
+  for (const name of ["legal_graph", "notes_on_resolution", "filing_status"]) {
+    for (const source of ["0121", "0120"]) {
+      assert.match(check("2017-012", r => {
+        r.units["field:" + name].evidence = [source];
+      }).join(" "), /must bind the cited ruling/);
+    }
   }
 });

@@ -134,6 +134,30 @@ const SOURCE_QUALITY = new Set([
   "media-hosted pleading copy"
 ]);
 
+// The frozen edition has an independently reviewed document inventory. A
+// recomputed packet digest alone cannot authorize a different title or locator.
+// A later copy of an earlier event is eligible regardless of retrieval date.
+const q3Evidence = JSON.parse(readFileSync(new URL("./q3-evidence.json", import.meta.url), "utf8"));
+
+export function evidenceIdentity({ sha256, official_url, document_title, document_id,
+  document_type, issuing_body, version, locator }) {
+  return digest({ sha256, official_url, document_title, document_id, document_type, issuing_body, version, locator });
+}
+
+function checkEditionBinding(key, id, evidence, unit, review) {
+  if (!/^included\/AIEL-\d{4}-/.test(key)) return;
+  const ref = key.slice("included/".length) + "/" + id;
+  const entry = q3Evidence[ref];
+  requireValue(entry && evidenceIdentity(evidence) === (entry.identity ?? entry),
+    "Unreviewed Q3 document identity, title or locator: " + ref);
+  if (typeof entry === "string") return;
+  // Later events remain visible only in their exact, qualified context.
+  requireValue(entry.event_date > "2026-09-30" &&
+    ["field:secondary_source_links", "field:notes_on_resolution"].includes(unit) &&
+    entry.context[unit] === review.after_sha256,
+    "Post-cutoff evidence cannot support this Q3 field: " + ref + " " + unit);
+}
+
 function validateEvidence(evidence, root) {
   requireValue(evidence && typeof evidence === "object" && !Array.isArray(evidence), "Evidence must be an object");
   for (const field of ["path", "document_id", "document_title", "issuing_body", "document_type", "version", "locator", "excerpt"]) {
@@ -320,8 +344,9 @@ export function validateAdmission({ data, legacy, admissions, root, priorAdmissi
         nonempty(evidenceId, "evidence reference");
         const evidence = receipt.evidence[evidenceId];
         requireValue(evidence, "Unknown evidence reference: " + evidenceId);
+        if (!usedEvidence.has(evidenceId)) validateEvidence(evidence, root);
         usedEvidence.add(evidenceId);
-        validateEvidence(evidence, root);
+        checkEditionBinding(key, evidenceId, evidence, unit, review);
       }
       if (unit === "field:last_verified_date") {
         requireValue(receipt.review.actor_type === "human", "Agent review cannot renew Verified");
@@ -351,10 +376,18 @@ export function validateAdmission({ data, legacy, admissions, root, priorAdmissi
     const citesRuling = evidence => evidence.official_url === rulingUrl
       && evidence.document_type !== "settlement agreement"
       && ADJUDICATIVE_DOCUMENT.test(evidence.document_type);
-    const graphUnit = receipt.units["field:legal_graph"];
-    if (currentRecord.determination_summary && graphUnit) {
-      requireValue(graphUnit.evidence.some(id => citesRuling(receipt.evidence[id])),
-        "The curated graph must bind the cited ruling");
+    if (currentRecord.legal_graph?.determinations?.length || currentRecord.determination_summary) {
+      for (const name of ["legal_graph", "filing_status", "notes_on_resolution"]) {
+        const unit = receipt.units["field:" + name];
+        if (!unit || currentRecord[name] === undefined) continue;
+        const sources = unit.evidence.map(id => receipt.evidence[id]);
+        // Ledgerwood cites the issuing court's bulletin and retains a separate
+        // copy of the order. The agency narrative alone supports neither.
+        const bulletin = !currentRecord.determination_summary &&
+          sources.some(e => e.official_url === rulingUrl && e.document_type === "official summary") &&
+          sources.some(e => e.document_type === "order");
+        requireValue(sources.some(citesRuling) || bulletin, name + " must bind the cited ruling");
+      }
     }
     for (const part of ["determination", "remedy"]) {
       const separate = Object.hasOwn(currentRecord, part + "_source");
