@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -186,4 +187,53 @@ test("claim leakage, swapped stages, revived dates and retargeted links fail ind
   copy.proceedings[0].hasAllegation = [copy.allegations.find(a =>
     !copy.proceedings[0].hasAllegation.includes(a["@id"]))["@id"]];
   assert.throws(() => checkBaseline(data, copy), /links drift/);
+});
+
+const fixture = name => readFileSync(new URL("./fixtures/of-v1-candidate/" + name, import.meta.url));
+const sha256 = bytes => createHash("sha256").update(bytes).digest("hex");
+
+test("development candidate is complete and distinct from the live 0.6 profile", () => {
+  const bytes = fixture("candidate.json");
+  assert.equal(sha256(bytes), "fd6d283a32b11e7ecab8d88f508dd99525a5f6ac70cf2c25dfab639365c47858");
+  const candidate = JSON.parse(bytes);
+  for (const [name, hash] of Object.entries(candidate.sha256)) {
+    assert.equal(sha256(fixture(name)), hash, name);
+  }
+  assert.equal(candidate.records, Object.values(graph).flat().length);
+  const live = read(".well-known/obligation-first-naming-profile.jsonld");
+  assert.equal(live.profileVersion, "2.0.1");
+  assert.equal(live.appliesTo, "obligation-first >=0.6.0 <0.7.0");
+  assert.deepEqual(JSON.parse(fixture("profile.jsonld")), {
+    ...live, profileVersion: "2.0.2", appliesTo: "obligation-first >=1.0.0 <1.0.1"
+  });
+});
+
+test("v1 source exclusions cover six held mappings and their links while 65 copies use summary only", () => {
+  const exclusions = JSON.parse(fixture("exclusions.json"));
+  const rows = Object.values(graph).flat();
+  const excluded = new Set(held.map(n => uri("allegation", "aiel-2026-" + n + "-allegation")));
+  const expected = [];
+  for (const row of rows) {
+    const subject = row["@id"];
+    if (excluded.has(subject)) {
+      expected.push({ subject, predicate: "@type", object: row["@type"], reason: "distinct-claim" });
+    }
+    for (const [predicate, value] of Object.entries(row)) {
+      if (predicate === "@id") continue;
+      for (const object of [value].flat()) {
+        if (excluded.has(object)) expected.push({ subject, predicate, object, reason: "dependent-link" });
+      }
+    }
+  }
+  const bySubject = (a, b) => a.subject.localeCompare(b.subject);
+  assert.equal(exclusions.length, 18);
+  assert.deepEqual(exclusions.sort(bySubject), expected.sort(bySubject));
+  const eligible = graph.allegations.filter(a => !excluded.has(a["@id"]));
+  assert.equal(eligible.length, 65);
+  for (const { text, ...copy } of eligible) {
+    const record = data.datasets.included.records.find(r => r.error_id === copy.ai_incident_law_record_id);
+    assert.ok(copy.summary?.trim(), copy.id);
+    assert.equal(copy.summary, record.allegation_summary, copy.id);
+    assert.equal(text, copy.summary, copy.id);
+  }
 });
