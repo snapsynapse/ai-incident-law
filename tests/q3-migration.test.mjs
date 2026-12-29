@@ -51,13 +51,13 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   // Freeze the profile version with the graph. Current exports still use profilePath.
   const historicalProfile = path.join(temp, "historical-profile.jsonld");
   writeFileSync(historicalProfile, JSON.stringify(frozen(".well-known/obligation-first-naming-profile.jsonld")));
-  async function snapshot(graph, name) {
+  async function snapshot(graph, name, profile = historicalProfile) {
     const dir = path.join(temp, name);
     mkdirSync(dir);
     for (const row of Object.values(graph).flat()) {
       writeFileSync(path.join(dir, row.id + ".json"), JSON.stringify(row), { flag: "wx" });
     }
-    return buildAdopterFingerprint({ recordsDir: dir, profilePath: historicalProfile });
+    return buildAdopterFingerprint({ recordsDir: dir, profilePath: profile });
   }
   const before = await snapshot(historical, "historical");
   const withdrawal = await snapshot(retired, "withdrawal");
@@ -112,12 +112,60 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const beforeProfileCorrection = digest(corrected);
   assert.equal(corrected.naming_profile_version, "2.0.0");
   corrected.naming_profile_version = "2.0.1";
-  assert.deepEqual(actual, corrected);
+  // Replay the Campos-only result independently of the later citation corrections.
+  // Restore only the pilot inputs from pre-pilot main. Other drift must still fail.
+  const pilotBase = "e864dde413275110680644ffe2e77631e40f8b89";
+  const original = file => JSON.parse(execFileSync("git", ["show", pilotBase + ":" + file],
+    { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
+  const oldRecords = original("data/data.json").datasets.included.records;
+  const oldReceipts = original("data/admission/receipts.json").records;
+  const replay = structuredClone(data);
+  const replayReceipts = structuredClone(receipts);
+  const pilot = ["AIEL-2024-003", "AIEL-2026-042", "AIEL-2026-072", "AIEL-2026-073"];
+  for (const id of pilot) {
+    const key = "included/" + id;
+    const index = replay.datasets.included.records.findIndex(row => row.error_id === id);
+    assert.ok(index >= 0 && receipts.records[key]);
+    const previous = oldRecords.find(row => row.error_id === id);
+    for (const field of ["last_verified_date", "last_checked_date"]) {
+      assert.equal(replay.datasets.included.records[index][field], previous[field]);
+    }
+    replay.datasets.included.records[index] = previous;
+    if (oldReceipts[key]) replayReceipts.records[key] = oldReceipts[key];
+    else delete replayReceipts.records[key];
+  }
+  const prePilot = retireSwanson(historicalProjection(replay, replayReceipts), loadRetirementPlan());
+  assert.deepEqual(await snapshot(prePilot, "pre-pilot", profilePath), corrected);
+  assert.deepEqual(actual.exact_edges, corrected.exact_edges);
+  assert.deepEqual(actual.nested_edges, corrected.nested_edges);
+  const pilotSources = new Set(oldRecords.filter(row => pilot.includes(row.error_id)).map(row => row.public_record_link));
+  const priorRows = new Map(Object.values(prePilot).flat().map(row => [row["@id"], row]));
+  for (const row of records) {
+    const priorRow = priorRows.get(row["@id"]);
+    assert.ok(priorRow, row["@id"]);
+    if (row["@type"] === "of:Authority" && pilotSources.has(priorRow.source)) {
+      // A shared court can inherit receipt metadata but no change of identity or scope.
+      const { admission_status, source_review_unresolved, ...identity } = row;
+      const { admission_status: oldStatus, source_review_unresolved: oldQuestions, ...oldIdentity } = priorRow;
+      assert.deepEqual(identity, JSON.parse(JSON.stringify(oldIdentity)));
+    } else if (!pilot.some(id => priorRow.id.startsWith(id.toLowerCase() + "-"))) {
+      assert.deepEqual(row, JSON.parse(JSON.stringify(priorRow)));
+    }
+  }
   const checked = await checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: published });
   const base = process.env.SOURCE_ADMISSION_BASE || "HEAD";
   const committed = JSON.parse(execFileSync("git", ["show", base + ":tests/fixtures/of-contract-fingerprint.json"],
     { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
-  assert.ok([digest(withdrawal), beforeProfileCorrection, digest(actual), digest(published)].includes(digest(committed)), "Land the retirement separately");
+  // An incremental comparison can start at the reviewed Park/Davis commit 928b924.
+  const firstPair = "a72886b967d54b05466f8a2011238594bb2c3cd0cb584224a8e2602a8d478193";
+  // The signed four-record pilot at 03a538e precedes the remedy corrections.
+  const initialPilot = "ce917e366a46c0ecff78a76c4fe2ce721fb15d3bd20fed62d6d689623f4a7924";
+  const acceptedBases = [
+    initialPilot,
+    digest(withdrawal), beforeProfileCorrection, digest(actual),
+    digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)
+  ];
+  assert.ok(acceptedBases.includes(digest(committed)), "Land the retirement separately");
   assert.equal(checked.changes, 0);
   const wrong = { ...published, exact_edges: published.exact_edges.slice(1) };
   await assert.rejects(checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: wrong }),

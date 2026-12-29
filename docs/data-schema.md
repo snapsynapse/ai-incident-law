@@ -133,6 +133,18 @@ The frozen `included` bucket retains AIEL-2026-019 as historical evidence. The [
 
 Filed and pending included records are exported without `of:Determination` records until a source establishes an adjudicative act. `review` and `global` records are not exported because they are editorial queues rather than admitted public matters.
 
+### Citation claims and rulings
+
+For a reviewed allegation, supply all four native fields together. `allegation_summary` is an attributed paraphrase of the assertion before the ruling. `allegation_speaker` names its source in `asserted_by`. The adopter fields `allegation_source` and `allegation_locator` identify the supporting document and passage. The existing `source`, `source_locator` and any historical `verified` date still describe the original matter record. They do not certify the supplemental document. The site keeps the broader incident narrative.
+
+For OF 0.6 consumers, `Allegation.text` repeats the editorial `summary` because the current schema requires text. Treat neither copy as a quotation. A future summary-only projection requires separate schema and reader migration. `determination_summary` scopes a single curated ruling to the finding it resolves. Confirmation of a citation defect does not establish a disciplinary outcome or a particular tool’s involvement.
+
+Where `counsel_role` identifies appellant or plaintiff counsel, the Party represents an individual. For joint counsel the shared identifier retains both names with an unknown Party kind. Only the common counsel role is projected. A party link or a legacy `-deployer` identifier does not mean every participant operated a tool. Read the incident account for individual roles.
+
+For the four citation corrections, the paired `determination_summary` and `remedy_summary` fields describe one curated ruling. Each must cite adjudicative evidence matching the ruling’s `public_record_link`. Read `Determination.summary` for the finding and `Determination.remedy.notes` for operative terms, including any deadlines. The full incident keeps `notes_on_resolution` for wider procedural context. Curated Allegations omit `mitigation_gap` and `reliance_or_harm` because these can disclose findings and remedies. Both remain available on the native record.
+
+A proceeding with explicit `filed_date: null` omits the filing date and its source. An absent override retains the legacy fallback to the native matter date. Keep an order date on the Determination when the evidence does not date the proceeding.
+
 ### Curated legal graph projection
 
 `legal_graph` is an asserted source projection, not an inference cache. Use it whenever one editorial matter spans multiple bodies or procedural stages, when the display status cannot establish a Determination, or when a published graph identifier must be retired.

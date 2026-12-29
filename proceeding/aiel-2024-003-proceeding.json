@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2024-003-proceeding.json",
   "id": "aiel-2024-003-proceeding",
   "title": "Park v. Kim, No. 22-2057",
-  "filed_date": "2024-01-30",
-  "filing_date_source": "2024-01-30",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-second-circuit.json"
   ],
@@ -58,9 +57,15 @@
   "evidence_type": "primary record",
   "verified": "2026-09-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The opinion does not establish a disciplinary outcome or compliance with client notice. The referral and underlying merits disposition are separate from the citation finding.",
+    "Lee reported using ChatGPT for case identification. The extent of any other drafting assistance remains unknown.",
+    "January 30, 2024 dates the opinion. The filing date of the appeal is not established by this evidence."
+  ],
   "ai_incident_law_record_id": "AIEL-2024-003",
-  "matter_type": "sanctions / discipline referral order",
-  "filing_status": "ordered"
+  "matter_type": "appeal and grievance referral",
+  "filing_status": "ordered",
+  "procedural_stage": "appeal"
 }

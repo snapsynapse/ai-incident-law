@@ -2586,7 +2586,7 @@
     },
     "included/AIEL-2026-072": {
       "baseline_sha256": null,
-      "record_sha256": "3f6bfdcb21c390493a4979ad7bcca8f7aeaee0e3d177ebaf4e2ba4da10fb8f46",
+      "record_sha256": "9bce4ff4d95efffdb259425b90e7ac82376e965d5b11708597b609cca804520b",
       "evidence": {
         "utah-sanctions-order": {
           "path": "data/admission/raw/aiel-2026-072/sanctions-order.txt",
@@ -2615,6 +2615,141 @@
             "original_path": "data/admission/raw/aiel-2026-072/sanctions-order.pdf",
             "original_sha256": "09beb4373ae66c2c973b4a88a120e9ba7b76b6f7f249cdb62f7e33348371db05"
           }
+        },
+        "utah-opposition": {
+          "path": "data/admission/raw/aiel-2026-072/ecf-375.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.375.0.pdf",
+          "sha256": "08e99469b102d20f04839bc5e55e17002a0f86676f1c3c30d3e36d06d1d8c972",
+          "source_role": "primary record",
+          "document_id": "No. 2:12-cv-00970-TS, ECF No. 375",
+          "document_title": "Beus Gilbert PLLC v. Brigham Young University, Memorandum in Opposition to Trust’s Motion to Vacate",
+          "issuing_body": "Counsel for Brigham Young University",
+          "document_type": "memorandum",
+          "version": "Filed 2026-02-03; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1–2, 10–12, filing stamp, vacatur argument citing Oxford Health Plans, separate bias arguments and signature.",
+          "excerpt": "Respectfully submitted, this 3rd day of February 2026.",
+          "identity_excerpts": [
+            "2:12-cv-00970-TS",
+            "Document 375",
+            "BEUS GILBERT PLLC"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.375.0.pdf",
+            "retrieved_at": "2026-12-27T23:36:10Z",
+            "original_path": "data/admission/raw/aiel-2026-072/ecf-375.pdf",
+            "original_sha256": "486ea9664fe38058cb6bf1c36a47a8ba3914838c510fb6b7e27bc3e46403135e"
+          }
+        },
+        "utah-reply": {
+          "path": "data/admission/raw/aiel-2026-072/ecf-376.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.376.0.pdf",
+          "sha256": "08321ba5cc407a8e9e69be80bee550a65e10f2549fa1efbdf3bda7d26b4ec3c8",
+          "source_role": "primary record",
+          "document_id": "No. 2:12-cv-00970-TS, ECF No. 376",
+          "document_title": "Beus Gilbert PLLC v. Brigham Young University, Reply in Support of Motion to Confirm Arbitration Decision and for Entry of Final Judgment",
+          "issuing_body": "Counsel for Brigham Young University",
+          "document_type": "reply",
+          "version": "Filed 2026-02-03; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1 and 11, filing stamp and signature",
+          "excerpt": "Respectfully submitted, this 3rd day of February 2026.",
+          "identity_excerpts": [
+            "2:12-cv-00970-TS",
+            "Document 376",
+            "BEUS GILBERT PLLC"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.376.0.pdf",
+            "retrieved_at": "2026-12-27T23:36:11Z",
+            "original_path": "data/admission/raw/aiel-2026-072/ecf-376.pdf",
+            "original_sha256": "c0093f5e815df5cff3f80c804016293509db88a163c2b49ec5016002ad364f36"
+          }
+        },
+        "utah-errata": {
+          "path": "data/admission/raw/aiel-2026-072/ecf-378.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.378.0.pdf",
+          "sha256": "2361fed70b618cf4a3d2c7acf623b12cc59cab0e333bf4b6ebe67c328aed94cf",
+          "source_role": "primary record",
+          "document_id": "No. 2:12-cv-00970-TS, ECF No. 378",
+          "document_title": "Beus Gilbert PLLC v. Brigham Young University, Notice of Errata Regarding ECF No. 375 and ECF No. 376",
+          "issuing_body": "Counsel for Brigham Young University",
+          "document_type": "notice",
+          "version": "Filed 2026-05-22; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1–2, opening statement and corrections table",
+          "excerpt": "responsibility for these unfortunate errors which were the result of counsel’s insufficient cite",
+          "identity_excerpts": [
+            "2:12-cv-00970-TS",
+            "Document 378",
+            "BEUS GILBERT PLLC"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.378.0.pdf",
+            "retrieved_at": "2026-12-27T23:36:11Z",
+            "original_path": "data/admission/raw/aiel-2026-072/ecf-378.pdf",
+            "original_sha256": "3522ee70912fc5e254276a710e212d79f02031c1716f66d44113199163c6c07b"
+          }
+        },
+        "utah-show-cause": {
+          "path": "data/admission/raw/aiel-2026-072/ecf-380.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.380.0.pdf",
+          "sha256": "c113c38ba2b1781517d960c1c949728094b40a10c671a0166680bb902de28504",
+          "source_role": "primary record",
+          "document_id": "No. 2:12-cv-00970-TS, ECF No. 380",
+          "document_title": "Beus Gilbert PLLC v. Brigham Young University, Order to Show Cause",
+          "issuing_body": "U.S. District Court, District of Utah",
+          "document_type": "order",
+          "version": "Filed 2026-07-30; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1–4, cited briefs, examples and scope of possible relief",
+          "excerpt": "are riddled with what appear to be AI hallucinated errors.",
+          "identity_excerpts": [
+            "2:12-cv-00970-TS",
+            "Document 380",
+            "BEUS GILBERT PLLC"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.380.0.pdf",
+            "retrieved_at": "2026-12-27T23:36:11Z",
+            "original_path": "data/admission/raw/aiel-2026-072/ecf-380.pdf",
+            "original_sha256": "c2ba5de105923be07efdb161a03843173a5e55920d1cc20fb4d25f8a2a2e8923"
+          }
+        },
+        "utah-merits": {
+          "path": "data/admission/raw/aiel-2026-072/ecf-386.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.386.0.pdf",
+          "sha256": "3cc93ca7f7475517b605cea0aa4565c26bcd919b338a42b2800de43da43276ab",
+          "source_role": "primary record",
+          "document_id": "No. 2:12-cv-00970-TS, ECF No. 386",
+          "document_title": "Beus Gilbert PLLC v. Brigham Young University, Memorandum Decision and Order on Arbitration Motions",
+          "issuing_body": "U.S. District Court, District of Utah",
+          "document_type": "order",
+          "version": "Filed 2026-09-14; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 11–12, conclusion on Dkts. 369 and 372",
+          "excerpt": "Brigham Young University, December 12, 2025 (Docket No. 369-1), is CONFIRMED.",
+          "identity_excerpts": [
+            "2:12-cv-00970-TS",
+            "Document 386",
+            "BEUS GILBERT PLLC"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.386.0.pdf",
+            "retrieved_at": "2026-12-27T23:36:11Z",
+            "original_path": "data/admission/raw/aiel-2026-072/ecf-386.pdf",
+            "original_sha256": "0610e547665d945470ec60411ea7091eb2f5c0d311d295f10f626ae0e5dba219"
+          }
         }
       },
       "units": {
@@ -2634,13 +2769,13 @@
         },
         "field:ai_system_name": {
           "before_sha256": null,
-          "after_sha256": "e0999f83415e5d11a215e4c7f2c9d1c1046076ae693359dcafce5183de8c3287",
-          "candidate_content": "ClearBrief, Claude, ChatGPT and Gemini (named; admitted)",
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "after_sha256": "05afcb287c160eea0babdc0cef55b642b30ad2f57e3e71103f747f6e13c48e73",
+          "candidate_content": "ClearBrief, Claude, ChatGPT and Gemini (reported by Chad Pehrson for drafting)",
+          "reason": "Identify only the reported tool or qualified account of use without assigning unsupported causation.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 ai_system_name only, as supported by No. 2:12-cv-00970-TS, Dkt. 385.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
             "utah-sanctions-order"
@@ -2648,16 +2783,17 @@
         },
         "field:canonical_source_conflicted": {
           "before_sha256": null,
-          "after_sha256": "e2975389f9cdc2a1dde8ab77a51cda713a3f8874d6e924bacf418c5e27c3c95f",
-          "candidate_content": "The holdings of cited authority, including Oxford Health Plans, which counsel cited for a proposition about evident partiality under 9 U.S.C. section 10(a)(2) that the case does not address",
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "after_sha256": "501d3ca98caf09707cab88c85f04eec455633fd4b4c03c5b677a39bea2926446",
+          "candidate_content": "The court said Oxford Health Plans did not support the opposition’s assertion that vacatur requires egregious misconduct. It separately noted that Oxford concerned excess of arbitral powers and did not address evident partiality. The court also identified a nonexistent Scandinavian Reinsurance case as cited in the discussion of alleged bias.",
+          "reason": "Separate the proposition for which the opposition cited Oxford in Dkt. 375 from the court’s discussion of evident partiality.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 canonical_source_conflicted only, supported by No. 2:12-cv-00970-TS, ECF No. 380, No. 2:12-cv-00970-TS, ECF No. 375.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "utah-sanctions-order"
+            "utah-show-cause",
+            "utah-opposition"
           ]
         },
         "field:confidence_score": {
@@ -2676,16 +2812,18 @@
         },
         "field:deployer": {
           "before_sha256": null,
-          "after_sha256": "2bf47c6255692b7630a0402ecafd6cfa37ee25edb4f7767ef5eac342e7382b73",
-          "candidate_content": "Chad Pehrson (drafting attorney) and Robert S. Clark (signing attorney), counsel for Brigham Young University",
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "after_sha256": "202ac0ca3a9c52fe62e9d9239bfafed268777e9ca1dce5f1f4df408838fc2573",
+          "candidate_content": "Chad Pehrson (drafted and reported AI use) and Robert S. Clark (co-counsel, no prefiling review), counsel for Brigham Young University",
+          "reason": "Distinguish the documented actors, their participation and the scope of their tool use.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 deployer only, as supported by No. 2:12-cv-00970-TS, Dkt. 385, No. 2:12-cv-00970-TS, ECF No. 375, No. 2:12-cv-00970-TS, ECF No. 376.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "utah-sanctions-order"
+            "utah-sanctions-order",
+            "utah-opposition",
+            "utah-reply"
           ]
         },
         "field:domain": {
@@ -2704,29 +2842,35 @@
         },
         "field:error_date": {
           "before_sha256": null,
-          "after_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
-          "candidate_content": "2026",
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "after_sha256": "fd274ae2b784838f9ad181ce9bdb00f05d21a64e6a084918f7d75e28bc735fcc",
+          "candidate_content": "2026-02-03",
+          "reason": "Use the challenged filing event and preserve supported date precision.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 error_date only, as supported by No. 2:12-cv-00970-TS, ECF No. 375, No. 2:12-cv-00970-TS, ECF No. 376, No. 2:12-cv-00970-TS, ECF No. 380.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "utah-sanctions-order"
+            "utah-opposition",
+            "utah-reply",
+            "utah-show-cause"
           ]
         },
         "field:error_description": {
           "before_sha256": null,
-          "after_sha256": "c3ec11fccce53ad6483597f7ab2a3ff05a6d177e2eb108ee14cea61f3d446706",
-          "candidate_content": "Briefing filed for BYU contained errors and citations that appeared to be AI-hallucinated. At a show-cause hearing the drafting attorney stated that he relied on several AI models in drafting the briefing, naming ClearBrief, Claude, ChatGPT and Gemini. Before the show-cause order issued he had filed a notice of errata identifying and correcting twelve errors, and counsel had voluntarily refunded opposing counsel’s fees. The court found a Rule 11(b) violation as to both attorneys on their own admissions.",
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "after_sha256": "1bd993282b4ab91d01f895d28613ad61636dde48d614b1e1ce4078908c356d1c",
+          "candidate_content": "BYU’s February 3, 2026 opposition and reply bear Chad Pehrson’s signature and list Robert S. Clark as co-counsel. Pehrson’s May 22 errata attributed errors to insufficient citation checking. The July 30 show-cause order described at least ten corrections. The September 9 ruling reported twelve. At the hearing Pehrson said he drafted the briefs using ClearBrief, Claude, ChatGPT and Gemini. The court found both attorneys violated Rule 11(b) by failing to make a reasonable inquiry into the existence and accuracy of the authorities.",
+          "reason": "Distinguish the challenged conduct, attributed explanations and adjudicative findings.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 error_description only, as supported by No. 2:12-cv-00970-TS, ECF No. 375, No. 2:12-cv-00970-TS, ECF No. 376, No. 2:12-cv-00970-TS, ECF No. 378, No. 2:12-cv-00970-TS, ECF No. 380, No. 2:12-cv-00970-TS, Dkt. 385.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
+            "utah-opposition",
+            "utah-reply",
+            "utah-errata",
+            "utah-show-cause",
             "utah-sanctions-order"
           ]
         },
@@ -2746,16 +2890,17 @@
         },
         "field:error_title": {
           "before_sha256": null,
-          "after_sha256": "674c2f93d0381b9f31a6583fcf7ebc23948a2a869173ead2719ed7ea5cffcac1",
-          "candidate_content": "D. Utah penalizes two attorneys over briefing drafted with four generative AI tools",
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "after_sha256": "392418ed1afafb127aeb2d94329d140e3e02d01b6f59bb45588e219c1157887d",
+          "candidate_content": "District of Utah sanctions BYU counsel over unverified citations in AI-assisted briefs",
+          "reason": "Narrow the title to the supported defect and level of AI attribution.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 error_title only, as supported by No. 2:12-cv-00970-TS, Dkt. 385, No. 2:12-cv-00970-TS, ECF No. 380.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "utah-sanctions-order"
+            "utah-sanctions-order",
+            "utah-show-cause"
           ]
         },
         "field:error_type": {
@@ -2830,7 +2975,7 @@
         },
         "field:legal_graph": {
           "before_sha256": null,
-          "after_sha256": "1ca1f4574145e024592d3356b1e3c6b521825c751ac740ee5e8f8971ec404869",
+          "after_sha256": "6cb25b2cd0277ad44521aa9bb95ab453b79ae99f7cfb7e8553e1b6b26ea2f5ba",
           "candidate_content": {
             "proceedings": [
               {
@@ -2841,7 +2986,8 @@
                 "determination_ids": [
                   "aiel-2026-072-determination"
                 ],
-                "procedural_stage": "trial"
+                "procedural_stage": "trial",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -2855,28 +3001,30 @@
               }
             ]
           },
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "reason": "Limit the proceeding and determination to the specified court, issue and procedural stage.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 legal_graph only, as supported by No. 2:12-cv-00970-TS, Dkt. 385, No. 2:12-cv-00970-TS, ECF No. 380.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "utah-sanctions-order"
+            "utah-sanctions-order",
+            "utah-show-cause"
           ]
         },
         "field:mitigation_gap": {
           "before_sha256": null,
-          "after_sha256": "dac029c208352f4983bc137e1b2999fa4656818cbc9237f99888da15621c12ae",
-          "candidate_content": "Four separate AI tools were used in drafting and none of them, nor the signing attorney’s review, caught the fabricated and misattributed authority. The order draws no distinction between ClearBrief, a citation-checking product, and the three general-purpose models, and attributes all four to drafting rather than verification.",
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "after_sha256": "4a6e1a3055d12d609dd7481c242ddb5f7320c8632a9fb0ed438ed3553c9c58cb",
+          "candidate_content": "Pehrson acknowledged inadequate accuracy checks. Clark reported no review before filing. The record does not identify which tool contributed to any particular error or establish that Clark used AI.",
+          "reason": "Limit the verification gap to the checks supported by the cited accounts.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 mitigation_gap only, as supported by No. 2:12-cv-00970-TS, Dkt. 385, No. 2:12-cv-00970-TS, ECF No. 378.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "utah-sanctions-order"
+            "utah-sanctions-order",
+            "utah-errata"
           ]
         },
         "field:needs_review": {
@@ -2895,16 +3043,18 @@
         },
         "field:notes_on_resolution": {
           "before_sha256": null,
-          "after_sha256": "89fe2d216bde08903dce12ccebe06fa73068a760d05a66064601920fe5c59296",
-          "candidate_content": "Memorandum decision and order of Judge Ted Stewart, 9 September 2026, following a show-cause order of 30 July 2026 and a hearing on 2 September 2026. The penalties are several and unequal, $2,000 and $1,000 against two named attorneys rather than a single $3,000 obligation, and the CLE requirement binds only the drafting attorney; the signing attorney told the court he had already enrolled in a course himself. This is the corpus’s first record naming four distinct AI tools in one matter, and the only one to date in which a citation-checking product appears alongside general-purpose models without the order distinguishing their roles.",
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "after_sha256": "828b5111bccdbc0e471a8b39863f86bed6706939d0905724e10231cb9a84040a",
+          "candidate_content": "On July 30, the court ordered defendant BYU, Pehrson and Clark to explain why the opposition (Dkt. 375) should not be struck and the motion to vacate (Dkt. 372) treated as unopposed. The notice separately raised possible sanctions against the attorneys and their firms. After the September 2 hearing, the September 9 order imposed separate penalties on the two attorneys. Clark reported voluntary CLE enrollment. The September 14 merits order separately denied the Robertson Trust’s motion to vacate and confirmed the arbitration award.",
+          "reason": "Distinguish the parties, relief and procedural stages addressed by each order.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 notes_on_resolution only, supported by No. 2:12-cv-00970-TS, ECF No. 380, No. 2:12-cv-00970-TS, Dkt. 385, No. 2:12-cv-00970-TS, ECF No. 386.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "utah-sanctions-order"
+            "utah-show-cause",
+            "utah-sanctions-order",
+            "utah-merits"
           ]
         },
         "field:public_matter_name": {
@@ -2951,13 +3101,13 @@
         },
         "field:reliance_or_harm": {
           "before_sha256": null,
-          "after_sha256": "c8b4460e1493ccf46b0c086c594ad904ebf8918a9e752ee8e48387220375c159",
-          "candidate_content": "The court ordered the drafting attorney to complete two CLE courses on the ethical use of AI within six months, and ordered penalties paid to the court of $2,000 from Mr Pehrson and $1,000 from Mr Clark, with proof of payment within thirty days. The refund of opposing counsel’s fees was voluntary and preceded the order, so it is not a fee-shifting sanction.",
-          "reason": "Records this source-supported unit of AIEL-2026-072 from the retained order without certifying omitted facts.",
+          "after_sha256": "4f9058953fe30c703101e01c5beace984e6a17b3c56a1a9be89b5b0063ce6638",
+          "candidate_content": "Before the hearing, counsel reported reimbursing opposing counsel’s fees. The court ordered Pehrson to pay $2,000 and Clark $1,000 to the court, with proof of payment within 30 days of the September 9 order. Pehrson alone must complete two CLE courses on ethical AI use and submit proof of each within six months of that order.",
+          "reason": "Describe the relief, attribution and compliance terms supported by the operative record.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-072 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-072 reliance_or_harm only, as supported by No. 2:12-cv-00970-TS, Dkt. 385.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
             "utah-sanctions-order"
@@ -3004,24 +3154,124 @@
           "evidence": [
             "utah-sanctions-order"
           ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "81a1d770068390f851fb9ba5cac3510d7d12ad7892b7c3537cb160c0b73ddc3a",
+          "candidate_content": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 380, July 30, 2026, pages 1–4",
+          "reason": "Align allegation_locator with the cited record for AIEL-2026-072.",
+          "qualifications": {
+            "scope": "AIEL-2026-072 allegation_locator only, as supported by No. 2:12-cv-00970-TS, ECF No. 380.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "utah-show-cause"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "2c2cf1fd59e0da2467fe649db62508a8934380ebf7606c38f08775100e7ee72c",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.380.0.pdf",
+          "reason": "Align allegation_source with the cited record for AIEL-2026-072.",
+          "qualifications": {
+            "scope": "AIEL-2026-072 allegation_source only, as supported by No. 2:12-cv-00970-TS, ECF No. 380.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "utah-show-cause"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "733d1cb0eef99e2e37a23f3cc6c669a1e150f9d2bcb0ef0c9efc779e6c086b2e",
+          "candidate_content": "U.S. District Court, District of Utah",
+          "reason": "Attribute the claim to the source-supported speaker independently of the deployer.",
+          "qualifications": {
+            "scope": "AIEL-2026-072 allegation_speaker only, as supported by No. 2:12-cv-00970-TS, ECF No. 380.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "utah-show-cause"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "0260a74ceacdfdc7087b7959c6e26ba43d50a53692b9eb0d7ed1dac31181d82a",
+          "candidate_content": "The District of Utah challenged apparent AI-related citation errors in BYU’s February 3, 2026 opposition and reply. It identified unsupported propositions and a nonexistent case as cited in the opposition.",
+          "reason": "State the court’s specific pre-outcome assertion independently of findings and remedies.",
+          "qualifications": {
+            "scope": "AIEL-2026-072 allegation_summary only, as supported by No. 2:12-cv-00970-TS, ECF No. 380.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "utah-show-cause"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "0b76835f8c5cd06965af80d43ff6ef02e737d1636857c91075b29fc1c2e73dbf",
+          "candidate_content": "joint counsel",
+          "reason": "Align counsel_role with the cited record for AIEL-2026-072.",
+          "qualifications": {
+            "scope": "AIEL-2026-072 counsel_role only, as supported by No. 2:12-cv-00970-TS, Dkt. 385, No. 2:12-cv-00970-TS, ECF No. 375, No. 2:12-cv-00970-TS, ECF No. 376.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "utah-sanctions-order",
+            "utah-opposition",
+            "utah-reply"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "8ba714b70da852177662e5f62663e7509d181046f134557a256f2aa74cc3a335",
+          "candidate_content": "The District of Utah found that Pehrson and Clark violated Rule 11(b) by failing to make a reasonable inquiry into the existence and accuracy of authorities cited in BYU’s briefing.",
+          "reason": "Align determination_summary with the cited record for AIEL-2026-072.",
+          "qualifications": {
+            "scope": "AIEL-2026-072 determination_summary only, as supported by No. 2:12-cv-00970-TS, Dkt. 385.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "utah-sanctions-order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "556f8d3e3aafca3d628091b0d8a0273c021ea831d1b0926e112b0b124b877800",
+          "candidate_content": "The court ordered Pehrson to pay $2,000 and Clark $1,000 to the court and to file proof of payment within 30 days of the September 9 order. Pehrson alone must complete two CLE courses on ethical AI use and submit proof of each within six months of that order.",
+          "reason": "Bind the operative relief, its subjects and time conditions to the ruling. Preserve the limits of what the court decided.",
+          "qualifications": {
+            "scope": "AIEL-2026-072 remedy_summary only, supported by No. 2:12-cv-00970-TS, Dkt. 385.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "utah-sanctions-order"
+          ]
         }
       },
       "unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "Pehrson did not assign individual citation errors to particular tools. Clark’s use of AI is not established.",
+        "Payment, course completion and any later disciplinary action were not verified."
       ],
       "review": {
-        "actor": "claude:find-new-cases-sweep-2026-09-22",
+        "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Complete source-consistency review of the new included record AIEL-2026-072 against the retained primary order named in this packet. No human approval is asserted and no Verified freshness is renewed.",
-        "reviewed_at": "2026-09-22T20:47:55.584Z",
-        "packet_sha256": "9f2392d7b2588bf918c2b3d5fa0d66b49adac735c23cacdf1ae8d125c891fcef"
+        "scope": "AIEL-2026-072 pilot corrections: canonical_source_conflicted, notes_on_resolution, remedy_summary. Reviewed passage locators and source attribution. Unchanged units carry forward from packet fef950535a7b8f43f0b934bed6740222767924e7b25783deeb66ec15612f2767. No human verification renewal.",
+        "reviewed_at": "2026-12-29T04:41:33.365Z",
+        "packet_sha256": "3747cf66a118b8232605c57c6e66a8246453cd4e96fba67a3446fdacb7e1c7b6"
       }
     },
     "included/AIEL-2026-073": {
       "baseline_sha256": null,
-      "record_sha256": "d1809e6434470cf86fc476fcc13cbc8125c74efc3ae649b29f5d3dc40d51f5ee",
+      "record_sha256": "ae1c373970bcffb1592cb084236c1969f2ba60278c4a6e2761c5d10a865f9a14",
       "evidence": {
         "ilcd-sanctions-order": {
           "path": "data/admission/raw/aiel-2026-073/sanctions-order.txt",
@@ -3033,7 +3283,7 @@
           "issuing_body": "U.S. District Court, Central District of Illinois",
           "document_type": "order",
           "version": "Filed 2026-09-02; RECAP copy retrieved 2026-09-22",
-          "locator": "Pages 1-4 (caption, prior order, counsel's response) and the conclusion imposing the fine and referral",
+          "locator": "Pages 1–4 (prior order, response and Rule 11), 6–10 (four citation errors, prior conduct in Pittman and other litigation, timing and penalty rationale), 11 (payment, notification, compliance report and denial of fees and costs).",
           "excerpt": "Accordingly, Attorney David Baldemar Reyes is ORDERED to pay a fine of $1,000 to the",
           "identity_excerpts": [
             "MORGAN COLE",
@@ -3049,6 +3299,88 @@
             "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.33.0.pdf",
             "original_path": "data/admission/raw/aiel-2026-073/sanctions-order.pdf",
             "original_sha256": "bce43903ff11ea8033742f4a7d19bcacd0b11c42287f44bb1f9b4756e190ccd0"
+          }
+        },
+        "ilcd-default-motion": {
+          "path": "data/admission/raw/aiel-2026-073/ecf-25.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.25.0.pdf",
+          "sha256": "c86731b514b5ce81fcca2e4e5fc089b87c51f6acb88e1a617525f2fae218f04d",
+          "source_role": "primary record",
+          "document_id": "No. 4:25-cv-04217-SLD-RLH, ECF No. 25",
+          "document_title": "Cole v. Hobby Town Unlimited, Inc., Plaintiff’s Motion for Entry of Default Judgment",
+          "issuing_body": "Counsel for Morgan Cole",
+          "document_type": "motion",
+          "version": "Filed 2026-01-27; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1 and 4–7, filing stamp, paragraphs 17–19 and 25–26 and signature",
+          "excerpt": "Courts apply a four-factor test for permanent injunctions.",
+          "identity_excerpts": [
+            "4:25-cv-04217-SLD-RLH",
+            "# 25",
+            "MORGAN COLE"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.25.0.pdf",
+            "retrieved_at": "2026-12-27T23:36:12Z",
+            "original_path": "data/admission/raw/aiel-2026-073/ecf-25.pdf",
+            "original_sha256": "c6436dfc7aece6e77c74898ee4ca41aa38a4f36b62d56ae7ab6a4893830edccc"
+          }
+        },
+        "ilcd-show-cause": {
+          "path": "data/admission/raw/aiel-2026-073/ecf-27.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.27.0.pdf",
+          "sha256": "c32c7525a7b09803f835776a972c519dc82d85741e9006594d381112d1478866",
+          "source_role": "primary record",
+          "document_id": "No. 4:25-cv-04217-SLD-RLH, ECF No. 27",
+          "document_title": "Cole v. Hobby Town Unlimited, Inc., Order on Default Judgment and Order to Show Cause",
+          "issuing_body": "U.S. District Court, Central District of Illinois",
+          "document_type": "order",
+          "version": "Filed 2026-07-24; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1 and 11–13, section c and conclusion",
+          "excerpt": "inclusion of fabricated and inaccurate citations by August 7, 2026.",
+          "identity_excerpts": [
+            "4:25-cv-04217-SLD-RLH",
+            "# 27",
+            "MORGAN COLE"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.27.0.pdf",
+            "retrieved_at": "2026-12-27T23:36:12Z",
+            "original_path": "data/admission/raw/aiel-2026-073/ecf-27.pdf",
+            "original_sha256": "34cf4d1fa1f7429aaf9a4100154475981f37eaa9431b211887bff56686e0382e"
+          }
+        },
+        "ilcd-response": {
+          "path": "data/admission/raw/aiel-2026-073/ecf-32.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.32.0.pdf",
+          "sha256": "fc0735473496335b06ad592d0725413ff44f48d8411050b50054d7f21c5dc1ef",
+          "source_role": "primary record",
+          "document_id": "No. 4:25-cv-04217-SLD-RLH, ECF No. 32",
+          "document_title": "Cole v. Hobby Town Unlimited, Inc., Supplemental Response of Attorney David Baldemar Reyes to Order to Show Cause",
+          "issuing_body": "David Baldemar Reyes",
+          "document_type": "response",
+          "version": "Filed 2026-08-21; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1–4, acceptance of responsibility, drafting process and denial of intent",
+          "excerpt": "research and relied in part on prior work product developed with the help of AI in similar ADA",
+          "identity_excerpts": [
+            "4:25-cv-04217-SLD-RLH",
+            "# 32",
+            "Morgan Cole"
+          ],
+          "ai_attribution_excerpt": "were included in a template that Respondent prepared with the aid of artificial intelligence (“AI”)",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.32.0.pdf",
+            "retrieved_at": "2026-12-27T23:36:12Z",
+            "original_path": "data/admission/raw/aiel-2026-073/ecf-32.pdf",
+            "original_sha256": "77b54d6b05370193784967bc985d6bf2a93244e59101b8eea793fcd130f3da4e"
           }
         }
       },
@@ -3069,30 +3401,32 @@
         },
         "field:ai_system_name": {
           "before_sha256": null,
-          "after_sha256": "9dadca3c289dac715d2d9af4644b23bed5d5d92cb681f93600912a86cdf3b7ae",
-          "candidate_content": "Unnamed generative AI (admitted by counsel)",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "80e0d5754b2a7951ae1baf0c9e9691799ab8bc21045abe3e55bbaada5a427d86",
+          "candidate_content": "Unidentified AI used to prepare a template (reported by Reyes)",
+          "reason": "Reyes described AI assistance in preparing a template without identifying a particular model.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 ai_system_name only, supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 32, No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
+            "ilcd-response",
             "ilcd-sanctions-order"
           ]
         },
         "field:canonical_source_conflicted": {
           "before_sha256": null,
-          "after_sha256": "836f3dc95be66aa754ff76ab22e48ef09dea09bea6058e76e9ad4760f782ac11",
-          "candidate_content": "Seventh Circuit and district case law on remedies under the Americans with Disabilities Act, against citations the court could not locate",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "39f43e5183d5b1ad2c6e40b5e660bf0d8b8ab8ebd7ec4748441d605fde62c9d2",
+          "candidate_content": "The court could not locate two cited authorities and identified other citations that did not support the stated propositions about injunctive relief, damages and the cost of accessibility fixes.",
+          "reason": "Identify the authorities or propositions actually at issue.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 canonical_source_conflicted only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 25, No. 4:25-cv-04217-SLD-RLH, ECF No. 27.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "ilcd-sanctions-order"
+            "ilcd-default-motion",
+            "ilcd-show-cause"
           ]
         },
         "field:confidence_score": {
@@ -3113,13 +3447,15 @@
           "before_sha256": null,
           "after_sha256": "be91a86ce98914fadf6fb83a7ada22f4f1d228bfc3d99a82982c9597b366b6a9",
           "candidate_content": "David Baldemar Reyes, counsel for plaintiff Morgan Cole",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "reason": "Distinguish the documented actors, their participation and the scope of their tool use.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 deployer only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 25, No. 4:25-cv-04217-SLD-RLH, ECF No. 32, No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
+            "ilcd-default-motion",
+            "ilcd-response",
             "ilcd-sanctions-order"
           ]
         },
@@ -3139,29 +3475,33 @@
         },
         "field:error_date": {
           "before_sha256": null,
-          "after_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
-          "candidate_content": "2026",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "29e1a3025104286761a17333c3b09ee9033533e831f45887f10aa3ecff796852",
+          "candidate_content": "2026-01-27",
+          "reason": "Use the challenged filing event and preserve supported date precision.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 error_date only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 25, No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
+            "ilcd-default-motion",
             "ilcd-sanctions-order"
           ]
         },
         "field:error_description": {
           "before_sha256": null,
-          "after_sha256": "c80b2f9c842424f768a6475deb0f645cbb142e263ed0225d2aafc618e9749837",
-          "candidate_content": "Granting default judgment in part on 24 July 2026, the court found the motion contained several hallucinated citations carrying what it called classic indicators of unverified artificial intelligence usage. Responding to the resulting show-cause order, counsel stated that the citations were included because he had prepared a template using AI which inserted them, and accepted full responsibility for the errors.",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "99a1c88d4d302bc07800a17171d5e2f222ccfd8ca088543530d9dbf918c8c06a",
+          "candidate_content": "On July 24, 2026, the court ordered David Baldemar Reyes to explain citation inaccuracies in his January 27 default-judgment motion and address any AI use. Reyes said he reused part of an AI-assisted template, failed to check every authority and accepted responsibility. He denied intentional misrepresentation. The court’s notice identified five paragraph locations. Its September 2 sanctions order described four citation errors and found a Rule 11 violation.",
+          "reason": "Distinguish the challenged conduct, attributed explanations and adjudicative findings.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 error_description only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 25, No. 4:25-cv-04217-SLD-RLH, ECF No. 27, No. 4:25-cv-04217-SLD-RLH, ECF No. 32, No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
+            "ilcd-default-motion",
+            "ilcd-show-cause",
+            "ilcd-response",
             "ilcd-sanctions-order"
           ]
         },
@@ -3181,30 +3521,32 @@
         },
         "field:error_title": {
           "before_sha256": null,
-          "after_sha256": "7caead0065c6c8f5f8f38707dbb6d35d1f6ee100cee0ffea72aa730f8b3e4494",
-          "candidate_content": "C.D. Illinois fines counsel whose AI-built motion template carried hallucinated citations",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "3ce9af8d9aa94a17b383fbd9fb5d5be5d547447496f4fbf1c3aba4def0b6f065",
+          "candidate_content": "Central District of Illinois fines counsel over defective citations in a motion using an AI-assisted template",
+          "reason": "Narrow the title to the supported defect and level of AI attribution.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 error_title only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 33, No. 4:25-cv-04217-SLD-RLH, ECF No. 32.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "ilcd-sanctions-order"
+            "ilcd-sanctions-order",
+            "ilcd-response"
           ]
         },
         "field:error_type": {
           "before_sha256": null,
-          "after_sha256": "57079104c6fbd8e2f1f232eeb4c4d8bf2049bff15d9275f7171521264d294597",
-          "candidate_content": "fabricated authority",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "3a931696ac3851b6cee074c5c3290b598ea92874f14e58ccd736e085ac14f78e",
+          "candidate_content": "fabricated and misrepresented authority",
+          "reason": "Align error_type with the cited record for AIEL-2026-073.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 error_type only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 33, No. 4:25-cv-04217-SLD-RLH, ECF No. 27.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "ilcd-sanctions-order"
+            "ilcd-sanctions-order",
+            "ilcd-show-cause"
           ]
         },
         "field:filing_date": {
@@ -3265,7 +3607,7 @@
         },
         "field:legal_graph": {
           "before_sha256": null,
-          "after_sha256": "2fbcddff4379de1518278b9505cad00bad19e20a6c2101d1e2f9b4f03be4a7c5",
+          "after_sha256": "1f0f173cd459163abf33bd5481429b5e9478e0996c56cca8e6558e474f32180d",
           "candidate_content": {
             "proceedings": [
               {
@@ -3276,7 +3618,8 @@
                 "determination_ids": [
                   "aiel-2026-073-determination"
                 ],
-                "procedural_stage": "trial"
+                "procedural_stage": "trial",
+                "filed_date": null
               }
             ],
             "determinations": [
@@ -3290,27 +3633,29 @@
               }
             ]
           },
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "reason": "Limit the proceeding and determination to the specified court, issue and procedural stage.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 legal_graph only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 33, No. 4:25-cv-04217-SLD-RLH, ECF No. 27.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
-            "ilcd-sanctions-order"
+            "ilcd-sanctions-order",
+            "ilcd-show-cause"
           ]
         },
         "field:mitigation_gap": {
           "before_sha256": null,
-          "after_sha256": "0e732337798d3d5df4837cb5836bef097a273eb936214ae352019eaf8790e335",
-          "candidate_content": "The defective citations lived in a reusable motion template rather than in a single filing, so the same unverified AI output could recur across matters. Counsel had admitted prior AI hallucinations in another case seven days before filing this motion.",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "1a3ed755e187d3a6da17de26c34819a0dfe7d6abcc76cded79a2e1d1b03ca0ad",
+          "candidate_content": "Reyes reported incomplete verification of the template and the final motion. The court distinguished his January 20, 2026 admission in Pittman from the motion he filed in Cole seven days later.",
+          "reason": "Limit the verification gap to the checks supported by the cited accounts.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 mitigation_gap only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 32, No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
+            "ilcd-response",
             "ilcd-sanctions-order"
           ]
         },
@@ -3330,15 +3675,17 @@
         },
         "field:notes_on_resolution": {
           "before_sha256": null,
-          "after_sha256": "8c68e56781ef3fedef7d5e199f021630052c29fa352e6d97a66a8b910fb05caa",
-          "candidate_content": "Order of Chief Judge Sara Darrow, 2 September 2026, the post-judgment sanctions phase following the 24 July 2026 default-judgment order that first identified the citations. The template mechanism is what distinguishes this record: the fabrications were embedded in reusable drafting material rather than produced for one brief. The order cross-references two other matters involving the same attorney, Hippe v. Retention Brands, No. 2:25-cv-00596 (E.D. Wis.) and Pittman v. Hazel & Olive, No. 1:25-cv-07791 (N.D. Ill.), neither of which is in this corpus. The docket’s CourtListener title reflects the stale original caption naming a terminated co-defendant.",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "8a6a4d78a833970a7142867ffdc42f0c7b3285787a8f804d81fe5366356be99b",
+          "candidate_content": "The July 24 order denied declaratory relief and granted injunctive relief. It initially set August 7 for the sanctions response. After an extension, Reyes responded on August 21. The September 2 sanction addressed his citation conduct. The earlier stricken filing was in Pittman. The order also discusses Hippe, a separate matter.",
+          "reason": "Separate the ruling, any other proceedings and unresolved qualifications.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 notes_on_resolution only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 27, No. 4:25-cv-04217-SLD-RLH, ECF No. 32, No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
+            "ilcd-show-cause",
+            "ilcd-response",
             "ilcd-sanctions-order"
           ]
         },
@@ -3386,13 +3733,13 @@
         },
         "field:reliance_or_harm": {
           "before_sha256": null,
-          "after_sha256": "babab01e104c42c6aef1e11dc1d731193ade93aabcec8f247dc9639096161fd3",
-          "candidate_content": "The court ordered counsel personally to pay a fine of $1,000 to the Clerk of Court within sixty days, to send a copy of the order to the Illinois Attorney Registration and Disciplinary Commission, and to file a status report on compliance within sixty days. The court described the penalty as deliberately modest because at the time of this filing the only consequence counsel had faced was a stricken motion. No fees or costs were awarded, none having been timely requested.",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "9e842315ff8706fbb58b57987d9c9190a0cc059d8e05d1c6255881b62a1f3c16",
+          "candidate_content": "The court ordered Reyes to pay $1,000 to the clerk and file a compliance status report within 60 days. It separately required him to send the order to the Illinois Attorney Registration and Disciplinary Commission without specifying a separate deadline. The court declined to award fees or costs because no timely request was made.",
+          "reason": "Describe the relief, attribution and compliance terms supported by the operative record.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 reliance_or_harm only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
             "ilcd-sanctions-order"
@@ -3428,13 +3775,115 @@
         },
         "field:tags": {
           "before_sha256": null,
-          "after_sha256": "e911b1102002dbb47fc61c294096dbf5b6061aa1e01ccfa912b8c4d9cc133273",
-          "candidate_content": "fabricated-citations; reusable-template; rule-11; attribution-admitted; ardc-referral; repeat-conduct; legal-services",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "304db5901be27a8fe8ff98497b9e94a2c4b2adb64411509bb8f3d1687bd2596a",
+          "candidate_content": "fabricated-citations; misrepresented-authority; reusable-template; rule-11; attribution-admitted; ardc-notice; repeat-conduct; legal-services",
+          "reason": "Align retrieval tags with the supported conduct, remedy and attribution.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 tags only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 27, No. 4:25-cv-04217-SLD-RLH, ECF No. 32, No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ilcd-show-cause",
+            "ilcd-response",
+            "ilcd-sanctions-order"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "06c265ed5be1b83c67aea48c2d26b59137cd1beacccb5add2c7f5a7875961f8a",
+          "candidate_content": "Cole v. Hobby Town Unlimited, Inc., No. 4:25-cv-04217-SLD-RLH (C.D. Ill.), ECF 27, July 24, 2026, pages 11–13",
+          "reason": "Align allegation_locator with the cited record for AIEL-2026-073.",
+          "qualifications": {
+            "scope": "AIEL-2026-073 allegation_locator only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 27.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ilcd-show-cause"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "40143d689fde9bea3a2b826b7994e0c6555a1bd36cba587078d99d45eb54e4a1",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.27.0.pdf",
+          "reason": "Align allegation_source with the cited record for AIEL-2026-073.",
+          "qualifications": {
+            "scope": "AIEL-2026-073 allegation_source only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 27.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ilcd-show-cause"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "7cccdc29f908a8ed63691985868e1a2fb590aefe8e6d48662f6f2cf23bc7eb03",
+          "candidate_content": "U.S. District Court, Central District of Illinois",
+          "reason": "Attribute the claim to the source-supported speaker independently of the deployer.",
+          "qualifications": {
+            "scope": "AIEL-2026-073 allegation_speaker only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 27.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ilcd-show-cause"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "749b8e6f904db6ae9030346ce27170542b7e8bf33960572ef73917590a724ca1",
+          "candidate_content": "The Central District of Illinois challenged Reyes’s citations in Cole’s January 27, 2026 default-judgment motion. The court could not locate the first authorities in paragraphs 18 and 19 and said the authorities in paragraphs 17, 25 and 26 failed to support the stated propositions.",
+          "reason": "State the court’s specific pre-outcome assertion independently of findings and remedies.",
+          "qualifications": {
+            "scope": "AIEL-2026-073 allegation_summary only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 27, No. 4:25-cv-04217-SLD-RLH, ECF No. 25.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ilcd-show-cause",
+            "ilcd-default-motion"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Align counsel_role with the cited record for AIEL-2026-073.",
+          "qualifications": {
+            "scope": "AIEL-2026-073 counsel_role only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 27, No. 4:25-cv-04217-SLD-RLH, ECF No. 32.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ilcd-show-cause",
+            "ilcd-response"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "15c4d2c41725660ec0c79d1d95318c1b85d1f0717926b42a9e413b0d60d233cb",
+          "candidate_content": "The Central District of Illinois found that Reyes violated Rule 11 by citing nonexistent cases and misrepresenting others in the default-judgment motion.",
+          "reason": "Align determination_summary with the cited record for AIEL-2026-073.",
+          "qualifications": {
+            "scope": "AIEL-2026-073 determination_summary only, as supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ilcd-sanctions-order"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "d177345c3598bdf8c620c616c5f642ee155ad0dd3add27ea0e4efee6191c38c0",
+          "candidate_content": "The court ordered Reyes to pay $1,000 to the clerk and file a compliance status report within 60 days. It also directed him to send a copy of the order to the Illinois Attorney Registration and Disciplinary Commission without specifying a separate deadline. The court declined fees and costs because no timely request was made.",
+          "reason": "Bind the operative relief, its subjects and time conditions to the ruling. Preserve the limits of what the court decided.",
+          "qualifications": {
+            "scope": "AIEL-2026-073 remedy_summary only, supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
             "ilcd-sanctions-order"
@@ -3442,16 +3891,16 @@
         }
       },
       "unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The particular AI system used for the template is unidentified.",
+        "Payment, compliance reporting, delivery to the Illinois disciplinary authority and any subsequent disciplinary outcome were not verified."
       ],
       "review": {
-        "actor": "claude:find-new-cases-sweep-2026-09-22",
+        "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Complete source-consistency review of the new included record AIEL-2026-073 against the retained primary order named in this packet. No human approval is asserted and no Verified freshness is renewed.",
-        "reviewed_at": "2026-09-22T20:47:55.585Z",
-        "packet_sha256": "7310842fbc0c48df0de56958ad1a0f8444f1f63597a3bfd463b9d6fa4db866b5"
+        "scope": "AIEL-2026-073 pilot corrections: ai_system_name, remedy_summary. Reviewed passage locators and source attribution. Unchanged units carry forward from packet 655ffea02b2c30ae54696b75af962717bc3733e8f7ccddd24b77e0810170e516. No human verification renewal.",
+        "reviewed_at": "2026-12-29T04:41:33.365Z",
+        "packet_sha256": "ddf1a8e8e0e4b70b8d273c54dd8350b8e9e568b174dce83a20ba31bdabf566a4"
       }
     },
     "review/AIEL-CAND-031": {
@@ -5789,7 +6238,7 @@
           "issuing_body": "U.S. District Court for the Southern District of Indiana",
           "document_type": "order",
           "version": "Filed September 28, 2026.",
-          "locator": "ECF 134 p. 23, conclusion on sex discrimination, retaliation and separate judgment.",
+          "locator": "ECF 134 pages 6–7 and 23, remaining claim against JDC, abandoned retaliation claim and separate judgment.",
           "excerpt": "Final judgment shall now issue by separate",
           "identity_excerpts": [
             "1:24-cv-01918-JRO-MJD",
@@ -5800,20 +6249,129 @@
             "path": "data/admission/raw/aiel-2026-042/davis-summary-judgment-order.pdf",
             "sha256": "2eef67b1ca8e5a1024a34ae64b34ad8457491ad5cd355711fdccfb33faf8511d"
           }
+        },
+        "davis-66": {
+          "path": "data/admission/raw/aiel-2026-042/davis-66.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.66.0.pdf",
+          "sha256": "f284ae70490bed1e61e0e14d13d15f1bb0147db80dfb362c56d9ff13b4b7a43c",
+          "source_role": "primary record",
+          "document_id": "1:24-cv-01918, ECF 66",
+          "document_title": "Davis, order on defendants’ motion to compel",
+          "issuing_body": "U.S. District Court, Southern District of Indiana",
+          "document_type": "order",
+          "version": "Filed 2025-08-06; RECAP copy retrieved 2026-12-27",
+          "locator": "Page 9, response ECF 63 pages 3–4, Berg reporter mismatch and qualifications on the search.",
+          "excerpt": "that case does not involve tax returns.",
+          "identity_excerpts": [
+            "1:24-cv-01918",
+            "Document 66"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-27T23:36:07Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.66.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-042/davis-66.pdf",
+            "original_sha256": "1837f8d01fe3ef9a4cf906a97ddd39b51e9185368a40253fb2c4420aa253f3e5"
+          }
+        },
+        "davis-71": {
+          "path": "data/admission/raw/aiel-2026-042/davis-71.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.71.0.pdf",
+          "sha256": "fcd77abedf533f71ce7efdbfc2b4320e3f9c78d9ef50d176cbe52e222d48a13d",
+          "source_role": "primary record",
+          "document_id": "1:24-cv-01918, ECF 71",
+          "document_title": "Davis, report and recommendation concerning counsel",
+          "issuing_body": "U.S. District Court, Southern District of Indiana",
+          "document_type": "report and recommendation",
+          "version": "Filed 2025-09-02; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1–3 including note 1, citations, amended notice and hearing. Pages 6–10, independent Rule 11 analysis, recommendation and referral.",
+          "excerpt": "The Undersigned finds that Mr. Sture violated Rule 11",
+          "identity_excerpts": [
+            "1:24-cv-01918",
+            "Document 71"
+          ],
+          "ai_attribution_excerpt": "research product called Fastcase.",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-27T23:36:07Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.71.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-042/davis-71.pdf",
+            "original_sha256": "721e106bdad92bff8882ad974da88addbee534c07b94809eb677b5d2af4c7dd0"
+          }
+        },
+        "davis-86": {
+          "path": "data/admission/raw/aiel-2026-042/davis-86.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.86.0.pdf",
+          "sha256": "dd5bccd99acc7fc3ce9963d89b4f28644d0300f676e57e7a85b11856d4352c7d",
+          "source_role": "primary record",
+          "document_id": "1:24-cv-01918, ECF 86",
+          "document_title": "Davis, objections to the report and recommendation",
+          "issuing_body": "Counsel for Tae Sture, filing in the Southern District of Indiana",
+          "document_type": "objections",
+          "version": "Filed 2025-09-22; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1–2 and 16, state conduct objections and proposed reduction. Page 5 note 1, ECF 63 correction.",
+          "excerpt": "The response brief is at Dkt. 63",
+          "identity_excerpts": [
+            "1:24-cv-01918",
+            "Document 86"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-27T23:36:07Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.86.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-042/davis-86.pdf",
+            "original_sha256": "110cb7e11e5ca837f880c28a05e969a314af0cc1f1aa6ea7577d88078deb49a4"
+          }
+        },
+        "davis-127": {
+          "path": "data/admission/raw/aiel-2026-042/davis-127.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.127.0.pdf",
+          "sha256": "8bcaafcbd2231631fc63b5bde7928ca2e4800aa7ab8cdc9177bbfc40a45fd60c",
+          "source_role": "primary record",
+          "document_id": "1:24-cv-01918, ECF 127",
+          "document_title": "Davis, order on report and recommendation",
+          "issuing_body": "U.S. District Court, Southern District of Indiana",
+          "document_type": "order",
+          "version": "Filed 2026-05-20; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1–4, dates, two citations, tool account and referral. Pages 5–8, state rules, Rule 11 and AI qualifications. Pages 13–14, reduction and payment directions.",
+          "excerpt": "sanctioned $2,000.00 and shall pay that amount to the Clerk of Court within",
+          "identity_excerpts": [
+            "1:24-cv-01918",
+            "Document 127"
+          ],
+          "ai_attribution_excerpt": "The legal citations were hallucinations generated by an\n\n artificial intelligence (“AI”) research tool.",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-27T23:36:07Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.127.0.pdf",
+            "original_path": "data/admission/raw/aiel-2026-042/davis-127.pdf",
+            "original_sha256": "b5786891cbf60bdc8c2fe7a0ed03b063ab121c64ab092bb9af0431538fb644f9"
+          }
         }
       },
       "units": {
         "field:notes_on_resolution": {
           "before_sha256": "264e56fc764229d694a3620c3032c0656f73e33d9cf9059ba6311e554d980a57",
-          "after_sha256": "5695b50d22be8b7e28dc9e457b2c4fbd6fc8b21a8f5aad597a35c598695bad0e",
-          "candidate_content": "$2,000 sanction (reduced from magistrate's $7,500 recommendation); Fastcase named as the AI tool by court finding. A separate September 28, 2026 merits order (ECF 134) granted defendants summary judgment on the sex discrimination claim and recorded that Davis had abandoned her First Amendment retaliation claim against JDC and Kervan. The court directed entry of a separate final judgment.",
-          "reason": "Describe the specific procedural event and its limits.",
+          "after_sha256": "cdf5d9f0b5723ce3b6646eb31daf70682d68b0016adb50da30b94d69078cf1f0",
+          "candidate_content": "On May 20, 2026 the court adopted the Rule 11 analysis and reduced the penalty to $2,000 after Sture requested $2,000 or less. The order covers two citations. The mapped claim concerns only Berg. The judge rejected the recommended state conduct findings and left those questions to the Indiana Disciplinary Commission following the Chief Judge’s referral. A separate September 28, 2026 merits order (ECF 134) granted the defendants’ summary judgment motion. The sex discrimination claim concerned JDC alone. Davis abandoned her First Amendment retaliation claim. The procedural history names Kervan for that claim, while the conclusion names JDC and Kervan. The court directed entry of a separate final judgment.",
+          "reason": "Distinguish the parties, relief and procedural stages addressed by each order.",
           "qualifications": {
-            "scope": "Describe the specific procedural event and its limits.",
-            "exceptions": "The separate judgment, appeal and payment of the earlier sanction were not verified.",
-            "time": "Filed September 28, 2026."
+            "scope": "AIEL-2026-042 notes_on_resolution only, supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71, 1:24-cv-01918, ECF 86, 1:24-cv-01918-JRO-MJD, ECF 134.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
+            "davis-127",
+            "davis-71",
+            "davis-86",
             "davis-summary-judgment-order"
           ]
         },
@@ -5830,19 +6388,312 @@
           "evidence": [
             "davis-summary-judgment-order"
           ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "37644ff7ae931617d7e364441ccf23fec2e2c7855e3c02d5b2e6d902ff2a3023",
+          "after_sha256": "99b3e869dbe6bc0926b1f50d24535e30937269f0efe3aa79e3e5eecece656a06",
+          "candidate_content": "AI research tool per district court. Fastcase use reported by counsel, citation origin unresolved.",
+          "reason": "Identify only the reported tool or qualified account of use without assigning unsupported causation.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 ai_system_name only, as supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127",
+            "davis-71"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "c31cd110a777c0c525dbb9e3bd1febd0e94fbde8f325358d3f3a6a977e6dcf8b",
+          "candidate_content": "Davis, No. 1:24-cv-01918, ECF 66, August 6, 2025, page 9, discussing ECF 63 at pages 3–4",
+          "reason": "Align allegation_locator with the cited record for AIEL-2026-042.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 allegation_locator only, as supported by 1:24-cv-01918, ECF 66, 1:24-cv-01918, ECF 86.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-66",
+            "davis-86"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "f136cf586be28b935775da65cefabed093f2b9dbf1876ad8f70999796a8f50c6",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.66.0.pdf",
+          "reason": "Align allegation_source with the cited record for AIEL-2026-042.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 allegation_source only, as supported by 1:24-cv-01918, ECF 66.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-66"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "5db8fff7a66e962f2a521e04ec81e3e600e5200060e27cd0fd1b9d05a8d129d6",
+          "candidate_content": "Magistrate judge, U.S. District Court for the Southern District of Indiana",
+          "reason": "Attribute the claim to the source-supported speaker independently of the deployer.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 allegation_speaker only, as supported by 1:24-cv-01918, ECF 66.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-66"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "d4628a91b9da305c431bb497cc211261ba38336632d0a7fc5ca7a1174c5d94b4",
+          "candidate_content": "The magistrate judge challenged the Berg citation in the plaintiff’s response to the motion to compel. The Minnesota decision did not exist as cited, and the Texas case of that name did not concern tax returns.",
+          "reason": "State the court’s specific pre-outcome assertion independently of findings and remedies.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 allegation_summary only, as supported by 1:24-cv-01918, ECF 66.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-66"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "5b55b3454d1efe09ce9a4d79278669765b0070a983819bb9de8ea4590db96b93",
+          "after_sha256": "df52b411da0ffe5b1731bb2a65893742b1c7ec8fb18dcd10124bab2f6a6af89f",
+          "candidate_content": "The Berg v. Symons citation as given for tax-return discovery, the Texas case of that name and the duty of reasonable inquiry under Rule 11",
+          "reason": "Identify the authorities or propositions actually at issue.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 canonical_source_conflicted only, as supported by 1:24-cv-01918, ECF 66, 1:24-cv-01918, ECF 127.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-66",
+            "davis-127"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "1cbedb8b455733ebb2b000c7c633653231fe50f72371dda283ee7ad8b3431192",
+          "candidate_content": "plaintiff counsel",
+          "reason": "Align counsel_role with the cited record for AIEL-2026-042.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 counsel_role only, as supported by 1:24-cv-01918, ECF 127.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "72dd979d16b82f6fabdb192240158bc0cb6a621bde83ea79df9007f10269ea42",
+          "after_sha256": "1b994757532b5091448645d7af087f0b56748de26c79866af4d3e29b567c02f9",
+          "candidate_content": "Tae Sture",
+          "reason": "Distinguish the documented actors, their participation and the scope of their tool use.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 deployer only, as supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127",
+            "davis-71"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "2cad62e30afc1b48e0e5d53bb7db5ee11667180aabd230ac937d34b91daf931b",
+          "candidate_content": "The district court found the Berg citation nonexistent as given and confirmed the Texas decision did not concern tax returns.",
+          "reason": "Align determination_summary with the cited record for AIEL-2026-042.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 determination_summary only, as supported by 1:24-cv-01918, ECF 127.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "351cf8ae04400884dead0dc02c5740fb779ee4ce7105b49e4c23c69dcf985f67",
+          "candidate_content": "2025-07-31",
+          "reason": "Use the challenged filing event and preserve supported date precision.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 error_date only, as supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 86.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127",
+            "davis-86"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "a9245d3b64b06f76a8b195a0563e0ffa89de6dc20163671a47f196003b526412",
+          "after_sha256": "1bc9059dc439713769f68c6e6f2094a6047d8f75358f7f6f4dcc53ce3fe596ea",
+          "candidate_content": "Tae Sture filed a July 31, 2025 response to a motion to compel containing two nonexistent citations. Sture reported that his paralegal named Fastcase and denied using generative AI to help draft the brief. The district court characterized the citations as AI hallucinations. Its Rule 11 analysis did not depend on how they originated.",
+          "reason": "Distinguish the challenged conduct, attributed explanations and adjudicative findings.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 error_description only, as supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71, 1:24-cv-01918, ECF 86.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127",
+            "davis-71",
+            "davis-86"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "3c4a99f22b2d2d8811b8e4974d4e3461d35726b44b81ebfebdbe6ec8c5f81abf",
+          "after_sha256": "2b0419fc48211810b3ea43365e3a049811335a0d90113291974ca2f1c0fdcc89",
+          "candidate_content": "S.D. Indiana sanctions counsel $2,000 for failing to check two nonexistent citations",
+          "reason": "Narrow the title to the supported defect and level of AI attribution.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 error_title only, as supported by 1:24-cv-01918, ECF 127.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127"
+          ]
+        },
+        "field:error_type": {
+          "before_sha256": "0052a5cede7604b8aaf1af91eed32d8c8dda9ae7b5a60cda138b404de9a7d649",
+          "after_sha256": "d9dc66e89f8ea54a7231abc9296abfe274d7ab498f8a574c4d95497f6d7454a4",
+          "candidate_content": "nonexistent legal citations",
+          "reason": "Align error_type with the cited record for AIEL-2026-042.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 error_type only, as supported by 1:24-cv-01918, ECF 127.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "63f1e58dbcc6ec9b3f34d12d85629bef4d8f1f68c854b67d0ae9517e6d6d3cc8",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-042-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-indiana"
+                ],
+                "determination_ids": [
+                  "aiel-2026-042-determination"
+                ],
+                "procedural_stage": "trial",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-042-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-indiana"
+                ],
+                "issued_date": "2026-05-20",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-042-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Limit the proceeding and determination to the specified court, issue and procedural stage.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 legal_graph only, as supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 66.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127",
+            "davis-66"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "29c04b0ae6a23f5df8885731e98d270998223f1e993a58d126eee0949e67f146",
+          "after_sha256": "fd62eaef1e6fa2e9c0132a201984e2e80195e7d4a2826d712fc898d0f2502631",
+          "candidate_content": "Sture signed and filed the brief without adequately checking its citations. His account of research by a paralegal does not identify which tool generated either error.",
+          "reason": "Limit the verification gap to the checks supported by the cited accounts.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 mitigation_gap only, as supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127",
+            "davis-71"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "564bc72820c84dbfbe92628d2ece7d8ba01c2423fb116d660dd8df756b8328bd",
+          "after_sha256": "8edd9bf7fd98de5af61e32e5e4ec1a868cc3ddccb928c5bf73ad13fbb98a2ed5",
+          "candidate_content": "For the two citations together, the district judge reduced the recommended $7,500 sanction to $2,000, payable personally by Sture to the clerk within 30 days of service of the order.",
+          "reason": "Clarify that the court imposed a single sanction for both citations, not for Berg alone.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 reliance_or_harm only, supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127",
+            "davis-71"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "665c652e636a14e7672b6b136070a66bd8b4ad7c7650d5ff0c26dd73d44b5b60",
+          "after_sha256": "e7be870f9b72d10e22219a814cbff0b54e84feb1bd045a87ea6d9f425dd3e90b",
+          "candidate_content": "citation-verification; rule-11; court-finding; tool-attribution-uncertain; legal-services",
+          "reason": "Align retrieval tags with the supported conduct, remedy and attribution.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 tags only, as supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127",
+            "davis-71"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "9cdcba5f7eb654b7b8f7cc6312ddcd923c9b9ab8120cff5391ae2bd7ee38971d",
+          "candidate_content": "For both citations together, including Berg, the district judge reduced the recommended $7,500 sanction to a single $2,000 Rule 11 penalty. Sture must pay the clerk personally within 30 days of service of the order. The judge declined to adopt the state conduct findings.",
+          "reason": "Bind the operative relief, its subjects and time conditions to the ruling. Preserve the limits of what the court decided.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 remedy_summary only, supported by 1:24-cv-01918, ECF 127.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127"
+          ]
         }
       },
-      "record_sha256": "5a9aecc5ba25f0afc1e5f873a65a27ea399e5945e649e006415be90b14c7ebce",
+      "record_sha256": "3ed39cb1f94cd1b5c7dbb9d57a07b469890a5b75649b41fefa2b43d5a571ea82",
       "unresolved": [
-        "The separate judgment, appeal and payment of the earlier sanction were not verified."
+        "The separate judgment, appeal and payment of the earlier sanction were not verified.",
+        "The origin of the two citations and any personal operation of Fastcase by Sture remain unverified. The magistrate judge’s search for the quoted language was not exhaustive.",
+        "The full text of amended notice ECF 67 and the outcome of the separate state disciplinary process were not verified.",
+        "May 20, 2026 dates the ruling. The underlying action’s filing date is not established by this evidence."
       ],
       "review": {
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "The newly retained record supports only the specific changes in this receipt.",
-        "reviewed_at": "2026-11-22T02:31:10.001Z",
-        "packet_sha256": "015ee0a33e0b600cb05724b4d3b287e73a6058493d431f55c787b4b48ad051d2"
+        "scope": "AIEL-2026-042 pilot corrections: reliance_or_harm, remedy_summary, notes_on_resolution. Reviewed passage locators and source attribution. Unchanged units carry forward from packet c10e64ab333ad8d992cef96216a3b2fbaafc7ab6caaf5b5a8ed9784007c1fcdc. No human verification renewal.",
+        "reviewed_at": "2026-12-29T04:41:33.365Z",
+        "packet_sha256": "7c3ba74528fba39c3cadcb8ae1fa4048142465a138455e328d862c82bb3ed0ad"
       }
     },
     "included/AIEL-2026-049": {
@@ -5911,6 +6762,423 @@
         "scope": "The newly retained record supports only the specific changes in this receipt.",
         "reviewed_at": "2026-11-22T02:31:10.002Z",
         "packet_sha256": "d9d60d06ffd71665e43ea42edf880a924d683c7889b7b3ec1c6135af29bd9787"
+      }
+    },
+    "included/AIEL-2024-003": {
+      "baseline_sha256": "33960d3c320a071ca83e99a2192b4bc224f7e9c6b5af23ce6209144b4f8d5249",
+      "record_sha256": "20f3949936f7a7ebe47022f2a4211e618070a24c0bf721ce1403c8a7c2a869be",
+      "evidence": {
+        "park-170": {
+          "path": "data/admission/raw/aiel-2024-003/park-170.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.58482/gov.uscourts.ca2.58482.170.0.pdf",
+          "sha256": "c49100f1cdf7960468e5755f386fe3d707406341d25cf2303d1e5f7eaefd258d",
+          "source_role": "primary record",
+          "document_id": "22-2057, ECF 170",
+          "document_title": "Park v. Kim, order accepting late reply",
+          "issuing_body": "U.S. Court of Appeals for the Second Circuit",
+          "document_type": "order",
+          "version": "Filed 2023-11-14; RECAP copy retrieved 2026-12-27",
+          "locator": "Page 1, motion for reconsideration and acceptance of the late reply.",
+          "excerpt": "IT IS HEREBY ORDERED that the motion is GRANTED.",
+          "identity_excerpts": [
+            "22-2057",
+            "Document 170"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-27T23:36:06Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.58482/gov.uscourts.ca2.58482.170.0.pdf",
+            "original_path": "data/admission/raw/aiel-2024-003/park-170.pdf",
+            "original_sha256": "a8b60b71946bbb94a989334818312cb08318bf11be585953d56499a61fc73305"
+          }
+        },
+        "park-171": {
+          "path": "data/admission/raw/aiel-2024-003/park-171.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.58482/gov.uscourts.ca2.58482.171.0.pdf",
+          "sha256": "899f964a3218b95caa202df04f9b6c3ee14e4b749f9f43ca2756cf3aaeb1bdfd",
+          "source_role": "primary record",
+          "document_id": "22-2057, ECF 171",
+          "document_title": "Park v. Kim, order to supply a decision",
+          "issuing_body": "U.S. Court of Appeals for the Second Circuit",
+          "document_type": "order",
+          "version": "Filed 2023-11-20; RECAP copy retrieved 2026-12-27",
+          "locator": "Page 1, reporter and case name mismatch in the reply at page 6.",
+          "excerpt": "does not correspond to the case name.",
+          "identity_excerpts": [
+            "22-2057",
+            "Document 171"
+          ],
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-27T23:36:06Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.58482/gov.uscourts.ca2.58482.171.0.pdf",
+            "original_path": "data/admission/raw/aiel-2024-003/park-171.pdf",
+            "original_sha256": "c4cef0e22c504e1ac029237673f1a6e627f184c2b5d82272488fe1ceabb8acbd"
+          }
+        },
+        "park-172": {
+          "path": "data/admission/raw/aiel-2024-003/park-172.txt",
+          "official_url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.58482/gov.uscourts.ca2.58482.172.0.pdf",
+          "sha256": "feb33f7a4a3e09a7cfa8d4f41ce74280977c3ace0f1fc81d9984be96e93144f3",
+          "source_role": "primary record",
+          "document_id": "22-2057, ECF 172",
+          "document_title": "Park v. Kim, response to November 20 order",
+          "issuing_body": "Jae Lee, counsel for appellant, filing in the Second Circuit",
+          "document_type": "response",
+          "version": "Filed 2023-11-29; RECAP copy retrieved 2026-12-27",
+          "locator": "Pages 1–2, paragraphs 1 and 4–5, inability to supply the decision, reported suggestion and denial of bad faith.",
+          "excerpt": "I am unable to furnish a copy of the decision",
+          "identity_excerpts": [
+            "22-2057",
+            "MINHYE PARK"
+          ],
+          "ai_attribution_excerpt": "above was suggested by ChatGPT",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-27T23:36:06Z",
+            "content_type": "application/pdf",
+            "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.58482/gov.uscourts.ca2.58482.172.0.pdf",
+            "original_path": "data/admission/raw/aiel-2024-003/park-172.pdf",
+            "original_sha256": "51178623c28eb9be1fa6f9a2ab87b6d5865fef5fadcec5caf0189208e9bb69ec"
+          }
+        },
+        "park-178": {
+          "path": "data/admission/raw/aiel-2024-003/park-178.txt",
+          "official_url": "https://govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf",
+          "sha256": "9c9bc3138332d8d957bbfd36bc9fe1177945847b775f8bea745307b3e256ab84",
+          "source_role": "primary record",
+          "document_id": "22-2057, ECF 178-1",
+          "document_title": "Park v. Kim, opinion affirming dismissal and referring counsel",
+          "issuing_body": "U.S. Court of Appeals for the Second Circuit",
+          "document_type": "opinion and order",
+          "version": "Filed 2024-01-30; GovInfo copy retrieved 2026-12-27",
+          "locator": "Pages 1–2 and 7–8 including note 2, reply date, case identity, verification and ChatGPT account. Pages 11–12, investigation referral and client notice.",
+          "excerpt": "the Court’s Grievance Panel pursuant to Local Rule 46.2 for further investigation",
+          "identity_excerpts": [
+            "22-2057",
+            "Document 178-1"
+          ],
+          "ai_attribution_excerpt": "ChatGPT, to identify precedent that might support her arguments",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-27T23:36:08Z",
+            "content_type": "application/pdf",
+            "final_url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf",
+            "original_path": "data/admission/raw/aiel-2024-003/park-178.pdf",
+            "original_sha256": "c7dacbeb0233640e2a2ad750d8ce44828bf1124f8c0eec5084a072fc0587cf37"
+          }
+        }
+      },
+      "units": {
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "994ca76e970e76dd6f753099d71d7327bf7bca2aa235c692dc1dd56bc95f10b7",
+          "candidate_content": "Park v. Kim, No. 22-2057, ECF 171, November 20, 2023, page 1",
+          "reason": "Align allegation_locator with the cited record for AIEL-2024-003.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 allegation_locator only, as supported by 22-2057, ECF 171.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-171"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "dbe49b33f112d9297c43b03d8327114a2a2dd746562604a680bba32301661caa",
+          "candidate_content": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.58482/gov.uscourts.ca2.58482.171.0.pdf",
+          "reason": "Align allegation_source with the cited record for AIEL-2024-003.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 allegation_source only, as supported by 22-2057, ECF 171.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-171"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "9b7058bbdc2705ad729624429ed1478a54c5ff1e6aef8947c6445506f758541e",
+          "candidate_content": "U.S. Court of Appeals for the Second Circuit",
+          "reason": "Attribute the claim to the source-supported speaker independently of the deployer.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 allegation_speaker only, as supported by 22-2057, ECF 171.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-171"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "06132c9e02cfe6fca17ab3a154b00b632abac2f645cd996c4c3ea8fbfa0801e3",
+          "candidate_content": "The Second Circuit said the reporter citation for Matter of Bourguignon on page six of Park’s reply did not match the case name.",
+          "reason": "State the court’s specific pre-outcome assertion independently of findings and remedies.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 allegation_summary only, as supported by 22-2057, ECF 171.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-171"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "26c566aec309f9e489f1cb84b85145f42594d9491c7271e598795f990a1ca947",
+          "after_sha256": "df70e182c3c23eef07100a3f98883cd9daf217d1eefb6d976c1f6dad814388ae",
+          "candidate_content": "The New York appellate decision cited as Matter of Bourguignon, 114 A.D.3d 947 (3d Dep’t 2014)",
+          "reason": "Identify the authorities or propositions actually at issue.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 canonical_source_conflicted only, as supported by 22-2057, ECF 171, 22-2057, ECF 178-1.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-171",
+            "park-178"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "6cd8eea3512d4aae389b2374288a298712be239cfccaced6744a1a34f860c167",
+          "candidate_content": "appellant counsel",
+          "reason": "Align counsel_role with the cited record for AIEL-2024-003.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 counsel_role only, as supported by 22-2057, ECF 178-1, 22-2057, ECF 172.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178",
+            "park-172"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "2c15eccb4f47be313c0b5d8b0d37f1d20e3e998ebfeaf00150fd3c51d0985962",
+          "after_sha256": "6de5f662cd32dbaf5d63c13683313345318f39ceed4b67c2f3233e0cb56c42af",
+          "candidate_content": "Jae S. Lee",
+          "reason": "Distinguish the documented actors, their participation and the scope of their tool use.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 deployer only, as supported by 22-2057, ECF 178-1, 22-2057, ECF 172.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178",
+            "park-172"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "51059810ff1b1254e13c196407e61d60c5f0131ea632f0d1777d7203fff9a754",
+          "candidate_content": "The Second Circuit found that the decision cited as Matter of Bourguignon in Park’s reply did not exist.",
+          "reason": "Align determination_summary with the cited record for AIEL-2024-003.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 determination_summary only, as supported by 22-2057, ECF 178-1.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "5489a6aa75135efdf2fbb1ffda9893693e622129238b729bb91ffc91e9618576",
+          "after_sha256": "d4a94869f56bd4fe345e3bc1f2d1d644cc5e740bfbf2c7ca0523a70bc155d1f9",
+          "candidate_content": "2023-09-09",
+          "reason": "Use the challenged filing event and preserve supported date precision.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 error_date only, as supported by 22-2057, ECF 178-1, 22-2057, ECF 170.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178",
+            "park-170"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "2531165292bd10314c3fdfaae9097866b3634cb3698ebada7cb04fdc65412247",
+          "after_sha256": "123a1aeef392d08741469480070ed76e9d700e30cab9fb4c7e22a74625bb48cc",
+          "candidate_content": "In the reply filed September 9, 2023 and accepted November 14, Jae S. Lee cited Matter of Bourguignon. The Second Circuit identified a mismatch between the case name and reporter citation. Lee said ChatGPT suggested the case and she could not provide a copy. The court concluded that the decision did not exist.",
+          "reason": "Distinguish the challenged conduct, attributed explanations and adjudicative findings.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 error_description only, as supported by 22-2057, ECF 170, 22-2057, ECF 171, 22-2057, ECF 172, 22-2057, ECF 178-1.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-170",
+            "park-171",
+            "park-172",
+            "park-178"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "aa0f881b04fbdbf9930f7c8297c23b5396c5674ea2bcde2120e9a6cd0f5491b9",
+          "after_sha256": "32b0b47dd65bd8f98799a5bdfeafc678376afe6df2214bdf59eda74b8ca45224",
+          "candidate_content": "Second Circuit refers counsel over a nonexistent case Lee said ChatGPT suggested",
+          "reason": "Attribute the ChatGPT suggestion to Lee’s account.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 error_title only, supported by 22-2057, ECF 178-1, 22-2057, ECF 172.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178",
+            "park-172"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "ef5e053cf9ef8f6d7c82e3f4e64dac079f2e5c7d71099ba710a75a4e46aa36f9",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2024-003-proceeding",
+                "heard_by": [
+                  "u-s-court-of-appeals-for-the-second-circuit"
+                ],
+                "determination_ids": [
+                  "aiel-2024-003-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2024-003-determination",
+                "issued_by": [
+                  "u-s-court-of-appeals-for-the-second-circuit"
+                ],
+                "issued_date": "2024-01-30",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2024-003-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Limit the proceeding and determination to the specified court, issue and procedural stage.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 legal_graph only, as supported by 22-2057, ECF 178-1, 22-2057, ECF 171.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178",
+            "park-171"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "0562b38db1356175ef62d0e72ba9d0b34a610659fc53241128a1475fdba92881",
+          "after_sha256": "6075f96932412a28c3886fc8c2da50720ef0fc51806c180388ef3c0c0e7cf446",
+          "candidate_content": "The court concluded that Lee did not read or confirm the cited decision before relying on it. Lee denied bad faith.",
+          "reason": "Limit the verification gap to the checks supported by the cited accounts.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 mitigation_gap only, as supported by 22-2057, ECF 178-1, 22-2057, ECF 172.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178",
+            "park-172"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "0e8fdf153601b8b2672f16ab5ed5849071fbe8432df8ed56ce24fee0a7daa6ae",
+          "after_sha256": "cfadb85820794927e847f73c34cd9ff6e89c1d173f29b1802f67d135550fc757",
+          "candidate_content": "On January 30, 2024 the Second Circuit found the cited authority nonexistent and referred counsel for investigation. The confirmed finding concerns the citation only. The court separately affirmed dismissal of the underlying action. The referral establishes no disciplinary outcome.",
+          "reason": "Separate the ruling, any other proceedings and unresolved qualifications.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 notes_on_resolution only, as supported by 22-2057, ECF 178-1.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178"
+          ]
+        },
+        "field:public_matter_type": {
+          "before_sha256": "701ebf4b9149584eda0e982a863070d12ff5091744b8a452044b78a82aa1ee1d",
+          "after_sha256": "f1b1fa569857f2675864d654db62129dd371001cbec2b8c08e08d19b6d22378d",
+          "candidate_content": "appeal and grievance referral",
+          "reason": "Align public_matter_type with the cited record for AIEL-2024-003.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 public_matter_type only, as supported by 22-2057, ECF 178-1.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "a89eb95c40e9f071cdc236773fba16954bbf9d0923e0e26966bf9b7933201645",
+          "after_sha256": "c6666b4bbcfc2d80b8f47aa3f7977a35865616ae2e0005c42e808c315f5e716c",
+          "candidate_content": "The Second Circuit referred Lee to its Grievance Panel for investigation and directed her to give Park a copy of the ruling within 21 days, translated into Korean if necessary for comprehension, and certify delivery on the docket.",
+          "reason": "Describe the relief, attribution and compliance terms supported by the operative record.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 reliance_or_harm only, as supported by 22-2057, ECF 178-1.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "5b7d5eea6622dccfecab31a3657b9538a277786ea09e83be98a384291f99f4e2",
+          "after_sha256": "e30162d8e6d2002498ca8c2720f752b106375dc921547a0c4168efffbb9b29ef",
+          "candidate_content": "case-identification; legal-hallucination; grievance-referral; citation-verification",
+          "reason": "Align retrieval tags with the supported conduct, remedy and attribution.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 tags only, as supported by 22-2057, ECF 178-1, 22-2057, ECF 172.",
+            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178",
+            "park-172"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "77ee7aa47327ee077676a87677f26791874813734826f6de2bd974f1a6511d30",
+          "candidate_content": "The Second Circuit referred Lee to its Grievance Panel for investigation and consideration of a further referral to the Committee on Admissions and Grievances. Lee must give Park a copy of the ruling within 21 days, translating it into Korean if necessary for Park to understand it, and certify delivery on the docket. The referral establishes no disciplinary outcome.",
+          "reason": "Bind the operative relief, its subjects and time conditions to the ruling. Preserve the limits of what the court decided.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 remedy_summary only, supported by 22-2057, ECF 178-1.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178"
+          ]
+        }
+      },
+      "unresolved": [
+        "The opinion does not establish a disciplinary outcome or compliance with client notice. The referral and underlying merits disposition are separate from the citation finding.",
+        "Lee reported using ChatGPT for case identification. The extent of any other drafting assistance remains unknown.",
+        "January 30, 2024 dates the opinion. The filing date of the appeal is not established by this evidence."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2024-003 pilot corrections: error_title, remedy_summary. Reviewed passage locators and source attribution. Unchanged units carry forward from packet fa1fc9765f2543a90983e033a497bda73a425c8a7b0649df70126137e4a05ea9. No human verification renewal.",
+        "reviewed_at": "2026-12-29T04:41:33.365Z",
+        "packet_sha256": "0733e71dc6ffea3bc624e3315c7bd795f07686bbd0079d1b0fc8dcb0740c9ac3"
       }
     }
   }

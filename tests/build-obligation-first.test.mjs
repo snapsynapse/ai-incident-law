@@ -289,7 +289,7 @@ test("curated dates retain precedence and partial provenance and issuance dates 
     const proceedingSource = target.legal_graph.proceedings[0];
     const determinationSource = target.legal_graph.determinations[0];
     target.filing_date = "2024-02-19";
-    for (const date of [undefined, "2025", "2025-04", "2025-04-17"]) {
+    for (const date of [undefined, null, "2025", "2025-04", "2025-04-17"]) {
       proceedingSource.filed_date = date;
       determinationSource.issued_date = date;
       target.last_verified_date = date;
@@ -301,8 +301,8 @@ test("curated dates retain precedence and partial provenance and issuance dates 
       const proceeding = proceedings.find(record => record.id === proceedingSource.id);
       const determination = determinations.find(record => record.id === determinationSource.id);
       const exactDate = date?.length === 10 ? date : undefined;
-      assert.equal(proceeding.filing_date_source, date || target.filing_date);
-      assert.equal(proceeding.filed_date, date ? exactDate : target.filing_date);
+      assert.equal(proceeding.filing_date_source, date === undefined ? target.filing_date : date ?? undefined);
+      assert.equal(proceeding.filed_date, date === undefined ? target.filing_date : exactDate);
       assert.equal(determination.issued_date, exactDate);
       assert.equal(proceeding.verified, exactDate);
       assert.equal(determination.verified, exactDate);
@@ -313,4 +313,82 @@ test("curated dates retain precedence and partial provenance and issuance dates 
       }
     }
   } finally { await rm(fixture, { recursive: true, force: true }); }
+});
+
+test("reviewed citation claims preserve the speaker, ruling scope and existing links", async () => {
+  const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
+  const expected = {
+    "AIEL-2024-003": ["2023-09-09", "2024-01-30", /Second Circuit/, /Bourguignon/],
+    "AIEL-2026-042": ["2025-07-31", "2026-05-20", /Magistrate judge/i, /Berg/],
+    "AIEL-2026-072": ["2026-02-03", "2026-09-09", /District of Utah/, /BYU/],
+    "AIEL-2026-073": ["2026-01-27", "2026-09-02", /Central District of Illinois/, /Reyes/]
+  };
+  const terms = {
+    "AIEL-2024-003": [/investigation/, /21 days/, /Korean/, /certify delivery/],
+    "AIEL-2026-042": [/both citations/, /\$2,000/, /30 days of service/],
+    "AIEL-2026-072": [/Pehrson to pay \$2,000 and Clark \$1,000/, /proof of payment within 30 days/, /Pehrson alone.*six months/],
+    "AIEL-2026-073": [/\$1,000/, /status report within 60 days/, /without specifying a separate deadline/]
+  };
+  for (const [key, [event, issued, speaker, subject]] of Object.entries(expected)) {
+    const native = data.datasets.included.records.find(r => r.error_id === key);
+    const read = async (kind, suffix = kind) => JSON.parse(await readFile(
+      path.join(ROOT, kind, `${key.toLowerCase()}-${suffix}.json`), "utf8"));
+    const [claim, ruling, proceeding, party] = await Promise.all([
+      read("allegation"), read("determination"), read("proceeding"), read("party", "deployer")
+    ]);
+    assert.equal(native.error_date, event);
+    assert.match(claim.asserted_by, speaker);
+    assert.match(claim.summary, subject);
+    assert.equal(claim.text, native.allegation_summary);
+    assert.equal(claim.text, claim.summary);
+    assert.notEqual(claim.text, native.error_description);
+    assert.equal(claim.mitigation_gap, undefined);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(ruling.notes, undefined);
+    for (const term of terms[key]) assert.match(ruling.remedy.notes, term);
+    assert.doesNotMatch(ruling.remedy.notes, /summary judgment|motion to vacate|injunctive relief/i);
+    assert.equal(ruling.remedy.notes, native.remedy_summary);
+    assert.notEqual(ruling.remedy.notes, native.notes_on_resolution);
+    assert.equal(claim.allegation_source, native.allegation_source);
+    assert.equal(claim.allegation_locator, native.allegation_locator);
+    assert.notEqual(claim.allegation_source, claim.source);
+    assert.equal(claim.verified, native.last_verified_date);
+    assert.equal(claim.asserted_by_party, undefined);
+    assert.deepEqual(claim.related_to_party, [party["@id"]]);
+    assert.deepEqual(party.roles, ["counsel"]);
+    assert.equal(party.party_kind, native.counsel_role === "joint counsel" ? "unknown" : "person");
+    assert.deepEqual(proceeding.parties, [party["@id"]]);
+    assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
+    assert.deepEqual(proceeding.hasDetermination, [ruling["@id"]]);
+    assert.deepEqual(proceeding.heardBy, ruling.issuedBy);
+    assert.equal(proceeding.filed_date, undefined);
+    assert.equal(proceeding.filing_date_source, undefined);
+    assert.deepEqual(ruling.decides, [claim["@id"]]);
+    assert.equal(ruling.issued_date, issued);
+    assert.equal(ruling.projection_basis, "curated-legal-graph");
+    assert.equal(ruling.summary, native.determination_summary);
+    assert.equal(ruling.disposition, "confirmed");
+  }
+});
+
+test("BYU keeps individual acts distinct and Cole separates citation locations from errors", async () => {
+  const cases = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8")).datasets.included.records;
+  const byu = cases.find(row => row.error_id === "AIEL-2026-072");
+  assert.equal(byu.counsel_role, "joint counsel");
+  assert.match(byu.error_description, /Pehrson’s signature/);
+  assert.match(byu.mitigation_gap, /Clark reported no review before filing/);
+  assert.doesNotMatch(byu.deployer, /signing attorney/);
+  assert.match(byu.reliance_or_harm, /Pehrson to pay \$2,000 and Clark \$1,000/);
+  const cole = cases.find(row => row.error_id === "AIEL-2026-073");
+  assert.match(cole.error_description, /five paragraph locations.*four citation errors/);
+  assert.match(cole.determination_summary, /Reyes violated Rule 11/);
+  assert.doesNotMatch(cole.determination_summary, /injunctive|declaratory/);
+  for (const record of [byu, cole]) {
+    const authority = record.legal_graph.proceedings[0].heard_by[0];
+    for (const id of [authority, ...["allegation", "determination", "proceeding", "deployer"]
+      .map(kind => record.error_id.toLowerCase() + "-" + kind)]) {
+      const copy = JSON.parse(await readFile(path.join(ROOT, "api/v1/of/records", id + ".json"), "utf8"));
+      assert.doesNotMatch(copy.source_review_unresolved.join(" "), /no incident date/i);
+    }
+  }
 });

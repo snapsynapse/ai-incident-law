@@ -1,15 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "deployer": 71
+      "counsel": 4,
+      "deployer": 67
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 14,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 60,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 286
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 4,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 16,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 58,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 282
   },
   "exact_edges": [
     [
@@ -3381,6 +3383,16 @@
         "populated": 71,
         "present": 71
       },
+      "allegation_locator": {
+        "missing": 67,
+        "populated": 4,
+        "present": 4
+      },
+      "allegation_source": {
+        "missing": 67,
+        "populated": 4,
+        "present": 4
+      },
       "asserted_by": {
         "missing": 0,
         "populated": 71,
@@ -3422,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 0,
-        "populated": 71,
-        "present": 71
+        "missing": 4,
+        "populated": 67,
+        "present": 67
       },
       "projection_basis": {
         "missing": 0,
@@ -3442,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 0,
-        "populated": 71,
-        "present": 71
+        "missing": 4,
+        "populated": 67,
+        "present": 67
       },
       "source": {
         "missing": 0,
@@ -3462,9 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 47,
-        "populated": 24,
-        "present": 24
+        "missing": 46,
+        "populated": 25,
+        "present": 25
+      },
+      "summary": {
+        "missing": 67,
+        "populated": 4,
+        "present": 4
       },
       "text": {
         "missing": 0,
@@ -3554,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 42,
-        "populated": 20,
-        "present": 20
+        "missing": 41,
+        "populated": 21,
+        "present": 21
       },
       "territorial_scope": {
         "missing": 3,
@@ -3631,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 56,
-        "populated": 12,
-        "present": 12
+        "missing": 54,
+        "populated": 14,
+        "present": 14
       },
       "issuedBy": {
         "missing": 0,
@@ -3651,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 0,
-        "populated": 68,
-        "present": 68
+        "missing": 4,
+        "populated": 64,
+        "present": 64
       },
       "projection_basis": {
         "missing": 0,
@@ -3681,9 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 47,
-        "populated": 21,
-        "present": 21
+        "missing": 46,
+        "populated": 22,
+        "present": 22
+      },
+      "summary": {
+        "missing": 64,
+        "populated": 4,
+        "present": 4
       },
       "verified": {
         "missing": 5,
@@ -3733,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 53,
+        "explicit_unknown": 51,
         "missing": 0,
-        "populated": 18,
+        "populated": 20,
         "present": 71
       },
       "projection_basis": {
@@ -3764,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 47,
-        "populated": 24,
-        "present": 24
+        "missing": 46,
+        "populated": 25,
+        "present": 25
       },
       "verified": {
         "missing": 5,
@@ -3816,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 8,
-        "populated": 65,
-        "present": 65
+        "missing": 12,
+        "populated": 61,
+        "present": 61
       },
       "filing_date_source": {
-        "missing": 2,
-        "populated": 71,
-        "present": 71
+        "missing": 6,
+        "populated": 67,
+        "present": 67
       },
       "filing_status": {
         "missing": 0,
@@ -3877,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 59,
-        "populated": 14,
-        "present": 14
+        "missing": 57,
+        "populated": 16,
+        "present": 16
       },
       "projection_basis": {
         "missing": 0,
@@ -3902,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 48,
-        "populated": 25,
-        "present": 25
+        "missing": 47,
+        "populated": 26,
+        "present": 26
       },
       "territorial_scope": {
         "missing": 3,
@@ -4097,7 +4119,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2024-003-determination.json": {
       "remedy": {
-        "notes": "Matter referred to grievance panel; opinion emphasizes duty to verify AI-generated legal citations.",
+        "notes": "The Second Circuit referred Lee to its Grievance Panel for investigation and consideration of a further referral to the Committee on Admissions and Grievances. Lee must give Park a copy of the ruling within 21 days, translating it into Korean if necessary for Park to understand it, and certify delivery on the docket. The referral establishes no disciplinary outcome.",
         "status": "ordered"
       }
     },
@@ -4277,7 +4299,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-042-determination.json": {
       "remedy": {
-        "notes": "$2,000 sanction (reduced from magistrate's $7,500 recommendation); Fastcase named as the AI tool by court finding. A separate September 28, 2026 merits order (ECF 134) granted defendants summary judgment on the sex discrimination claim and recorded that Davis had abandoned her First Amendment retaliation claim against JDC and Kervan. The court directed entry of a separate final judgment.",
+        "notes": "For both citations together, including Berg, the district judge reduced the recommended $7,500 sanction to a single $2,000 Rule 11 penalty. Sture must pay the clerk personally within 30 days of service of the order. The judge declined to adopt the state conduct findings.",
         "status": "sanctioned"
       }
     },
@@ -4457,13 +4479,13 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-072-determination.json": {
       "remedy": {
-        "notes": "Memorandum decision and order of Judge Ted Stewart, 9 September 2026, following a show-cause order of 30 July 2026 and a hearing on 2 September 2026. The penalties are several and unequal, $2,000 and $1,000 against two named attorneys rather than a single $3,000 obligation, and the CLE requirement binds only the drafting attorney; the signing attorney told the court he had already enrolled in a course himself. This is the corpus’s first record naming four distinct AI tools in one matter, and the only one to date in which a citation-checking product appears alongside general-purpose models without the order distinguishing their roles.",
+        "notes": "The court ordered Pehrson to pay $2,000 and Clark $1,000 to the court and to file proof of payment within 30 days of the September 9 order. Pehrson alone must complete two CLE courses on ethical AI use and submit proof of each within six months of that order.",
         "status": "sanctioned"
       }
     },
     "https://aiincidentlaw.org/determination/aiel-2026-073-determination.json": {
       "remedy": {
-        "notes": "Order of Chief Judge Sara Darrow, 2 September 2026, the post-judgment sanctions phase following the 24 July 2026 default-judgment order that first identified the citations. The template mechanism is what distinguishes this record: the fabrications were embedded in reusable drafting material rather than produced for one brief. The order cross-references two other matters involving the same attorney, Hippe v. Retention Brands, No. 2:25-cv-00596 (E.D. Wis.) and Pittman v. Hazel & Olive, No. 1:25-cv-07791 (N.D. Ill.), neither of which is in this corpus. The docket’s CourtListener title reflects the stale original caption naming a terminated co-defendant.",
+        "notes": "The court ordered Reyes to pay $1,000 to the clerk and file a compliance status report within 60 days. It also directed him to send a copy of the order to the Illinois Attorney Registration and Disciplinary Commission without specifying a separate deadline. The court declined fees and costs because no timely request was made.",
         "status": "sanctioned"
       }
     }
@@ -4529,13 +4551,18 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2024-003-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Second Circuit case law and cited legal authority",
+      "canonical_source_conflicted": "The New York appellate decision cited as Matter of Bourguignon, 114 A.D.3d 947 (3d Dep’t 2014)",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf",
-      "source_locator": "Park v. Kim, No. 22-2057"
+      "source_locator": "Park v. Kim, No. 22-2057",
+      "source_review_unresolved": [
+        "The opinion does not establish a disciplinary outcome or compliance with client notice. The referral and underlying merits disposition are separate from the citation finding.",
+        "Lee reported using ChatGPT for case identification. The extent of any other drafting assistance remains unknown.",
+        "January 30, 2024 dates the opinion. The filing date of the appeal is not established by this evidence."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2024-008-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -4894,13 +4921,16 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-042-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Genuine federal employment and civil-rights caselaw; Fed. R. Civ. P. 11",
+      "canonical_source_conflicted": "The Berg v. Symons citation as given for tax-return discovery, the Texas case of that name and the duty of reasonable inquiry under Rule 11",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.127.0.pdf",
       "source_locator": "Davis v. Marion County Superior Court Juvenile Detention Center, No. 1:24-cv-01918-JRO-MJD (S.D. Ind.)",
       "source_review_unresolved": [
-        "The separate judgment, appeal and payment of the earlier sanction were not verified."
+        "The separate judgment, appeal and payment of the earlier sanction were not verified.",
+        "The origin of the two citations and any personal operation of Fastcase by Sture remain unverified. The magistrate judge’s search for the quoted language was not exhaustive.",
+        "The full text of amended notice ECF 67 and the outcome of the separate state disciplinary process were not verified.",
+        "May 20, 2026 dates the ruling. The underlying action’s filing date is not established by this evidence."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-043-allegation.json": {
@@ -5194,27 +5224,27 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-072-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "The holdings of cited authority, including Oxford Health Plans, which counsel cited for a proposition about evident partiality under 9 U.S.C. section 10(a)(2) that the case does not address",
+      "canonical_source_conflicted": "The court said Oxford Health Plans did not support the opposition’s assertion that vacatur requires egregious misconduct. It separately noted that Oxford concerned excess of arbitral powers and did not address evident partiality. The court also identified a nonexistent Scandinavian Reinsurance case as cited in the discussion of alleged bias.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.385.0.pdf",
       "source_locator": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 385",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "Pehrson did not assign individual citation errors to particular tools. Clark’s use of AI is not established.",
+        "Payment, course completion and any later disciplinary action were not verified."
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-073-allegation.json": {
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Seventh Circuit and district case law on remedies under the Americans with Disabilities Act, against citations the court could not locate",
+      "canonical_source_conflicted": "The court could not locate two cited authorities and identified other citations that did not support the stated propositions about injunctive relief, damages and the cost of accessibility fixes.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.33.0.pdf",
       "source_locator": "Cole v. Hobby Town Unlimited, Inc., No. 4:25-cv-04217-SLD-RLH (C.D. Ill.), ECF No. 33",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The particular AI system used for the template is unidentified.",
+        "Payment, compliance reporting, delivery to the Illinois disciplinary authority and any subsequent disciplinary outcome were not verified."
       ]
     },
     "https://aiincidentlaw.org/authority/appellate-court-of-illinois-first-district.json": {
@@ -5485,12 +5515,17 @@
       "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086"
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-second-circuit.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf",
-      "source_locator": "Park v. Kim, No. 22-2057"
+      "source_locator": "Park v. Kim, No. 22-2057",
+      "source_review_unresolved": [
+        "The opinion does not establish a disciplinary outcome or compliance with client notice. The referral and underlying merits disposition are separate from the citation finding.",
+        "Lee reported using ChatGPT for case identification. The extent of any other drafting assistance remains unknown.",
+        "January 30, 2024 dates the opinion. The filing date of the appeal is not established by this evidence."
+      ]
     },
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-seventh-circuit.json": {
       "admission_status": "legacy-unreviewed",
@@ -5532,8 +5567,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.33.0.pdf",
       "source_locator": "Cole v. Hobby Town Unlimited, Inc., No. 4:25-cv-04217-SLD-RLH (C.D. Ill.), ECF No. 33",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The particular AI system used for the template is unidentified.",
+        "Payment, compliance reporting, delivery to the Illinois disciplinary authority and any subsequent disciplinary outcome were not verified."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-arizona.json": {
@@ -5623,8 +5658,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.385.0.pdf",
       "source_locator": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 385",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "Pehrson did not assign individual citation errors to particular tools. Clark’s use of AI is not established.",
+        "Payment, course completion and any later disciplinary action were not verified."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-district-of-wyoming.json": {
@@ -5768,7 +5803,10 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.127.0.pdf",
       "source_locator": "Davis v. Marion County Superior Court Juvenile Detention Center, No. 1:24-cv-01918-JRO-MJD (S.D. Ind.)",
       "source_review_unresolved": [
-        "The separate judgment, appeal and payment of the earlier sanction were not verified."
+        "The separate judgment, appeal and payment of the earlier sanction were not verified.",
+        "The origin of the two citations and any personal operation of Fastcase by Sture remain unverified. The magistrate judge’s search for the quoted language was not exhaustive.",
+        "The full text of amended notice ECF 67 and the outcome of the separate state disciplinary process were not verified.",
+        "May 20, 2026 dates the ruling. The underlying action’s filing date is not established by this evidence."
       ]
     },
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-mississippi.json": {
@@ -5917,12 +5955,17 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2024-003-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf",
-      "source_locator": "Park v. Kim, No. 22-2057"
+      "source_locator": "Park v. Kim, No. 22-2057",
+      "source_review_unresolved": [
+        "The opinion does not establish a disciplinary outcome or compliance with client notice. The referral and underlying merits disposition are separate from the citation finding.",
+        "Lee reported using ChatGPT for case identification. The extent of any other drafting assistance remains unknown.",
+        "January 30, 2024 dates the opinion. The filing date of the appeal is not established by this evidence."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2024-008-determination.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6227,11 +6270,14 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.127.0.pdf",
       "source_locator": "Davis v. Marion County Superior Court Juvenile Detention Center, No. 1:24-cv-01918-JRO-MJD (S.D. Ind.)",
       "source_review_unresolved": [
-        "The separate judgment, appeal and payment of the earlier sanction were not verified."
+        "The separate judgment, appeal and payment of the earlier sanction were not verified.",
+        "The origin of the two citations and any personal operation of Fastcase by Sture remain unverified. The magistrate judge’s search for the quoted language was not exhaustive.",
+        "The full text of amended notice ECF 67 and the outcome of the separate state disciplinary process were not verified.",
+        "May 20, 2026 dates the ruling. The underlying action’s filing date is not established by this evidence."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-043-determination.json": {
@@ -6501,8 +6547,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.385.0.pdf",
       "source_locator": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 385",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "Pehrson did not assign individual citation errors to particular tools. Clark’s use of AI is not established.",
+        "Payment, course completion and any later disciplinary action were not verified."
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-073-determination.json": {
@@ -6513,8 +6559,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.33.0.pdf",
       "source_locator": "Cole v. Hobby Town Unlimited, Inc., No. 4:25-cv-04217-SLD-RLH (C.D. Ill.), ECF No. 33",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The particular AI system used for the template is unidentified.",
+        "Payment, compliance reporting, delivery to the Illinois disciplinary authority and any subsequent disciplinary outcome were not verified."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2017-012-deployer.json": {
@@ -6571,12 +6617,17 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2024-003-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf",
-      "source_locator": "Park v. Kim, No. 22-2057"
+      "source_locator": "Park v. Kim, No. 22-2057",
+      "source_review_unresolved": [
+        "The opinion does not establish a disciplinary outcome or compliance with client notice. The referral and underlying merits disposition are separate from the citation finding.",
+        "Lee reported using ChatGPT for case identification. The extent of any other drafting assistance remains unknown.",
+        "January 30, 2024 dates the opinion. The filing date of the appeal is not established by this evidence."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2024-008-deployer.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -6903,7 +6954,10 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.127.0.pdf",
       "source_locator": "Davis v. Marion County Superior Court Juvenile Detention Center, No. 1:24-cv-01918-JRO-MJD (S.D. Ind.)",
       "source_review_unresolved": [
-        "The separate judgment, appeal and payment of the earlier sanction were not verified."
+        "The separate judgment, appeal and payment of the earlier sanction were not verified.",
+        "The origin of the two citations and any personal operation of Fastcase by Sture remain unverified. The magistrate judge’s search for the quoted language was not exhaustive.",
+        "The full text of amended notice ECF 67 and the outcome of the separate state disciplinary process were not verified.",
+        "May 20, 2026 dates the ruling. The underlying action’s filing date is not established by this evidence."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-043-deployer.json": {
@@ -7173,8 +7227,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.385.0.pdf",
       "source_locator": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 385",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "Pehrson did not assign individual citation errors to particular tools. Clark’s use of AI is not established.",
+        "Payment, course completion and any later disciplinary action were not verified."
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-073-deployer.json": {
@@ -7185,8 +7239,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.33.0.pdf",
       "source_locator": "Cole v. Hobby Town Unlimited, Inc., No. 4:25-cv-04217-SLD-RLH (C.D. Ill.), ECF No. 33",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The particular AI system used for the template is unidentified.",
+        "Payment, compliance reporting, delivery to the Illinois disciplinary authority and any subsequent disciplinary outcome were not verified."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2017-012-proceeding.json": {
@@ -7251,12 +7305,17 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2024-003-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf",
-      "source_locator": "Park v. Kim, No. 22-2057"
+      "source_locator": "Park v. Kim, No. 22-2057",
+      "source_review_unresolved": [
+        "The opinion does not establish a disciplinary outcome or compliance with client notice. The referral and underlying merits disposition are separate from the citation finding.",
+        "Lee reported using ChatGPT for case identification. The extent of any other drafting assistance remains unknown.",
+        "January 30, 2024 dates the opinion. The filing date of the appeal is not established by this evidence."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2024-008-proceeding.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -7596,11 +7655,14 @@
       "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.127.0.pdf",
       "source_locator": "Davis v. Marion County Superior Court Juvenile Detention Center, No. 1:24-cv-01918-JRO-MJD (S.D. Ind.)",
       "source_review_unresolved": [
-        "The separate judgment, appeal and payment of the earlier sanction were not verified."
+        "The separate judgment, appeal and payment of the earlier sanction were not verified.",
+        "The origin of the two citations and any personal operation of Fastcase by Sture remain unverified. The magistrate judge’s search for the quoted language was not exhaustive.",
+        "The full text of amended notice ECF 67 and the outcome of the separate state disciplinary process were not verified.",
+        "May 20, 2026 dates the ruling. The underlying action’s filing date is not established by this evidence."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-043-proceeding.json": {
@@ -7870,8 +7932,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.385.0.pdf",
       "source_locator": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 385",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "Pehrson did not assign individual citation errors to particular tools. Clark’s use of AI is not established.",
+        "Payment, course completion and any later disciplinary action were not verified."
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-073-proceeding.json": {
@@ -7882,8 +7944,8 @@
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.33.0.pdf",
       "source_locator": "Cole v. Hobby Town Unlimited, Inc., No. 4:25-cv-04217-SLD-RLH (C.D. Ill.), ECF No. 33",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The particular AI system used for the template is unidentified.",
+        "Payment, compliance reporting, delivery to the Illinois disciplinary authority and any subsequent disciplinary outcome were not verified."
       ]
     }
   },

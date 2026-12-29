@@ -127,3 +127,18 @@ test("legal_graph is limited to admitted included records", async () => {
     record.legal_graph = { authorities: [] };
   }, /legal_graph must be an object on an included record/);
 });
+
+test("an attributed summary cannot omit its speaker or passage", async () => {
+  await expectValidationFailure(data => {
+    const record = data.datasets.included.records[0];
+    record.allegation_summary = "The court identified a mismatch.";
+    delete record.allegation_speaker;
+  }, /requires a nonempty allegation_speaker/);
+});
+
+test("a curated ruling cannot fall back to whole-matter notes for its remedy", async () => {
+  await expectValidationFailure(data => {
+    const record = data.datasets.included.records.find(row => row.determination_summary);
+    delete record.remedy_summary;
+  }, /requires a nonempty remedy_summary/);
+});

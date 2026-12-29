@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2026-072-deployer.json",
   "id": "aiel-2026-072-deployer",
-  "name": "Chad Pehrson (drafting attorney) and Robert S. Clark (signing attorney), counsel for Brigham Young University",
-  "party_kind": "organization",
+  "name": "Chad Pehrson (drafted and reported AI use) and Robert S. Clark (co-counsel, no prefiling review), counsel for Brigham Young University",
+  "party_kind": "unknown",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.385.0.pdf",
   "source_locator": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 385",
@@ -34,7 +34,7 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-    "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+    "Pehrson did not assign individual citation errors to particular tools. Clark’s use of AI is not established.",
+    "Payment, course completion and any later disciplinary action were not verified."
   ]
 }

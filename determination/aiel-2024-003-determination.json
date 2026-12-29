@@ -38,18 +38,24 @@
     "https://aiincidentlaw.org/allegation/aiel-2024-003-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The Second Circuit found that the decision cited as Matter of Bourguignon in Park’s reply did not exist.",
+  "issued_date": "2024-01-30",
   "remedy": {
     "status": "ordered",
-    "notes": "Matter referred to grievance panel; opinion emphasizes duty to verify AI-generated legal citations."
+    "notes": "The Second Circuit referred Lee to its Grievance Panel for investigation and consideration of a further referral to the Committee on Admissions and Grievances. Lee must give Park a copy of the ruling within 21 days, translating it into Korean if necessary for Park to understand it, and certify delivery on the docket. The referral establishes no disciplinary outcome."
   },
-  "notes": "Matter referred to grievance panel; opinion emphasizes duty to verify AI-generated legal citations.",
   "source": "https://govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf",
   "source_locator": "Park v. Kim, No. 22-2057",
   "evidence_type": "primary record",
   "verified": "2026-09-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The opinion does not establish a disciplinary outcome or compliance with client notice. The referral and underlying merits disposition are separate from the citation finding.",
+    "Lee reported using ChatGPT for case identification. The extent of any other drafting assistance remains unknown.",
+    "January 30, 2024 dates the opinion. The filing date of the appeal is not established by this evidence."
+  ],
   "ai_incident_law_record_id": "AIEL-2024-003",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

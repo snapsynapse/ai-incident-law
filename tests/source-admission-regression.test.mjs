@@ -56,13 +56,21 @@ test("future Verified dates fail native validation", async () => {
   }
 });
 
+async function unreviewedRecord(fixture, data) {
+  const receipts = JSON.parse(await readFile(path.join(fixture, "data/admission/receipts.json"), "utf8"));
+  const target = data.datasets.included.records.find(record =>
+    !Object.hasOwn(receipts.records, "included/" + record.error_id));
+  assert.ok(target, "Negative control requires a legacy record without a receipt");
+  return target;
+}
+
 test("build:of rejects a pending receipt before writing projections", async () => {
   const fixture = await mkdtemp(path.join(tmpdir(), "aiel-source-admission-build-"));
   try {
     await cp(path.join(ROOT, "scripts"), path.join(fixture, "scripts"), { recursive: true });
     await cp(path.join(ROOT, "data"), path.join(fixture, "data"), { recursive: true });
     const data = JSON.parse(await readFile(path.join(fixture, "data", "data.json"), "utf8"));
-    const targetKey = "included/AIEL-2024-003";
+    const targetKey = "included/" + (await unreviewedRecord(fixture, data)).error_id;
     const snapshot = datasetSnapshot(data)[targetKey];
     const receipt = {
       baseline_sha256: snapshot.sha256,
@@ -114,7 +122,7 @@ test("npm pack fails before creating an archive when native data is unadmitted",
 
     const dataPath = path.join(fixture, "data", "data.json");
     const data = JSON.parse(await readFile(dataPath, "utf8"));
-    data.datasets.included.records.find(record => record.error_id === "AIEL-2024-003").notes_on_resolution += " Unreviewed mutation.";
+    (await unreviewedRecord(fixture, data)).notes_on_resolution += " Unreviewed mutation.";
     await writeFile(dataPath, `${JSON.stringify(data, null, 2)}\n`, "utf8");
     const packDir = path.join(fixture, "pack");
     await mkdir(packDir);

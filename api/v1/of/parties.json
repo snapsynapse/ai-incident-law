@@ -105,10 +105,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2024-003-deployer.json",
       "id": "aiel-2024-003-deployer",
-      "name": "Counsel for appellant in Second Circuit appeal",
-      "party_kind": "unknown",
+      "name": "Jae S. Lee",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ca2-22-02057/pdf/USCOURTS-ca2-22-02057-0.pdf",
       "source_locator": "Park v. Kim, No. 22-2057",
@@ -116,7 +116,12 @@
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opinion does not establish a disciplinary outcome or compliance with client notice. The referral and underlying merits disposition are separate from the citation finding.",
+        "Lee reported using ChatGPT for case identification. The extent of any other drafting assistance remains unknown.",
+        "January 30, 2024 dates the opinion. The filing date of the appeal is not established by this evidence."
+      ]
     },
     {
       "@context": [
@@ -1527,10 +1532,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-042-deployer.json",
       "id": "aiel-2026-042-deployer",
-      "name": "Tae Sture (plaintiff's counsel)",
-      "party_kind": "unknown",
+      "name": "Tae Sture",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.insd.217901/gov.uscourts.insd.217901.127.0.pdf",
       "source_locator": "Davis v. Marion County Superior Court Juvenile Detention Center, No. 1:24-cv-01918-JRO-MJD (S.D. Ind.)",
@@ -1540,7 +1545,10 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The separate judgment, appeal and payment of the earlier sanction were not verified."
+        "The separate judgment, appeal and payment of the earlier sanction were not verified.",
+        "The origin of the two citations and any personal operation of Fastcase by Sture remain unverified. The magistrate judge’s search for the quoted language was not exhaustive.",
+        "The full text of amended notice ECF 67 and the outcome of the separate state disciplinary process were not verified.",
+        "May 20, 2026 dates the ruling. The underlying action’s filing date is not established by this evidence."
       ]
     },
     {
@@ -2664,10 +2672,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-072-deployer.json",
       "id": "aiel-2026-072-deployer",
-      "name": "Chad Pehrson (drafting attorney) and Robert S. Clark (signing attorney), counsel for Brigham Young University",
-      "party_kind": "organization",
+      "name": "Chad Pehrson (drafted and reported AI use) and Robert S. Clark (co-counsel, no prefiling review), counsel for Brigham Young University",
+      "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.utd.86552/gov.uscourts.utd.86552.385.0.pdf",
       "source_locator": "Beus Gilbert PLLC v. Brigham Young University, No. 2:12-cv-00970-TS (D. Utah), Dkt. 385",
@@ -2676,8 +2684,8 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "Pehrson did not assign individual citation errors to particular tools. Clark’s use of AI is not established.",
+        "Payment, course completion and any later disciplinary action were not verified."
       ]
     },
     {
@@ -2705,9 +2713,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-073-deployer.json",
       "id": "aiel-2026-073-deployer",
       "name": "David Baldemar Reyes, counsel for plaintiff Morgan Cole",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilcd.98203/gov.uscourts.ilcd.98203.33.0.pdf",
       "source_locator": "Cole v. Hobby Town Unlimited, Inc., No. 4:25-cv-04217-SLD-RLH (C.D. Ill.), ECF No. 33",
@@ -2716,8 +2724,8 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The particular AI system used for the template is unidentified.",
+        "Payment, compliance reporting, delivery to the Illinois disciplinary authority and any subsequent disciplinary outcome were not verified."
       ]
     }
   ]
