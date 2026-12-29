@@ -135,3 +135,10 @@ test("an attributed summary cannot omit its speaker or passage", async () => {
     delete record.allegation_speaker;
   }, /requires a nonempty allegation_speaker/);
 });
+
+test("a curated ruling cannot fall back to whole-matter notes for its remedy", async () => {
+  await expectValidationFailure(data => {
+    const record = data.datasets.included.records.find(row => row.determination_summary);
+    delete record.remedy_summary;
+  }, /requires a nonempty remedy_summary/);
+});

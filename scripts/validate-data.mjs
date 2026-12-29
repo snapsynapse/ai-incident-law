@@ -40,10 +40,14 @@ function validateClaim(record, datasetKey, id) {
       !["appellant counsel", "plaintiff counsel", "joint counsel"].includes(record.counsel_role))) {
     addIssue(`${id} needs named counsel and a supported counsel_role`);
   }
-  if (Object.hasOwn(record, "determination_summary") &&
-      (typeof record.determination_summary !== "string" || !record.determination_summary.trim() ||
-       record.legal_graph?.determinations?.length !== 1)) {
-    addIssue(`${id} requires a nonempty determination_summary for exactly one curated ruling`);
+  const rulingFields = ["determination_summary", "remedy_summary"];
+  if (rulingFields.some(field => Object.hasOwn(record, field))) {
+    for (const field of rulingFields) {
+      if (typeof record[field] !== "string" || !record[field].trim() ||
+          record.legal_graph?.determinations?.length !== 1) {
+        addIssue(`${id} requires a nonempty ${field} for exactly one curated ruling`);
+      }
+    }
   }
 }
 

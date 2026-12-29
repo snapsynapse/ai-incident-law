@@ -2586,7 +2586,7 @@
     },
     "included/AIEL-2026-072": {
       "baseline_sha256": null,
-      "record_sha256": "d97f975120cf653fa5febf8b15946a82f80707d6e4436ee1b2ff7c30d2bb78f3",
+      "record_sha256": "9bce4ff4d95efffdb259425b90e7ac82376e965d5b11708597b609cca804520b",
       "evidence": {
         "utah-sanctions-order": {
           "path": "data/admission/raw/aiel-2026-072/sanctions-order.txt",
@@ -2626,7 +2626,7 @@
           "issuing_body": "Counsel for Brigham Young University",
           "document_type": "memorandum",
           "version": "Filed 2026-02-03; RECAP copy retrieved 2026-12-27",
-          "locator": "Pages 1, 10 and 12, filing stamp, cited cases and signature",
+          "locator": "Pages 1–2, 10–12, filing stamp, vacatur argument citing Oxford Health Plans, separate bias arguments and signature.",
           "excerpt": "Respectfully submitted, this 3rd day of February 2026.",
           "identity_excerpts": [
             "2:12-cv-00970-TS",
@@ -2783,12 +2783,12 @@
         },
         "field:canonical_source_conflicted": {
           "before_sha256": null,
-          "after_sha256": "9ccc5957872efeff9dcbffced169481da3d76e1cd6c9e212d65844f46b0e64bd",
-          "candidate_content": "The court said the opposition relied on Oxford Health Plans for an issue of evident partiality it did not address and attributed another decision’s citation to a nonexistent Scandinavian Reinsurance case as cited.",
-          "reason": "Identify the authorities or propositions actually at issue.",
+          "after_sha256": "501d3ca98caf09707cab88c85f04eec455633fd4b4c03c5b677a39bea2926446",
+          "candidate_content": "The court said Oxford Health Plans did not support the opposition’s assertion that vacatur requires egregious misconduct. It separately noted that Oxford concerned excess of arbitral powers and did not address evident partiality. The court also identified a nonexistent Scandinavian Reinsurance case as cited in the discussion of alleged bias.",
+          "reason": "Separate the proposition for which the opposition cited Oxford in Dkt. 375 from the court’s discussion of evident partiality.",
           "qualifications": {
-            "scope": "AIEL-2026-072 canonical_source_conflicted only, as supported by No. 2:12-cv-00970-TS, ECF No. 380, No. 2:12-cv-00970-TS, ECF No. 375.",
-            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "scope": "AIEL-2026-072 canonical_source_conflicted only, supported by No. 2:12-cv-00970-TS, ECF No. 380, No. 2:12-cv-00970-TS, ECF No. 375.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
             "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
@@ -3043,12 +3043,12 @@
         },
         "field:notes_on_resolution": {
           "before_sha256": null,
-          "after_sha256": "fece775b83f0c4651a68b499eeb0c12d39c3267653baf7c015af9982af101017",
-          "candidate_content": "The July 30 notice raised possible striking of Dkt. 375 and possible sanctions against counsel and their firms. After the September 2 hearing, the September 9 order imposed separate penalties on the two attorneys. Clark reported voluntary CLE enrollment. The September 14 merits order separately denied the Robertson Trust’s motion to vacate and confirmed the arbitration award.",
-          "reason": "Separate the ruling, any other proceedings and unresolved qualifications.",
+          "after_sha256": "828b5111bccdbc0e471a8b39863f86bed6706939d0905724e10231cb9a84040a",
+          "candidate_content": "On July 30, the court ordered defendant BYU, Pehrson and Clark to explain why the opposition (Dkt. 375) should not be struck and the motion to vacate (Dkt. 372) treated as unopposed. The notice separately raised possible sanctions against the attorneys and their firms. After the September 2 hearing, the September 9 order imposed separate penalties on the two attorneys. Clark reported voluntary CLE enrollment. The September 14 merits order separately denied the Robertson Trust’s motion to vacate and confirmed the arbitration award.",
+          "reason": "Distinguish the parties, relief and procedural stages addressed by each order.",
           "qualifications": {
-            "scope": "AIEL-2026-072 notes_on_resolution only, as supported by No. 2:12-cv-00970-TS, ECF No. 380, No. 2:12-cv-00970-TS, Dkt. 385, No. 2:12-cv-00970-TS, ECF No. 386.",
-            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "scope": "AIEL-2026-072 notes_on_resolution only, supported by No. 2:12-cv-00970-TS, ECF No. 380, No. 2:12-cv-00970-TS, Dkt. 385, No. 2:12-cv-00970-TS, ECF No. 386.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
             "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
@@ -3240,6 +3240,20 @@
           "evidence": [
             "utah-sanctions-order"
           ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "556f8d3e3aafca3d628091b0d8a0273c021ea831d1b0926e112b0b124b877800",
+          "candidate_content": "The court ordered Pehrson to pay $2,000 and Clark $1,000 to the court and to file proof of payment within 30 days of the September 9 order. Pehrson alone must complete two CLE courses on ethical AI use and submit proof of each within six months of that order.",
+          "reason": "Bind the operative relief, its subjects and time conditions to the ruling. Preserve the limits of what the court decided.",
+          "qualifications": {
+            "scope": "AIEL-2026-072 remedy_summary only, supported by No. 2:12-cv-00970-TS, Dkt. 385.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "utah-sanctions-order"
+          ]
         }
       },
       "unresolved": [
@@ -3250,14 +3264,14 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "AI Incident Law source-consistency review limited to AIEL-2026-072 fields: ai_system_name, allegation_locator, allegation_source, allegation_speaker, allegation_summary, canonical_source_conflicted, counsel_role, deployer, determination_summary, error_date, error_description, error_title, legal_graph, mitigation_gap, notes_on_resolution, reliance_or_harm. Unchanged unit reviews carry forward from packet 9f2392d7b2588bf918c2b3d5fa0d66b49adac735c23cacdf1ae8d125c891fcef. No human approval or verification renewal.",
-        "reviewed_at": "2026-12-27T23:43:34.854Z",
-        "packet_sha256": "fef950535a7b8f43f0b934bed6740222767924e7b25783deeb66ec15612f2767"
+        "scope": "AIEL-2026-072 pilot corrections: canonical_source_conflicted, notes_on_resolution, remedy_summary. Reviewed passage locators and source attribution. Unchanged units carry forward from packet fef950535a7b8f43f0b934bed6740222767924e7b25783deeb66ec15612f2767. No human verification renewal.",
+        "reviewed_at": "2026-12-29T04:41:33.365Z",
+        "packet_sha256": "3747cf66a118b8232605c57c6e66a8246453cd4e96fba67a3446fdacb7e1c7b6"
       }
     },
     "included/AIEL-2026-073": {
       "baseline_sha256": null,
-      "record_sha256": "2f455b7a4f2edb86e093b5350b727da3d61ca5f751815d31ad5adc93b8610cc0",
+      "record_sha256": "ae1c373970bcffb1592cb084236c1969f2ba60278c4a6e2761c5d10a865f9a14",
       "evidence": {
         "ilcd-sanctions-order": {
           "path": "data/admission/raw/aiel-2026-073/sanctions-order.txt",
@@ -3269,7 +3283,7 @@
           "issuing_body": "U.S. District Court, Central District of Illinois",
           "document_type": "order",
           "version": "Filed 2026-09-02; RECAP copy retrieved 2026-09-22",
-          "locator": "Pages 1-4 (caption, prior order, counsel's response) and the conclusion imposing the fine and referral",
+          "locator": "Pages 1–4 (prior order, response and Rule 11), 6–10 (four citation errors, prior conduct in Pittman and other litigation, timing and penalty rationale), 11 (payment, notification, compliance report and denial of fees and costs).",
           "excerpt": "Accordingly, Attorney David Baldemar Reyes is ORDERED to pay a fine of $1,000 to the",
           "identity_excerpts": [
             "MORGAN COLE",
@@ -3387,15 +3401,16 @@
         },
         "field:ai_system_name": {
           "before_sha256": null,
-          "after_sha256": "9dadca3c289dac715d2d9af4644b23bed5d5d92cb681f93600912a86cdf3b7ae",
-          "candidate_content": "Unnamed generative AI (admitted by counsel)",
-          "reason": "Records this source-supported unit of AIEL-2026-073 from the retained order without certifying omitted facts.",
+          "after_sha256": "80e0d5754b2a7951ae1baf0c9e9691799ab8bc21045abe3e55bbaada5a427d86",
+          "candidate_content": "Unidentified AI used to prepare a template (reported by Reyes)",
+          "reason": "Reyes described AI assistance in preparing a template without identifying a particular model.",
           "qualifications": {
-            "scope": "Only the named changed unit of AIEL-2026-073 was checked against the retained order in this packet.",
-            "exceptions": "No unchanged legacy field, related docket entry, subsequent procedural phase, professional-discipline outcome, legal entailment, exhaustive discovery or authenticated human approval is certified.",
-            "time": "The order's own date is recorded on the determination; the source was retrieved 2026-09-22. No Verified freshness is renewed."
+            "scope": "AIEL-2026-073 ai_system_name only, supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 32, No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
+            "ilcd-response",
             "ilcd-sanctions-order"
           ]
         },
@@ -3859,6 +3874,20 @@
           "evidence": [
             "ilcd-sanctions-order"
           ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "d177345c3598bdf8c620c616c5f642ee155ad0dd3add27ea0e4efee6191c38c0",
+          "candidate_content": "The court ordered Reyes to pay $1,000 to the clerk and file a compliance status report within 60 days. It also directed him to send a copy of the order to the Illinois Attorney Registration and Disciplinary Commission without specifying a separate deadline. The court declined fees and costs because no timely request was made.",
+          "reason": "Bind the operative relief, its subjects and time conditions to the ruling. Preserve the limits of what the court decided.",
+          "qualifications": {
+            "scope": "AIEL-2026-073 remedy_summary only, supported by No. 4:25-cv-04217-SLD-RLH, ECF No. 33.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ilcd-sanctions-order"
+          ]
         }
       },
       "unresolved": [
@@ -3869,9 +3898,9 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "AI Incident Law source-consistency review limited to AIEL-2026-073 fields: allegation_locator, allegation_source, allegation_speaker, allegation_summary, canonical_source_conflicted, counsel_role, deployer, determination_summary, error_date, error_description, error_title, error_type, legal_graph, mitigation_gap, notes_on_resolution, reliance_or_harm, tags. Unchanged unit reviews carry forward from packet 7310842fbc0c48df0de56958ad1a0f8444f1f63597a3bfd463b9d6fa4db866b5. No human approval or verification renewal.",
-        "reviewed_at": "2026-12-27T23:43:34.855Z",
-        "packet_sha256": "655ffea02b2c30ae54696b75af962717bc3733e8f7ccddd24b77e0810170e516"
+        "scope": "AIEL-2026-073 pilot corrections: ai_system_name, remedy_summary. Reviewed passage locators and source attribution. Unchanged units carry forward from packet 655ffea02b2c30ae54696b75af962717bc3733e8f7ccddd24b77e0810170e516. No human verification renewal.",
+        "reviewed_at": "2026-12-29T04:41:33.365Z",
+        "packet_sha256": "ddf1a8e8e0e4b70b8d273c54dd8350b8e9e568b174dce83a20ba31bdabf566a4"
       }
     },
     "review/AIEL-CAND-031": {
@@ -6209,7 +6238,7 @@
           "issuing_body": "U.S. District Court for the Southern District of Indiana",
           "document_type": "order",
           "version": "Filed September 28, 2026.",
-          "locator": "ECF 134 p. 23, conclusion on sex discrimination, retaliation and separate judgment.",
+          "locator": "ECF 134 pages 6–7 and 23, remaining claim against JDC, abandoned retaliation claim and separate judgment.",
           "excerpt": "Final judgment shall now issue by separate",
           "identity_excerpts": [
             "1:24-cv-01918-JRO-MJD",
@@ -6316,7 +6345,7 @@
             "1:24-cv-01918",
             "Document 127"
           ],
-          "ai_attribution_excerpt": "known that his firm’s legal research tool, Fastcase, might generate a hallucinated",
+          "ai_attribution_excerpt": "The legal citations were hallucinations generated by an\n\n artificial intelligence (“AI”) research tool.",
           "acquisition": "primary_retrieval",
           "retrieval": {
             "http_status": 200,
@@ -6331,12 +6360,12 @@
       "units": {
         "field:notes_on_resolution": {
           "before_sha256": "264e56fc764229d694a3620c3032c0656f73e33d9cf9059ba6311e554d980a57",
-          "after_sha256": "fc3979fb9f8e5dd778d3d22a584880eccba73e18e6821a19f215f7fd19825c52",
-          "candidate_content": "On May 20, 2026 the court adopted the Rule 11 analysis and reduced the penalty to $2,000 after Sture requested $2,000 or less. The order covers two citations. The mapped claim concerns only Berg. The judge rejected the recommended state conduct findings and left those questions to the Indiana Disciplinary Commission following the Chief Judge’s referral. A separate September 28, 2026 merits order (ECF 134) granted defendants summary judgment on the sex discrimination claim and recorded that Davis had abandoned her First Amendment retaliation claim against JDC and Kervan. The court directed entry of a separate final judgment.",
-          "reason": "Separate the ruling, any other proceedings and unresolved qualifications.",
+          "after_sha256": "cdf5d9f0b5723ce3b6646eb31daf70682d68b0016adb50da30b94d69078cf1f0",
+          "candidate_content": "On May 20, 2026 the court adopted the Rule 11 analysis and reduced the penalty to $2,000 after Sture requested $2,000 or less. The order covers two citations. The mapped claim concerns only Berg. The judge rejected the recommended state conduct findings and left those questions to the Indiana Disciplinary Commission following the Chief Judge’s referral. A separate September 28, 2026 merits order (ECF 134) granted the defendants’ summary judgment motion. The sex discrimination claim concerned JDC alone. Davis abandoned her First Amendment retaliation claim. The procedural history names Kervan for that claim, while the conclusion names JDC and Kervan. The court directed entry of a separate final judgment.",
+          "reason": "Distinguish the parties, relief and procedural stages addressed by each order.",
           "qualifications": {
-            "scope": "AIEL-2026-042 notes_on_resolution only, as supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71, 1:24-cv-01918, ECF 86, 1:24-cv-01918-JRO-MJD, ECF 134.",
-            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "scope": "AIEL-2026-042 notes_on_resolution only, supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71, 1:24-cv-01918, ECF 86, 1:24-cv-01918-JRO-MJD, ECF 134.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
             "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
@@ -6608,12 +6637,12 @@
         },
         "field:reliance_or_harm": {
           "before_sha256": "564bc72820c84dbfbe92628d2ece7d8ba01c2423fb116d660dd8df756b8328bd",
-          "after_sha256": "1318f54bd0b76f661f5148f44f22e309980d2e191e64c9a2b96c0ef8ecaecfd9",
-          "candidate_content": "The district judge reduced the recommended $7,500 sanction to $2,000, payable personally by Sture to the clerk within 30 days of service of the order.",
-          "reason": "Describe the relief, attribution and compliance terms supported by the operative record.",
+          "after_sha256": "8edd9bf7fd98de5af61e32e5e4ec1a868cc3ddccb928c5bf73ad13fbb98a2ed5",
+          "candidate_content": "For the two citations together, the district judge reduced the recommended $7,500 sanction to $2,000, payable personally by Sture to the clerk within 30 days of service of the order.",
+          "reason": "Clarify that the court imposed a single sanction for both citations, not for Berg alone.",
           "qualifications": {
-            "scope": "AIEL-2026-042 reliance_or_harm only, as supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71.",
-            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "scope": "AIEL-2026-042 reliance_or_harm only, supported by 1:24-cv-01918, ECF 127, 1:24-cv-01918, ECF 71.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
             "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
@@ -6635,9 +6664,23 @@
             "davis-127",
             "davis-71"
           ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "9cdcba5f7eb654b7b8f7cc6312ddcd923c9b9ab8120cff5391ae2bd7ee38971d",
+          "candidate_content": "For both citations together, including Berg, the district judge reduced the recommended $7,500 sanction to a single $2,000 Rule 11 penalty. Sture must pay the clerk personally within 30 days of service of the order. The judge declined to adopt the state conduct findings.",
+          "reason": "Bind the operative relief, its subjects and time conditions to the ruling. Preserve the limits of what the court decided.",
+          "qualifications": {
+            "scope": "AIEL-2026-042 remedy_summary only, supported by 1:24-cv-01918, ECF 127.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "davis-127"
+          ]
         }
       },
-      "record_sha256": "7452331a1ff494344660d85e5fadc5e0388c1ad26b406d77687c7b8ab9b968a1",
+      "record_sha256": "3ed39cb1f94cd1b5c7dbb9d57a07b469890a5b75649b41fefa2b43d5a571ea82",
       "unresolved": [
         "The separate judgment, appeal and payment of the earlier sanction were not verified.",
         "The origin of the two citations and any personal operation of Fastcase by Sture remain unverified. The magistrate judge’s search for the quoted language was not exhaustive.",
@@ -6648,9 +6691,9 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "AI Incident Law source-consistency review limited to AIEL-2026-042 fields: ai_system_name, allegation_locator, allegation_source, allegation_speaker, allegation_summary, canonical_source_conflicted, counsel_role, deployer, determination_summary, error_date, error_description, error_title, error_type, legal_graph, mitigation_gap, notes_on_resolution, reliance_or_harm, tags. Unchanged unit reviews carry forward from packet 015ee0a33e0b600cb05724b4d3b287e73a6058493d431f55c787b4b48ad051d2. No human approval or verification renewal.",
-        "reviewed_at": "2026-12-27T23:38:46.585Z",
-        "packet_sha256": "c10e64ab333ad8d992cef96216a3b2fbaafc7ab6caaf5b5a8ed9784007c1fcdc"
+        "scope": "AIEL-2026-042 pilot corrections: reliance_or_harm, remedy_summary, notes_on_resolution. Reviewed passage locators and source attribution. Unchanged units carry forward from packet c10e64ab333ad8d992cef96216a3b2fbaafc7ab6caaf5b5a8ed9784007c1fcdc. No human verification renewal.",
+        "reviewed_at": "2026-12-29T04:41:33.365Z",
+        "packet_sha256": "7c3ba74528fba39c3cadcb8ae1fa4048142465a138455e328d862c82bb3ed0ad"
       }
     },
     "included/AIEL-2026-049": {
@@ -6723,7 +6766,7 @@
     },
     "included/AIEL-2024-003": {
       "baseline_sha256": "33960d3c320a071ca83e99a2192b4bc224f7e9c6b5af23ce6209144b4f8d5249",
-      "record_sha256": "ba259ff820f3a7c9536da87bda190b29b262d3492c981333d1c28f8af3292056",
+      "record_sha256": "20f3949936f7a7ebe47022f2a4211e618070a24c0bf721ce1403c8a7c2a869be",
       "evidence": {
         "park-170": {
           "path": "data/admission/raw/aiel-2024-003/park-170.txt",
@@ -6982,12 +7025,12 @@
         },
         "field:error_title": {
           "before_sha256": "aa0f881b04fbdbf9930f7c8297c23b5396c5674ea2bcde2120e9a6cd0f5491b9",
-          "after_sha256": "fcb4edc844fd4b2477be5a49ae54f9c4688e4de2fd419e925093f46bf34fbce0",
-          "candidate_content": "Second Circuit refers counsel over a nonexistent case suggested by ChatGPT",
-          "reason": "Narrow the title to the supported defect and level of AI attribution.",
+          "after_sha256": "32b0b47dd65bd8f98799a5bdfeafc678376afe6df2214bdf59eda74b8ca45224",
+          "candidate_content": "Second Circuit refers counsel over a nonexistent case Lee said ChatGPT suggested",
+          "reason": "Attribute the ChatGPT suggestion to Lee’s account.",
           "qualifications": {
-            "scope": "AIEL-2024-003 error_title only, as supported by 22-2057, ECF 178-1, 22-2057, ECF 172.",
-            "exceptions": "Preserve source qualifications and the unresolved items in this packet. No subsequent compliance or separate disciplinary outcome is inferred.",
+            "scope": "AIEL-2024-003 error_title only, supported by 22-2057, ECF 178-1, 22-2057, ECF 172.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
             "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
           },
           "evidence": [
@@ -7108,6 +7151,20 @@
             "park-178",
             "park-172"
           ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "77ee7aa47327ee077676a87677f26791874813734826f6de2bd974f1a6511d30",
+          "candidate_content": "The Second Circuit referred Lee to its Grievance Panel for investigation and consideration of a further referral to the Committee on Admissions and Grievances. Lee must give Park a copy of the ruling within 21 days, translating it into Korean if necessary for Park to understand it, and certify delivery on the docket. The referral establishes no disciplinary outcome.",
+          "reason": "Bind the operative relief, its subjects and time conditions to the ruling. Preserve the limits of what the court decided.",
+          "qualifications": {
+            "scope": "AIEL-2024-003 remedy_summary only, supported by 22-2057, ECF 178-1.",
+            "exceptions": "Preserve source qualifications. No compliance, subsequent discipline or legal currentness inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "park-178"
+          ]
         }
       },
       "unresolved": [
@@ -7119,9 +7176,9 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "AI Incident Law source-consistency review limited to AIEL-2024-003 fields: allegation_locator, allegation_source, allegation_speaker, allegation_summary, canonical_source_conflicted, counsel_role, deployer, determination_summary, error_date, error_description, error_title, legal_graph, mitigation_gap, notes_on_resolution, public_matter_type, reliance_or_harm, tags. No human approval or verification renewal.",
-        "reviewed_at": "2026-12-27T23:38:46.584Z",
-        "packet_sha256": "fa1fc9765f2543a90983e033a497bda73a425c8a7b0649df70126137e4a05ea9"
+        "scope": "AIEL-2024-003 pilot corrections: error_title, remedy_summary. Reviewed passage locators and source attribution. Unchanged units carry forward from packet fa1fc9765f2543a90983e033a497bda73a425c8a7b0649df70126137e4a05ea9. No human verification renewal.",
+        "reviewed_at": "2026-12-29T04:41:33.365Z",
+        "packet_sha256": "0733e71dc6ffea3bc624e3315c7bd795f07686bbd0079d1b0fc8dcb0740c9ac3"
       }
     }
   }

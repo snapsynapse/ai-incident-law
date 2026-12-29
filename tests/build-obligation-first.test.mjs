@@ -323,6 +323,12 @@ test("reviewed citation claims preserve the speaker, ruling scope and existing l
     "AIEL-2026-072": ["2026-02-03", "2026-09-09", /District of Utah/, /BYU/],
     "AIEL-2026-073": ["2026-01-27", "2026-09-02", /Central District of Illinois/, /Reyes/]
   };
+  const terms = {
+    "AIEL-2024-003": [/investigation/, /21 days/, /Korean/, /certify delivery/],
+    "AIEL-2026-042": [/both citations/, /\$2,000/, /30 days of service/],
+    "AIEL-2026-072": [/Pehrson to pay \$2,000 and Clark \$1,000/, /proof of payment within 30 days/, /Pehrson alone.*six months/],
+    "AIEL-2026-073": [/\$1,000/, /status report within 60 days/, /without specifying a separate deadline/]
+  };
   for (const [key, [event, issued, speaker, subject]] of Object.entries(expected)) {
     const native = data.datasets.included.records.find(r => r.error_id === key);
     const read = async (kind, suffix = kind) => JSON.parse(await readFile(
@@ -336,6 +342,13 @@ test("reviewed citation claims preserve the speaker, ruling scope and existing l
     assert.equal(claim.text, native.allegation_summary);
     assert.equal(claim.text, claim.summary);
     assert.notEqual(claim.text, native.error_description);
+    assert.equal(claim.mitigation_gap, undefined);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(ruling.notes, undefined);
+    for (const term of terms[key]) assert.match(ruling.remedy.notes, term);
+    assert.doesNotMatch(ruling.remedy.notes, /summary judgment|motion to vacate|injunctive relief/i);
+    assert.equal(ruling.remedy.notes, native.remedy_summary);
+    assert.notEqual(ruling.remedy.notes, native.notes_on_resolution);
     assert.equal(claim.allegation_source, native.allegation_source);
     assert.equal(claim.allegation_locator, native.allegation_locator);
     assert.notEqual(claim.allegation_source, claim.source);

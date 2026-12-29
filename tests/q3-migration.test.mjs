@@ -143,7 +143,14 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   for (const row of records) {
     const priorRow = priorRows.get(row["@id"]);
     assert.ok(priorRow, row["@id"]);
-    if (!pilotSources.has(priorRow.source)) assert.deepEqual(row, JSON.parse(JSON.stringify(priorRow)));
+    if (row["@type"] === "of:Authority" && pilotSources.has(priorRow.source)) {
+      // A shared court can inherit receipt metadata but no change of identity or scope.
+      const { admission_status, source_review_unresolved, ...identity } = row;
+      const { admission_status: oldStatus, source_review_unresolved: oldQuestions, ...oldIdentity } = priorRow;
+      assert.deepEqual(identity, JSON.parse(JSON.stringify(oldIdentity)));
+    } else if (!pilot.some(id => priorRow.id.startsWith(id.toLowerCase() + "-"))) {
+      assert.deepEqual(row, JSON.parse(JSON.stringify(priorRow)));
+    }
   }
   const checked = await checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: published });
   const base = process.env.SOURCE_ADMISSION_BASE || "HEAD";
@@ -151,7 +158,10 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
   // An incremental comparison can start at the reviewed Park/Davis commit 928b924.
   const firstPair = "a72886b967d54b05466f8a2011238594bb2c3cd0cb584224a8e2602a8d478193";
+  // The signed four-record pilot at 03a538e precedes the remedy corrections.
+  const initialPilot = "ce917e366a46c0ecff78a76c4fe2ce721fb15d3bd20fed62d6d689623f4a7924";
   const acceptedBases = [
+    initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)
   ];

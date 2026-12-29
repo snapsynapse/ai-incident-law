@@ -141,6 +141,8 @@ For OF 0.6 consumers, `Allegation.text` repeats the editorial `summary` because 
 
 Where `counsel_role` identifies appellant or plaintiff counsel, the Party represents an individual. For joint counsel the shared identifier retains both names with an unknown Party kind. Only the common counsel role is projected. A party link or a legacy `-deployer` identifier does not mean every participant operated a tool. Read the incident account for individual roles.
 
+For the four citation corrections, the paired `determination_summary` and `remedy_summary` fields describe one curated ruling. Each must cite adjudicative evidence matching the ruling’s `public_record_link`. Read `Determination.summary` for the finding and `Determination.remedy.notes` for operative terms, including any deadlines. The full incident keeps `notes_on_resolution` for wider procedural context. Curated Allegations omit `mitigation_gap` and `reliance_or_harm` because these can disclose findings and remedies. Both remain available on the native record.
+
 A proceeding with explicit `filed_date: null` omits the filing date and its source. An absent override retains the legacy fallback to the native matter date. Keep an order date on the Determination when the evidence does not date the proceeding.
 
 ### Curated legal graph projection

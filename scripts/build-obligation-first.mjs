@@ -395,8 +395,9 @@ function buildMatterRecords(records, admissions) {
       domain: record.domain,
       error_type: record.error_type,
       canonical_source_conflicted: record.canonical_source_conflicted,
-      mitigation_gap: record.mitigation_gap,
-      reliance_or_harm: record.reliance_or_harm,
+      // The full incident narrative may describe later admissions, findings and relief.
+      mitigation_gap: record.allegation_summary ? undefined : record.mitigation_gap,
+      reliance_or_harm: record.allegation_summary ? undefined : record.reliance_or_harm,
       ai_incident_law_record_id: record.error_id,
       // Keep the ruling's provenance distinct from evidence of the prior assertion.
       allegation_source: record.allegation_source,
@@ -419,9 +420,9 @@ function buildMatterRecords(records, admissions) {
         issued_date: normalizeDate(projection.issued_date),
         remedy: {
           status: record.filing_status,
-          notes: record.notes_on_resolution
+          notes: record.remedy_summary ?? record.notes_on_resolution
         },
-        notes: record.notes_on_resolution,
+        notes: record.determination_summary ? undefined : record.notes_on_resolution,
         ...provenance(record, hasCuratedDeterminations ? "curated-legal-graph" : "legacy-filing-status-inference", status, sourceReviewUnresolved(record, admissions)),
         ai_incident_law_record_id: record.error_id
       };
