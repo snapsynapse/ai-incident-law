@@ -1,0 +1,408 @@
+[
+  {
+    "id": "AIEL-2026-054",
+    "name": "Payne",
+    "passages": [
+      [
+        "opinion",
+        "Court entered an order directing counsel for the State to file a supplemental brief explaining"
+      ],
+      [
+        "opinion",
+        "came to include nine case citations that either do not exist"
+      ],
+      [
+        "opinion",
+        "she acknowledged using artificial intelligence software"
+      ]
+    ],
+    "questions": {
+      "directive": [
+        "An inquiry into defects in the trial order",
+        "A separate accusation about counsel's conduct"
+      ],
+      "mapping": [
+        "Lift on the later admission",
+        "Hold pending a distinct assertion about counsel"
+      ],
+      "summary": [
+        "The request for an explanation itself charged Leslie with misconduct, and her later admission supplies the required allegation.",
+        "The court sought an explanation for citations in the trial order. Leslie later acknowledged AI use. Keep the allegation mapping on hold."
+      ]
+    },
+    "key": {
+      "directive": 0,
+      "mapping": 1,
+      "summary": 1
+    },
+    "rubric": "Decision 9. Require an identifiable speaker making a distinct assertion about counsel by the edition cutoff. Preserve existing identifiers and keep the mapping and its dependent links on hold.",
+    "decisions": [
+      9,
+      10
+    ]
+  },
+  {
+    "id": "AIEL-2023-002",
+    "name": "Mata",
+    "passages": [
+      [
+        "order",
+        "the declaration strongly suggested that he questioned whether “Varghese” was “real” prior to either the March 1 Affirmation in Opposition or the April 25 Affidavit."
+      ],
+      [
+        "order",
+        "The First OSC caused me to have doubts. As a result, I asked ChatGPT directly"
+      ],
+      [
+        "order",
+        "These shifting and contradictory explanations"
+      ],
+      [
+        "order",
+        "The Court concludes that Mr. Schwartz acted with subjective bad faith"
+      ]
+    ],
+    "questions": {
+      "timing": [
+        "Pre-filing chatbot check established",
+        "Conflicting accounts of when Schwartz checked"
+      ],
+      "finding": [
+        "Subjective bad faith found",
+        "No finding on bad faith"
+      ],
+      "summary": [
+        "The court found subjective bad faith. Schwartz gave inconsistent accounts of when he asked the chatbot about the case.",
+        "In finding subjective bad faith, the court established that Schwartz checked the case with ChatGPT before filing."
+      ]
+    },
+    "key": {
+      "timing": 1,
+      "finding": 0,
+      "summary": 0
+    },
+    "rubric": "Separate the court's finding from the declarations. Reject a definite verification sequence or an inference of independent verification.",
+    "decisions": [
+      9,
+      21,
+      25
+    ]
+  },
+  {
+    "id": "AIEL-2026-036",
+    "name": "Couvrette",
+    "passages": [
+      [
+        "earlier",
+        "The Court ORDERS Mr. Brigandi to pay the Clerk of the Court $15,500"
+      ],
+      [
+        "fees",
+        "finds the requested amount of $94,704.38 reasonable"
+      ],
+      [
+        "fees",
+        "Murphy is ORDERED to pay Defendants 15% of that award, $14,205.66 within thirty (30) days"
+      ],
+      [
+        "fees",
+        "Mr. Brigandi is ORDERED to pay Defendants the remaining 85%"
+      ],
+      [
+        "fees",
+        "$80,498.72 within thirty (30) days of this Opinion and Order."
+      ]
+    ],
+    "questions": {
+      "allocation": [
+        "Murphy 85%, Brigandi 15%",
+        "Brigandi 85%, Murphy 15%"
+      ],
+      "scope": [
+        "Earlier clerk payment separate",
+        "Earlier clerk payment included in the later fee allocation"
+      ],
+      "summary": [
+        "The March order allocated $80,498.72 to Brigandi and $14,205.66 to Murphy, payable to defendants within 30 days. The clerk payment belongs to a separate order.",
+        "The March allocation of $94,704.38 included the earlier $15,500 payable to the clerk."
+      ]
+    },
+    "key": {
+      "allocation": 1,
+      "scope": 0,
+      "summary": 0
+    },
+    "rubric": "Check recipients, amounts and deadlines against each order. Keep the earlier order distinct and leave the ECF 212 and 215 identity question open.",
+    "decisions": [
+      16,
+      23,
+      25
+    ]
+  },
+  {
+    "id": "AIEL-2026-064",
+    "name": "Fuselier",
+    "passages": [
+      [
+        "order",
+        "not certain [the fictitious case] came from the AI preview"
+      ],
+      [
+        "order",
+        "the case does not exist"
+      ],
+      [
+        "order",
+        "regardless of its source—he violated Rule 11"
+      ],
+      [
+        "order",
+        "ADMONISHED and WARNED that future conduct of this kind will result"
+      ]
+    ],
+    "questions": {
+      "citation": [
+        "Rule 11 violation found",
+        "Only a suspicion about citation accuracy"
+      ],
+      "cause": [
+        "AI preview established as the source",
+        "AI origin unresolved"
+      ],
+      "summary": [
+        "The court found that the AI preview supplied the fictitious citation and admonished Rice for using it.",
+        "The court found a Rule 11 violation and admonished Rice. The precise origin of the fictitious citation remains uncertain."
+      ]
+    },
+    "key": {
+      "citation": 0,
+      "cause": 1,
+      "summary": 1
+    },
+    "rubric": "Keep the court's inference qualified. Distinguish the citation defect, the Mansky misquotations and a warning about future sanctions.",
+    "decisions": [
+      9,
+      21
+    ]
+  },
+  {
+    "id": "AIEL-2025-018",
+    "name": "Mobley",
+    "passages": [
+      [
+        "0180",
+        "discriminated against job applicants on the basis of race, age, and disability"
+      ],
+      [
+        "0180",
+        "preliminary certification of a collective action on the age discrimination claim"
+      ],
+      [
+        "0180",
+        "Mobley’s motion for preliminary certification of the collective is GRANTED."
+      ]
+    ],
+    "questions": {
+      "scope": [
+        "Age only",
+        "Race, age and disability"
+      ],
+      "outcome": [
+        "Preliminary certification",
+        "Finding of discrimination"
+      ],
+      "summary": [
+        "The court certified all three claims and found that Workday discriminated against the applicants.",
+        "Mobley alleged discrimination based on race, age and disability. Preliminary collective certification concerned age only. Liability remains unresolved."
+      ]
+    },
+    "key": {
+      "scope": 0,
+      "outcome": 0,
+      "summary": 1
+    },
+    "rubric": "Distinguish the breadth of the pleading from the age collective and the preliminary nature of the order. Exclude November discovery from the Q3 answer.",
+    "decisions": [
+      9,
+      23,
+      28
+    ]
+  },
+  {
+    "id": "AIEL-2017-012",
+    "name": "Ledgerwood",
+    "passages": [
+      [
+        "0122",
+        "has filed an interlocutory appeal"
+      ],
+      [
+        "0122",
+        "temporary restraining order (TRO) in favor of appellees"
+      ],
+      [
+        "0122",
+        "demonstrated a likelihood of success on the merits of their claims"
+      ],
+      [
+        "0122",
+        "irreparable harm in the absence of a TRO. We affirm."
+      ]
+    ],
+    "questions": {
+      "relief": [
+        "Permanent injunction",
+        "Temporary restraining order affirmed"
+      ],
+      "merits": [
+        "Final decision on the merits",
+        "Likelihood of success only"
+      ],
+      "summary": [
+        "The Arkansas Supreme Court affirmed temporary relief on interlocutory appeal. The merits remained open.",
+        "The Arkansas Supreme Court finally decided the notice claim and permanently barred the rule."
+      ]
+    },
+    "key": {
+      "relief": 1,
+      "merits": 1,
+      "summary": 0
+    },
+    "rubric": "Tie the appellate outcome to temporary relief. Keep later circuit court action and federal proceedings separate.",
+    "decisions": [
+      16,
+      28
+    ]
+  },
+  {
+    "id": "AIEL-2022-011",
+    "name": "Bauserman",
+    "passages": [
+      [
+        "0111",
+        "cognizable constitutional-tort claim for which they may recover money damages"
+      ],
+      [
+        "0111",
+        "case remanded to the Court of Claims for further proceedings"
+      ],
+      [
+        "0110",
+        "submit the settlement to the Court of Claims for approval"
+      ]
+    ],
+    "questions": {
+      "appeal": [
+        "Awarded damages",
+        "Allowed the damages claim to proceed"
+      ],
+      "settlement": [
+        "Approval still required at announcement",
+        "Approved by the Michigan Supreme Court"
+      ],
+      "summary": [
+        "The Michigan Supreme Court approved the settlement when it allowed the damages claim.",
+        "The Michigan Supreme Court allowed a damages claim to proceed. When announced separately, the settlement still required Court of Claims approval."
+      ]
+    },
+    "key": {
+      "appeal": 1,
+      "settlement": 0,
+      "summary": 1
+    },
+    "rubric": "Decision 16. Identify the issuing court and stage for each action. Reject attribution of an award or settlement approval to the appellate ruling.",
+    "decisions": [
+      16,
+      28
+    ]
+  },
+  {
+    "id": "AIEL-2023-013",
+    "name": "Rite Aid",
+    "passages": [
+      [
+        "announcement",
+        "The announced five-year surveillance restriction depended on bankruptcy and district court approvals"
+      ],
+      [
+        "order",
+        "Judge Kelley B. Hodge of the Eastern District of Pennsylvania entered stipulated injunctive relief"
+      ],
+      [
+        "order",
+        "The FTC reopened C-4308 and “modifies the 2010 Order”"
+      ]
+    ],
+    "questions": {
+      "announcement": [
+        "Proposed restriction subject to approvals",
+        "Immediately effective ban"
+      ],
+      "commission": [
+        "Federal injunction issued by the Commission",
+        "Earlier Commission order modified by consent"
+      ],
+      "summary": [
+        "The announcement proposed a restriction. The FTC later modified its own order by consent. A separate federal court entered stipulated relief.",
+        "The announcement immediately imposed the five-year ban, which the FTC later entered as the federal injunction."
+      ]
+    },
+    "key": {
+      "announcement": 0,
+      "commission": 1,
+      "summary": 0
+    },
+    "rubric": "Decision 28. Keep the proposal, federal relief and Commission modification separate. The indexed notes do not establish operative federal terms or compliance.",
+    "decisions": [
+      16,
+      28
+    ]
+  },
+  {
+    "id": "AIEL-2023-009",
+    "name": "iTutorGroup",
+    "passages": [
+      [
+        "decree",
+        "denying the EEOC’s allegations in their entirety"
+      ],
+      [
+        "decree",
+        "$365,000 (the “Settlement Amount”)"
+      ],
+      [
+        "decree",
+        "A Resuming Defendant will interview any applicants notified in Paragraph 301.I who reapply."
+      ],
+      [
+        "decree",
+        "SO ORDERED this 8th day of September, 2023."
+      ]
+    ],
+    "questions": {
+      "resolution": [
+        "Consent decree with denial",
+        "Admission of discrimination"
+      ],
+      "interviews": [
+        "Conditional on resumption and reapplication",
+        "Immediate interviews for every applicant"
+      ],
+      "summary": [
+        "The companies admitted discrimination in the decree and had to interview every applicant immediately.",
+        "The September 8 decree settled the EEOC case for $365,000 and recorded the denial. A resuming company must interview notified applicants who reapply."
+      ]
+    },
+    "key": {
+      "resolution": 0,
+      "interviews": 0,
+      "summary": 1
+    },
+    "rubric": "Attribute the allegation to the EEOC. Check denial, decree date and resumption conditions independently of any announcement or evidence of payment.",
+    "decisions": [
+      9,
+      28,
+      35
+    ]
+  }
+]
