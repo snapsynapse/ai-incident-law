@@ -166,3 +166,37 @@ test("a committed receipt inventory above 1 MiB is read completely", async () =>
     await rm(root, { recursive: true, force: true });
   }
 });
+
+// Pages publishes the repository root, including snapshots without receipts.
+// Preserve HTML bytes under .html.txt so a direct visit serves plain text.
+async function checkEvidenceTree(directory) {
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const file = path.join(directory, entry.name);
+    if (entry.isDirectory()) {
+      await checkEvidenceTree(file);
+      continue;
+    }
+    assert.ok(entry.isFile() && [".txt", ".pdf", ".json", ".headers", ".receipt"].includes(path.extname(entry.name)),
+      "Unsafe evidence publication path: " + file);
+  }
+}
+
+test("Pages evidence tree excludes executable snapshots even without a receipt", async () => {
+  await checkEvidenceTree(path.join(ROOT, "data/admission/raw"));
+  const root = await mkdtemp(path.join(tmpdir(), "ail-pages-evidence-"));
+  try {
+    const nested = path.join(root, "matter");
+    await mkdir(nested);
+    const bytes = "<script>/* archived page */</script>";
+    await writeFile(path.join(nested, "page.html.txt"), bytes);
+    await checkEvidenceTree(root);
+    for (const name of ["page.html", "page.HTM", "page.svg", "page.txt.js"]) {
+      const file = path.join(nested, name);
+      await writeFile(file, bytes);
+      await assert.rejects(checkEvidenceTree(root), /Unsafe evidence publication path/);
+      await rm(file);
+    }
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
