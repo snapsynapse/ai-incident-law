@@ -1,17 +1,17 @@
 {
   "actor_roles": {
     "roles": {
-      "counsel": 4,
-      "deployer": 67
+      "counsel": 7,
+      "deployer": 64
     }
   },
   "adopter": "https://aiincidentlaw.org/",
   "applies_to": "obligation-first >=0.6.0 <0.7.0",
   "contexts": {
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 4,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 16,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 58,
-    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 282
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 9,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 20,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\"}]": 54,
+    "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\"}]": 277
   },
   "exact_edges": [
     [
@@ -3384,14 +3384,14 @@
         "present": 71
       },
       "allegation_locator": {
-        "missing": 67,
-        "populated": 4,
-        "present": 4
+        "missing": 62,
+        "populated": 9,
+        "present": 9
       },
       "allegation_source": {
-        "missing": 67,
-        "populated": 4,
-        "present": 4
+        "missing": 62,
+        "populated": 9,
+        "present": 9
       },
       "asserted_by": {
         "missing": 0,
@@ -3434,9 +3434,9 @@
         "present": 71
       },
       "mitigation_gap": {
-        "missing": 4,
-        "populated": 67,
-        "present": 67
+        "missing": 9,
+        "populated": 62,
+        "present": 62
       },
       "projection_basis": {
         "missing": 0,
@@ -3454,9 +3454,9 @@
         "present": 71
       },
       "reliance_or_harm": {
-        "missing": 4,
-        "populated": 67,
-        "present": 67
+        "missing": 9,
+        "populated": 62,
+        "present": 62
       },
       "source": {
         "missing": 0,
@@ -3474,14 +3474,14 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 46,
-        "populated": 25,
-        "present": 25
+        "missing": 42,
+        "populated": 29,
+        "present": 29
       },
       "summary": {
-        "missing": 67,
-        "populated": 4,
-        "present": 4
+        "missing": 62,
+        "populated": 9,
+        "present": 9
       },
       "text": {
         "missing": 0,
@@ -3571,9 +3571,9 @@
         "present": 62
       },
       "source_review_unresolved": {
-        "missing": 41,
-        "populated": 21,
-        "present": 21
+        "missing": 37,
+        "populated": 25,
+        "present": 25
       },
       "territorial_scope": {
         "missing": 3,
@@ -3648,9 +3648,9 @@
         "present": 68
       },
       "issued_date": {
-        "missing": 54,
-        "populated": 14,
-        "present": 14
+        "missing": 50,
+        "populated": 18,
+        "present": 18
       },
       "issuedBy": {
         "missing": 0,
@@ -3668,9 +3668,9 @@
         "present": 5
       },
       "notes": {
-        "missing": 4,
-        "populated": 64,
-        "present": 64
+        "missing": 9,
+        "populated": 59,
+        "present": 59
       },
       "projection_basis": {
         "missing": 0,
@@ -3698,14 +3698,14 @@
         "present": 68
       },
       "source_review_unresolved": {
-        "missing": 46,
-        "populated": 22,
-        "present": 22
+        "missing": 42,
+        "populated": 26,
+        "present": 26
       },
       "summary": {
-        "missing": 64,
-        "populated": 4,
-        "present": 4
+        "missing": 59,
+        "populated": 9,
+        "present": 9
       },
       "verified": {
         "missing": 5,
@@ -3755,9 +3755,9 @@
         "present": 71
       },
       "party_kind": {
-        "explicit_unknown": 51,
+        "explicit_unknown": 50,
         "missing": 0,
-        "populated": 20,
+        "populated": 21,
         "present": 71
       },
       "projection_basis": {
@@ -3786,9 +3786,9 @@
         "present": 71
       },
       "source_review_unresolved": {
-        "missing": 46,
-        "populated": 25,
-        "present": 25
+        "missing": 42,
+        "populated": 29,
+        "present": 29
       },
       "verified": {
         "missing": 5,
@@ -3838,14 +3838,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 12,
-        "populated": 61,
-        "present": 61
+        "missing": 16,
+        "populated": 57,
+        "present": 57
       },
       "filing_date_source": {
-        "missing": 6,
-        "populated": 67,
-        "present": 67
+        "missing": 10,
+        "populated": 63,
+        "present": 63
       },
       "filing_status": {
         "missing": 0,
@@ -3899,9 +3899,9 @@
         "present": 72
       },
       "procedural_stage": {
-        "missing": 57,
-        "populated": 16,
-        "present": 16
+        "missing": 53,
+        "populated": 20,
+        "present": 20
       },
       "projection_basis": {
         "missing": 0,
@@ -3924,9 +3924,9 @@
         "present": 73
       },
       "source_review_unresolved": {
-        "missing": 47,
-        "populated": 26,
-        "present": 26
+        "missing": 43,
+        "populated": 30,
+        "present": 30
       },
       "territorial_scope": {
         "missing": 3,
@@ -4113,7 +4113,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2024-001-determination.json": {
       "remedy": {
-        "notes": "The tribunal ordered Air Canada to pay C$812.02: C$650.88 in damages, C$36.14 in pre-judgment interest, and C$125 in tribunal fees. It dismissed the remaining claims and allowed post-judgment interest as applicable.",
+        "notes": "The tribunal ordered Air Canada to pay Moffatt C$812.02 within 14 days of the order, including C$650.88 in damages, C$36.14 in pre-judgment interest and C$125 in tribunal fees. It allowed post-judgment interest as applicable and dismissed the remaining claims.",
         "status": "ordered"
       }
     },
@@ -4155,7 +4155,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2025-006-determination.json": {
       "remedy": {
-        "notes": "Reply brief struck; corrected reply denied; board issued broader AI-use caution.",
+        "notes": "The Board granted the Corps’ motion to strike Huffman’s reply brief in its entirety and denied Huffman leave to file a revised reply brief.",
         "status": "ordered"
       }
     },
@@ -4215,7 +4215,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-027-determination.json": {
       "remedy": {
-        "notes": "Counsel ordered to pay $17,200 in attorney fees and costs to the appellee, plus double costs, and barred from further filings absent leave; appeal dismissed.",
+        "notes": "The court dismissed the appeal for deficient briefing. The court ordered Hall to pay Bruce Stewart $17,200 in attorney fees and costs, including any amount already paid to Stewart. It also ordered Hall to pay double the appeal costs payable to the court. Hall is prohibited from filing anything further in the Supreme Court of Alabama unless another attorney in good standing with the Alabama State Bar signs the filing under Rule 25A, Ala. R. App. P. The court also referred Hall to the Alabama State Bar for possible discipline.",
         "status": "sanctioned"
       }
     },
@@ -4233,7 +4233,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-030-determination.json": {
       "remedy": {
-        "notes": "Judgment for fees and costs of $3,178 entered against the appellant under Illinois Supreme Court Rule 375(b); dismissal of the complaint affirmed.",
+        "notes": "The court sanctioned Hulvat under Illinois Supreme Court Rule 375(b). Under Rule 366, it entered a $3,178 judgment against Hulvat in favor of Juli Gumina and STG Divorce Law, including $3,151 in attorney fees and $27 in costs. The court declined to strike the brief and dismiss the appeal as a sanction.",
         "status": "sanctioned"
       }
     },
@@ -4359,7 +4359,7 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-052-determination.json": {
       "remedy": {
-        "notes": "Certified for publication, making it precedential. In the same opinion the trial court’s separate § 1008(d) sanctions award against counsel was vacated and the respondents’ own frivolous-appeal sanctions motion was denied. Counsel’s declaration hedged that the errors \"were not willful or AI-driven without review,\" and footnote 6 reserves on whether every citation error is attributable to AI, but that reservation covers only uncatalogued additional errors, not the fabricated quotations. Charlotin lists the court as the 4th District; it is the First Appellate District, Division Four, and the tracker PDF filename misspells the caption as \"Del Baggio.\"",
+        "notes": "The court declined to award sanctions to the Bansens. The court ordered Floyd to pay $1,500 to the appellate court clerk within 30 days after the remittitur was filed. Upon issuance of the remittitur, the clerk was to forward the opinion to the State Bar under Business and Professions Code § 6086.7(a)(3). Within 15 days of issuance, Floyd was to give his client a copy and file a certification with the court confirming he had done so.",
         "status": "sanctioned"
       }
     },
@@ -4546,7 +4546,7 @@
       "source_citation": "2024 BCCRT 149",
       "source_locator": "Moffatt v. Air Canada, 2024 BCCRT 149",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ]
     },
@@ -4644,13 +4644,18 @@
       ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2025-006-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "ASBCA precedents, transcript volumes, and Rule 4 appeal file",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
-      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783"
+      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2025-007-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -4775,13 +4780,17 @@
       "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-027-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Genuine legal authorities; Alabama Rules of Appellate Procedure",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
-      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)"
+      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-028-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -4802,14 +4811,18 @@
       "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-030-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "canonical_source_conflicted": "Genuine Illinois case law; Illinois Supreme Court Policy on AI; Rule 375",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
       "source_citation": "2026 IL App (3d) 240628-U",
-      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U"
+      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-031-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5026,13 +5039,18 @@
       "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)"
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-052-allegation.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "canonical_source_conflicted": "Fabricated quotations attributed to genuine California authorities; California Rules of Court rule 8.276",
+      "canonical_source_conflicted": "PLCM did not address paralegal fees. The appellate court identified fictitious quotations attributed to PLCM and Gorman and a misdescription of the fee provision in Guinn.",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
-      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)"
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ]
     },
     "https://aiincidentlaw.org/allegation/aiel-2026-053-allegation.json": {
       "admission_status": "legacy-unreviewed",
@@ -5256,13 +5274,17 @@
       "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462"
     },
     "https://aiincidentlaw.org/authority/appellate-court-of-illinois-third-district.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
       "source_citation": "2026 IL App (3d) 240628-U",
-      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U"
+      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/arkansas-supreme-court-u-s-district-court-eastern-district-of-arkansas-eighth-circuit.json": {
       "admission_status": "legacy-unreviewed",
@@ -5281,12 +5303,17 @@
       "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation"
     },
     "https://aiincidentlaw.org/authority/armed-services-board-of-contract-appeals.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
-      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783"
+      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ]
     },
     "https://aiincidentlaw.org/authority/british-columbia-civil-resolution-tribunal.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5297,17 +5324,22 @@
       "source_citation": "2024 BCCRT 149",
       "source_locator": "Moffatt v. Air Canada, 2024 BCCRT 149",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ]
     },
     "https://aiincidentlaw.org/authority/california-court-of-appeal-first-appellate-district.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
-      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)"
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ]
     },
     "https://aiincidentlaw.org/authority/california-court-of-appeal-fourth-appellate-district-division-one.json": {
       "admission_status": "source-consistency-reviewed-changes",
@@ -5458,12 +5490,16 @@
       "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)"
     },
     "https://aiincidentlaw.org/authority/supreme-court-of-alabama.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "legacy-jurisdiction-inference",
       "source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
-      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)"
+      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/authority/supreme-court-of-georgia.json": {
       "admission_status": "legacy-unreviewed",
@@ -5950,7 +5986,7 @@
       "source_citation": "2024 BCCRT 149",
       "source_locator": "Moffatt v. Air Canada, 2024 BCCRT 149",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ]
     },
@@ -6029,12 +6065,17 @@
       ]
     },
     "https://aiincidentlaw.org/determination/aiel-2025-006-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
-      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783"
+      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2025-007-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6137,12 +6178,16 @@
       "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-027-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
-      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)"
+      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-028-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6161,13 +6206,17 @@
       "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-030-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
       "source_citation": "2026 IL App (3d) 240628-U",
-      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U"
+      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-031-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6364,12 +6413,17 @@
       "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)"
     },
     "https://aiincidentlaw.org/determination/aiel-2026-052-determination.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-filing-status-inference",
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
-      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)"
+      "projection_basis": "curated-legal-graph",
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ]
     },
     "https://aiincidentlaw.org/determination/aiel-2026-053-determination.json": {
       "admission_status": "legacy-unreviewed",
@@ -6612,7 +6666,7 @@
       "source_citation": "2024 BCCRT 149",
       "source_locator": "Moffatt v. Air Canada, 2024 BCCRT 149",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ]
     },
@@ -6703,12 +6757,17 @@
       ]
     },
     "https://aiincidentlaw.org/party/aiel-2025-006-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
-      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783"
+      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2025-007-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -6822,12 +6881,16 @@
       "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)"
     },
     "https://aiincidentlaw.org/party/aiel-2026-027-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
-      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)"
+      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-028-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -6846,13 +6909,17 @@
       "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
     },
     "https://aiincidentlaw.org/party/aiel-2026-030-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
       "source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
       "source_citation": "2026 IL App (3d) 240628-U",
-      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U"
+      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-031-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7044,12 +7111,17 @@
       "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)"
     },
     "https://aiincidentlaw.org/party/aiel-2026-052-deployer.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
       "projection_basis": "native-record-projection",
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
-      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)"
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ]
     },
     "https://aiincidentlaw.org/party/aiel-2026-053-deployer.json": {
       "admission_status": "legacy-unreviewed",
@@ -7300,7 +7372,7 @@
       "source_citation": "2024 BCCRT 149",
       "source_locator": "Moffatt v. Air Canada, 2024 BCCRT 149",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ]
     },
@@ -7403,12 +7475,17 @@
       ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2025-006-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
-      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783"
+      "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2025-007-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -7522,12 +7599,16 @@
       "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-027-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
-      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)"
+      "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-028-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -7546,13 +7627,17 @@
       "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-030-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
       "source_citation": "2026 IL App (3d) 240628-U",
-      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U"
+      "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-031-proceeding.json": {
       "admission_status": "legacy-unreviewed",
@@ -7749,12 +7834,17 @@
       "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)"
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-052-proceeding.json": {
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "evidence_type": "primary record",
-      "projection_basis": "legacy-record-inference",
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
-      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)"
+      "projection_basis": "curated-legal-graph",
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+      "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ]
     },
     "https://aiincidentlaw.org/proceeding/aiel-2026-053-proceeding.json": {
       "admission_status": "legacy-unreviewed",

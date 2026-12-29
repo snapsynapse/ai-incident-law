@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2025-006-proceeding.json",
   "id": "aiel-2025-006-proceeding",
   "title": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
-  "filed_date": "2025-10-23",
-  "filing_date_source": "2025-10-23",
   "heardBy": [
     "https://aiincidentlaw.org/authority/armed-services-board-of-contract-appeals.json"
   ],
@@ -58,9 +57,15 @@
   "evidence_type": "primary record",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+    "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+    "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+  ],
   "ai_incident_law_record_id": "AIEL-2025-006",
   "matter_type": "sanctions / strike order",
-  "filing_status": "ordered"
+  "filing_status": "ordered",
+  "procedural_stage": "post-hearing motions"
 }

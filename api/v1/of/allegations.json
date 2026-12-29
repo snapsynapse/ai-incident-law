@@ -20,14 +20,20 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2024-001-allegation.json",
       "id": "aiel-2024-001-allegation",
-      "text": "The decision records that Air Canada's support chatbot told a passenger they could request a reduced bereavement fare retroactively within 90 days of ticket issuance. The linked Bereavement travel page said the policy did not apply after travel was completed. The tribunal found Air Canada responsible for information on its website and liable for negligent misrepresentation; the decision does not establish the chatbot's technical architecture.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Moffatt said they relied on Air Canada’s chatbot, which advised that passengers could request a reduced bereavement fare within 90 days of ticket issuance, even after travel. The linked policy excluded requests once travel was complete.",
+      "summary": "Moffatt said they relied on Air Canada’s chatbot, which advised that passengers could request a reduced bereavement fare within 90 days of ticket issuance, even after travel. The linked policy excluded requests once travel was complete.",
+      "asserted_by": "Jake Moffatt",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2024-001#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2024-001-deployer.json"
@@ -37,9 +43,9 @@
       "domain": "consumer travel",
       "error_type": "policy misstatement",
       "canonical_source_conflicted": "Air Canada bereavement-fare policy",
-      "mitigation_gap": "The tribunal found that Air Canada did not take reasonable care to ensure its chatbot was accurate. The decision does not identify the model architecture, technical guardrails, or escalation controls.",
-      "reliance_or_harm": "The tribunal accepted that the passenger reasonably relied on the chatbot information, purchased two flights, and suffered C$650.88 in damages.",
       "ai_incident_law_record_id": "AIEL-2024-001",
+      "allegation_source": "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
+      "allegation_locator": "Moffatt v. Air Canada, 2024 BCCRT 149, paragraphs 3, 15–17 and 24",
       "source": "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
       "source_locator": "Moffatt v. Air Canada, 2024 BCCRT 149",
       "source_citation": "2024 BCCRT 149",
@@ -49,7 +55,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ]
     },
@@ -269,33 +275,44 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2025-006-allegation.json",
       "id": "aiel-2025-006-allegation",
-      "text": "A post-hearing brief contained fictitious cases, false transcript citations, false Rule 4 file citations, and references to transcript pages that did not exist. Counsel admitted AI use in connection with the brief.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "The U.S. Army Corps of Engineers alleged that Huffman Construction’s post-hearing reply brief appeared to rely on AI because it contained false or misleading citations to the hearing transcript, the Rule 4 file and case law.",
+      "summary": "The U.S. Army Corps of Engineers alleged that Huffman Construction’s post-hearing reply brief appeared to rely on AI because it contained false or misleading citations to the hearing transcript, the Rule 4 file and case law.",
+      "asserted_by": "U.S. Army Corps of Engineers",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2025-006#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2025-006-deployer.json"
       ],
-      "ai_system_name": "Unspecified generative AI tool",
-      "deployer": "Counsel for Huffman Construction, LLC",
+      "ai_system_name": "Unspecified AI technology (reported by Huffman counsel)",
+      "deployer": "Counsel for Huffman Construction, LLC (individual AI user not identified)",
       "domain": "legal services / government contracts",
-      "error_type": "hallucinated authority",
+      "error_type": "fictitious cases and inaccurate legal and record citations",
       "canonical_source_conflicted": "ASBCA precedents, transcript volumes, and Rule 4 appeal file",
-      "mitigation_gap": "Counsel and staff reviewed the brief but did not verify citations against the actual record or authorities; safeguards were found inadequate.",
-      "reliance_or_harm": "Board struck the entire reply brief and denied leave to refile.",
       "ai_incident_law_record_id": "AIEL-2025-006",
+      "allegation_source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
+      "allegation_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783, October 23, 2025, page 2, paragraphs 4–5",
       "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
       "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ]
     },
     {
       "@context": [
@@ -1226,33 +1243,43 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-027-allegation.json",
       "id": "aiel-2026-027-allegation",
-      "text": "The Supreme Court of Alabama found that briefs filed by appellants’ counsel (\"Hall\") contained numerous invalid citations the court determined were \"AI hallucinations,\" i.e., fake authorities created by an AI system. Counsel conceded the improper AI use, describing it as his first use of an AI research tool. The court dismissed the appeal as grossly deficient and imposed sanctions.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Bruce Stewart argued that the appellants’ opening brief misquoted real cases and cited other cases that appeared not to exist.",
+      "summary": "Bruce Stewart argued that the appellants’ opening brief misquoted real cases and cited other cases that appeared not to exist.",
+      "asserted_by": "Bruce Stewart",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-027#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-027-deployer.json"
       ],
       "ai_system_name": "Unnamed generative-AI research tool (court finding; counsel conceded)",
-      "deployer": "Appellants’ counsel (attorney \"Hall\")",
+      "deployer": "W. Perry Hall",
       "domain": "legal services",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Genuine legal authorities; Alabama Rules of Appellate Procedure",
-      "mitigation_gap": "No verification of AI-generated authorities before filing.",
-      "reliance_or_harm": "Fabricated authorities forced opposing party and the court to expend resources; appeal dismissed.",
       "ai_incident_law_record_id": "AIEL-2026-027",
+      "allegation_source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
+      "allegation_locator": "Ibach v. Stewart, SC-2025-0106, April 24, 2026, pages 8–13, especially page 12, quoting Stewart’s response brief",
       "source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
       "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1364,26 +1391,32 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-030-allegation.json",
       "id": "aiel-2026-030-allegation",
-      "text": "An Illinois appellate court found that pro se appellant Robert S. Hulvat filed a brief \"produced using artificial intelligence\" that cited nine nonexistent cases and fictitious holdings, violating the Illinois Supreme Court AI policy and appellate rules. Hulvat asserted he had used a \"well-known generative legal research tool.\"",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Juli Gumina and STG Divorce Law sought sanctions against Robert S. Hulvat, arguing that his initial appellate brief violated the Illinois Supreme Court’s AI policy and rules by citing nonexistent authorities and fictitious holdings.",
+      "summary": "Juli Gumina and STG Divorce Law sought sanctions against Robert S. Hulvat, arguing that his initial appellate brief violated the Illinois Supreme Court’s AI policy and rules by citing nonexistent authorities and fictitious holdings.",
+      "asserted_by": "Juli Gumina and STG Divorce Law",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-030#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-030-deployer.json"
       ],
-      "ai_system_name": "Unnamed generative legal-research tool (per appellant; court finding)",
+      "ai_system_name": "Generative AI legal research tool (unnamed in the order)",
       "deployer": "Pro se plaintiff-appellant Robert S. Hulvat",
       "domain": "legal services",
       "error_type": "hallucinated authority",
       "canonical_source_conflicted": "Genuine Illinois case law; Illinois Supreme Court Policy on AI; Rule 375",
-      "mitigation_gap": "No verification of AI-generated authorities before filing.",
-      "reliance_or_harm": "Fictitious authorities forced opposing counsel to expend fees; dismissal affirmed.",
       "ai_incident_law_record_id": "AIEL-2026-030",
+      "allegation_source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
+      "allegation_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U, April 9, 2026, paragraph 23, motion by Gumina and STG",
       "source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
       "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
       "source_citation": "2026 IL App (3d) 240628-U",
@@ -1391,7 +1424,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ]
     },
     {
       "@context": [
@@ -2366,14 +2403,20 @@
           "reliance_or_harm": "ail:relianceOrHarm",
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
-          "source_review_unresolved": "ail:sourceReviewUnresolved"
+          "source_review_unresolved": "ail:sourceReviewUnresolved",
+          "allegation_source": {
+            "@id": "ail:allegationSource",
+            "@type": "@id"
+          },
+          "allegation_locator": "ail:allegationLocator"
         }
       ],
       "@type": "of:Allegation",
       "@id": "https://aiincidentlaw.org/allegation/aiel-2026-052-allegation.json",
       "id": "aiel-2026-052-allegation",
-      "text": "Attorney Carlton Floyd filed an opening brief on appeal containing fabricated quotations attributed to real cases. His declaration admitted his office uses generative AI, and the court found he had used generative AI to add material to the brief during recesses in another trial without ever intending to review the added case law himself or have any other lawyer review it. The court referred to \"the AI-supplied quotations.\" No product is named anywhere in the opinion. Floyd later sent a letter identifying and withdrawing the misstatements.",
-      "asserted_by": "asserting party not identified in the indexed source fields",
+      "text": "Pete and Mary Ann Bansen argued that Daniel Del Biaggio’s opening brief misrepresented the holding of PLCM Group, Inc. v. Drexler and attributed a fictitious quotation to that decision.",
+      "summary": "Pete and Mary Ann Bansen argued that Daniel Del Biaggio’s opening brief misrepresented the holding of PLCM Group, Inc. v. Drexler and attributed a fictitious quotation to that decision.",
+      "asserted_by": "Pete Bansen and Mary Ann Bansen",
       "related_to": "https://aiincidentlaw.org/incident/aiel-2026-052#ai-system",
       "related_to_party": [
         "https://aiincidentlaw.org/party/aiel-2026-052-deployer.json"
@@ -2381,18 +2424,23 @@
       "ai_system_name": "Unnamed generative AI (admitted by counsel)",
       "deployer": "Carlton Floyd (counsel for plaintiff and appellant Daniel Del Biaggio)",
       "domain": "legal services",
-      "error_type": "hallucinated authority",
-      "canonical_source_conflicted": "Fabricated quotations attributed to genuine California authorities; California Rules of Court rule 8.276",
-      "mitigation_gap": "Counsel delegated substantive brief drafting to a generative-AI tool with no verification step planned at any point, by his own account.",
-      "reliance_or_harm": "$1,500 in appellate sanctions payable to the clerk of the Court of Appeal within 30 days of remittitur; opinion certified for publication; mandatory referral to the State Bar under Cal. Bus. & Prof. Code § 6086.7(a)(3); counsel ordered to serve the opinion on his client and certify service.",
+      "error_type": "fabricated quotations and misrepresented holdings",
+      "canonical_source_conflicted": "PLCM did not address paralegal fees. The appellate court identified fictitious quotations attributed to PLCM and Gorman and a misdescription of the fee provision in Guinn.",
       "ai_incident_law_record_id": "AIEL-2026-052",
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+      "allegation_source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+      "allegation_locator": "Del Biaggio v. Bansen, A174647, July 10, 2026, pages 1–2 and 15–16 (section III, respondents’ brief and motion)",
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
       "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ]
     },
     {
       "@context": [

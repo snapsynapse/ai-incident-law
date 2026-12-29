@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-030-proceeding.json",
   "id": "aiel-2026-030-proceeding",
   "title": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
-  "filed_date": "2026-04-09",
-  "filing_date_source": "2026-04-09",
   "heardBy": [
     "https://aiincidentlaw.org/authority/appellate-court-of-illinois-third-district.json"
   ],
@@ -59,10 +58,15 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The order does not identify the AI product or establish which citations Hulvat checked.",
+    "The date the appeal began and whether the judgment was paid are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-030",
   "matter_type": "appellate sanction",
   "filing_status": "sanctioned",
+  "procedural_stage": "appeal",
   "neutral_citation": "2026 IL App (3d) 240628-U"
 }

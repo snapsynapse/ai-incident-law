@@ -392,3 +392,33 @@ test("BYU keeps individual acts distinct and Cole separates citation locations f
     }
   }
 });
+
+test("approved claims keep attributed allegations separate from decisions and remedies", async () => {
+  const expected = [
+    ["2024-001", "Jake Moffatt", /90 days of ticket issuance/, "2024-02-14", /812\.02/],
+    ["2025-006", "U.S. Army Corps of Engineers", /appeared to rely on AI/, "2025-10-23", /denied Huffman leave/],
+    ["2026-027", "Bruce Stewart", /opening brief/, "2026-04-24", /double.*costs.*Rule 25A.*State Bar/],
+    ["2026-030", "Juli Gumina and STG Divorce Law", /initial appellate brief/, "2026-04-09", /375\(b\).*366.*3,178/],
+    ["2026-052", "Pete Bansen and Mary Ann Bansen", /PLCM Group/, "2026-07-10", /30 days after.*filed.*15 days of issuance/]
+  ];
+  for (const [id, speaker, subject, issued, remedy] of expected) {
+    const read = async kind => JSON.parse(await readFile(
+      path.join(ROOT, kind, "aiel-" + id + "-" + kind + ".json"), "utf8"));
+    const [claim, ruling, proceeding] = await Promise.all(
+      ["allegation", "determination", "proceeding"].map(read));
+    assert.equal(claim.asserted_by, speaker);
+    assert.match(claim.summary, subject);
+    assert.equal(claim.text, claim.summary);
+    assert.ok(claim.allegation_source && claim.allegation_locator);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(claim.mitigation_gap, undefined);
+    assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
+    assert.deepEqual(proceeding.hasDetermination, [ruling["@id"]]);
+    assert.equal(proceeding.filed_date, undefined);
+    assert.deepEqual(ruling.decides, [claim["@id"]]);
+    assert.equal(ruling.issued_date, issued);
+    assert.equal(ruling.projection_basis, "curated-legal-graph");
+    assert.ok(ruling.summary && ruling.summary !== claim.summary);
+    assert.match(ruling.remedy.notes, remedy);
+  }
+});

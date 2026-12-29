@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { lstatSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
+import { WWW_REQUIRED_HOSTS } from "../url-policy.mjs";
 
 export const hash = value => createHash("sha256").update(value).digest("hex");
 export const LEGACY_SHA256 = "687290b9904a5c75d7c11f7f03a71ac524f13b529fea761b215d1c72c4aa6190";
@@ -76,7 +77,9 @@ function officialUrl(value) {
     throw new Error("Evidence official_url must be HTTPS");
   }
   requireValue(url.protocol === "https:" && !url.username && !url.password, "Evidence official_url must be HTTPS without credentials");
-  requireValue(!url.hostname.startsWith("www."), "Evidence official_url must use the bare domain");
+  // The Board publishes on a distinct host. The bare domain has no DNS record.
+  const board = url.hostname === "www.asbca.mil" && WWW_REQUIRED_HOSTS.has("asbca.mil");
+  requireValue(board || !url.hostname.startsWith("www."), "Evidence official_url must use the bare domain");
   requireValue(url.hostname !== "aiincidentlaw.org", "Generated AI Incident Law surfaces cannot serve as primary admission evidence");
 }
 

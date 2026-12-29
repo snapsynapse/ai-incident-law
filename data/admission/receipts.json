@@ -519,7 +519,7 @@
     },
     "included/AIEL-2024-001": {
       "baseline_sha256": "086f8e21eb319851f98d0678423ae38f1188212c18415cc23fdc6e352d1400f2",
-      "record_sha256": "9360df5060a9ebee5e6c76d65bf673544f654bff09101e0394cf6f3a8be3012b",
+      "record_sha256": "9ee53879dba149fceceb4fd555956bb4ee3810e15005f4267f00183345b864ea",
       "evidence": {
         "bccrt-final-decision": {
           "path": "data/admission/raw/aiel-2024-001/bccrt-final-decision.txt",
@@ -729,19 +729,103 @@
           "evidence": [
             "bccrt-final-decision"
           ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "72469c795e61005e08720897406bd0a8db62c05b0665d5ac53b2c41f52490c3e",
+          "candidate_content": "Jake Moffatt",
+          "reason": "Caption and paragraphs 3 and 24 distinguish Moffatt’s reliance claim from the tribunal’s legal characterization.",
+          "qualifications": {
+            "scope": "AIEL-2024-001 allegation_speaker only, supported by SC-2023-005609.",
+            "exceptions": "No AI architecture, payment, filing date or appeal status is established.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "bccrt-final-decision"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "15d8fc81b97f93a47f0fa46149eb601f660deb4552c9b9fed499288c26dd3d9e",
+          "candidate_content": "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
+          "reason": "Bind the attributed assertion to the retained decision that reports it.",
+          "qualifications": {
+            "scope": "AIEL-2024-001 allegation_source only, supported by SC-2023-005609.",
+            "exceptions": "No AI architecture, payment, filing date or appeal status is established.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "bccrt-final-decision"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "e4c30e2c41e81c42f6cf36ee23ce8db3ac7faaa13c4473a00d7f87b5d8292a5a",
+          "candidate_content": "Moffatt v. Air Canada, 2024 BCCRT 149, paragraphs 3, 15–17 and 24",
+          "reason": "Locate the reported claim separately from its disposition.",
+          "qualifications": {
+            "scope": "AIEL-2024-001 allegation_locator only, supported by SC-2023-005609.",
+            "exceptions": "No AI architecture, payment, filing date or appeal status is established.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "bccrt-final-decision"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "b3b28b5dd7839735fbf1e0227e855a014efc127011b826a2157a5b87c7c0f67b",
+          "candidate_content": "Moffatt said they relied on Air Canada’s chatbot, which advised that passengers could request a reduced bereavement fare within 90 days of ticket issuance, even after travel. The linked policy excluded requests once travel was complete.",
+          "reason": "Preserve the passenger’s reliance account and the conflicting policy. Ticket issuance starts the 90 days.",
+          "qualifications": {
+            "scope": "AIEL-2024-001 allegation_summary only, supported by SC-2023-005609.",
+            "exceptions": "No AI architecture, payment, filing date or appeal status is established.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "bccrt-final-decision"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "1c768fd4593c01580130cf90bc8209bcb7b7cce43b24fb4bd86c39b5673ad683",
+          "candidate_content": "The British Columbia Civil Resolution Tribunal found that Moffatt reasonably relied on the chatbot’s inaccurate advice and established negligent misrepresentation by Air Canada.",
+          "reason": "Paragraphs 24 and 28–32 distinguish the tribunal’s characterization and finding from Moffatt’s own words.",
+          "qualifications": {
+            "scope": "AIEL-2024-001 determination_summary only, supported by SC-2023-005609.",
+            "exceptions": "No AI architecture, payment, filing date or appeal status is established.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "bccrt-final-decision"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "930e23ed70d8f99f221fd89f60ea480116b6786d74aabf4f010bc425b555cd76",
+          "candidate_content": "The tribunal ordered Air Canada to pay Moffatt C$812.02 within 14 days of the order, including C$650.88 in damages, C$36.14 in pre-judgment interest and C$125 in tribunal fees. It allowed post-judgment interest as applicable and dismissed the remaining claims.",
+          "reason": "Paragraphs 44–46 specify the trigger and components of the order without establishing payment.",
+          "qualifications": {
+            "scope": "AIEL-2024-001 remedy_summary only, supported by SC-2023-005609.",
+            "exceptions": "No AI architecture, payment, filing date or appeal status is established.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "bccrt-final-decision"
+          ]
         }
       },
       "unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ],
       "review": {
-        "actor": "codex:/root/ail_preflight",
+        "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Source-consistency review of the approved AIEL-2024-001 source, date, remedy, technical-claim, review-state, and graph corrections only.",
-        "reviewed_at": "2026-09-09T17:08:25Z",
-        "packet_sha256": "e62bc851d8aad7c9a07cf563df08a996f586113ff22d12e824a2cc171ff3d513"
+        "scope": "AIEL-2024-001 claim, ruling and remedy source review. Unchanged units carried forward from e62bc851d8aad7c9a07cf563df08a996f586113ff22d12e824a2cc171ff3d513. Q3 boundary treatment preserved.",
+        "reviewed_at": "2026-12-29T05:07:48.369Z",
+        "packet_sha256": "a973ce6db5ab87b03d534a8e004cbd94a6af56b01b11b3730561232b145ee7b7"
       }
     },
     "included/AIEL-2024-015": {
@@ -7179,6 +7263,1131 @@
         "scope": "AIEL-2024-003 pilot corrections: error_title, remedy_summary. Reviewed passage locators and source attribution. Unchanged units carry forward from packet fa1fc9765f2543a90983e033a497bda73a425c8a7b0649df70126137e4a05ea9. No human verification renewal.",
         "reviewed_at": "2026-12-29T04:41:33.365Z",
         "packet_sha256": "0733e71dc6ffea3bc624e3315c7bd795f07686bbd0079d1b0fc8dcb0740c9ac3"
+      }
+    },
+    "included/AIEL-2025-006": {
+      "baseline_sha256": "fc935a71ef23c250ee1b1aab7cdb88134dba5358422f95f4ba33ccc0e27b7241",
+      "evidence": {
+        "asbca-62591-62783": {
+          "path": "data/admission/raw/aiel-2025-006/board-extract.txt",
+          "official_url": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
+          "sha256": "d62cde9fa2afa0db56fac9125ba66cb10877829325d206de4bd6b6161d9f93ec",
+          "document_id": "ASBCA Nos. 62591, 62783",
+          "document_title": "Huffman Construction, LLC, opinion on motions to strike and for leave to file a revised post-hearing reply brief",
+          "issuing_body": "Armed Services Board of Contract Appeals",
+          "document_type": "tribunal decision",
+          "version": "October 23, 2025 public release. Selected indexed Board passages and paraphrased notes captured December 29, 2026 UTC.",
+          "locator": "Pages 1–3, statement of facts paragraphs 1–7, pages 12–15 on inadequate review and disposition, and certification on page 16.",
+          "excerpt": "over seventy percent of them were inaccurate",
+          "identity_excerpts": [
+            "Huffman Construction, LLC",
+            "ASBCA Nos. 62591, 62783"
+          ],
+          "ai_attribution_excerpt": "AI technology to assist in formulating portions",
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "units": {
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "6bdffb1bca88544be9ea07968c4a83df3c6d8ff07eb9dcb941a0c4f1c3c2f26d",
+          "candidate_content": "U.S. Army Corps of Engineers",
+          "reason": "The caption and paragraphs 4–5 distinguish the Corps as movant from the Board as adjudicator.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 allegation_speaker only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "6a54ddaf893898fa00f311481a6261b8e113de94739cf6ae0d57293d9a9750d0",
+          "candidate_content": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
+          "reason": "The Board reports the Corps’ motion in paragraph 5 of the public decision.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 allegation_source only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "31487764a9ae2ec8119d90a4208c0c9b5d38b8379ed50de01f6fabe722b5b153",
+          "candidate_content": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783, October 23, 2025, page 2, paragraphs 4–5",
+          "reason": "Locate the reported claim separately from its disposition.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 allegation_locator only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "4d376b51a853040ac508d8fbda83bc0eafd72ae8568664b84984733c6fbcadc9",
+          "candidate_content": "The U.S. Army Corps of Engineers alleged that Huffman Construction’s post-hearing reply brief appeared to rely on AI because it contained false or misleading citations to the hearing transcript, the Rule 4 file and case law.",
+          "reason": "Retain the Corps’ qualified AI allegation in paragraph 5, apart from counsel’s admission and the Board’s review.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 allegation_summary only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:error_title": {
+          "before_sha256": "b54d011e01e574334b48433c8ad653993770cba4f57b05d08ea5da98ab46c10f",
+          "after_sha256": "ff0eeb5e7a14d9516886f40afce64c2018f0777c6f034674358e1b6dde3b9a78",
+          "candidate_content": "Huffman counsel used AI to assist with a reply brief containing fictitious cases and inaccurate record citations",
+          "reason": "Paragraphs 4 and 6–7 establish assistance with portions of the reply brief, without attributing the entire document to AI.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 error_title only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:ai_system_name": {
+          "before_sha256": "a538304a921cb4b5b8dbe5e596bb038b67039617ce845168fff13d394f15d3be",
+          "after_sha256": "74a90acd49778cfcca2eabf8f31cd7a9b6691cb2ea34cf92c3335db6619c9112",
+          "candidate_content": "Unspecified AI technology (reported by Huffman counsel)",
+          "reason": "Paragraph 6 reports AI assistance without identifying a product.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 ai_system_name only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "6e71535003b58923443d2d3fb9e0b7c1dc464de050ff7b1e5f79dca7744a4a6f",
+          "after_sha256": "10df6f9c7213988c3c93d9e6f11b5060d3e3eb5e2915f93aa6a8426cbe111a06",
+          "candidate_content": "Counsel for Huffman Construction, LLC (individual AI user not identified)",
+          "reason": "The caption lists two attorneys. Paragraph 6 does not attribute use to a specific individual.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 deployer only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "0b76835f8c5cd06965af80d43ff6ef02e737d1636857c91075b29fc1c2e73dbf",
+          "candidate_content": "joint counsel",
+          "reason": "The caption lists two appellant attorneys. Represent counsel collectively without assigning the admission to either individual.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 counsel_role only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:error_type": {
+          "before_sha256": "0052a5cede7604b8aaf1af91eed32d8c8dda9ae7b5a60cda138b404de9a7d649",
+          "after_sha256": "27e90354cb7c070b854d8322f9ed410977f24192cfab0233e4dd9a8995723ae7",
+          "candidate_content": "fictitious cases and inaccurate legal and record citations",
+          "reason": "Paragraphs 5–7 and page 12 cover case law, the hearing transcript and the Rule 4 file.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 error_type only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "43e1b46e1101d5767af7e2de21a100721ced0197ad2fd62f442e884fd9c37c48",
+          "after_sha256": "d371182cdae5fa60f85a7a7aa238b6a03eadcc9bf64dd365129512cee11f30d1",
+          "candidate_content": "Huffman Construction filed its post-hearing reply brief on August 15, 2025. The Corps moved to strike it on August 20. Huffman’s counsel acknowledged using AI to help prepare portions of the reply, including citations, and did not dispute the errors identified by the Corps.",
+          "reason": "Paragraphs 4–6 distinguish the filing, challenge and response.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 error_description only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "a94324bb99ad02f431ca607cd8e84b855e06438d49085007387e400ec090c157",
+          "after_sha256": "a091d08f03e94800006454dff4ee58db29390031ec48b81b5b29e3c455e3d409",
+          "candidate_content": "Huffman’s counsel reported review by two experienced attorneys and a paralegal. The Board said the extent of their verification was unclear and found the safeguards inadequate.",
+          "reason": "Paragraph 6 and page 12 distinguish the reported safeguards from the Board’s assessment. A categorical claim of no verification is unsupported.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 mitigation_gap only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "ed1e7c97da583a5616fe186efb0a00ec1a306b0cf8c750bd6fc7f8dac5c6d949",
+          "after_sha256": "3aec5d73e5b51fc80c911a5959ea572451a908ceea57217eea42b4a1bc207464",
+          "candidate_content": "The Board struck Huffman’s entire reply brief and denied leave to file a revised reply.",
+          "reason": "Pages 14–15 identify the procedural consequence for the reply brief.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 reliance_or_harm only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "ac610ce8be4e4b81e166a771976507f88c673efc6466482e6bd8ac37e90260e4",
+          "after_sha256": "b02cc8f3841225c5c069441f8dc75796e07988eb20b6b92dfcd9dff270a603ab",
+          "candidate_content": "The October 23, 2025 decision addressed the reply brief in two appeals. The notices of appeal were filed on June 26, 2020 (62591) and January 11, 2021 (62783).",
+          "reason": "Statement of facts paragraphs 1–2 and page 15 separate the two appeal dates from the decision date.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 notes_on_resolution only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "27d9fc006ca4d087044cff2d67ead7eef4c545207b8fcc2fea4ed9b9146be684",
+          "candidate_content": "The Armed Services Board of Contract Appeals found over 70% of the citations in Huffman’s reply brief inaccurate, including errors beyond those identified by the Corps. It found fictitious cases and inaccurate citations to the transcript and Rule 4 file.",
+          "reason": "Paragraph 7 and page 12 report the Board’s independent review and scope of errors.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 determination_summary only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "31160c2fdd21d92269acab2f59c63f5c84ed78fe624cc5b02595953caf9c1ab2",
+          "candidate_content": "The Board granted the Corps’ motion to strike Huffman’s reply brief in its entirety and denied Huffman leave to file a revised reply brief.",
+          "reason": "Pages 14–15 distinguish the two motions from the underlying contract appeals.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 remedy_summary only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "9ef797a4df8ff0539e08f3ca5b2d97a09a5b31a3e53c3ad1b0e2847f0d6043a1",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2025-006-proceeding",
+                "heard_by": [
+                  "armed-services-board-of-contract-appeals"
+                ],
+                "determination_ids": [
+                  "aiel-2025-006-determination"
+                ],
+                "filed_date": null,
+                "procedural_stage": "post-hearing motions"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2025-006-determination",
+                "issued_by": [
+                  "armed-services-board-of-contract-appeals"
+                ],
+                "disposition": "confirmed",
+                "issued_date": "2025-10-23",
+                "decides": [
+                  "aiel-2025-006-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "The caption, paragraphs 1–7 and pages 14–15 support one ruling on the common reply brief. Omit a single filing date for two appeals.",
+          "qualifications": {
+            "scope": "AIEL-2025-006 legal_graph only, supported by ASBCA Nos. 62591, 62783.",
+            "exceptions": "No product, individual user or decision on the underlying contract merits is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). No verification date renewed."
+          },
+          "evidence": [
+            "asbca-62591-62783"
+          ]
+        }
+      },
+      "unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ],
+      "record_sha256": "d7acb1c5374d28a190eba08f1db8a1ededcca474fee8d5e07bd86b56636c58d0",
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2025-006 claim, ruling and remedy source review. Separate appeal and ruling dates, counsel attribution and verification scope. Reviewed the indexed Board release and checked the cited passages against a certified copy.",
+        "reviewed_at": "2026-12-29T05:11:48Z",
+        "packet_sha256": "93e98dc6ff3bf199b52846ea99aa2e8bd887f288ded93f6dd0f0fd9b54d75e74"
+      }
+    },
+    "included/AIEL-2026-027": {
+      "baseline_sha256": "4b62a7b54da119a60bf1a5b6291c10a97c1f0142c114cb89cbb23a5e352c6eb9",
+      "record_sha256": "a9f38eefa2a66a358443b68c7d270c9ddb71a4da8e05bdb6393a779263716672",
+      "evidence": {
+        "ibach": {
+          "document_id": "SC-2025-0106",
+          "document_title": "Ibach v. Stewart",
+          "document_type": "opinion and order",
+          "locator": "Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+          "excerpt": "(4) We also refer Hall to the Alabama State Bar for potential",
+          "identity_excerpts": [
+            "SC-2025-0106",
+            "Bruce Stewart, individually",
+            "Rel: April 24, 2026"
+          ],
+          "ai_attribution_excerpt": "authorities in his briefs do not exist and that he improperly used AI to",
+          "issuing_body": "Supreme Court of Alabama",
+          "source_role": "primary record",
+          "acquisition": "primary_retrieval",
+          "official_url": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
+          "path": "data/admission/raw/aiel-2026-027/ibach.txt",
+          "sha256": "ee57b478160aa44b12945ea5f584aeb6f49dcde62e7ed79a558a4c0fc90202bc",
+          "version": "Court release 2026-04-24, retrieved 2026-12-29",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:06:36Z",
+            "content_type": "application/pdf;charset=UTF-8",
+            "final_url": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
+            "original_path": "data/admission/raw/aiel-2026-027/ibach.pdf",
+            "original_sha256": "12e02c057e43bbe7ce2da04e36d94995f5d23360a8dde19733e9f4150958b038"
+          }
+        }
+      },
+      "units": {
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "1c72b5abaad28e2534f417e8b6437cdbc7fa3a540e340d39da8852eb10c694c0",
+          "candidate_content": "Ibach v. Stewart, SC-2025-0106, April 24, 2026, pages 8–13, especially page 12, quoting Stewart’s response brief",
+          "reason": "Align allegation_locator with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 allegation_locator only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "938d229b848a92bc4454f6709755474015c2f31618ddbcf163d9ab725405f72f",
+          "candidate_content": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
+          "reason": "Align allegation_source with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 allegation_source only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "907231c6dbfbd5ae09c5bee181936eac752078c344d91dc85e4905cd6b6a9b04",
+          "candidate_content": "Bruce Stewart",
+          "reason": "Align allegation_speaker with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 allegation_speaker only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "7d2322bb8d36ff626aa2973a9d7d009d86d3ea03e87b8bfef633d5e3a332ad92",
+          "candidate_content": "Bruce Stewart argued that the appellants’ opening brief misquoted real cases and cited other cases that appeared not to exist.",
+          "reason": "Align allegation_summary with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 allegation_summary only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "6cd8eea3512d4aae389b2374288a298712be239cfccaced6744a1a34f860c167",
+          "candidate_content": "appellant counsel",
+          "reason": "Align counsel_role with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 counsel_role only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:deployer": {
+          "before_sha256": "367aa68a2d3e2fbbf4cce77ca998f98e9695fad07b8e414f302e478d0a9e6636",
+          "after_sha256": "2fb638e295f55b2f422d4315fd13158b40a95425070f889e64836dafb3b38b50",
+          "candidate_content": "W. Perry Hall",
+          "reason": "Align deployer with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 deployer only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "1fd8dd1fc87dfdd0ae2703122ba5b2502b9d65377c6bed5e505e8d6eb0671e18",
+          "candidate_content": "The Supreme Court of Alabama found that the appellants’ briefs misquoted authorities and cited nonexistent cases. It held that the way Hall presented the appeal made it frivolous.",
+          "reason": "Align determination_summary with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 determination_summary only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "d820f7c2711827a70431438c281b0826316ee675b21f2ec0f9735ab9fad1e447",
+          "after_sha256": "55e1a08a80bb9cd6b7827098ff5c27bcd29bd73e503ab5bd2534810199c8807c",
+          "candidate_content": "The Supreme Court of Alabama identified numerous invalid, inaccurate or irrelevant citations in W. Perry Hall’s briefs. The reply brief attributed two misquotations in the opening brief to Hall’s first use of an AI research tool. At the hearing, Hall admitted that many authorities cited in his briefs did not exist and that he had improperly used AI to obtain them. The court dismissed the appeal as grossly deficient and imposed sanctions.",
+          "reason": "Align error_description with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 error_description only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "e59f7d77f130e15b84aa05ae3b30cf6160b6919dc9b4f19d0a5631f289eb4dea",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-027-proceeding",
+                "heard_by": [
+                  "supreme-court-of-alabama"
+                ],
+                "determination_ids": [
+                  "aiel-2026-027-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-027-determination",
+                "issued_by": [
+                  "supreme-court-of-alabama"
+                ],
+                "issued_date": "2026-04-24",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-027-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Align legal_graph with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 legal_graph only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "635174bc2cae2b39306765e0db0131c87cf2cb3bbe0968eaf8d0ee4eee83457d",
+          "after_sha256": "37af933bc4e2fd663d86cd65432a8cbfc086b563a2a573a094c30651b34873d0",
+          "candidate_content": "In the reply brief, Hall acknowledged relying on AI summaries of two articles without independently checking the original texts.",
+          "reason": "Align mitigation_gap with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 mitigation_gap only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "75bf174a5b614c7a1060577d3b1ad2cca3ee3a6a492db957d949934be1a21555",
+          "after_sha256": "46b5c256fd8913b836e4fd0b242b300505084ab284e823a88387610b57071db8",
+          "candidate_content": "The court dismissed the appeal for deficient briefing. The court ordered Hall to pay Bruce Stewart $17,200 in attorney fees and costs, including any amount already paid to Stewart. It also ordered Hall to pay double the appeal costs payable to the court. Hall is prohibited from filing anything further in the Supreme Court of Alabama unless another attorney in good standing with the Alabama State Bar signs the filing under Rule 25A, Ala. R. App. P. The court also referred Hall to the Alabama State Bar for possible discipline. The court granted Hall’s motion to withdraw.",
+          "reason": "Align notes_on_resolution with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 notes_on_resolution only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "e18086ee35c0f6e96975e8c7d3da420fc7422be6b9608f4cb20dff49ee94fb85",
+          "candidate_content": "The court dismissed the appeal for deficient briefing. The court ordered Hall to pay Bruce Stewart $17,200 in attorney fees and costs, including any amount already paid to Stewart. It also ordered Hall to pay double the appeal costs payable to the court. Hall is prohibited from filing anything further in the Supreme Court of Alabama unless another attorney in good standing with the Alabama State Bar signs the filing under Rule 25A, Ala. R. App. P. The court also referred Hall to the Alabama State Bar for possible discipline.",
+          "reason": "Align remedy_summary with the court’s account in SC-2025-0106.",
+          "qualifications": {
+            "scope": "AIEL-2026-027 remedy_summary only. Pages 1–2, parties, counsel and dismissal. Pages 8–13, Stewart’s objections, especially page 12. Pages 13–14, two articles. Pages 28–29, hearing and admission. Pages 32–36, frivolous presentation, sanctions, referral and withdrawal.",
+            "exceptions": "Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "ibach"
+          ]
+        }
+      },
+      "unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-027 changed fields and passage bindings only. Stewart challenged the opening brief. Hall’s explanation and the court’s findings about both briefs are distinct. No disciplinary outcome or payment balance is inferred.",
+        "reviewed_at": "2026-12-29T05:07:38Z",
+        "packet_sha256": "4cc8f59b1e38d6aaa5c7de8bbbe09c9455644aa4b1a357b111ff07efc74b5637"
+      }
+    },
+    "included/AIEL-2026-030": {
+      "baseline_sha256": "097c46003a0e4329c1b75080a9b92cd8ccdb76f5d4e7e50d5e951d9d86174ad3",
+      "record_sha256": "8e430b752fec81a0cd04c6ca12d7edb176913f8ee8032b9515619f5efd1a6499",
+      "evidence": {
+        "hulvat": {
+          "document_id": "3-24-0628",
+          "document_title": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
+          "document_type": "order",
+          "locator": "Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+          "excerpt": "Hulvat in the sum of $3,178 for fees and costs pursuant to Illinois Supreme Court Rule 366.",
+          "identity_excerpts": [
+            "2026 IL App (3d) 240628-U",
+            "Order filed April 9, 2026",
+            "ROBERT S. HULVAT"
+          ],
+          "ai_attribution_excerpt": "Robert acknowledged these improper citations were the result of using generative AI in",
+          "issuing_body": "Appellate Court of Illinois, Third District",
+          "source_role": "primary record",
+          "acquisition": "primary_retrieval",
+          "official_url": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
+          "path": "data/admission/raw/aiel-2026-030/hulvat.txt",
+          "sha256": "80f48837aa24361a9cd40d1e25c891467f5160e13efe7752e8e015273fe4b3d1",
+          "version": "Court release 2026-04-09, retrieved 2026-12-29",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:06:38Z",
+            "content_type": "application/pdf",
+            "final_url": "https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/63539016-cb02-4575-b3da-0dd0632244c1/Hulvat%20v.%20Gumina%202026%20IL%20App%20(3d)%20240628-U.pdf",
+            "original_path": "data/admission/raw/aiel-2026-030/hulvat.pdf",
+            "original_sha256": "c60eb3928084d0fc8f8120ffb4fdb03fbd4710faafb9cfb3a1219b50b18fae35"
+          }
+        }
+      },
+      "units": {
+        "field:ai_system_name": {
+          "before_sha256": "5ddf364d1962c6d86dd7c30b5fb3c971a63d7cb692a186218e9c3b0e46e4e4af",
+          "after_sha256": "bd3a0789d8b2c221be8e5faf9829d79984958b75423bced62986939665577afe",
+          "candidate_content": "Generative AI legal research tool (unnamed in the order)",
+          "reason": "Align ai_system_name with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 ai_system_name only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "862c894266068061bc645efdffc0cfcff5beffd4fae42d2404cd4e45cefa54b0",
+          "candidate_content": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U, April 9, 2026, paragraph 23, motion by Gumina and STG",
+          "reason": "Align allegation_locator with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 allegation_locator only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "59471e6c6d8280a8fafa12a31096770359e3f0a5c3625eacaeca3fdec6577fa5",
+          "candidate_content": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
+          "reason": "Align allegation_source with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 allegation_source only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "50759b64602094dbcbf9076f37f8c2f3970d16e767239e7505029d3a9272394f",
+          "candidate_content": "Juli Gumina and STG Divorce Law",
+          "reason": "Align allegation_speaker with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 allegation_speaker only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "752cd2fc159d6540ee7a7dce0c7f0cab0c23dceba493366fb151530feda2e5ad",
+          "candidate_content": "Juli Gumina and STG Divorce Law sought sanctions against Robert S. Hulvat, arguing that his initial appellate brief violated the Illinois Supreme Court’s AI policy and rules by citing nonexistent authorities and fictitious holdings.",
+          "reason": "Align allegation_summary with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 allegation_summary only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "7887fd7868e6bb5b86ca13331320acd16e3dd8218606b035b34ad9d6bc56d9f9",
+          "candidate_content": "The court found that Hulvat’s initial brief cited nonexistent authorities and misrepresented real decisions. It found violations of Rule 375(a) and (b) and held that the Rule 375(a) violation was willful.",
+          "reason": "Align determination_summary with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 determination_summary only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "a39b93879d5a8fb8fa43153700fedfe1fcdaa28d62b2b22cd4194a06fd3e392d",
+          "candidate_content": "2025-03-04",
+          "reason": "Align error_date with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 error_date only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "f51d726f5c235390dc9efb39f49f13c92dcf90730743c93349e7a00384619ab9",
+          "after_sha256": "0710c1b9b7d61ec3290bf5ad03e33799f8ebbdbf8e63fa7d4e55036c8f674c53",
+          "candidate_content": "The court listed nine citations in Hulvat’s initial brief as referring to nonexistent cases. It explained that Hulvat miscited a real case, Krumwiede v. Tremco, Inc., and attributed a quotation to it that the decision does not contain. The court also identified misrepresented holdings in real cases. According to the court, Hulvat acknowledged that using generative AI to draft his initial brief caused the citation errors. He said he relied on a legal research tool in good faith. The court found violations of the Illinois Supreme Court’s AI policy and appellate rules.",
+          "reason": "Align error_description with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 error_description only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "7304e2e2d1f9af48dc2f4f8e65d5860bbd6ae6c1fc2c075be26a6c917aa82578",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-030-proceeding",
+                "heard_by": [
+                  "appellate-court-of-illinois-third-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-030-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-030-determination",
+                "issued_by": [
+                  "appellate-court-of-illinois-third-district"
+                ],
+                "issued_date": "2026-04-09",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-030-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Align legal_graph with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 legal_graph only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "635174bc2cae2b39306765e0db0131c87cf2cb3bbe0968eaf8d0ee4eee83457d",
+          "after_sha256": "fd1e1e1d58c8e15b28c5b2a92dd7c54392c5df8a079fcea1441e814c3dbddd29",
+          "candidate_content": "Hulvat failed to ensure the accuracy of AI-generated citations before filing his initial appellate brief.",
+          "reason": "Align mitigation_gap with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 mitigation_gap only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "0ecd27bd026e4726d63bbf1fda90586fcead92cf7fdce5ce088694f7b47cc3a9",
+          "after_sha256": "1272cc884f5a94e9a00dc81e26dd07331e23745c9cc3a523897347da0a73dbe9",
+          "candidate_content": "The court sanctioned Hulvat under Illinois Supreme Court Rule 375(b). Under Rule 366, it entered a $3,178 judgment against Hulvat in favor of Juli Gumina and STG Divorce Law, including $3,151 in attorney fees and $27 in costs. The court declined to strike the brief and dismiss the appeal as a sanction. In a separate merits ruling in the same order, the court affirmed dismissal of the complaint.",
+          "reason": "Align notes_on_resolution with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 notes_on_resolution only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "e500b5ba7b5bb074fd937116b8997859387455847d6b1491bbe5e0bee0816e86",
+          "after_sha256": "cdb6833f64e271b97c9bbc1f51389811b3b08b8f4b1b8cad09c481b8ac8f98df",
+          "candidate_content": "Counsel for Juli Gumina and STG Divorce Law spent additional time identifying and addressing Hulvat’s citation errors. The court excluded fees for work the appeal would have required anyway.",
+          "reason": "Align reliance_or_harm with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 reliance_or_harm only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "37f40660102ac30e77a257385b61129779e0047571bc7b6b6578d849f81fd7b7",
+          "candidate_content": "The court sanctioned Hulvat under Illinois Supreme Court Rule 375(b). Under Rule 366, it entered a $3,178 judgment against Hulvat in favor of Juli Gumina and STG Divorce Law, including $3,151 in attorney fees and $27 in costs. The court declined to strike the brief and dismiss the appeal as a sanction.",
+          "reason": "Align remedy_summary with the court’s account in 3-24-0628.",
+          "qualifications": {
+            "scope": "AIEL-2026-030 remedy_summary only. Page 1, caption and filing. Paragraphs 23–24, brief date, movants and court notice. Paragraphs 28–30, nine entries, Krumwiede qualification and AI account. Paragraphs 34 and 37, duties, violations and relief. Paragraphs 41–43 and 55, fees, judgment and merits.",
+            "exceptions": "The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval documents earlier events only. No verification date renewed."
+          },
+          "evidence": [
+            "hulvat"
+          ]
+        }
+      },
+      "unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "AIEL-2026-030 changed fields and passage bindings only. The court granted sanctions for the initial brief but declined to strike it and dismiss the appeal. The separate affirmance concerns the merits. Payment is unverified.",
+        "reviewed_at": "2026-12-29T05:07:38Z",
+        "packet_sha256": "bd4afa84273f56137b31dbd2bb44a520111b6629049b4d2ef5fb27d10ff89784"
+      }
+    },
+    "included/AIEL-2026-052": {
+      "baseline_sha256": "3dcacd722867d398b8abe0e868f1b105982a6287c360ef9d0846ac6f6a5778ce",
+      "record_sha256": "07983873f803f27273b9a0e8dacafa71496b09d24d813c8606691a981714d723",
+      "evidence": {
+        "a174647-opinion": {
+          "path": "data/admission/raw/aiel-2026-052/a174647.txt",
+          "sha256": "32c6b48e95ba1576ab112c5d007541a2992dcfcd542bcace66780d7c18fa05f3",
+          "source_role": "primary record",
+          "document_id": "A174647",
+          "issuing_body": "California Court of Appeal, First Appellate District, Division Four",
+          "official_url": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+          "document_title": "Del Biaggio v. Bansen",
+          "document_type": "opinion and order",
+          "version": "Filed July 10, 2026, certified for publication. Archived court PDF.",
+          "locator": "Pages 1–2 (parties and posture), 15–16 (PLCM challenge and separate Gorman issue), 17–19 (Guinn, footnote 6, declarations, verification plan and delayed correction), 20–21 (denial of respondents’ sanctions request, court sanction, disposition and distinct deadlines), 22 (counsel).",
+          "excerpt": "included a fictional quotation from PLCM, supra, 22 Cal.4th 1084 and",
+          "identity_excerpts": [
+            "DANIEL DEL BIAGGIO",
+            "PETE BANSEN",
+            "A174647"
+          ],
+          "ai_attribution_excerpt": "that he used generative AI to make additions to the opening brief during trial",
+          "acquisition": "primary_retrieval",
+          "retrieval": {
+            "http_status": 200,
+            "retrieved_at": "2026-12-29T05:06:20Z",
+            "content_type": "application/pdf",
+            "final_url": "https://www4.courts.ca.gov/opinions/archive/A174647.PDF",
+            "original_path": "data/admission/raw/aiel-2026-052/a174647.pdf",
+            "original_sha256": "97f07668be2b392d9bb597de4bec4ca19465be3cce9be505a5546001bd365251"
+          }
+        },
+        "a174647-docket": {
+          "path": "data/admission/raw/aiel-2026-052/a174647-docket.txt",
+          "sha256": "f66105c0b9d5fb7d69dbb5aa9d8d2387a771d62260ad7588c17fbd6b4600732f",
+          "source_role": "primary record",
+          "document_id": "A174647",
+          "issuing_body": "California Court of Appeal, First Appellate District, Division Four",
+          "official_url": "https://appellatecases.courtinfo.ca.gov/search/case/dockets.cfm?dist=1&doc_id=3144554&doc_no=A174647",
+          "document_title": "Del Biaggio v. Bansen docket and case summary",
+          "document_type": "docket extract",
+          "version": "Selected indexed court entries transcribed December 29, 2026 UTC. Direct docket request without court navigation returned 403. No full docket download claimed.",
+          "locator": "February 19 and July 2, 2026 entries for the opening brief and the correction letter. See separate case summary and October 27, 2025 entry for the appeal chronology.",
+          "excerpt": "Letter dated 7/2/2026 by Carlton Floyd for appellant re: citation corrections",
+          "identity_excerpts": [
+            "Case Number A174647",
+            "Daniel Del Biaggio"
+          ],
+          "acquisition": "retained_snapshot"
+        }
+      },
+      "units": {
+        "field:error_type": {
+          "before_sha256": "0052a5cede7604b8aaf1af91eed32d8c8dda9ae7b5a60cda138b404de9a7d649",
+          "after_sha256": "0f6552223ac23d157348c7924bd6c6b42707736511c2c22088fffe9cfa853b90",
+          "candidate_content": "fabricated quotations and misrepresented holdings",
+          "reason": "Classify fictitious quotations and misrepresented holdings in existing authorities.",
+          "qualifications": {
+            "scope": "A174647, error_type only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:error_description": {
+          "before_sha256": "4e9554f4f6156ba78eec63c7df075f75fa4c708494451c667bb4a511f318bf74",
+          "after_sha256": "e6113f56d487e4d3ed4c5a08863003f4a8b3a886a64fb235d293317c183b577b",
+          "candidate_content": "Attorney Carlton Floyd filed an opening brief on appeal containing fabricated quotations attributed to real cases. His declaration admitted his office uses generative AI, and the court found he had used generative AI to add material to the brief during recesses in another trial without ever intending to review the added case law himself or have any other lawyer review it. The court referred to \"the AI-supplied quotations.\" No product is named anywhere in the opinion. On July 2, 2026, Floyd filed a letter identifying and withdrawing the misstatements. The court said he did so more than three months after learning that the quotations and citations had not been properly verified.",
+          "reason": "Identify the July 2 errata letter and attribute the delay to the court.",
+          "qualifications": {
+            "scope": "A174647, error_description only. Opening brief and errata docket entries, read with section III of the opinion.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion",
+            "a174647-docket"
+          ]
+        },
+        "field:canonical_source_conflicted": {
+          "before_sha256": "d252cba7a4d8be7f903fa955d081f7b241a130a4bfadc875c58afa4a40ad5b0b",
+          "after_sha256": "60dd54f9ef46fa55f66d4e21741cbe30057fa4457d7f842b07f85722767cc4ce",
+          "candidate_content": "PLCM did not address paralegal fees. The appellate court identified fictitious quotations attributed to PLCM and Gorman and a misdescription of the fee provision in Guinn.",
+          "reason": "Separate the Bansens’ PLCM challenge from the court’s other observations.",
+          "qualifications": {
+            "scope": "A174647, canonical_source_conflicted only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:mitigation_gap": {
+          "before_sha256": "cfef075363931f1b321c071aa3949db4866bca85674e8ba72ee14141a7e5b7c4",
+          "after_sha256": "f51ca38cf3e3a47a6b67f8e5b0b9df7e941084b17fe5ab3afaf6a9f042b7b366",
+          "candidate_content": "Floyd said he asked his paralegal to check the quotations he added. She said she had checked an earlier draft and believed Floyd had verified the additions. The court concluded that Floyd had planned no review of the added case law by a lawyer.",
+          "reason": "Distinguish the declarations from the court’s evaluation of the planned review.",
+          "qualifications": {
+            "scope": "A174647, mitigation_gap only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:reliance_or_harm": {
+          "before_sha256": "aa6b17668e8cebf0d290d6e492f948c3ca649c8a7232dc9f116a0580dbd19b9a",
+          "after_sha256": "00c043a3021178483fd4d43d079215c4117718326731c54135fd9d90d366c548",
+          "candidate_content": "The opinion was certified for publication. The court ordered Floyd to pay $1,500 to the appellate court clerk within 30 days after the remittitur was filed. Upon issuance of the remittitur, the clerk was to forward the opinion to the State Bar under Business and Professions Code § 6086.7(a)(3). Within 15 days of issuance, Floyd was to give his client a copy and file a certification with the court confirming he had done so.",
+          "reason": "Distinguish filing and issuance of the remittitur for each ordered action.",
+          "qualifications": {
+            "scope": "A174647, reliance_or_harm only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:error_date": {
+          "before_sha256": "9c8f5cf989f40d28005452b7f0969317f9bd16c606c40788b9167f30fee57c1b",
+          "after_sha256": "f93c8877aab0ad9d652a3a1c1e735515f32da44867fe3f6f3835b1b2d19e7a73",
+          "candidate_content": "2026-02-19",
+          "reason": "Date the defective opening brief from its appellate docket entry.",
+          "qualifications": {
+            "scope": "A174647, error_date only. Opening brief and errata docket entries, read with section III of the opinion.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion",
+            "a174647-docket"
+          ]
+        },
+        "field:public_record_link": {
+          "before_sha256": "1e5c6d7e7376e53bcc7db46938ad0c7f02d100b3c8b98f8ac4974c60ce91df94",
+          "after_sha256": "86544a8a9c0a9403b631c2b0a9667314acbb5ef10e1e8f221566a195b64a9fad",
+          "candidate_content": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+          "reason": "Use the court’s archived published opinion after the earlier document route returned 404.",
+          "qualifications": {
+            "scope": "A174647, public_record_link only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:notes_on_resolution": {
+          "before_sha256": "cf81feca031fb9887da1aa3c73dd58158c444f9393b69ee6bf609f4b0f0011f8",
+          "after_sha256": "99b691a5bd860eb2e9d52d90eae9ad3f5befae1f38823839ba273afe99be3507",
+          "candidate_content": "The court distinguished the fictitious PLCM quotations raised by the Bansens from the Gorman quotation it identified separately. Footnote 6 leaves open whether AI caused all citation errors. The court rejected the argument that the appeal was frivolous, declined sanctions to the Bansens and vacated the separate trial court sanctions award under section 1008(d). The appellate sanction against Floyd was payable to the court.",
+          "reason": "Separate the sanctions and preserve the limits of AI attribution.",
+          "qualifications": {
+            "scope": "A174647, notes_on_resolution only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:tags": {
+          "before_sha256": "fd2fbaa74d3b981fd3e5b30bb803c86bcf7c42e73ab2c5c71a70f964de8a8f86",
+          "after_sha256": "4c4940c0234153ab43df1f7407a4310db25ecfbf83d558f9bd68389fe9f38087",
+          "candidate_content": "fabricated-quotations; misrepresented-holdings; attorney-discipline; admitted-ai; unnamed-ai; published-opinion; state-bar-referral; appellate-sanctions; legal-services",
+          "reason": "Replace the hallucinated citation tag and retain unrelated tags.",
+          "qualifications": {
+            "scope": "A174647, tags only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:counsel_role": {
+          "before_sha256": null,
+          "after_sha256": "6cd8eea3512d4aae389b2374288a298712be239cfccaced6744a1a34f860c167",
+          "candidate_content": "appellant counsel",
+          "reason": "Identify Floyd as counsel for the appellant.",
+          "qualifications": {
+            "scope": "A174647, counsel_role only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:allegation_summary": {
+          "before_sha256": null,
+          "after_sha256": "6965c8f6edbee87356c152300706107600519d75b096ba31139d85eac239d134",
+          "candidate_content": "Pete and Mary Ann Bansen argued that Daniel Del Biaggio’s opening brief misrepresented the holding of PLCM Group, Inc. v. Drexler and attributed a fictitious quotation to that decision.",
+          "reason": "Limit the assertion to the respondents’ PLCM claim.",
+          "qualifications": {
+            "scope": "A174647, allegation_summary only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:allegation_speaker": {
+          "before_sha256": null,
+          "after_sha256": "f79fea150767c79b9758ab7262eb60a90bd910104bfc7a2deccf77fa40534165",
+          "candidate_content": "Pete Bansen and Mary Ann Bansen",
+          "reason": "Name both respondents apart from counsel for the appellant.",
+          "qualifications": {
+            "scope": "A174647, allegation_speaker only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:allegation_source": {
+          "before_sha256": null,
+          "after_sha256": "86544a8a9c0a9403b631c2b0a9667314acbb5ef10e1e8f221566a195b64a9fad",
+          "candidate_content": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+          "reason": "Bind the reported objection to the court opinion.",
+          "qualifications": {
+            "scope": "A174647, allegation_source only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:allegation_locator": {
+          "before_sha256": null,
+          "after_sha256": "655261f26f0552a0d3af59acc42e789c9bbad8b38ad5e93abde3a95e9d18d6c3",
+          "candidate_content": "Del Biaggio v. Bansen, A174647, July 10, 2026, pages 1–2 and 15–16 (section III, respondents’ brief and motion)",
+          "reason": "Identify the passage describing the respondents’ brief.",
+          "qualifications": {
+            "scope": "A174647, allegation_locator only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:legal_graph": {
+          "before_sha256": null,
+          "after_sha256": "5fdc92d211888d9e3b12cd47bb5d8469bb834581c8d99564b3ce35c3d06732e6",
+          "candidate_content": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-052-proceeding",
+                "heard_by": [
+                  "california-court-of-appeal-first-appellate-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-052-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-052-determination",
+                "issued_by": [
+                  "california-court-of-appeal-first-appellate-district"
+                ],
+                "issued_date": "2026-07-10",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-052-allegation"
+                ]
+              }
+            ]
+          },
+          "reason": "Preserve the appeal and limit confirmation to the PLCM issue. July 10 is the date of the opinion.",
+          "qualifications": {
+            "scope": "A174647, legal_graph only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion",
+            "a174647-docket"
+          ]
+        },
+        "field:determination_summary": {
+          "before_sha256": null,
+          "after_sha256": "2713b9f19459d9a0bb62767688d8576168aa88df9e51787c1d2d1c3328fd5405",
+          "candidate_content": "The court found that Del Biaggio’s opening brief attributed fictitious quotations to PLCM Group, Inc. v. Drexler and that the decision did not address paralegal fees.",
+          "reason": "Identify the ruling on the PLCM claim separately from the motion for sanctions.",
+          "qualifications": {
+            "scope": "A174647, determination_summary only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        },
+        "field:remedy_summary": {
+          "before_sha256": null,
+          "after_sha256": "074085feffc12da09cce7a6cfa5710cf4ede07d98342f1c20069de4a03845392",
+          "candidate_content": "The court declined to award sanctions to the Bansens. The court ordered Floyd to pay $1,500 to the appellate court clerk within 30 days after the remittitur was filed. Upon issuance of the remittitur, the clerk was to forward the opinion to the State Bar under Business and Professions Code § 6086.7(a)(3). Within 15 days of issuance, Floyd was to give his client a copy and file a certification with the court confirming he had done so.",
+          "reason": "Distinguish the court sanction from the denied request and preserve all three remittitur triggers.",
+          "qualifications": {
+            "scope": "A174647, remedy_summary only. Published opinion, introduction, section III and disposition.",
+            "exceptions": "The Bansens’ PLCM objection does not establish that the appeal was frivolous or that all errors were AI-generated.",
+            "time": "Events through September 30, 2026 inclusive (Denver). Later retrieval does not renew verification."
+          },
+          "evidence": [
+            "a174647-opinion"
+          ]
+        }
+      },
+      "unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ],
+      "review": {
+        "actor": "Codex",
+        "actor_type": "agent",
+        "decision": "source-consistency-reviewed-changes",
+        "scope": "A174647 citation claim, counsel role, opening brief, verification, correction timing, appellate outcome and remedies. No verification date renewed.",
+        "reviewed_at": "2026-12-29T05:07:55Z",
+        "packet_sha256": "46198b119faa5e02cdee0a25f86ff9957c14867638b2ffd4f3289104b3a6a126"
       }
     }
   }

@@ -806,3 +806,23 @@ test("each finding and remedy must cite the ruling, even in a packet with multip
     await rm(f.root, { recursive: true, force: true });
   }
 });
+
+test("the Board publishing host exception is exact", async () => {
+  const f = await fixture();
+  try {
+    const after = dataOf(record({ notes_on_resolution: "The retained final decision imposed a sanction." }));
+    for (const [host, expected] of [
+      ["www.asbca.mil", "passed"], ["www.asbca.mil.example.org", "failed"],
+      ["www.example.org", "failed"], ["www.damiencharlotin.com", "failed"]
+    ]) {
+      const receipt = receiptFor({ before: f.before, after, source: f.source,
+        evidence: { official_url: "https://" + host + "/decision" } });
+      const result = validateAdmission({ data: after, legacy: f.legacy, root: f.root,
+        admissions: { version: 1, records: { "included/AIEL-TEST-001": receipt } } });
+      assert.equal(result.status, expected, host);
+      if (expected === "failed") assert.match(result.errors.join(" "), /bare domain/);
+    }
+  } finally {
+    await rm(f.root, { recursive: true, force: true });
+  }
+});

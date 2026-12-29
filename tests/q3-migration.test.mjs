@@ -113,7 +113,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.equal(corrected.naming_profile_version, "2.0.0");
   corrected.naming_profile_version = "2.0.1";
   // Replay the Campos-only result independently of the later citation corrections.
-  // Restore only the pilot inputs from pre-pilot main. Other drift must still fail.
+  // Restore only named owner corrections from pre-pilot main. Other drift must still fail.
   const pilotBase = "e864dde413275110680644ffe2e77631e40f8b89";
   const original = file => JSON.parse(execFileSync("git", ["show", pilotBase + ":" + file],
     { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
@@ -121,8 +121,11 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const oldReceipts = original("data/admission/receipts.json").records;
   const replay = structuredClone(data);
   const replayReceipts = structuredClone(receipts);
-  const pilot = ["AIEL-2024-003", "AIEL-2026-042", "AIEL-2026-072", "AIEL-2026-073"];
-  for (const id of pilot) {
+  const corrections = [
+    "AIEL-2024-003", "AIEL-2026-042", "AIEL-2026-072", "AIEL-2026-073",
+    "AIEL-2024-001", "AIEL-2025-006", "AIEL-2026-027", "AIEL-2026-030", "AIEL-2026-052"
+  ];
+  for (const id of corrections) {
     const key = "included/" + id;
     const index = replay.datasets.included.records.findIndex(row => row.error_id === id);
     assert.ok(index >= 0 && receipts.records[key]);
@@ -138,20 +141,33 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.deepEqual(await snapshot(prePilot, "pre-pilot", profilePath), corrected);
   assert.deepEqual(actual.exact_edges, corrected.exact_edges);
   assert.deepEqual(actual.nested_edges, corrected.nested_edges);
-  const pilotSources = new Set(oldRecords.filter(row => pilot.includes(row.error_id)).map(row => row.public_record_link));
+  const correctedSources = new Set(oldRecords.filter(row => corrections.includes(row.error_id)).map(row => row.public_record_link));
+  // The California archive replaces an earlier court URL.
+  // Bind each move to the same owner and court.
+  const relocated = new Map([
+    ["california-court-of-appeal-first-appellate-district", ["AIEL-2026-052", "https://courts.ca.gov/opinions/archive/A174647.PDF"]]
+  ]);
   const priorRows = new Map(Object.values(prePilot).flat().map(row => [row["@id"], row]));
   for (const row of records) {
     const priorRow = priorRows.get(row["@id"]);
     assert.ok(priorRow, row["@id"]);
-    if (row["@type"] === "of:Authority" && pilotSources.has(priorRow.source)) {
+    if (row["@type"] === "of:Authority" && correctedSources.has(priorRow.source)) {
       // A shared court can inherit receipt metadata but no change of identity or scope.
       const { admission_status, source_review_unresolved, ...identity } = row;
       const { admission_status: oldStatus, source_review_unresolved: oldQuestions, ...oldIdentity } = priorRow;
+      if (relocated.has(row.id)) {
+        const [id, target] = relocated.get(row.id);
+        assert.equal(priorRow.source, oldRecords.find(item => item.error_id === id).public_record_link);
+        assert.equal(data.datasets.included.records.find(item => item.error_id === id).public_record_link, target);
+        oldIdentity.source = target;
+        relocated.delete(row.id);
+      }
       assert.deepEqual(identity, JSON.parse(JSON.stringify(oldIdentity)));
-    } else if (!pilot.some(id => priorRow.id.startsWith(id.toLowerCase() + "-"))) {
+    } else if (!corrections.some(id => priorRow.id.startsWith(id.toLowerCase() + "-"))) {
       assert.deepEqual(row, JSON.parse(JSON.stringify(priorRow)));
     }
   }
+  assert.equal(relocated.size, 0);
   const checked = await checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: published });
   const base = process.env.SOURCE_ADMISSION_BASE || "HEAD";
   const committed = JSON.parse(execFileSync("git", ["show", base + ":tests/fixtures/of-contract-fingerprint.json"],
@@ -161,6 +177,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   // The signed four-record pilot at 03a538e precedes the remedy corrections.
   const initialPilot = "ce917e366a46c0ecff78a76c4fe2ce721fb15d3bd20fed62d6d689623f4a7924";
   const acceptedBases = [
+    // Final four-record pilot merged in f1a7cfe.
+    "290258a68438b48b05131deefc1c0c8bd3121d1d4b5641478be4c91bdd67f594",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)

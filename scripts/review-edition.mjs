@@ -22,7 +22,7 @@ const placements = new Map([
 // The first question in each named, immutable packet is an editorial choice.
 // A new packet must be reconciled before that choice can close any question.
 const resolvedPolicy = new Map([
-  ["AIEL-2024-001", "e62bc851d8aad7c9a07cf563df08a996f586113ff22d12e824a2cc171ff3d513"],
+  ["AIEL-2024-001", "a973ce6db5ab87b03d534a8e004cbd94a6af56b01b11b3730561232b145ee7b7"],
   ["AIEL-CAND-032", "d76e4fac87d0d9ae7a0089d8403e684599cd6ae3e9a47837b792ffe37acef6af"]
 ]);
 

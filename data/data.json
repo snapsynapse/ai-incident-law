@@ -59,7 +59,13 @@
                 "disposition": "confirmed"
               }
             ]
-          }
+          },
+          "allegation_speaker": "Jake Moffatt",
+          "allegation_source": "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
+          "allegation_locator": "Moffatt v. Air Canada, 2024 BCCRT 149, paragraphs 3, 15–17 and 24",
+          "allegation_summary": "Moffatt said they relied on Air Canada’s chatbot, which advised that passengers could request a reduced bereavement fare within 90 days of ticket issuance, even after travel. The linked policy excluded requests once travel was complete.",
+          "determination_summary": "The British Columbia Civil Resolution Tribunal found that Moffatt reasonably relied on the chatbot’s inaccurate advice and established negligent misrepresentation by Air Canada.",
+          "remedy_summary": "The tribunal ordered Air Canada to pay Moffatt C$812.02 within 14 days of the order, including C$650.88 in damages, C$36.14 in pre-judgment interest and C$125 in tribunal fees. It allowed post-judgment interest as applicable and dismissed the remaining claims."
         },
         {
           "error_id": "AIEL-2023-002",
@@ -257,15 +263,15 @@
         },
         {
           "error_id": "AIEL-2025-006",
-          "error_title": "AI-generated contract-appeal brief invented cases and record citations",
-          "ai_system_name": "Unspecified generative AI tool",
-          "deployer": "Counsel for Huffman Construction, LLC",
+          "error_title": "Huffman counsel used AI to assist with a reply brief containing fictitious cases and inaccurate record citations",
+          "ai_system_name": "Unspecified AI technology (reported by Huffman counsel)",
+          "deployer": "Counsel for Huffman Construction, LLC (individual AI user not identified)",
           "domain": "legal services / government contracts",
-          "error_type": "hallucinated authority",
-          "error_description": "A post-hearing brief contained fictitious cases, false transcript citations, false Rule 4 file citations, and references to transcript pages that did not exist. Counsel admitted AI use in connection with the brief.",
+          "error_type": "fictitious cases and inaccurate legal and record citations",
+          "error_description": "Huffman Construction filed its post-hearing reply brief on August 15, 2025. The Corps moved to strike it on August 20. Huffman’s counsel acknowledged using AI to help prepare portions of the reply, including citations, and did not dispute the errors identified by the Corps.",
           "canonical_source_conflicted": "ASBCA precedents, transcript volumes, and Rule 4 appeal file",
-          "mitigation_gap": "Counsel and staff reviewed the brief but did not verify citations against the actual record or authorities; safeguards were found inadequate.",
-          "reliance_or_harm": "Board struck the entire reply brief and denied leave to refile.",
+          "mitigation_gap": "Huffman’s counsel reported review by two experienced attorneys and a paralegal. The Board said the extent of their verification was unclear and found the safeguards inadequate.",
+          "reliance_or_harm": "The Board struck Huffman’s entire reply brief and denied leave to file a revised reply.",
           "public_matter_type": "sanctions / strike order",
           "public_matter_name": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
           "filing_status": "ordered",
@@ -275,7 +281,7 @@
           "public_record_link": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
           "secondary_source_links": "https://smithlaw.com/newsroom/publications/you-cant-spell-sanction-without-a-and-i-when-unchecked-ai-hallucinations-result-in-court-sanctions; https://burr.com/government-contracting/gen-ai-misuse-in-procurement-litigation",
           "confidence_score": "high",
-          "notes_on_resolution": "Reply brief struck; corrected reply denied; board issued broader AI-use caution.",
+          "notes_on_resolution": "The October 23, 2025 decision addressed the reply brief in two appeals. The notices of appeal were filed on June 26, 2020 (62591) and January 11, 2021 (62783).",
           "tags": "document-generation; legal-hallucination; sanctions-order; tribunal; public-record-confirmed",
           "source_quality": "primary record",
           "research_status": "included",
@@ -283,7 +289,42 @@
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_speaker": "U.S. Army Corps of Engineers",
+          "allegation_source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
+          "allegation_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783, October 23, 2025, page 2, paragraphs 4–5",
+          "allegation_summary": "The U.S. Army Corps of Engineers alleged that Huffman Construction’s post-hearing reply brief appeared to rely on AI because it contained false or misleading citations to the hearing transcript, the Rule 4 file and case law.",
+          "counsel_role": "joint counsel",
+          "determination_summary": "The Armed Services Board of Contract Appeals found over 70% of the citations in Huffman’s reply brief inaccurate, including errors beyond those identified by the Corps. It found fictitious cases and inaccurate citations to the transcript and Rule 4 file.",
+          "remedy_summary": "The Board granted the Corps’ motion to strike Huffman’s reply brief in its entirety and denied Huffman leave to file a revised reply brief.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2025-006-proceeding",
+                "heard_by": [
+                  "armed-services-board-of-contract-appeals"
+                ],
+                "determination_ids": [
+                  "aiel-2025-006-determination"
+                ],
+                "filed_date": null,
+                "procedural_stage": "post-hearing motions"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2025-006-determination",
+                "issued_by": [
+                  "armed-services-board-of-contract-appeals"
+                ],
+                "disposition": "confirmed",
+                "issued_date": "2025-10-23",
+                "decides": [
+                  "aiel-2025-006-allegation"
+                ]
+              }
+            ]
+          }
         },
         {
           "error_id": "AIEL-2025-007",
@@ -1219,10 +1260,10 @@
           "error_id": "AIEL-2026-027",
           "error_title": "Alabama Supreme Court sanctions attorney for AI-fabricated authorities",
           "ai_system_name": "Unnamed generative-AI research tool (court finding; counsel conceded)",
-          "deployer": "Appellants’ counsel (attorney \"Hall\")",
-          "error_description": "The Supreme Court of Alabama found that briefs filed by appellants’ counsel (\"Hall\") contained numerous invalid citations the court determined were \"AI hallucinations,\" i.e., fake authorities created by an AI system. Counsel conceded the improper AI use, describing it as his first use of an AI research tool. The court dismissed the appeal as grossly deficient and imposed sanctions.",
+          "deployer": "W. Perry Hall",
+          "error_description": "The Supreme Court of Alabama identified numerous invalid, inaccurate or irrelevant citations in W. Perry Hall’s briefs. The reply brief attributed two misquotations in the opening brief to Hall’s first use of an AI research tool. At the hearing, Hall admitted that many authorities cited in his briefs did not exist and that he had improperly used AI to obtain them. The court dismissed the appeal as grossly deficient and imposed sanctions.",
           "canonical_source_conflicted": "Genuine legal authorities; Alabama Rules of Appellate Procedure",
-          "mitigation_gap": "No verification of AI-generated authorities before filing.",
+          "mitigation_gap": "In the reply brief, Hall acknowledged relying on AI summaries of two articles without independently checking the original texts.",
           "reliance_or_harm": "Fabricated authorities forced opposing party and the court to expend resources; appeal dismissed.",
           "public_matter_type": "appellate sanction / dismissal",
           "public_matter_name": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
@@ -1230,11 +1271,46 @@
           "jurisdiction": "Supreme Court of Alabama",
           "filing_date": "2026-04-24",
           "public_record_link": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
-          "notes_on_resolution": "Counsel ordered to pay $17,200 in attorney fees and costs to the appellee, plus double costs, and barred from further filings absent leave; appeal dismissed.",
+          "notes_on_resolution": "The court dismissed the appeal for deficient briefing. The court ordered Hall to pay Bruce Stewart $17,200 in attorney fees and costs, including any amount already paid to Stewart. It also ordered Hall to pay double the appeal costs payable to the court. Hall is prohibited from filing anything further in the Supreme Court of Alabama unless another attorney in good standing with the Alabama State Bar signs the filing under Rule 25A, Ala. R. App. P. The court also referred Hall to the Alabama State Bar for possible discipline. The court granted Hall’s motion to withdraw.",
           "tags": "hallucinated-citations; attorney-discipline; unnamed-ai; legal-services; appellate",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_summary": "Bruce Stewart argued that the appellants’ opening brief misquoted real cases and cited other cases that appeared not to exist.",
+          "allegation_source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
+          "counsel_role": "appellant counsel",
+          "allegation_speaker": "Bruce Stewart",
+          "allegation_locator": "Ibach v. Stewart, SC-2025-0106, April 24, 2026, pages 8–13, especially page 12, quoting Stewart’s response brief",
+          "determination_summary": "The Supreme Court of Alabama found that the appellants’ briefs misquoted authorities and cited nonexistent cases. It held that the way Hall presented the appeal made it frivolous.",
+          "remedy_summary": "The court dismissed the appeal for deficient briefing. The court ordered Hall to pay Bruce Stewart $17,200 in attorney fees and costs, including any amount already paid to Stewart. It also ordered Hall to pay double the appeal costs payable to the court. Hall is prohibited from filing anything further in the Supreme Court of Alabama unless another attorney in good standing with the Alabama State Bar signs the filing under Rule 25A, Ala. R. App. P. The court also referred Hall to the Alabama State Bar for possible discipline.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-027-proceeding",
+                "heard_by": [
+                  "supreme-court-of-alabama"
+                ],
+                "determination_ids": [
+                  "aiel-2026-027-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-027-determination",
+                "issued_by": [
+                  "supreme-court-of-alabama"
+                ],
+                "issued_date": "2026-04-24",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-027-allegation"
+                ]
+              }
+            ]
+          }
         },
         {
           "domain": "legal services",
@@ -1299,7 +1375,7 @@
         {
           "domain": "legal services",
           "error_type": "hallucinated authority",
-          "error_date": "2026",
+          "error_date": "2025-03-04",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-07-24",
@@ -1308,24 +1384,58 @@
           "confidence_score": "high",
           "error_id": "AIEL-2026-030",
           "error_title": "Pro se appellant sanctioned $3,178 for AI-produced fictitious authorities",
-          "ai_system_name": "Unnamed generative legal-research tool (per appellant; court finding)",
+          "ai_system_name": "Generative AI legal research tool (unnamed in the order)",
           "deployer": "Pro se plaintiff-appellant Robert S. Hulvat",
-          "error_description": "An Illinois appellate court found that pro se appellant Robert S. Hulvat filed a brief \"produced using artificial intelligence\" that cited nine nonexistent cases and fictitious holdings, violating the Illinois Supreme Court AI policy and appellate rules. Hulvat asserted he had used a \"well-known generative legal research tool.\"",
+          "error_description": "The court listed nine citations in Hulvat’s initial brief as referring to nonexistent cases. It explained that Hulvat miscited a real case, Krumwiede v. Tremco, Inc., and attributed a quotation to it that the decision does not contain. The court also identified misrepresented holdings in real cases. According to the court, Hulvat acknowledged that using generative AI to draft his initial brief caused the citation errors. He said he relied on a legal research tool in good faith. The court found violations of the Illinois Supreme Court’s AI policy and appellate rules.",
           "canonical_source_conflicted": "Genuine Illinois case law; Illinois Supreme Court Policy on AI; Rule 375",
-          "mitigation_gap": "No verification of AI-generated authorities before filing.",
-          "reliance_or_harm": "Fictitious authorities forced opposing counsel to expend fees; dismissal affirmed.",
+          "mitigation_gap": "Hulvat failed to ensure the accuracy of AI-generated citations before filing his initial appellate brief.",
+          "reliance_or_harm": "Counsel for Juli Gumina and STG Divorce Law spent additional time identifying and addressing Hulvat’s citation errors. The court excluded fees for work the appeal would have required anyway.",
           "public_matter_type": "appellate sanction",
           "public_matter_name": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
           "filing_status": "sanctioned",
           "jurisdiction": "Appellate Court of Illinois, Third District",
           "filing_date": "2026-04-09",
           "public_record_link": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
-          "notes_on_resolution": "Judgment for fees and costs of $3,178 entered against the appellant under Illinois Supreme Court Rule 375(b); dismissal of the complaint affirmed.",
+          "notes_on_resolution": "The court sanctioned Hulvat under Illinois Supreme Court Rule 375(b). Under Rule 366, it entered a $3,178 judgment against Hulvat in favor of Juli Gumina and STG Divorce Law, including $3,151 in attorney fees and $27 in costs. The court declined to strike the brief and dismiss the appeal as a sanction. In a separate merits ruling in the same order, the court affirmed dismissal of the complaint.",
           "tags": "hallucinated-citations; pro-se; unnamed-ai; legal-services; appellate",
           "neutral_citation": "2026 IL App (3d) 240628-U",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "allegation_summary": "Juli Gumina and STG Divorce Law sought sanctions against Robert S. Hulvat, arguing that his initial appellate brief violated the Illinois Supreme Court’s AI policy and rules by citing nonexistent authorities and fictitious holdings.",
+          "allegation_source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
+          "allegation_speaker": "Juli Gumina and STG Divorce Law",
+          "allegation_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U, April 9, 2026, paragraph 23, motion by Gumina and STG",
+          "determination_summary": "The court found that Hulvat’s initial brief cited nonexistent authorities and misrepresented real decisions. It found violations of Rule 375(a) and (b) and held that the Rule 375(a) violation was willful.",
+          "remedy_summary": "The court sanctioned Hulvat under Illinois Supreme Court Rule 375(b). Under Rule 366, it entered a $3,178 judgment against Hulvat in favor of Juli Gumina and STG Divorce Law, including $3,151 in attorney fees and $27 in costs. The court declined to strike the brief and dismiss the appeal as a sanction.",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-030-proceeding",
+                "heard_by": [
+                  "appellate-court-of-illinois-third-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-030-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-030-determination",
+                "issued_by": [
+                  "appellate-court-of-illinois-third-district"
+                ],
+                "issued_date": "2026-04-09",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-030-allegation"
+                ]
+              }
+            ]
+          }
         },
         {
           "domain": "legal services",
@@ -1969,29 +2079,64 @@
           "ai_system_name": "Unnamed generative AI (admitted by counsel)",
           "deployer": "Carlton Floyd (counsel for plaintiff and appellant Daniel Del Biaggio)",
           "domain": "legal services",
-          "error_type": "hallucinated authority",
-          "error_description": "Attorney Carlton Floyd filed an opening brief on appeal containing fabricated quotations attributed to real cases. His declaration admitted his office uses generative AI, and the court found he had used generative AI to add material to the brief during recesses in another trial without ever intending to review the added case law himself or have any other lawyer review it. The court referred to \"the AI-supplied quotations.\" No product is named anywhere in the opinion. Floyd later sent a letter identifying and withdrawing the misstatements.",
-          "canonical_source_conflicted": "Fabricated quotations attributed to genuine California authorities; California Rules of Court rule 8.276",
-          "mitigation_gap": "Counsel delegated substantive brief drafting to a generative-AI tool with no verification step planned at any point, by his own account.",
-          "reliance_or_harm": "$1,500 in appellate sanctions payable to the clerk of the Court of Appeal within 30 days of remittitur; opinion certified for publication; mandatory referral to the State Bar under Cal. Bus. & Prof. Code § 6086.7(a)(3); counsel ordered to serve the opinion on his client and certify service.",
+          "error_type": "fabricated quotations and misrepresented holdings",
+          "error_description": "Attorney Carlton Floyd filed an opening brief on appeal containing fabricated quotations attributed to real cases. His declaration admitted his office uses generative AI, and the court found he had used generative AI to add material to the brief during recesses in another trial without ever intending to review the added case law himself or have any other lawyer review it. The court referred to \"the AI-supplied quotations.\" No product is named anywhere in the opinion. On July 2, 2026, Floyd filed a letter identifying and withdrawing the misstatements. The court said he did so more than three months after learning that the quotations and citations had not been properly verified.",
+          "canonical_source_conflicted": "PLCM did not address paralegal fees. The appellate court identified fictitious quotations attributed to PLCM and Gorman and a misdescription of the fee provision in Guinn.",
+          "mitigation_gap": "Floyd said he asked his paralegal to check the quotations he added. She said she had checked an earlier draft and believed Floyd had verified the additions. The court concluded that Floyd had planned no review of the added case law by a lawyer.",
+          "reliance_or_harm": "The opinion was certified for publication. The court ordered Floyd to pay $1,500 to the appellate court clerk within 30 days after the remittitur was filed. Upon issuance of the remittitur, the clerk was to forward the opinion to the State Bar under Business and Professions Code § 6086.7(a)(3). Within 15 days of issuance, Floyd was to give his client a copy and file a certification with the court confirming he had done so.",
           "public_matter_type": "sanctions order (appellate, published opinion)",
           "public_matter_name": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
           "filing_status": "sanctioned",
           "jurisdiction": "California Court of Appeal, First Appellate District",
           "filing_date": "2026-07-10",
-          "error_date": "2026",
-          "public_record_link": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+          "error_date": "2026-02-19",
+          "public_record_link": "https://courts.ca.gov/opinions/archive/A174647.PDF",
           "secondary_source_links": "https://courts.ca.gov/opinions",
           "confidence_score": "high",
-          "notes_on_resolution": "Certified for publication, making it precedential. In the same opinion the trial court’s separate § 1008(d) sanctions award against counsel was vacated and the respondents’ own frivolous-appeal sanctions motion was denied. Counsel’s declaration hedged that the errors \"were not willful or AI-driven without review,\" and footnote 6 reserves on whether every citation error is attributable to AI, but that reservation covers only uncatalogued additional errors, not the fabricated quotations. Charlotin lists the court as the 4th District; it is the First Appellate District, Division Four, and the tracker PDF filename misspells the caption as \"Del Baggio.\"",
-          "tags": "hallucinated-citations; attorney-discipline; admitted-ai; unnamed-ai; published-opinion; state-bar-referral; appellate-sanctions; legal-services",
+          "notes_on_resolution": "The court distinguished the fictitious PLCM quotations raised by the Bansens from the Gorman quotation it identified separately. Footnote 6 leaves open whether AI caused all citation errors. The court rejected the argument that the appeal was frivolous, declined sanctions to the Bansens and vacated the separate trial court sanctions award under section 1008(d). The appellate sanction against Floyd was payable to the court.",
+          "tags": "fabricated-quotations; misrepresented-holdings; attorney-discipline; admitted-ai; unnamed-ai; published-opinion; state-bar-referral; appellate-sanctions; legal-services",
           "source_quality": "primary record",
           "research_status": "included",
           "last_verified_date": "2026-07-24",
           "needs_review": "no",
           "obligation_first_anchors": [
             "https://everyailaw.com/obligation-category/human-oversight.json"
-          ]
+          ],
+          "counsel_role": "appellant counsel",
+          "allegation_summary": "Pete and Mary Ann Bansen argued that Daniel Del Biaggio’s opening brief misrepresented the holding of PLCM Group, Inc. v. Drexler and attributed a fictitious quotation to that decision.",
+          "allegation_speaker": "Pete Bansen and Mary Ann Bansen",
+          "allegation_source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
+          "allegation_locator": "Del Biaggio v. Bansen, A174647, July 10, 2026, pages 1–2 and 15–16 (section III, respondents’ brief and motion)",
+          "legal_graph": {
+            "proceedings": [
+              {
+                "id": "aiel-2026-052-proceeding",
+                "heard_by": [
+                  "california-court-of-appeal-first-appellate-district"
+                ],
+                "determination_ids": [
+                  "aiel-2026-052-determination"
+                ],
+                "procedural_stage": "appeal",
+                "filed_date": null
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2026-052-determination",
+                "issued_by": [
+                  "california-court-of-appeal-first-appellate-district"
+                ],
+                "issued_date": "2026-07-10",
+                "disposition": "confirmed",
+                "decides": [
+                  "aiel-2026-052-allegation"
+                ]
+              }
+            ]
+          },
+          "determination_summary": "The court found that Del Biaggio’s opening brief attributed fictitious quotations to PLCM Group, Inc. v. Drexler and that the decision did not address paralegal fees.",
+          "remedy_summary": "The court declined to award sanctions to the Bansens. The court ordered Floyd to pay $1,500 to the appellate court clerk within 30 days after the remittitur was filed. Upon issuance of the remittitur, the clerk was to forward the opinion to the State Bar under Business and Professions Code § 6086.7(a)(3). Within 15 days of issuance, Floyd was to give his client a copy and file a certification with the court confirming he had done so."
         },
         {
           "error_id": "AIEL-2026-053",

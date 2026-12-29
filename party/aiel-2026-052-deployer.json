@@ -23,15 +23,20 @@
   "@id": "https://aiincidentlaw.org/party/aiel-2026-052-deployer.json",
   "id": "aiel-2026-052-deployer",
   "name": "Carlton Floyd (counsel for plaintiff and appellant Daniel Del Biaggio)",
-  "party_kind": "unknown",
+  "party_kind": "person",
   "roles": [
-    "deployer"
+    "counsel"
   ],
-  "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+  "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
   "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The court did not identify a product or attribute every citation error to AI.",
+    "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+    "No compliance, payment or disciplinary outcome is inferred from the orders."
+  ]
 }

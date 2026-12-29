@@ -40,7 +40,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ]
     },
@@ -224,10 +224,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2025-006-deployer.json",
       "id": "aiel-2025-006-deployer",
-      "name": "Counsel for Huffman Construction, LLC",
-      "party_kind": "organization",
+      "name": "Counsel for Huffman Construction, LLC (individual AI user not identified)",
+      "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
       "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
@@ -235,7 +235,12 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ]
     },
     {
       "@context": [
@@ -1001,10 +1006,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-027-deployer.json",
       "id": "aiel-2026-027-deployer",
-      "name": "Appellants’ counsel (attorney \"Hall\")",
-      "party_kind": "unknown",
+      "name": "W. Perry Hall",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
       "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
@@ -1012,7 +1017,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1124,7 +1133,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ]
     },
     {
       "@context": [
@@ -1920,17 +1933,22 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-052-deployer.json",
       "id": "aiel-2026-052-deployer",
       "name": "Carlton Floyd (counsel for plaintiff and appellant Daniel Del Biaggio)",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
       "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ]
     },
     {
       "@context": [

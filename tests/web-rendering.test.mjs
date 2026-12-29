@@ -88,7 +88,9 @@ test("changed-unit review retains unresolved questions rather than claiming whol
   assert.match(card, /Changed units reviewed/);
   assert.match(card, /not the whole record/);
   assert.match(card, /Open review questions/);
-  assert.match(card, /Human decision pending/);
+  assert.match(card, /searchable boundary example outside admitted AI-incident counts/);
+  assert.match(card, /appeal or judicial-review status were not established/);
+  assert.doesNotMatch(card, /Human decision pending/);
   assert.doesNotMatch(card, /Verified seed/);
 });
 

@@ -38,12 +38,12 @@
     "https://aiincidentlaw.org/allegation/aiel-2024-001-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The British Columbia Civil Resolution Tribunal found that Moffatt reasonably relied on the chatbot’s inaccurate advice and established negligent misrepresentation by Air Canada.",
   "issued_date": "2024-02-14",
   "remedy": {
     "status": "ordered",
-    "notes": "The tribunal ordered Air Canada to pay C$812.02: C$650.88 in damages, C$36.14 in pre-judgment interest, and C$125 in tribunal fees. It dismissed the remaining claims and allowed post-judgment interest as applicable."
+    "notes": "The tribunal ordered Air Canada to pay Moffatt C$812.02 within 14 days of the order, including C$650.88 in damages, C$36.14 in pre-judgment interest and C$125 in tribunal fees. It allowed post-judgment interest as applicable and dismissed the remaining claims."
   },
-  "notes": "The tribunal ordered Air Canada to pay C$812.02: C$650.88 in damages, C$36.14 in pre-judgment interest, and C$125 in tribunal fees. It dismissed the remaining claims and allowed post-judgment interest as applicable.",
   "source": "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
   "source_locator": "Moffatt v. Air Canada, 2024 BCCRT 149",
   "source_citation": "2024 BCCRT 149",
@@ -53,7 +53,7 @@
   "projection_basis": "curated-legal-graph",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+    "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
     "The exact proceeding filing date and any current appeal or judicial-review status were not established."
   ],
   "ai_incident_law_record_id": "AIEL-2024-001",

@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-030-allegation.json",
   "id": "aiel-2026-030-allegation",
-  "text": "An Illinois appellate court found that pro se appellant Robert S. Hulvat filed a brief \"produced using artificial intelligence\" that cited nine nonexistent cases and fictitious holdings, violating the Illinois Supreme Court AI policy and appellate rules. Hulvat asserted he had used a \"well-known generative legal research tool.\"",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Juli Gumina and STG Divorce Law sought sanctions against Robert S. Hulvat, arguing that his initial appellate brief violated the Illinois Supreme Court’s AI policy and rules by citing nonexistent authorities and fictitious holdings.",
+  "summary": "Juli Gumina and STG Divorce Law sought sanctions against Robert S. Hulvat, arguing that his initial appellate brief violated the Illinois Supreme Court’s AI policy and rules by citing nonexistent authorities and fictitious holdings.",
+  "asserted_by": "Juli Gumina and STG Divorce Law",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-030#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-030-deployer.json"
   ],
-  "ai_system_name": "Unnamed generative legal-research tool (per appellant; court finding)",
+  "ai_system_name": "Generative AI legal research tool (unnamed in the order)",
   "deployer": "Pro se plaintiff-appellant Robert S. Hulvat",
   "domain": "legal services",
   "error_type": "hallucinated authority",
   "canonical_source_conflicted": "Genuine Illinois case law; Illinois Supreme Court Policy on AI; Rule 375",
-  "mitigation_gap": "No verification of AI-generated authorities before filing.",
-  "reliance_or_harm": "Fictitious authorities forced opposing counsel to expend fees; dismissal affirmed.",
   "ai_incident_law_record_id": "AIEL-2026-030",
+  "allegation_source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
+  "allegation_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U, April 9, 2026, paragraph 23, motion by Gumina and STG",
   "source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
   "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
   "source_citation": "2026 IL App (3d) 240628-U",
@@ -43,5 +49,9 @@
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The order does not identify the AI product or establish which citations Hulvat checked.",
+    "The date the appeal began and whether the judgment was paid are unverified."
+  ]
 }

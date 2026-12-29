@@ -38,18 +38,24 @@
     "https://aiincidentlaw.org/allegation/aiel-2025-006-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The Armed Services Board of Contract Appeals found over 70% of the citations in Huffman’s reply brief inaccurate, including errors beyond those identified by the Corps. It found fictitious cases and inaccurate citations to the transcript and Rule 4 file.",
+  "issued_date": "2025-10-23",
   "remedy": {
     "status": "ordered",
-    "notes": "Reply brief struck; corrected reply denied; board issued broader AI-use caution."
+    "notes": "The Board granted the Corps’ motion to strike Huffman’s reply brief in its entirety and denied Huffman leave to file a revised reply brief."
   },
-  "notes": "Reply brief struck; corrected reply denied; board issued broader AI-use caution.",
   "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
   "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
   "evidence_type": "primary record",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+    "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+    "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+  ],
   "ai_incident_law_record_id": "AIEL-2025-006",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"
