@@ -717,3 +717,17 @@ test("Ledgerwood preserves the Arkansas temporary order and leaves appellate fil
   assert.equal(ruling.disposition, "partial");
   assert.match(ruling.notes, /temporary restraining order.*without resolving the merits/);
 });
+
+test("Cartagena keeps the complaint and decision dates separate from the sanctions stage", async () => {
+  const load = async file => JSON.parse(await readFile(path.join(ROOT, file), "utf8"));
+  const native = (await load("data/data.json")).datasets.included.records.find(row => row.error_id === "AIEL-2026-056");
+  assert.equal(native.filing_date, "2025-04-29");
+  assert.equal(native.legal_graph.proceedings[0].filed_date, null);
+  const stage = await load("proceeding/aiel-2026-056-proceeding.json");
+  assert.equal(stage.procedural_stage, "sanctions");
+  assert.equal(stage.filed_date, undefined);
+  assert.equal(stage.filing_date_source, undefined);
+  const ruling = await load("determination/aiel-2026-056-determination.json");
+  assert.deepEqual(stage.hasDetermination, [ruling["@id"]]);
+  assert.equal(ruling.issued_date, "2026-03-10");
+});
