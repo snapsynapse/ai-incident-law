@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-041-allegation.json",
   "id": "aiel-2026-041-allegation",
-  "text": "Defense counsel in a wage-and-hour class action admitted using LexisNexis's AI tool to help construct submissions without reviewing them for correctness, resulting in AI-hallucinated citations. The court imposed $1,710 in attorneys' fees (AI-authority-related) and a $1,000 monetary penalty on defense counsel under Rule 37, 28 U.S.C. § 1927, and inherent powers. A separate $46,980 discovery sanction was also imposed on defendants for unrelated witness-declaration misconduct.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "On July 15, 2025, plaintiffs alerted the court to fabricated legal authority in at least two defense submissions, including a July 8 letter about interference with class notice.",
+  "summary": "On July 15, 2025, plaintiffs alerted the court to fabricated legal authority in at least two defense submissions, including a July 8 letter about interference with class notice.",
+  "asserted_by": "Plaintiffs in Chakma v. Sushi Katsuei",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-041#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-041-deployer.json"
@@ -32,15 +38,18 @@
   "deployer": "Defense Counsel for Sushi Katsuei (unnamed in opinion)",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Genuine federal employment/wage-and-hour caselaw; court submission standards",
-  "mitigation_gap": "Counsel used LexisNexis AI to draft court submissions without reviewing AI output for accuracy before filing.",
-  "reliance_or_harm": "$1,710 AI-attributable attorneys' fees + $1,000 monetary penalty = $2,710 on defense counsel; fabricated citations submitted in class-action proceedings.",
+  "canonical_source_conflicted": "Rule 23 and OConner did not establish the proposition about hearsay asserted in the July 8 letter.",
   "ai_incident_law_record_id": "AIEL-2026-041",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
+  "allegation_locator": "Chakma v. Sushi Katsuei, ECF 142, May 19, 2026, pages 10–12, 25–27 and 35–37, recounting ECF 101",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
   "source_locator": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified."
+  ]
 }

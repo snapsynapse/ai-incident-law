@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-022-allegation.json",
   "id": "aiel-2026-022-allegation",
-  "text": "The Sandusky County Court of Common Pleas sanctioned Xingkui Guo $100 on August 11, 2025, over citations in his trial-court filings. On appeal, Guo attributed the errors to his use of DeepSeek and limited access to Ohio research tools. On May 26, 2026, the Sixth District affirmed the denial of his motion to set aside the sanction.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Meade alleged that Guo’s June 26, 2025 filing contained incorrect citations, including a citation to Davis v. Davis that Meade could not locate even with a law librarian’s help.",
+  "summary": "Meade alleged that Guo’s June 26, 2025 filing contained incorrect citations, including a citation to Davis v. Davis that Meade could not locate even with a law librarian’s help.",
+  "asserted_by": "Meade Motorcars, LLC",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-022#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-022-deployer.json"
   ],
-  "ai_system_name": "DeepSeek (per appellant admission)",
-  "deployer": "Pro se appellant",
+  "ai_system_name": "DeepSeek (according to Guo)",
+  "deployer": "Xingkui Guo, self-represented appellant",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Genuine Ohio case law (cases cited did not exist at the given citations)",
-  "mitigation_gap": "No verification of AI-generated authorities before filing.",
-  "reliance_or_harm": "Guo submitted fabricated or miscited authorities to the trial court, which awarded Meade $100 in sanctions.",
+  "canonical_source_conflicted": "The Sixth District could not locate the five decisions at the citations given. It distinguished nonexistent cases from real decisions that lacked the attributed quotations or did not support Guo’s propositions.",
   "ai_incident_law_record_id": "AIEL-2026-022",
+  "allegation_source": "https://supremecourt.ohio.gov/rod/docs/pdf/6/2026/2026-Ohio-1930.pdf",
+  "allegation_locator": "Guo v. Meade Motorcars, 2026-Ohio-1930, paragraph 15, request for sanctions before the July 8 hearing",
   "source": "https://supremecourt.ohio.gov/rod/docs/pdf/6/2026/2026-Ohio-1930.pdf",
   "source_locator": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
   "source_citation": "2026-Ohio-1930",
@@ -45,6 +51,6 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+    "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
   ]
 }

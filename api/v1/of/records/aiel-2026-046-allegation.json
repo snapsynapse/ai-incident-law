@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-046-allegation.json",
   "id": "aiel-2026-046-allegation",
-  "text": "An unnamed law clerk used Lexis+ AI and LexisNexis Protégé to research a filing, generating at least eight false case citation hallucinations. Supervising attorney Anderson signed the brief without verifying the AI output. The court found both co-counsel violated Rule 11 but imposed the $4,000 monetary sanction only on Anderson, crediting the firm's sworn account of the law clerk's AI tool use without rejecting the LexisNexis attribution.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "According to Anderson, Lifetime Well objected in its opposition to one false citation in IBSpot.com’s November 4, 2025 motion to dismiss. The quoted language was missing from the cited opinion.",
+  "summary": "According to Anderson, Lifetime Well objected in its opposition to one false citation in IBSpot.com’s November 4, 2025 motion to dismiss. The quoted language was missing from the cited opinion.",
+  "asserted_by": "Lifetime Well LLC",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-046#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-046-deployer.json"
   ],
-  "ai_system_name": "Lexis+ AI and LexisNexis Protégé (named; court-found via firm's sworn account)",
-  "deployer": "Attorney Anderson (Anderson and Associates, specially admitted NY co-counsel)",
+  "ai_system_name": "Lexis+ AI and LexisNexis Protégé (research tools reported by Anderson)",
+  "deployer": "Yen-Yi Anderson and Jeffrey J. Goldin (signers for IBSpot.com, research by a law clerk)",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Eight non-existent federal case citations; Fed. R. Civ. P. 11",
-  "mitigation_gap": "Supervising attorney failed to verify AI-generated research before signing and filing; AI detectors flagged the case explanations as 100% AI-generated.",
-  "reliance_or_harm": "$4,000 Rule 11 sanction on supervising attorney; local co-counsel found to have violated Rule 11 but not fined.",
+  "canonical_source_conflicted": "The court identified unsupported propositions, inapposite jurisdictions and inaccurate quotations. Lifetime Well identified one quotation absent from the cited opinion.",
   "ai_incident_law_record_id": "AIEL-2026-046",
+  "allegation_source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
+  "allegation_locator": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.), ECF 42, January 26, 2026, pages 3–6 and 12–17",
   "source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
   "source_locator": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified."
+  ]
 }

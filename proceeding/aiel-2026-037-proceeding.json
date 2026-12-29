@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-037-proceeding.json",
   "id": "aiel-2026-037-proceeding",
   "title": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
-  "filed_date": "2026-03-31",
-  "filing_date_source": "2026-03-31",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-alabama.json"
   ],
@@ -58,9 +57,13 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-037",
   "matter_type": "sanctions order (Rule 11 / inherent power)",
-  "filing_status": "sanctioned"
+  "filing_status": "sanctioned",
+  "procedural_stage": "trial"
 }

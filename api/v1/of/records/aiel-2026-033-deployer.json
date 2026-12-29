@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2026-033-deployer.json",
   "id": "aiel-2026-033-deployer",
-  "name": "Kenneth A. Mayeaux (Mayeaux & Associates)",
-  "party_kind": "unknown",
+  "name": "Kenneth A. Mayeaux, counsel for petitioner Amjad Mutie Kattom",
+  "party_kind": "person",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
   "source_locator": "Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.)",
@@ -33,5 +33,8 @@
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The order does not establish payment or the date the underlying case began."
+  ]
 }

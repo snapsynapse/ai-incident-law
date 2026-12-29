@@ -145,6 +145,20 @@ test("procedural graph uses distinct Authorities for formerly composite matters"
     "https://aiincidentlaw.org/authority/michigan-supreme-court.json",
   ]);
 
+  const bauserman = determinations.find(r => r.id === "aiel-2022-011-determination");
+  const trial = michiganStages.find(r => r.procedural_stage === "trial");
+  const appeal = michiganStages.find(r => r.procedural_stage === "appeal");
+  assert.equal(trial.filed_date, "2015-09-09");
+  assert.deepEqual(trial.hasDetermination, []);
+  assert.equal(appeal.filed_date, undefined);
+  assert.deepEqual(appeal.hasDetermination, [bauserman["@id"]]);
+  assert.deepEqual(bauserman.issuedBy, ["https://aiincidentlaw.org/authority/michigan-supreme-court.json"]);
+  assert.equal(bauserman.issued_date, "2022-07-26");
+  assert.equal(bauserman.disposition, "partial");
+  assert.equal(new URL(bauserman.source).hostname, "courts.michigan.gov");
+  assert.match(bauserman.remedy.notes, /remanded.*no award of damages/);
+  assert.doesNotMatch(JSON.stringify([bauserman.summary, bauserman.remedy]), /settle|20 million/i);
+
   const neusom = determinations.find(record => record.id === "aiel-2024-008-determination");
   assert.deepEqual(neusom.issuedBy, ["https://aiincidentlaw.org/authority/u-s-district-court-middle-district-of-florida.json"]);
   assert.equal(neusom.issued_date, "2024-03-08");
@@ -172,7 +186,7 @@ test("Mata source projection separates federal removal from sanctions issuance",
   assert.equal(proceeding.filing_date_source, "2022-02-22");
   assert.equal(proceeding.procedural_stage, "federal-civil-action-after-removal");
   assert.equal(proceeding.projection_basis, "curated-legal-graph");
-  assert.equal(proceeding.admission_status, "legacy-unreviewed");
+  assert.equal(proceeding.admission_status, "source-consistency-reviewed-changes");
   assert.equal(proceeding.matter_type, "federal civil action with ancillary sanctions proceeding");
   assert.equal(Object.hasOwn(proceeding, "parties"), false);
   assert.deepEqual(proceeding.hasDetermination, ["https://aiincidentlaw.org/determination/aiel-2023-002-determination.json"]);
@@ -180,16 +194,16 @@ test("Mata source projection separates federal removal from sanctions issuance",
   assert.equal(proceeding.source_locator, matter.public_matter_name);
   assert.equal(proceeding.verified, "2026-09-01");
 
-  assert.equal(allegation.text, matter.error_description);
+  assert.equal(allegation.text, matter.allegation_summary);
   assert.equal(allegation.projection_basis, "native-record-projection");
-  assert.equal(allegation.admission_status, "legacy-unreviewed");
+  assert.equal(allegation.admission_status, "source-consistency-reviewed-changes");
   assert.equal(allegation.source, matter.public_record_link);
   assert.deepEqual(allegation.related_to_party, ["https://aiincidentlaw.org/party/aiel-2023-002-deployer.json"]);
   assert.deepEqual(determination.decides, ["https://aiincidentlaw.org/allegation/aiel-2023-002-allegation.json"]);
   assert.equal(determination.issued_date, "2023-06-22");
   assert.equal(determination.projection_basis, "curated-legal-graph");
-  assert.equal(determination.admission_status, "legacy-unreviewed");
-  assert.match(determination.notes, /Peter LoDuca, Steven Schwartz, and Levidow, Levidow & Oberman P\.C\./);
+  assert.equal(determination.admission_status, "source-consistency-reviewed-changes");
+  assert.match(determination.remedy.notes, /Schwartz, LoDuca and Levidow, Levidow & Oberman P\.C\./);
   assert.equal(determination.source, matter.public_record_link);
   assert.equal(determination.source_locator, matter.public_matter_name);
   assert.equal(determination.verified, "2026-09-01");
@@ -391,4 +405,309 @@ test("BYU keeps individual acts distinct and Cole separates citation locations f
       assert.doesNotMatch(copy.source_review_unresolved.join(" "), /no incident date/i);
     }
   }
+});
+
+test("approved claims keep attributed allegations separate from decisions and remedies", async () => {
+  const expected = [
+    ["2025-004", "Walmart Inc. and Jetson Electric Bikes, LLC, through counsel",
+      /suggested that AI might/, "2025-02-24", /Ayala.*3,000.*Morgan.*1,000.*Goody.*1,000.*14 days.*only Ayala/],
+    ["2024-008", "Nabil Joseph, opposing counsel for MVP Realty Associates LLC",
+      /nonexistent cases or misrepresented/, "2024-03-08", /immediately until reinstatement.*30 days.*petitioning/],
+    ["2026-032", "Joan Pablo Torres Campos", /second motion.*Twigg and Teegarden/,
+      "2026-03-05", /5,000.*30 days after the remittitur issues.*clerk.*Bonar must also report/],
+    ["2026-035", "State of Ohio", /May 19, 2025.*prosecutor/, "2026-03-20",
+      /full credit.*presiding or administrative judge.*150 days.*four written apologies.*seven days of sending/],
+    ["2026-047", "Overstock.com, Inc.", /Doc\. 194/, "2026-02-02",
+      /Doell from further sanctions.*5,000.*3,000 each.*1,000.*14 days.*February 28, 2026/],
+    ["2024-001", "Jake Moffatt", /90 days of ticket issuance/, "2024-02-14", /812\.02/],
+    ["2025-006", "U.S. Army Corps of Engineers", /appeared to rely on AI/, "2025-10-23", /denied Huffman leave/],
+    ["2026-027", "Bruce Stewart", /opening brief/, "2026-04-24", /double.*costs.*Rule 25A.*State Bar/],
+    ["2026-030", "Juli Gumina and STG Divorce Law", /initial appellate brief/, "2026-04-09", /375\(b\).*366.*3,178/],
+    ["2026-052", "Pete Bansen and Mary Ann Bansen", /PLCM Group/, "2026-07-10", /30 days after.*filed.*15 days of issuance/],
+    ["2026-070", "Counsel for Thomas Murphy and counsel for Charlotte Mountain",
+      /January 9, 2026.*December 26, 2025/, "2026-09-14",
+      /\$500.*30 days.*14 days.*December 31, 2026.*two New York CLE credits.*research or drafting/]
+  ];
+  for (const [id, speaker, subject, issued, remedy] of expected) {
+    const read = async kind => JSON.parse(await readFile(
+      path.join(ROOT, kind, "aiel-" + id + "-" + kind + ".json"), "utf8"));
+    const [claim, ruling, proceeding] = await Promise.all(
+      ["allegation", "determination", "proceeding"].map(read));
+    assert.equal(claim.asserted_by, speaker);
+    assert.match(claim.summary, subject);
+    assert.equal(claim.text, claim.summary);
+    assert.ok(claim.allegation_source && claim.allegation_locator);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(claim.mitigation_gap, undefined);
+    assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
+    assert.deepEqual(proceeding.hasDetermination, [ruling["@id"]]);
+    assert.equal(proceeding.filed_date, undefined);
+    assert.deepEqual(ruling.decides, [claim["@id"]]);
+    assert.equal(ruling.issued_date, issued);
+    assert.equal(ruling.projection_basis, "curated-legal-graph");
+    assert.ok(ruling.summary && ruling.summary !== claim.summary);
+    assert.match(ruling.remedy.notes, remedy);
+  }
+});
+
+test("bounded wording corrections preserve the distinction between corrected descriptions and curated claims", async () => {
+  const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
+  for (const id of ["034", "040", "049", "071"]) {
+    const row = data.datasets.included.records.find(r => r.error_id === "AIEL-2026-" + id);
+    const claim = JSON.parse(await readFile(path.join(ROOT, "allegation", "aiel-2026-" + id + "-allegation.json"), "utf8"));
+    assert.equal(claim.text, row.error_description);
+    assert.equal(claim.summary, undefined);
+    assert.equal(claim.allegation_source, undefined);
+    if (id === "034") {
+      assert.match(claim.text, /^According to the court, Jalen R\. Harris said/);
+      assert.doesNotMatch(claim.text, /resorting to ChatGPT/);
+    } else if (id === "040") {
+      assert.equal(row.confidence_score, "medium");
+      assert.match(row.tags, /attribution-not-determined/);
+      assert.doesNotMatch(row.tags, /bar-referral|admitted-ai/);
+      assert.match(row.notes_on_resolution, /Virginia Bar and declined to do so/);
+      assert.match(row.notes_on_resolution, /\$5,000 sanction jointly and severally/);
+      assert.match(row.notes_on_resolution, /regardless of whether it was initially AI-generated or not/);
+    } else if (id === "049") {
+      assert.equal(row.error_type, "fabricated quotations and misrepresented holdings");
+      for (const field of [claim.text, row.reliance_or_harm, row.notes_on_resolution]) {
+        assert.doesNotMatch(field, /exonerat/i);
+        assert.match(field, /Keiter signed the reply brief/);
+        assert.match(field, /\$900 sanction on David Azar alone/);
+      }
+    } else {
+      assert.match(claim.text, /Judge Glickman said it was unknown whether Hall also used the tool to draft the brief\.$/);
+    }
+  }
+});
+
+test("Batch 3 proceedings use the reviewed court, counsel and ruling rather than filing status", async () => {
+  for (const [id, kind] of [
+    ["2025-004", "unknown"], ["2024-008", "person"], ["2026-032", "person"],
+    ["2026-035", "person"], ["2026-047", "unknown"]
+  ]) {
+    const read = async (type, suffix = type) => JSON.parse(await readFile(
+      path.join(ROOT, type, "aiel-" + id + "-" + suffix + ".json"), "utf8"));
+    const party = await read("party", "deployer");
+    const proceeding = await read("proceeding");
+    const ruling = await read("determination");
+    assert.deepEqual(party.roles, ["counsel"]);
+    assert.equal(party.party_kind, kind);
+    assert.deepEqual(proceeding.parties, [party["@id"]]);
+    assert.equal(proceeding.projection_basis, "curated-legal-graph");
+    assert.deepEqual(proceeding.heardBy, ruling.issuedBy);
+    assert.equal(ruling.disposition, "confirmed");
+    if (id === "2026-047") {
+      assert.match(party.name, /Christopher M\. Joe/);
+      assert.match(party.name, /Michael W\. Doell/);
+      assert.doesNotMatch(party.name, /Eric W\. Joe/);
+    }
+  }
+});
+
+test("civil claims preserve their speakers, source roles and scope of relief", async () => {
+  const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
+  for (const [id, speaker, filed, issued, disposition] of [
+    ["2024-010", /Mary Louis and Monica Douglas/, "2022-05-25", "2024-11-20", "settled"],
+    ["2024-014", /Robert Williams, through counsel/, "2021-04-13", "2024-06-28", "settled"],
+    ["2024-015", /amici supporting Parks/, undefined, "2024-07-09", "settled"],
+    ["2025-016", /Porcha Woodruff/, undefined, "2025-08-05", "rejected"],
+    ["2026-020", /Cable News Network/, "2026-05-28"]
+  ]) {
+    const native = data.datasets.included.records.find(r => r.error_id === "AIEL-" + id);
+    const read = async kind => JSON.parse(await readFile(
+      path.join(ROOT, kind, "aiel-" + id + "-" + kind + ".json"), "utf8"));
+    const [claim, proceeding, outcome] = await Promise.all(
+      ["allegation", "proceeding", "determination"].map(read));
+    assert.match(claim.asserted_by, speaker);
+    assert.equal(claim.text, native.allegation_summary);
+    assert.equal(claim.text, claim.summary);
+    assert.equal(claim.allegation_source, native.allegation_source);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(proceeding.filed_date, filed);
+    assert.equal(proceeding.filing_date_source, filed);
+    assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
+    if (id === "2026-020") {
+      assert.match(claim.text, /information and belief.*17,000 CNN works/);
+      assert.doesNotMatch(claim.text, /registrations|oral argument/);
+      assert.deepEqual(proceeding.hasDetermination, []);
+      assert.equal(outcome["@type"], "of:Tombstone");
+      assert.equal(outcome.deprecated, true);
+      continue;
+    }
+    assert.equal(outcome.issued_date, issued);
+    assert.equal(outcome.disposition, disposition);
+    assert.equal(outcome.projection_basis, "curated-legal-graph");
+    assert.deepEqual(outcome.issuedBy, proceeding.heardBy);
+    assert.deepEqual(proceeding.hasDetermination, [outcome["@id"]]);
+    assert.deepEqual(outcome.decides, [claim["@id"]]);
+    assert.equal(outcome.remedy.notes, native.remedy_summary);
+    if (native.determination_source) {
+      assert.notEqual(outcome.source, claim.source);
+      assert.equal(outcome.source, native.determination_source);
+      assert.equal(outcome.source_locator, native.determination_locator);
+      assert.equal(outcome.evidence_type, "primary record");
+    }
+    if (id === "2024-010") {
+      assert.match(outcome.source_locator, /ECF 135/);
+      assert.match(outcome.summary, /settlement only.*against SafeRent with prejudice/);
+      assert.doesNotMatch(claim.text, /testing/i);
+    } else if (id === "2024-014") {
+      assert.match(outcome.source_locator, /ECF 73/);
+      assert.match(outcome.remedy.notes, /four years/);
+      assert.doesNotMatch(outcome.remedy.notes, /300,000/);
+    } else if (id === "2024-015") {
+      assert.equal(native.error_date, "2019");
+      assert.match(outcome.source, /\.125\.0\.pdf$/);
+      assert.match(outcome.summary, /administratively terminated.*excluded a Rule 41 dismissal/);
+      assert.match(outcome.remedy.source, /\.126\.0\.pdf$/);
+      assert.match(outcome.remedy.source_locator, /ECF 126/);
+      assert.match(outcome.remedy.notes, /Township of Woodbridge.*300,000.*30 days/);
+    } else {
+      assert.match(outcome.summary, /no indication that Oliver knew/);
+      assert.match(outcome.remedy.notes, /Oliver.*summary judgment/);
+      assert.doesNotMatch(outcome.remedy.notes, /Detroit|appeal/);
+    }
+  }
+});
+
+test("citation objections retain their own scope, dates and stage-specific relief", async () => {
+  const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
+  const cases = [
+    ["022", "2025-06-26", "2026-05-26", /Meade Motorcars/, /June 26, 2025.*Davis v\. Davis/,
+      /denial of relief.*trial court.*\$100.*appeal costs/],
+    ["058", "2025-05-05", "2025-10-06", /Counsel for Thomas Dexter Jakes/, /Youngblood.*motion to dismiss/,
+      /5,000.*at least \$500.*November 15, 2025.*revoked.*withdrawal.*attach/],
+    ["060", undefined, "2026-07-28", /^Respondents$/, /Illinois Human Rights Act.*Illinois Administrative Code/,
+      /15,000.*30 days.*1,500.*ten defects.*Disciplinary Commission/],
+    ["063", "2025", "2026-07-31", /amici curiae represented by/, /briefs appeared to contain/,
+      /six additional hours.*three on generative AI.*each donate.*six months.*both dockets/],
+    ["067", undefined, "2026-08-21", /U.S. Bank National Association, as trustee/, /Gonzalez.*Maciejewski/,
+      /14 days.*500 for the late response.*1,000 for AI misuse.*amended initial brief only/]
+  ];
+  for (const [id, event, issued, speaker, subject, relief] of cases) {
+    const native = data.datasets.included.records.find(r => r.error_id === "AIEL-2026-" + id);
+    const read = async kind => JSON.parse(await readFile(
+      path.join(ROOT, kind, "aiel-2026-" + id + "-" + kind + ".json"), "utf8"));
+    const [claim, proceeding, ruling] = await Promise.all(
+      ["allegation", "proceeding", "determination"].map(read));
+    assert.equal(native.error_date, event);
+    assert.match(claim.asserted_by, speaker);
+    assert.match(claim.summary, subject);
+    assert.equal(claim.text, native.allegation_summary);
+    assert.equal(claim.text, claim.summary);
+    assert.doesNotMatch(claim.text, /ChatGPT|DeepSeek|\$|Rule 375|Rule 9\.410/);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(proceeding.filed_date, id === "060" ? "2025-07-29" : undefined);
+    assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
+    assert.deepEqual(proceeding.hasDetermination, [ruling["@id"]]);
+    assert.deepEqual(ruling.issuedBy, proceeding.heardBy);
+    assert.deepEqual(ruling.decides, [claim["@id"]]);
+    assert.equal(ruling.projection_basis, "curated-legal-graph");
+    assert.equal(ruling.issued_date, issued);
+    assert.equal(ruling.summary, native.determination_summary);
+    assert.equal(ruling.remedy.notes, native.remedy_summary);
+    assert.match(ruling.remedy.notes, relief);
+    if (id === "022") {
+      assert.match(ruling.summary, /Davis.*July 10.*denying relief/);
+      assert.doesNotMatch(ruling.remedy.notes, /November|reconsideration/);
+    } else if (id === "063") {
+      assert.match(ruling.summary, /Rule 1\.1.*negligence/);
+      assert.doesNotMatch(claim.deployer, /GLG Law/);
+      assert.match(ruling.remedy.notes, /not a further disciplinary referral/);
+    }
+  }
+});
+
+test("reviewed proceedings preserve the scope of each objection and its relief", async () => {
+  const data = JSON.parse(await readFile(path.join(ROOT, "data/data.json"), "utf8"));
+  // Match the source-supported conduct and the distinct terms of the order.
+  const cases = [
+    ["2026-024", /Cervantes/, /Webb.*supervis/, /1,001.*May 22.*supervision.*10 business days/],
+    ["2026-025", /Shubert/, /bad faith/, /2,500.*May 28.*May 12.*emailed/],
+    ["2026-033", /restraining order/, /Rule 11/, /personally.*1,000.*April 3.*5 p.m./],
+    ["2026-041", /July 8/, /bad faith/, /1,710.*1,000.*30 days/],
+    ["2026-046", /one false citation/, /Anderson and Goldin/, /4,000.*Neighborhood Entrepreneur.*Goldin received no fine/],
+    ["2023-002", /Avianca.*March 15/, /Schwartz.*LoDuca/, /14 days.*5,000.*jointly and severally.*each judge/],
+    ["2026-005", /Hersh.*16 fabricated/, /Hersh.*lack of candor/, /Hersh.*2,500.*30 days/],
+    ["2025-007", /Dal Bon.*corrected motion/, /Rule 11/, /struck both motions.*250/],
+    ["2026-028", /Rajan.*invented/, /again violated Rule 11/, /226.*30 days of docketing.*5,000.*six months/],
+    ["2026-037", /July 15, 2025/, /declined to strike/, /55,597.*twelve months.*two business days/],
+    ["2026-026", /June 27.*Lindsay/, /bad faith/, /May 14.*2,500.*Rule 72.*seven days/],
+    ["2026-038", /Fite.*Watkins/, /improper generative AI/, /alone.*11,453.*35,603.*jointly and severally/],
+    ["2026-051", /Byman.*three/, /9011/, /six hours.*August 31/],
+    ["2026-055", /both Withers and the City/, /oversight/, /2,500.*3,500.*1,000.*60 days/],
+    ["2026-059", /Watson.*Norris/, /supervisory/, /two years.*30 days.*audit/],
+    ["2026-050", /Roots.*inaccuracies/, /Rule 11/, /1,500.*clerk.*Rhode Island/],
+    ["2026-053", /Defendants.*opening brief/, /nonexistent cases/, /would refer.*separate order/],
+    ["2026-056", /Cartagena challenged/, /Blackburn.*nonexistent/, /admonished.*declined.*fees/],
+    ["2026-061", /April 21.*May 20/, /Miller.*Rule 11/, /3,500.*August 14.*Westlaw or Lexis/],
+    ["2026-062", /December 2.*Daubert/, /Stewart.*Rule 11/, /personally.*21 days.*July 28.*subsequent briefing/],
+    ["2026-029", /chart.*13 fabricated/, /fictitious authorities/, /5,000.*within two weeks/],
+    ["2026-043", /Salah and Chalisa/, /admonished Chalisa/, /Both lawyers.*seven days.*one year/],
+    ["2026-044", /Deutsche Bank.*six/, /in part/, /60 days.*7,500.*2,500.*Proof/],
+    ["2026-066", /Kroger.*Johnson/, /lied about AI/, /8,000.*30 days.*seven days.*declined defense fees/],
+    ["2026-068", /Tate.*two false quotations/, /fee response/, /public reprimand.*disclose/],
+    ["2023-009", /EEOC.*55.*60/, /consent decree.*denial/, /365,000.*resuming.*interview/],
+    ["2023-013", /FTC alleged.*alerts/, /Commission reopened.*modified/, /C-4308.*separate federal injunction/],
+    ["2026-021", /Bar Association.*five.*two filings/, /reciprocal discipline/, /publicly reprimanded/],
+    ["2026-036", /Defendants objected.*quotations/, /fees.*earlier sanctions/, /94,704.*80,498.*14,205.*30 days.*pro hac vice/],
+    ["2026-048", /Frontier.*misattributions/, /Tenth Circuit.*sanctions/, /1,000.*30 days.*sworn.*Maryland/],
+    ["2026-064", /Rice.*Rodriguez.*Mansky/, /did not determine whether AI/, /admonished.*no sanction/],
+    ["2026-065", /dean.*M and A/, /rejected.*confidentiality/, /one €1,250.*four weeks.*final/],
+  ];
+  for (const [id, objection, finding, relief] of cases) {
+    const native = data.datasets.included.records.find(r => r.error_id === "AIEL-" + id);
+    const read = async kind => JSON.parse(await readFile(
+      path.join(ROOT, kind, "aiel-" + id + "-" + kind + ".json"), "utf8"));
+    const [claim, proceeding, ruling] = await Promise.all(
+      ["allegation", "proceeding", "determination"].map(read));
+    assert.match(claim.summary, objection, id);
+    assert.equal(claim.text, native.allegation_summary);
+    assert.equal(claim.asserted_by, native.allegation_speaker);
+    assert.equal(claim.reliance_or_harm, undefined);
+    assert.equal(claim.allegation_source, native.allegation_source);
+    assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
+    assert.deepEqual(proceeding.hasDetermination, [ruling["@id"]]);
+    assert.deepEqual(proceeding.heardBy, ruling.issuedBy);
+    assert.deepEqual(ruling.decides, [claim["@id"]]);
+    assert.equal(ruling.projection_basis, "curated-legal-graph");
+    assert.match(ruling.summary, finding, id);
+    assert.match(ruling.remedy.notes, relief, id);
+    assert.equal(ruling.remedy.notes, native.remedy_summary);
+  }
+});
+
+test("Murphy remand and Mobley preliminary certification leave the claims unresolved", async () => {
+  const load = async file => JSON.parse(await readFile(path.join(ROOT, file), "utf8"));
+  const { proceedings } = await load("api/v1/of/proceedings.json");
+  const { determinations } = await load("api/v1/of/determinations.json");
+  const { records } = (await load("data/data.json")).datasets.included;
+  for (const [id, count] of [["AIEL-2024-017", 2], ["AIEL-2025-018", 1]]) {
+    const native = records.find(r => r.error_id === id);
+    assert.equal(native.error_date, undefined);
+    const stages = proceedings.filter(r => r.ai_incident_law_record_id === id);
+    assert.equal(stages.length, count);
+    for (const stage of stages) {
+      assert.deepEqual(stage.hasDetermination, []);
+      assert.deepEqual(stage.hasAllegation, ["https://aiincidentlaw.org/allegation/" + id.toLowerCase() + "-allegation.json"]);
+    }
+    assert.ok(!determinations.some(r => r.ai_incident_law_record_id === id));
+  }
+});
+
+test("Ledgerwood preserves the Arkansas temporary order and leaves appellate filing undated", async () => {
+  const read = async kind => JSON.parse(await readFile(
+    path.join(ROOT, kind, "aiel-2017-012-" + kind + ".json"), "utf8"));
+  const claim = await read("allegation");
+  const appeal = await read("proceeding");
+  const ruling = await read("determination");
+  assert.match(claim.summary, /Seven beneficiaries.*rulemaking/);
+  assert.equal(appeal.filed_date, undefined);
+  assert.deepEqual(appeal.hasDetermination, [ruling["@id"]]);
+  assert.deepEqual(ruling.decides, [claim["@id"]]);
+  assert.deepEqual(ruling.issuedBy, ["https://aiincidentlaw.org/authority/arkansas-supreme-court.json"]);
+  assert.equal(ruling.issued_date, "2017-11-09");
+  assert.equal(ruling.disposition, "partial");
+  assert.match(ruling.notes, /temporary restraining order.*without resolving the merits/);
 });

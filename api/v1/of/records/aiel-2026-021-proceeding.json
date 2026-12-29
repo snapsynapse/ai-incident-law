@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-021-proceeding.json",
   "id": "aiel-2026-021-proceeding",
   "title": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
-  "filed_date": "2026-05-27",
-  "filing_date_source": "2026-05-27",
   "heardBy": [
     "https://aiincidentlaw.org/authority/supreme-court-of-oklahoma.json"
   ],
@@ -59,10 +58,14 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-021",
   "matter_type": "attorney disciplinary order",
   "filing_status": "sanctioned",
+  "procedural_stage": "trial",
   "neutral_citation": "2026 OK 37"
 }

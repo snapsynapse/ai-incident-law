@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-048-proceeding.json",
   "id": "aiel-2026-048-proceeding",
   "title": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
-  "filed_date": "2026-02-09",
-  "filing_date_source": "2026-02-09",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-tenth-circuit.json"
   ],
@@ -58,9 +57,13 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-048",
   "matter_type": "sanctions order (appellate)",
-  "filing_status": "sanctioned"
+  "filing_status": "sanctioned",
+  "procedural_stage": "appeal"
 }

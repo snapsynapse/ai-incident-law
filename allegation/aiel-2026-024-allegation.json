@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-024-allegation.json",
   "id": "aiel-2026-024-allegation",
-  "text": "A magistrate judge sanctioned supervising attorney Lenden Webb after his firm filed a discovery letter brief containing a nonexistent case (South Pointe Wholesale v. Vilardi) and a misrepresented holding, \"caused in part by use of AI.\" The associate had used Westlaw CoCounsel. Webb was admonished and personally sanctioned for failure to supervise and failure to obey court orders.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+  "summary": "The court charged Hill’s counsel with citing a nonexistent case and misrepresenting another decision in a joint discovery letter signed by Katherine Cervantes.",
+  "asserted_by": "U.S. District Court, Northern District of California",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-024#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-024-deployer.json"
   ],
-  "ai_system_name": "Westlaw CoCounsel",
-  "deployer": "Webb Law Group, APC (Lenden Webb, supervising attorney)",
+  "ai_system_name": "CoCounsel (firm use reported, operator undetermined)",
+  "deployer": "Katherine Cervantes (signer) and Lenden Webb (supervisor), counsel for Hill",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Genuine case law; duties of candor and supervision (Cal. Rules of Prof. Conduct 5.1)",
-  "mitigation_gap": "No supervision of associate’s AI use; firm relied on a vendor representation that CoCounsel could not produce hallucinations.",
-  "reliance_or_harm": "Fake citation submitted to the court; judicial resources expended across multiple show-cause orders.",
+  "canonical_source_conflicted": "The court challenged the nonexistent South Pointe Wholesale citation and the account of the holding in Mir.",
   "ai_incident_law_record_id": "AIEL-2026-024",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
+  "allegation_locator": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK, ECF 230, April 28, 2026, pages 1–3, 12 and 16–17, recounting the July 30, 2025 order to show cause",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
   "source_locator": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The individual tool operator, underlying case filing date and subsequent compliance remain unverified."
+  ]
 }

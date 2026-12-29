@@ -28,7 +28,7 @@ Rules from ops/SOURCE-ADMISSION.md applied throughout: a docket-entry title is n
 | 2026-09-10T05:34:59Z | https://assets.aclu.org/live/uploads/2024/01/113-1.-ACLU-ACLU-NJ-Amicus-Brief-Filed.pdf | 200 | application/pdf, 536,928 B, retained |
 | 2026-09-10T05:35:21Z | https://govinfo.gov/content/pkg/USCOURTS-njd-2_21-cv-04021/pdf/USCOURTS-njd-2_21-cv-04021-0.pdf | 200 -> /error | no opinion package under the correct docket either |
 | 2026-09-10T05:35:22Z | ...USCOURTS-njd-2_21-cv-04021-1.pdf | 200 -> /error | same |
-| 2026-09-10T05:35:46Z | https://aclu.org/cases/parks-v-mccormac | 200 | text identical to retained data/admission/raw/aiel-2024-015/aclu-case-page.html; still "Status: Ongoing, Last Update: January 29, 2024" |
+| 2026-09-10T05:35:46Z | https://aclu.org/cases/parks-v-mccormac | 200 | text identical to retained data/admission/raw/aiel-2024-015/aclu-case-page.html.txt; still "Status: Ongoing, Last Update: January 29, 2024" |
 
 ### Documents on disk
 

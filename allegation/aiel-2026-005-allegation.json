@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-005-allegation.json",
   "id": "aiel-2026-005-allegation",
-  "text": "A reply brief contained fabricated quotations and additional misrepresentations. The Fifth Circuit found that AI-generated material had been filed without adequate verification and that counsel's response to the show-cause order compounded the problem.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The Fifth Circuit charged Heather Hersh on December 18, 2025 with including 16 fabricated quotations and five further serious misrepresentations of law or fact in her appellate reply brief.",
+  "summary": "The Fifth Circuit charged Heather Hersh on December 18, 2025 with including 16 fabricated quotations and five further serious misrepresentations of law or fact in her appellate reply brief.",
+  "asserted_by": "U.S. Court of Appeals for the Fifth Circuit",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-005#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-005-deployer.json"
   ],
-  "ai_system_name": "Casetext/CoCounsel and vLex (named; court-found; court did not conclusively pin which product generated hallucinations)",
-  "deployer": "Heather Hersh / FCRA Attorneys",
+  "ai_system_name": "Generative AI (court finding, product undetermined)",
+  "deployer": "Heather Hersh, appellate counsel and sole signer of the reply brief",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Fifth Circuit record, quoted opinions, served Rule 11 materials",
-  "mitigation_gap": "No independent verification of quotations or propositions before filing; show-cause response was evasive about AI authorship.",
-  "reliance_or_harm": "Attorney sanctioned and ordered to pay $2,500 to the clerk.",
+  "canonical_source_conflicted": "The show-cause order listed 16 fabricated quotations and five further serious misrepresentations of law or fact.",
   "ai_incident_law_record_id": "AIEL-2026-005",
+  "allegation_source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
+  "allegation_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086, February 18, 2026 opinion, pages 1–2, 6–8, 11–12 and 15",
   "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
   "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
   "evidence_type": "primary record",
   "verified": "2026-06-02",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+  ]
 }

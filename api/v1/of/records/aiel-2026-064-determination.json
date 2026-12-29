@@ -37,18 +37,22 @@
   "decides": [
     "https://aiincidentlaw.org/allegation/aiel-2026-064-allegation.json"
   ],
-  "disposition": "partial",
+  "disposition": "confirmed",
+  "summary": "The court found that the Rodriguez authority as cited did not exist and that two quotations attributed to Mansky were absent. It did not determine whether AI supplied the citation.",
+  "issued_date": "2026-05-22",
   "remedy": {
     "status": "admonished; no sanction imposed",
-    "notes": "Order of Chief District Judge Halil S. Ozerden, 22 May 2026, resolving the 1 May 2026 show-cause order at ECF No. 25. Admitted under the undetermined-attribution rule in INTENT.md: AI is raised in the primary source and remains undisplaced, but no tribunal finding attributes the citation to it. Counsel's own words, quoted by the court, are that he was \"not certain it came from the AI preview\" though \"it may have appeared there.\" The court itself made no attribution finding, observing only that \"[i]n the age of artificial intelligence, all attorneys must remember their obligations under Rule 11.\" The implicated mechanism is passive exposure to an AI-generated summary in general web search results rather than use of a legal-research AI tool, which distinguishes this record from the corpus's tool-attributed sanctions and connects it to AIEL-GLOB-013 on Google AI Overviews. Both orders resolved through the CourtListener RECAP API and verified against caption, docket number, entry number and filing stamp."
+    "notes": "The court admonished Rice and warned that future conduct of this kind would result in sanctions. It imposed no sanction in this order."
   },
-  "notes": "Order of Chief District Judge Halil S. Ozerden, 22 May 2026, resolving the 1 May 2026 show-cause order at ECF No. 25. Admitted under the undetermined-attribution rule in INTENT.md: AI is raised in the primary source and remains undisplaced, but no tribunal finding attributes the citation to it. Counsel's own words, quoted by the court, are that he was \"not certain it came from the AI preview\" though \"it may have appeared there.\" The court itself made no attribution finding, observing only that \"[i]n the age of artificial intelligence, all attorneys must remember their obligations under Rule 11.\" The implicated mechanism is passive exposure to an AI-generated summary in general web search results rather than use of a legal-research AI tool, which distinguishes this record from the corpus's tool-attributed sanctions and connects it to AIEL-GLOB-013 on Google AI Overviews. Both orders resolved through the CourtListener RECAP API and verified against caption, docket number, entry number and filing stamp.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
   "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
   "evidence_type": "primary record",
   "verified": "2026-08-19",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-064"
 }

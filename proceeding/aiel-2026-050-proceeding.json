@@ -24,8 +24,8 @@
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-050-proceeding.json",
   "id": "aiel-2026-050-proceeding",
   "title": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
-  "filed_date": "2026-04-01",
-  "filing_date_source": "2026-04-01",
+  "filed_date": "2025-08-29",
+  "filing_date_source": "2025-08-29",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-indiana.json"
   ],
@@ -58,8 +58,11 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "No specific product, fabricated case, payment or disciplinary outcome is established."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-050",
   "matter_type": "sanctions order (Rule 11)",
   "filing_status": "sanctioned"

@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-044-proceeding.json",
   "id": "aiel-2026-044-proceeding",
   "title": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
-  "filed_date": "2026-01-08",
-  "filing_date_source": "2026-01-08",
   "heardBy": [
     "https://aiincidentlaw.org/authority/new-york-supreme-court-appellate-division-third-department.json"
   ],
@@ -58,9 +57,13 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-044",
   "matter_type": "sanctions order (appellate)",
-  "filing_status": "sanctioned"
+  "filing_status": "sanctioned",
+  "procedural_stage": "appeal"
 }

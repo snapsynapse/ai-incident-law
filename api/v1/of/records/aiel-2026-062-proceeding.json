@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-062-proceeding.json",
   "id": "aiel-2026-062-proceeding",
   "title": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
-  "filed_date": "2026-07-24",
-  "filing_date_source": "2026-07-24",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-washington.json"
   ],
@@ -58,9 +57,13 @@
   "evidence_type": "primary record",
   "verified": "2026-08-19",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-062",
   "matter_type": "sanctions order (Rule 11, sua sponte)",
-  "filing_status": "sanctioned; case dismissed with prejudice"
+  "filing_status": "sanctioned",
+  "procedural_stage": "trial"
 }

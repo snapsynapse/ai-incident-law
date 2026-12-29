@@ -6,6 +6,7 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import test from "node:test";
 
+import { readPriorAdmissions } from "../scripts/check-source-admission.mjs";
 import { datasetSnapshot, packetDigest } from "../scripts/lib/source-admission.mjs";
 
 const ROOT = path.resolve(new URL("..", import.meta.url).pathname);
@@ -138,5 +139,64 @@ test("npm pack fails before creating an archive when native data is unadmitted",
     assert.deepEqual(await readdir(packDir), [], "failed prepack left a package archive behind");
   } finally {
     await rm(fixture, { recursive: true, force: true });
+  }
+});
+
+test("a committed receipt inventory above 1 MiB is read completely", async () => {
+  const root = await mkdtemp(path.join(tmpdir(), "ail-large-receipts-"));
+  try {
+    const git = (...args) => {
+      const result = spawnSync("git", args, { cwd: root, encoding: "utf8" });
+      assert.equal(result.status, 0, result.stderr);
+      return result.stdout.trim();
+    };
+    git("init", "--quiet");
+    const file = "data/admission/receipts.json";
+    await mkdir(path.join(root, "data/admission"), { recursive: true });
+    const records = { first: "x".repeat(1024 * 1024), last: "complete" };
+    await writeFile(path.join(root, file), JSON.stringify({ version: 1, records }));
+    git("add", file);
+    git("-c", "user.name=Admission Test", "-c", "user.email=test@example.invalid",
+      "-c", "commit.gpgsign=false", "commit", "--quiet", "-m", "large inventory");
+    const head = git("rev-parse", "HEAD");
+    const result = readPriorAdmissions(root, head, head);
+    assert.equal(result.records.first.length, records.first.length);
+    assert.equal(result.records.last, "complete");
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
+// Pages publishes the repository root, including snapshots without receipts.
+// Preserve HTML bytes under .html.txt so a direct visit serves plain text.
+async function checkEvidenceTree(directory) {
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const file = path.join(directory, entry.name);
+    if (entry.isDirectory()) {
+      await checkEvidenceTree(file);
+      continue;
+    }
+    assert.ok(entry.isFile() && [".txt", ".pdf", ".json", ".headers", ".receipt"].includes(path.extname(entry.name)),
+      "Unsafe evidence publication path: " + file);
+  }
+}
+
+test("Pages evidence tree excludes executable snapshots even without a receipt", async () => {
+  await checkEvidenceTree(path.join(ROOT, "data/admission/raw"));
+  const root = await mkdtemp(path.join(tmpdir(), "ail-pages-evidence-"));
+  try {
+    const nested = path.join(root, "matter");
+    await mkdir(nested);
+    const bytes = "<script>/* archived page */</script>";
+    await writeFile(path.join(nested, "page.html.txt"), bytes);
+    await checkEvidenceTree(root);
+    for (const name of ["page.html", "page.HTM", "page.svg", "page.txt.js"]) {
+      const file = path.join(nested, name);
+      await writeFile(file, bytes);
+      await assert.rejects(checkEvidenceTree(root), /Unsafe evidence publication path/);
+      await rm(file);
+    }
+  } finally {
+    await rm(root, { recursive: true, force: true });
   }
 });

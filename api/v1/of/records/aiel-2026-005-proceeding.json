@@ -24,8 +24,6 @@
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-005-proceeding.json",
   "id": "aiel-2026-005-proceeding",
   "title": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
-  "filed_date": "2026-02-18",
-  "filing_date_source": "2026-02-18",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-fifth-circuit.json"
   ],
@@ -58,8 +56,11 @@
   "evidence_type": "primary record",
   "verified": "2026-06-02",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-005",
   "matter_type": "sanctions order",
   "filing_status": "sanctioned"

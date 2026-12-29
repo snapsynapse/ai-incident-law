@@ -24,8 +24,6 @@
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-026-proceeding.json",
   "id": "aiel-2026-026-proceeding",
   "title": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
-  "filed_date": "2026-04-29",
-  "filing_date_source": "2026-04-29",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json"
   ],
@@ -58,8 +56,11 @@
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The AI product, commencement date, any objections and compliance remain unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-026",
   "matter_type": "sanctions opinion (Rule 11)",
   "filing_status": "sanctioned"

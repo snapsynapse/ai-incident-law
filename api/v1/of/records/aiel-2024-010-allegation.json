@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2024-010-allegation.json",
   "id": "aiel-2024-010-allegation",
-  "text": "Tenant-screening score allegedly relied heavily on credit history and non-tenancy debt in a way that disadvantaged Black and Hispanic rental applicants using housing vouchers. DOJ and HUD filed a statement of interest supporting Fair Housing Act disparate-impact applicability to algorithmic tenant screening.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Mary Louis and Monica Douglas alleged that SafeRent scores caused housing denials and disproportionately disadvantaged Black and Hispanic applicants by relying on credit history and non-tenancy debt while overlooking housing voucher support.",
+  "summary": "Mary Louis and Monica Douglas alleged that SafeRent scores caused housing denials and disproportionately disadvantaged Black and Hispanic applicants by relying on credit history and non-tenancy debt while overlooking housing voucher support.",
+  "asserted_by": "Mary Louis and Monica Douglas",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2024-010#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2024-010-deployer.json"
   ],
   "ai_system_name": "SafeRent Score",
-  "deployer": "SafeRent Solutions, LLC / tenant-screening users",
+  "deployer": "SafeRent Solutions, LLC (tenant screening)",
   "domain": "housing",
   "error_type": "discriminatory output",
-  "canonical_source_conflicted": "Fair Housing Act and voucher-backed rent-payment facts",
-  "mitigation_gap": "No adequate fair-housing disparate-impact testing; model allegedly omitted or undervalued voucher payment certainty.",
-  "reliance_or_harm": "Voucher holders allegedly denied housing; settlement created monetary and injunctive relief.",
+  "canonical_source_conflicted": "Louis and Douglas alleged a disparate impact under the Fair Housing Act from a scoring method that overlooked voucher support.",
   "ai_incident_law_record_id": "AIEL-2024-010",
+  "allegation_source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
+  "allegation_locator": "U.S. Department of Justice, Louis et al. v. SafeRent et al. (D. Mass.), Overview, plaintiffs’ allegations and the government’s January 9, 2023 statement of interest.",
   "source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
   "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al.",
   "evidence_type": "official statement",
@@ -44,6 +50,6 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+    "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
   ]
 }

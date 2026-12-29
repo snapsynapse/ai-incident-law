@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { cp, mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
+import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -804,5 +804,115 @@ test("each finding and remedy must cite the ruling, even in a packet with multip
     }
   } finally {
     await rm(f.root, { recursive: true, force: true });
+  }
+});
+
+test("issuing server exceptions require exact hosts", async () => {
+  const f = await fixture();
+  try {
+    const after = dataOf(record({ notes_on_resolution: "The retained final decision imposed a sanction." }));
+    for (const [host, expected] of [
+      ["www.ca5.uscourts.gov", "passed"], ["www.oscn.net", "passed"],
+      ["www.oscn.net.example.org", "failed"], ["www.asbca.mil", "passed"], ["www.asbca.mil.example.org", "failed"],
+      ["www.example.org", "failed"], ["www.damiencharlotin.com", "failed"]
+    ]) {
+      const receipt = receiptFor({ before: f.before, after, source: f.source,
+        evidence: { official_url: "https://" + host + "/decision" } });
+      const result = validateAdmission({ data: after, legacy: f.legacy, root: f.root,
+        admissions: { version: 1, records: { "included/AIEL-TEST-001": receipt } } });
+      assert.equal(result.status, expected, host);
+      if (expected === "failed") assert.match(result.errors.join(" "), /bare domain/);
+    }
+  } finally {
+    await rm(f.root, { recursive: true, force: true });
+  }
+});
+
+test("an order and a separate settlement cannot substitute for one another", async () => {
+  const f = await fixture();
+  try {
+    const after = dataOf(record({
+      legal_graph: { determinations: [{ id: "decision" }] },
+      determination_source: "https://agency.example/order",
+      determination_locator: "Order, page 1",
+      determination_summary: "The court closed the case.",
+      remedy_source: "https://agency.example/agreement",
+      remedy_locator: "Payment clause",
+      remedy_summary: "The parties agreed on a payment."
+    }));
+    const receipt = receiptFor({ before: f.before, after, source: f.source });
+    receipt.evidence.order = { ...receipt.evidence.primary, official_url: "https://agency.example/order" };
+    receipt.evidence.agreement = { ...receipt.evidence.primary,
+      official_url: "https://agency.example/agreement", document_type: "settlement agreement" };
+    const check = () => {
+      receipt.review.packet_sha256 = packetDigest(receipt);
+      return validateAdmission({ data: after, legacy: f.legacy, root: f.root,
+        admissions: { version: 1, records: { "included/AIEL-TEST-001": receipt } } });
+    };
+    receipt.units["field:legal_graph"].evidence = ["primary", "order"];
+    for (const [name, unit] of Object.entries(receipt.units)) {
+      if (name.startsWith("field:determination_")) unit.evidence = ["order"];
+      if (name.startsWith("field:remedy_")) unit.evidence = ["agreement"];
+    }
+    assert.equal(check().status, "passed");
+    for (const kind of ["determination", "remedy"]) {
+      for (const suffix of ["summary", "source", "locator"]) {
+        const unit = receipt.units["field:" + kind + "_" + suffix];
+        const original = unit.evidence;
+        unit.evidence = [kind === "determination" ? "agreement" : "order"];
+        assert.match(check().errors.join(" "), /own adjudicative evidence/);
+        unit.evidence = original;
+      }
+    }
+    receipt.units["field:legal_graph"].evidence = ["primary", "agreement"];
+    assert.match(check().errors.join(" "), /graph must bind the cited ruling/);
+    receipt.units["field:legal_graph"].evidence = ["primary", "order"];
+    receipt.evidence.order.document_type = "settlement agreement";
+    assert.match(check().errors.join(" "), /graph must bind the cited ruling/);
+    receipt.evidence.order.document_type = "final order";
+    receipt.evidence.agreement.document_type = "party filing";
+    assert.equal(check().status, "failed");
+    receipt.evidence.agreement.document_type = "settlement agreement";
+    receipt.evidence.order.document_type = "agency case page";
+    assert.equal(check().status, "failed");
+  } finally {
+    await rm(f.root, { recursive: true, force: true });
+  }
+});
+
+test("Q3 document identities, event cutoff and field evidence survive packet rehashing", async () => {
+  const load = async name => JSON.parse(await readFile(path.join(ROOT, "data", name + ".json"), "utf8"));
+  const [data, legacy, priorAdmissions] = await Promise.all(
+    ["data", "admission/legacy", "admission/receipts"].map(load));
+  const check = (id, change) => {
+    const admissions = structuredClone(priorAdmissions);
+    const receipt = admissions.records["included/AIEL-" + id];
+    change(receipt);
+    receipt.review.packet_sha256 = packetDigest(receipt);
+    return validateAdmission({ data, legacy, admissions, root: ROOT, priorAdmissions }).errors;
+  };
+  // December retrieval of earlier conduct and the four qualified later
+  // references remain valid. Reusing those references as Q3 proof fails.
+  assert.deepEqual(check("2025-018", () => {}), []);
+  for (const [id, source] of [["2025-018", "ecf-445"], ["2025-016", "appeal"],
+    ["2026-020", "perplexity-argument-letter"], ["2026-022", "reconsideration"]]) {
+    assert.match(check(id, r => {
+      r.units["field:error_description"].evidence.push(source);
+    }).join(" "), /Post-cutoff evidence/);
+  }
+  for (const name of ["locator", "document_title"]) {
+    assert.match(check("2026-064", r => {
+      r.evidence.notice[name] = "Amarsingh, Doc. 30-1";
+    }).join(" "), /Unreviewed Q3 document identity/);
+  }
+  assert.match(check("2026-062", r => {
+    r.evidence["0621"].document_title = r.evidence["0620"].document_title;
+  }).join(" "), /Unreviewed Q3 document identity/);
+  for (const name of ["legal_graph", "notes_on_resolution", "filing_status"]) {
+    for (const source of ["0121", "0120"]) {
+      assert.match(check("2017-012", r => {
+        r.units["field:" + name].evidence = [source];
+      }).join(" "), /must bind the cited ruling/);
+    }
   }
 });

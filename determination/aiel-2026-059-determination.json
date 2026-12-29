@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-059-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found Rule 11 violations by signers Jane Watson and Nick Norris, held Watson & Norris, PLLC jointly responsible and sanctioned Louis Watson in his supervisory capacity.",
+  "issued_date": "2025-12-19",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Sanctions Order, ECF No. 79, by Senior Judge Sharion Aycock. The native order was verified through RECAP against its caption, docket, filing date, entry number, and PACER case ID. The order names Grok as Watson's external AI tool and separately describes the firm's permitted Smokeball tool, Archie; do not attribute the defective filing to Archie. The court found a monetary fine would not provide meaningful deterrence and imposed structural and practice restrictions instead."
+    "notes": "The court disqualified all three attorneys and their respective firms from this case. Jane Watson must seek withdrawal from cases assigned to Judge Aycock and may not appear in other cases assigned to her for two years. All three lawyers must notify all presiding judges in their pending state and federal cases by providing the order within 30 days, a continuing duty for those cases, and certify by docket notice within seven days of completion. The clerk must send the order to the Mississippi Bar. Within 60 days the firm must report an audit of substantive filings Jane Watson signed since becoming an associate, identifying cases, errors and corrective actions, with sworn certifications by all three lawyers. Separately, the court stayed the case for 60 days for new counsel and directed Norris to provide Billups’s contact information."
   },
-  "notes": "Sanctions Order, ECF No. 79, by Senior Judge Sharion Aycock. The native order was verified through RECAP against its caption, docket, filing date, entry number, and PACER case ID. The order names Grok as Watson's external AI tool and separately describes the firm's permitted Smokeball tool, Archie; do not attribute the defective filing to Archie. The court found a monetary fine would not provide meaningful deterrence and imposed structural and practice restrictions instead.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
   "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
   "evidence_type": "primary record",
   "verified": "2026-07-25",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-059",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

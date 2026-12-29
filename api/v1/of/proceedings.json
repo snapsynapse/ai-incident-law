@@ -65,7 +65,7 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ],
       "ai_incident_law_record_id": "AIEL-2024-001",
@@ -136,7 +136,10 @@
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-002",
       "matter_type": "federal civil action with ancillary sanctions proceeding",
       "filing_status": "sanctioned",
@@ -232,14 +235,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2025-004-proceeding.json",
       "id": "aiel-2025-004-proceeding",
       "title": "Wadsworth v. Walmart Inc.",
-      "filing_date_source": "2025",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-wyoming.json"
       ],
@@ -272,14 +275,15 @@
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ],
       "ai_incident_law_record_id": "AIEL-2025-004",
       "matter_type": "sanctions order",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "motions in limine"
     },
     {
       "@context": [
@@ -307,8 +311,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-005-proceeding.json",
       "id": "aiel-2026-005-proceeding",
       "title": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
-      "filed_date": "2026-02-18",
-      "filing_date_source": "2026-02-18",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-fifth-circuit.json"
       ],
@@ -341,8 +343,11 @@
       "evidence_type": "primary record",
       "verified": "2026-06-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-005",
       "matter_type": "sanctions order",
       "filing_status": "sanctioned"
@@ -366,15 +371,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2025-006-proceeding.json",
       "id": "aiel-2025-006-proceeding",
       "title": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
-      "filed_date": "2025-10-23",
-      "filing_date_source": "2025-10-23",
       "heardBy": [
         "https://aiincidentlaw.org/authority/armed-services-board-of-contract-appeals.json"
       ],
@@ -407,11 +411,17 @@
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ],
       "ai_incident_law_record_id": "AIEL-2025-006",
       "matter_type": "sanctions / strike order",
-      "filing_status": "ordered"
+      "filing_status": "ordered",
+      "procedural_stage": "post-hearing motions"
     },
     {
       "@context": [
@@ -432,15 +442,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2025-007-proceeding.json",
       "id": "aiel-2025-007-proceeding",
       "title": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
-      "filed_date": "2025-11-20",
-      "filing_date_source": "2025-11-20",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-california.json"
       ],
@@ -473,11 +482,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ],
       "ai_incident_law_record_id": "AIEL-2025-007",
       "matter_type": "sanctions order",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -505,9 +518,7 @@
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2024-008-proceeding.json",
       "id": "aiel-2024-008-proceeding",
-      "title": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
-      "filed_date": "2024-03-08",
-      "filing_date_source": "2024-03-08",
+      "title": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-middle-district-of-florida.json"
       ],
@@ -536,17 +547,17 @@
         "https://aiincidentlaw.org/determination/aiel-2024-008-determination.json"
       ],
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ],
       "ai_incident_law_record_id": "AIEL-2024-008",
       "matter_type": "disciplinary matter",
@@ -614,7 +625,10 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-009",
       "matter_type": "regulatory enforcement / federal lawsuit",
       "filing_status": "settled"
@@ -645,7 +659,8 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2024-010-proceeding.json",
       "id": "aiel-2024-010-proceeding",
       "title": "Louis et al. v. SafeRent Solutions, LLC et al.",
-      "filing_date_source": "2022-05",
+      "filed_date": "2022-05-25",
+      "filing_date_source": "2022-05-25",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-massachusetts.json"
       ],
@@ -681,10 +696,10 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ],
       "ai_incident_law_record_id": "AIEL-2024-010",
-      "matter_type": "court complaint / agency statement of interest",
+      "matter_type": "federal housing discrimination lawsuit",
       "filing_status": "settled"
     },
     {
@@ -747,10 +762,13 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ],
       "ai_incident_law_record_id": "AIEL-2022-011",
       "matter_type": "class action / state constitutional tort",
-      "filing_status": "settled",
+      "filing_status": "Michigan Supreme Court allowed the damages claim to proceed",
       "procedural_stage": "trial"
     },
     {
@@ -780,7 +798,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2022-011-proceeding.json",
       "id": "aiel-2022-011-proceeding",
       "title": "Bauserman v. Unemployment Insurance Agency",
-      "filing_date_source": "2015",
       "heardBy": [
         "https://aiincidentlaw.org/authority/michigan-supreme-court.json"
       ],
@@ -814,10 +831,13 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ],
       "ai_incident_law_record_id": "AIEL-2022-011",
       "matter_type": "class action / state constitutional tort",
-      "filing_status": "settled",
+      "filing_status": "Michigan Supreme Court allowed the damages claim to proceed",
       "procedural_stage": "appeal"
     },
     {
@@ -846,9 +866,7 @@
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2017-012-proceeding.json",
       "id": "aiel-2017-012-proceeding",
-      "title": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
-      "filed_date": "2017-01-27",
-      "filing_date_source": "2017-01-27",
+      "title": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
       "heardBy": [
         "https://aiincidentlaw.org/authority/arkansas-supreme-court.json"
       ],
@@ -877,15 +895,19 @@
         "https://aiincidentlaw.org/determination/aiel-2017-012-determination.json"
       ],
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
       "evidence_type": "primary record",
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2017-012",
       "matter_type": "state APA / civil rights litigation",
-      "filing_status": "resolved",
+      "filing_status": "temporary relief affirmed",
       "procedural_stage": "state-appeal"
     },
     {
@@ -907,15 +929,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2023-013-proceeding.json",
       "id": "aiel-2023-013-proceeding",
       "title": "FTC v. Rite Aid facial-recognition enforcement",
-      "filed_date": "2023-12-19",
-      "filing_date_source": "2023-12-19",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-federal-trade-commission.json"
       ],
@@ -948,11 +969,15 @@
       "evidence_type": "official statement",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-013",
       "matter_type": "regulatory enforcement",
-      "filing_status": "settled"
+      "filing_status": "settled",
+      "procedural_stage": "consent modification of FTC order"
     },
     {
       "@context": [
@@ -980,7 +1005,8 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2024-014-proceeding.json",
       "id": "aiel-2024-014-proceeding",
       "title": "Williams v. City of Detroit, No. 2:21-cv-10827",
-      "filing_date_source": "2021-04",
+      "filed_date": "2021-04-13",
+      "filing_date_source": "2021-04-13",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-michigan.json"
       ],
@@ -1013,10 +1039,10 @@
       "evidence_type": "party case page",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ],
       "ai_incident_law_record_id": "AIEL-2024-014",
       "matter_type": "federal civil rights lawsuit",
@@ -1049,7 +1075,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2024-015-proceeding.json",
       "id": "aiel-2024-015-proceeding",
       "title": "Parks v. McCormac, No. 2:21-cv-04021",
-      "filing_date_source": "2022-09",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-new-jersey.json"
       ],
@@ -1086,8 +1111,8 @@
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ],
       "ai_incident_law_record_id": "AIEL-2024-015",
@@ -1114,14 +1139,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2025-016-proceeding.json",
       "id": "aiel-2025-016-proceeding",
       "title": "Woodruff v. Oliver, No. 5:23-cv-11886",
-      "filing_date_source": "2023-07",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-michigan.json"
       ],
@@ -1154,15 +1179,16 @@
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ],
       "ai_incident_law_record_id": "AIEL-2025-016",
       "matter_type": "federal civil rights lawsuit",
-      "filing_status": "city dismissed; summary judgment for Oliver; appeal listed pending 2026-11-20"
+      "filing_status": "summary judgment for Oliver",
+      "procedural_stage": "district court action, including stipulated dismissal of the City and summary judgment for Oliver"
     },
     {
       "@context": [
@@ -1226,7 +1252,7 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ],
       "ai_incident_law_record_id": "AIEL-2024-017",
@@ -1296,7 +1322,7 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ],
       "ai_incident_law_record_id": "AIEL-2024-017",
@@ -1365,7 +1391,7 @@
       "projection_basis": "legacy-record-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
       ],
       "ai_incident_law_record_id": "AIEL-2025-018",
       "matter_type": "federal class / collective action",
@@ -1457,15 +1483,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-021-proceeding.json",
       "id": "aiel-2026-021-proceeding",
       "title": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
-      "filed_date": "2026-05-27",
-      "filing_date_source": "2026-05-27",
       "heardBy": [
         "https://aiincidentlaw.org/authority/supreme-court-of-oklahoma.json"
       ],
@@ -1499,11 +1524,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-021",
       "matter_type": "attorney disciplinary order",
       "filing_status": "sanctioned",
+      "procedural_stage": "trial",
       "neutral_citation": "2026 OK 37"
     },
     {
@@ -1525,15 +1554,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-022-proceeding.json",
       "id": "aiel-2026-022-proceeding",
       "title": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
-      "filed_date": "2026-05-26",
-      "filing_date_source": "2026-05-26",
       "heardBy": [
         "https://aiincidentlaw.org/authority/ohio-court-of-appeals-sixth-appellate-district.json"
       ],
@@ -1567,14 +1595,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ],
       "ai_incident_law_record_id": "AIEL-2026-022",
-      "matter_type": "sanctions order",
-      "filing_status": "sanctioned",
+      "matter_type": "appeal from denial of relief from sanctions",
+      "filing_status": "denial of relief from trial sanction affirmed",
+      "procedural_stage": "appeal from denial of relief",
       "neutral_citation": "2026-Ohio-1930"
     },
     {
@@ -1669,8 +1698,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-024-proceeding.json",
       "id": "aiel-2026-024-proceeding",
       "title": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
-      "filed_date": "2026-04-28",
-      "filing_date_source": "2026-04-28",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-california.json"
       ],
@@ -1703,8 +1730,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The individual tool operator, underlying case filing date and subsequent compliance remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-024",
       "matter_type": "sanctions order",
       "filing_status": "sanctioned"
@@ -1735,8 +1765,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-025-proceeding.json",
       "id": "aiel-2026-025-proceeding",
       "title": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
-      "filed_date": "2026-04-28",
-      "filing_date_source": "2026-04-28",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-central-district-of-california.json"
       ],
@@ -1769,8 +1797,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-025",
       "matter_type": "sanctions order",
       "filing_status": "sanctioned"
@@ -1801,8 +1832,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-026-proceeding.json",
       "id": "aiel-2026-026-proceeding",
       "title": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
-      "filed_date": "2026-04-29",
-      "filing_date_source": "2026-04-29",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json"
       ],
@@ -1835,8 +1864,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The AI product, commencement date, any objections and compliance remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-026",
       "matter_type": "sanctions opinion (Rule 11)",
       "filing_status": "sanctioned"
@@ -1860,15 +1892,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-027-proceeding.json",
       "id": "aiel-2026-027-proceeding",
       "title": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
-      "filed_date": "2026-04-24",
-      "filing_date_source": "2026-04-24",
       "heardBy": [
         "https://aiincidentlaw.org/authority/supreme-court-of-alabama.json"
       ],
@@ -1901,11 +1932,16 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-027",
       "matter_type": "appellate sanction / dismissal",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "appeal"
     },
     {
       "@context": [
@@ -1926,15 +1962,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-028-proceeding.json",
       "id": "aiel-2026-028-proceeding",
       "title": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
-      "filed_date": "2026-04-20",
-      "filing_date_source": "2026-04-20",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-pennsylvania.json"
       ],
@@ -1967,11 +2002,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-028",
       "matter_type": "sanctions order (Rule 11)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -1999,8 +2038,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-029-proceeding.json",
       "id": "aiel-2026-029-proceeding",
       "title": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
-      "filed_date": "2026-04-09",
-      "filing_date_source": "2026-04-09",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-illinois.json"
       ],
@@ -2033,8 +2070,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-029",
       "matter_type": "sanctions order (Rule 11)",
       "filing_status": "sanctioned"
@@ -2058,15 +2098,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-030-proceeding.json",
       "id": "aiel-2026-030-proceeding",
       "title": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
-      "filed_date": "2026-04-09",
-      "filing_date_source": "2026-04-09",
       "heardBy": [
         "https://aiincidentlaw.org/authority/appellate-court-of-illinois-third-district.json"
       ],
@@ -2100,11 +2139,16 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-030",
       "matter_type": "appellate sanction",
       "filing_status": "sanctioned",
+      "procedural_stage": "appeal",
       "neutral_citation": "2026 IL App (3d) 240628-U"
     },
     {
@@ -2192,15 +2236,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-032-proceeding.json",
       "id": "aiel-2026-032-proceeding",
       "title": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
-      "filed_date": "2026-03-05",
-      "filing_date_source": "2026-03-05",
       "heardBy": [
         "https://aiincidentlaw.org/authority/california-court-of-appeal-fourth-appellate-district-division-one.json"
       ],
@@ -2233,16 +2276,17 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ],
       "ai_incident_law_record_id": "AIEL-2026-032",
       "matter_type": "sanctions order (appellate)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "appeal"
     },
     {
       "@context": [
@@ -2263,15 +2307,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-033-proceeding.json",
       "id": "aiel-2026-033-proceeding",
       "title": "Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.)",
-      "filed_date": "2026-03-06",
-      "filing_date_source": "2026-03-06",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-louisiana.json"
       ],
@@ -2304,11 +2347,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish payment or the date the underlying case began."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-033",
       "matter_type": "sanctions order (Rule 11)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -2398,15 +2445,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-035-proceeding.json",
       "id": "aiel-2026-035-proceeding",
       "title": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
-      "filed_date": "2026-03-20",
-      "filing_date_source": "2026-03-20",
       "heardBy": [
         "https://aiincidentlaw.org/authority/court-of-appeals-of-ohio-eleventh-appellate-district.json"
       ],
@@ -2440,14 +2486,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ],
       "ai_incident_law_record_id": "AIEL-2026-035",
       "matter_type": "sanctions order (appellate)",
       "filing_status": "sanctioned",
+      "procedural_stage": "application to reopen appeal",
       "neutral_citation": "2026-Ohio-965"
     },
     {
@@ -2476,8 +2523,8 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-036-proceeding.json",
       "id": "aiel-2026-036-proceeding",
       "title": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
-      "filed_date": "2026-03-23",
-      "filing_date_source": "2026-03-23",
+      "filed_date": "2021-01-29",
+      "filing_date_source": "2021-01-29",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-oregon.json"
       ],
@@ -2510,10 +2557,13 @@
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-036",
-      "matter_type": "sanctions order (Rule 11 / inherent power)",
+      "matter_type": "allocation of fees and expenses following Rule 11 and local rule violations",
       "filing_status": "sanctioned"
     },
     {
@@ -2535,15 +2585,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-037-proceeding.json",
       "id": "aiel-2026-037-proceeding",
       "title": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
-      "filed_date": "2026-03-31",
-      "filing_date_source": "2026-03-31",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-alabama.json"
       ],
@@ -2576,11 +2625,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-037",
       "matter_type": "sanctions order (Rule 11 / inherent power)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [
@@ -2608,8 +2661,8 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-038-proceeding.json",
       "id": "aiel-2026-038-proceeding",
       "title": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
-      "filed_date": "2026-03-31",
-      "filing_date_source": "2026-03-31",
+      "filed_date": "2024-11-20",
+      "filing_date_source": "2024-11-20",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-alabama.json"
       ],
@@ -2642,8 +2695,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-038",
       "matter_type": "sanctions order (Rule 11 / inherent power)",
       "filing_status": "sanctioned"
@@ -2709,7 +2765,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-040",
       "matter_type": "sanctions order (Rule 11) — second order",
       "filing_status": "sanctioned"
@@ -2733,15 +2793,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-041-proceeding.json",
       "id": "aiel-2026-041-proceeding",
       "title": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
-      "filed_date": "2026-05-19",
-      "filing_date_source": "2026-05-19",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json"
       ],
@@ -2774,11 +2833,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-041",
-      "matter_type": "sanctions order (Rule 37 / inherent power)",
-      "filing_status": "sanctioned"
+      "matter_type": "sanctions for improper authority and separate discovery conduct",
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -2878,8 +2941,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-043-proceeding.json",
       "id": "aiel-2026-043-proceeding",
       "title": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
-      "filed_date": "2026-06-01",
-      "filing_date_source": "2026-06-01",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-seventh-circuit.json"
       ],
@@ -2912,8 +2973,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-043",
       "matter_type": "sanctions order (appellate)",
       "filing_status": "sanctioned"
@@ -2937,15 +3001,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-044-proceeding.json",
       "id": "aiel-2026-044-proceeding",
       "title": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
-      "filed_date": "2026-01-08",
-      "filing_date_source": "2026-01-08",
       "heardBy": [
         "https://aiincidentlaw.org/authority/new-york-supreme-court-appellate-division-third-department.json"
       ],
@@ -2978,11 +3041,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-044",
       "matter_type": "sanctions order (appellate)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "appeal"
     },
     {
       "@context": [
@@ -3074,15 +3141,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-046-proceeding.json",
       "id": "aiel-2026-046-proceeding",
       "title": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
-      "filed_date": "2026-01-26",
-      "filing_date_source": "2026-01-26",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-eastern-district-of-pennsylvania.json"
       ],
@@ -3115,11 +3181,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-046",
       "matter_type": "sanctions order (Rule 11)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [
@@ -3140,15 +3210,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-047-proceeding.json",
       "id": "aiel-2026-047-proceeding",
       "title": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
-      "filed_date": "2026-02-02",
-      "filing_date_source": "2026-02-02",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-kansas.json"
       ],
@@ -3181,14 +3250,16 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ],
       "ai_incident_law_record_id": "AIEL-2026-047",
       "matter_type": "sanctions order (Rule 11)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [
@@ -3209,15 +3280,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-048-proceeding.json",
       "id": "aiel-2026-048-proceeding",
       "title": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
-      "filed_date": "2026-02-09",
-      "filing_date_source": "2026-02-09",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-tenth-circuit.json"
       ],
@@ -3250,11 +3320,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-048",
       "matter_type": "sanctions order (appellate)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "appeal"
     },
     {
       "@context": [
@@ -3351,8 +3425,8 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-050-proceeding.json",
       "id": "aiel-2026-050-proceeding",
       "title": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
-      "filed_date": "2026-04-01",
-      "filing_date_source": "2026-04-01",
+      "filed_date": "2025-08-29",
+      "filing_date_source": "2025-08-29",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-indiana.json"
       ],
@@ -3385,8 +3459,11 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-050",
       "matter_type": "sanctions order (Rule 11)",
       "filing_status": "sanctioned"
@@ -3410,15 +3487,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-051-proceeding.json",
       "id": "aiel-2026-051-proceeding",
       "title": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
-      "filed_date": "2026-07-14",
-      "filing_date_source": "2026-07-14",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-bankruptcy-court-southern-district-of-texas.json"
       ],
@@ -3451,11 +3527,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-051",
       "matter_type": "sanctions order (Rule 11 / inherent power) and civil contempt finding",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -3476,15 +3556,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-052-proceeding.json",
       "id": "aiel-2026-052-proceeding",
       "title": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
-      "filed_date": "2026-07-10",
-      "filing_date_source": "2026-07-10",
       "heardBy": [
         "https://aiincidentlaw.org/authority/california-court-of-appeal-first-appellate-district.json"
       ],
@@ -3512,16 +3591,22 @@
       "hasDetermination": [
         "https://aiincidentlaw.org/determination/aiel-2026-052-determination.json"
       ],
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
       "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-052",
       "matter_type": "sanctions order (appellate, published opinion)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "appeal"
     },
     {
       "@context": [
@@ -3549,8 +3634,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-053-proceeding.json",
       "id": "aiel-2026-053-proceeding",
       "title": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
-      "filed_date": "2026-07-10",
-      "filing_date_source": "2026-07-10",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-court-of-appeals-for-the-eleventh-circuit.json"
       ],
@@ -3583,11 +3666,14 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-053",
       "matter_type": "published appellate opinion with disciplinary referral",
-      "filing_status": "referred for discipline"
+      "filing_status": "referral announced"
     },
     {
       "@context": [
@@ -3668,15 +3754,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-055-proceeding.json",
       "id": "aiel-2026-055-proceeding",
       "title": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
-      "filed_date": "2026-06-08",
-      "filing_date_source": "2026-06-08",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-mississippi.json"
       ],
@@ -3709,11 +3794,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-055",
       "matter_type": "sanctions order (Rule 11 / inherent power)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -3734,15 +3823,16 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-056-proceeding.json",
       "id": "aiel-2026-056-proceeding",
       "title": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
-      "filed_date": "2026-03-10",
-      "filing_date_source": "2026-03-10",
+      "filed_date": "2025-04-29",
+      "filing_date_source": "2025-04-29",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json"
       ],
@@ -3775,11 +3865,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-056",
       "matter_type": "opinion and order with public admonition",
-      "filing_status": "admonished"
+      "filing_status": "admonished",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -3866,15 +3960,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-058-proceeding.json",
       "id": "aiel-2026-058-proceeding",
       "title": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
-      "filed_date": "2025-10-06",
-      "filing_date_source": "2025-10-06",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-pennsylvania.json"
       ],
@@ -3907,14 +4000,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ],
       "ai_incident_law_record_id": "AIEL-2026-058",
       "matter_type": "sanctions order (Rule 11)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "Rule 11 sanctions"
     },
     {
       "@context": [
@@ -3935,15 +4029,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-059-proceeding.json",
       "id": "aiel-2026-059-proceeding",
       "title": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
-      "filed_date": "2025-12-19",
-      "filing_date_source": "2025-12-19",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-mississippi.json"
       ],
@@ -3976,11 +4069,15 @@
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-059",
       "matter_type": "sanctions order (Rule 11 / inherent power)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [
@@ -4001,15 +4098,16 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-060-proceeding.json",
       "id": "aiel-2026-060-proceeding",
       "title": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
-      "filed_date": "2026-07-28",
-      "filing_date_source": "2026-07-28",
+      "filed_date": "2025-07-29",
+      "filing_date_source": "2025-07-29",
       "heardBy": [
         "https://aiincidentlaw.org/authority/appellate-court-of-illinois-first-district.json"
       ],
@@ -4042,11 +4140,16 @@
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-060",
-      "matter_type": "sanctions order (Illinois Supreme Court Rule 375(b))",
-      "filing_status": "sanctioned"
+      "matter_type": "judicial review and appellate sanctions under Illinois Supreme Court Rule 375(a) and (b)",
+      "filing_status": "sanctioned",
+      "procedural_stage": "judicial review"
     },
     {
       "@context": [
@@ -4067,15 +4170,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-061-proceeding.json",
       "id": "aiel-2026-061-proceeding",
       "title": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
-      "filed_date": "2026-08-04",
-      "filing_date_source": "2026-08-04",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-connecticut.json"
       ],
@@ -4108,11 +4210,15 @@
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-061",
       "matter_type": "sanctions order (Rule 11, sua sponte)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -4133,15 +4239,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-062-proceeding.json",
       "id": "aiel-2026-062-proceeding",
       "title": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
-      "filed_date": "2026-07-24",
-      "filing_date_source": "2026-07-24",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-western-district-of-washington.json"
       ],
@@ -4174,11 +4279,15 @@
       "evidence_type": "primary record",
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-062",
       "matter_type": "sanctions order (Rule 11, sua sponte)",
-      "filing_status": "sanctioned; case dismissed with prejudice"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [
@@ -4199,15 +4308,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-063-proceeding.json",
       "id": "aiel-2026-063-proceeding",
       "title": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
-      "filed_date": "2026-07-31",
-      "filing_date_source": "2026-07-31",
       "heardBy": [
         "https://aiincidentlaw.org/authority/connecticut-supreme-court.json"
       ],
@@ -4234,11 +4342,17 @@
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-063",
       "matter_type": "sanctions order (inherent supervisory authority)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "appeal"
     },
     {
       "@context": [
@@ -4259,15 +4373,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-064-proceeding.json",
       "id": "aiel-2026-064-proceeding",
       "title": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
-      "filed_date": "2026-05-22",
-      "filing_date_source": "2026-05-22",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-mississippi.json"
       ],
@@ -4300,11 +4413,15 @@
       "evidence_type": "primary record",
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-064",
       "matter_type": "show-cause order and admonishment (Rule 11)",
-      "filing_status": "admonished; no sanction imposed"
+      "filing_status": "admonished; no sanction imposed",
+      "procedural_stage": "sanctions"
     },
     {
       "@context": [
@@ -4325,15 +4442,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-065-proceeding.json",
       "id": "aiel-2026-065-proceeding",
       "title": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
-      "filed_date": "2026-07-27",
-      "filing_date_source": "2026-07-27",
       "heardBy": [
         "https://aiincidentlaw.org/authority/raad-van-discipline-s-hertogenbosch.json"
       ],
@@ -4360,11 +4476,15 @@
       "evidence_type": "primary record",
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-065",
       "matter_type": "disciplinary decision on a dean's objection",
-      "filing_status": "reprimanded; costs ordered"
+      "filing_status": "reprimanded; costs ordered",
+      "procedural_stage": "trial"
     },
     {
       "@context": [
@@ -4385,15 +4505,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-066-proceeding.json",
       "id": "aiel-2026-066-proceeding",
       "title": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
-      "filed_date": "2026-08-28",
-      "filing_date_source": "2026-08-28",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-georgia.json"
       ],
@@ -4426,11 +4545,15 @@
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-066",
       "matter_type": "sanctions order (court's own order to show cause)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [
@@ -4451,15 +4574,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-067-proceeding.json",
       "id": "aiel-2026-067-proceeding",
       "title": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
-      "filed_date": "2026-08-21",
-      "filing_date_source": "2026-08-21",
       "heardBy": [
         "https://aiincidentlaw.org/authority/district-court-of-appeal-of-florida-second-district.json"
       ],
@@ -4492,11 +4614,16 @@
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-067",
-      "matter_type": "sanctions order (appellate court's inherent authority)",
-      "filing_status": "sanctioned; judgment affirmed"
+      "matter_type": "declaratory judgment appeal and sanctions under Florida Rule of Appellate Procedure 9.410(a)",
+      "filing_status": "sanctioned",
+      "procedural_stage": "appeal"
     },
     {
       "@context": [
@@ -4517,15 +4644,14 @@
           "projection_basis": "ail:projectionBasis",
           "admission_status": "ail:admissionStatus",
           "source_review_unresolved": "ail:sourceReviewUnresolved",
-          "filing_date_source": "ail:filingDateSource"
+          "filing_date_source": "ail:filingDateSource",
+          "procedural_stage": "ail:proceduralStage"
         }
       ],
       "@type": "of:Proceeding",
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-068-proceeding.json",
       "id": "aiel-2026-068-proceeding",
       "title": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
-      "filed_date": "2026-08-24",
-      "filing_date_source": "2026-08-24",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-district-of-arizona.json"
       ],
@@ -4558,11 +4684,15 @@
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-record-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-068",
       "matter_type": "sanctions order (court's own show-cause proceeding)",
-      "filing_status": "sanctioned"
+      "filing_status": "sanctioned",
+      "procedural_stage": "trial"
     },
     {
       "@context": [
@@ -4661,8 +4791,6 @@
       "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-070-proceeding.json",
       "id": "aiel-2026-070-proceeding",
       "title": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
-      "filed_date": "2026-09-14",
-      "filing_date_source": "2026-09-14",
       "heardBy": [
         "https://aiincidentlaw.org/authority/u-s-district-court-southern-district-of-new-york.json"
       ],
@@ -4697,8 +4825,8 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ],
       "ai_incident_law_record_id": "AIEL-2026-070",
       "matter_type": "sanctions order (Rule 11)",

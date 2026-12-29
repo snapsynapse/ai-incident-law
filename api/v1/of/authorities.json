@@ -54,7 +54,7 @@
       "projection_basis": "legacy-jurisdiction-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ],
       "sameAs": [
@@ -113,7 +113,10 @@
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ]
     },
     {
       "@context": [
@@ -225,7 +228,7 @@
       "projection_basis": "legacy-jurisdiction-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ],
       "sameAs": [
         "https://wikidata.org/entity/Q5311060"
@@ -280,7 +283,10 @@
       "verified": "2026-06-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q492151"
       ]
@@ -334,7 +340,12 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q4785474"
       ]
@@ -388,7 +399,10 @@
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q7025635"
       ]
@@ -440,17 +454,17 @@
         "https://wikidata.org/entity/Q1384933"
       ],
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ]
     },
     {
@@ -502,7 +516,10 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     {
       "@context": [
@@ -555,7 +572,7 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ]
     },
     {
@@ -607,7 +624,10 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     {
       "@context": [
@@ -658,7 +678,10 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     {
       "@context": [
@@ -704,12 +727,16 @@
         "Arkansas Supreme Court"
       ],
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
       "evidence_type": "primary record",
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ]
     },
     {
       "@context": [
@@ -760,7 +787,10 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q133132"
       ]
@@ -816,7 +846,7 @@
       "projection_basis": "legacy-jurisdiction-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ],
       "sameAs": [
         "https://wikidata.org/entity/Q5687969"
@@ -877,8 +907,8 @@
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ]
     },
@@ -933,7 +963,7 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -988,7 +1018,7 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -1042,7 +1072,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q7009264"
       ]
@@ -1099,7 +1132,7 @@
       "projection_basis": "legacy-jurisdiction-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ],
       "sameAs": [
         "https://wikidata.org/entity/Q7011853"
@@ -1208,7 +1241,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q5016311"
       ]
@@ -1262,7 +1298,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q7624963"
       ]
@@ -1316,7 +1356,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q2350825"
       ]
@@ -1370,7 +1413,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q7062661"
       ]
@@ -1425,7 +1471,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q2841219"
       ]
@@ -1532,7 +1582,7 @@
       "projection_basis": "legacy-jurisdiction-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ],
@@ -1589,7 +1639,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish payment or the date the underlying case began."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q7891831"
       ]
@@ -1703,7 +1756,7 @@
       "projection_basis": "legacy-jurisdiction-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ],
       "sameAs": [
         "https://wikidata.org/entity/Q5138098"
@@ -1758,7 +1811,10 @@
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q5306891"
       ]
@@ -1812,7 +1868,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q8568339"
       ]
@@ -1866,7 +1925,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q7888718"
       ]
@@ -1920,7 +1982,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q5306883"
       ]
@@ -2034,7 +2100,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q492149"
       ]
@@ -2088,7 +2157,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q2276925"
       ]
@@ -2144,7 +2216,8 @@
       "projection_basis": "legacy-jurisdiction-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ],
       "sameAs": [
         "https://wikidata.org/entity/Q853682"
@@ -2199,7 +2272,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q492090"
       ]
@@ -2310,7 +2386,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ],
       "sameAs": [
         "https://wikidata.org/entity/Q7062665"
       ]
@@ -2364,7 +2443,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ]
     },
     {
       "@context": [
@@ -2409,13 +2491,18 @@
       "institutional_scope": [
         "California Court of Appeal, First Appellate District"
       ],
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
       "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ]
     },
     {
       "@context": [
@@ -2466,7 +2553,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ]
     },
     {
       "@context": [
@@ -2562,7 +2652,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ]
     },
     {
       "@context": [
@@ -2666,7 +2759,7 @@
       "projection_basis": "legacy-jurisdiction-inference",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ]
     },
     {
@@ -2718,7 +2811,11 @@
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ]
     },
     {
       "@context": [
@@ -2769,7 +2866,10 @@
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ]
     },
     {
       "@context": [
@@ -2820,7 +2920,10 @@
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ]
     },
     {
       "@context": [
@@ -2865,7 +2968,12 @@
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ]
     },
     {
       "@context": [
@@ -2916,7 +3024,10 @@
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ]
     },
     {
       "@context": [
@@ -2961,7 +3072,10 @@
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ]
     },
     {
       "@context": [
@@ -3012,7 +3126,10 @@
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ]
     },
     {
       "@context": [
@@ -3063,7 +3180,11 @@
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ]
     },
     {
       "@context": [
@@ -3114,7 +3235,10 @@
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-jurisdiction-inference",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ]
     },
     {
       "@context": [

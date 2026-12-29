@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2022-011-allegation.json",
   "id": "aiel-2022-011-allegation",
-  "text": "MiDAS issued automated unemployment-fraud determinations that were later found overwhelmingly erroneous. Claimants were assessed penalties and collection actions after automated determinations without adequate process.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Plaintiffs alleged that Michigan’s Unemployment Insurance Agency used MiDAS to falsely accuse thousands of unemployment fraud and take wages, tax refunds and other property without due process.",
+  "summary": "Plaintiffs alleged that Michigan’s Unemployment Insurance Agency used MiDAS to falsely accuse thousands of unemployment fraud and take wages, tax refunds and other property without due process.",
+  "asserted_by": "Plaintiffs in Bauserman v. Unemployment Insurance Agency",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2022-011#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2022-011-deployer.json"
@@ -31,16 +37,19 @@
   "ai_system_name": "Michigan Integrated Data Automated System (MiDAS)",
   "deployer": "Michigan Unemployment Insurance Agency",
   "domain": "government services",
-  "error_type": "false fraud classification",
+  "error_type": "alleged false fraud classification",
   "canonical_source_conflicted": "Unemployment insurance fraud standards and constitutional due-process requirements",
-  "mitigation_gap": "Automated flags lacked meaningful human review and adequate notice/opportunity to contest; error monitoring and escalation failed.",
-  "reliance_or_harm": "Thousands of claimants were wrongfully accused and faced garnishments, penalties, and collection actions; state settled for $20 million.",
   "ai_incident_law_record_id": "AIEL-2022-011",
+  "allegation_source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
+  "allegation_locator": "Bauserman v. Unemployment Insurance Agency, Michigan Attorney General, October 20, 2022 announcement, litigation history and closing paragraph",
   "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
   "source_locator": "Bauserman v. Unemployment Insurance Agency",
   "evidence_type": "official statement",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+  ]
 }

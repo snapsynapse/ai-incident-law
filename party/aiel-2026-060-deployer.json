@@ -23,9 +23,9 @@
   "@id": "https://aiincidentlaw.org/party/aiel-2026-060-deployer.json",
   "id": "aiel-2026-060-deployer",
   "name": "Mason Cole, of Cole Sadkin, LLC, counsel for petitioner Kimberly Scott",
-  "party_kind": "organization",
+  "party_kind": "person",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
   "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
@@ -33,5 +33,9 @@
   "verified": "2026-08-16",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+    "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+  ]
 }

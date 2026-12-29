@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2026-044-deployer.json",
   "id": "aiel-2026-044-deployer",
-  "name": "Joshua A. Douglass (defense appellate counsel) and Jean LeTennier (defendant/client)",
-  "party_kind": "unknown",
+  "name": "Joshua A. Douglass, appellate counsel for Jean LeTennier",
+  "party_kind": "person",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
   "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
@@ -33,5 +33,8 @@
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+  ]
 }

@@ -38,18 +38,24 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-052-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found that Del Biaggio’s opening brief attributed fictitious quotations to PLCM Group, Inc. v. Drexler and that the decision did not address paralegal fees.",
+  "issued_date": "2026-07-10",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Certified for publication, making it precedential. In the same opinion the trial court’s separate § 1008(d) sanctions award against counsel was vacated and the respondents’ own frivolous-appeal sanctions motion was denied. Counsel’s declaration hedged that the errors \"were not willful or AI-driven without review,\" and footnote 6 reserves on whether every citation error is attributable to AI, but that reservation covers only uncatalogued additional errors, not the fabricated quotations. Charlotin lists the court as the 4th District; it is the First Appellate District, Division Four, and the tracker PDF filename misspells the caption as \"Del Baggio.\""
+    "notes": "The court declined to award sanctions to the Bansens. The court ordered Floyd to pay $1,500 to the appellate court clerk within 30 days after the remittitur was filed. Upon issuance of the remittitur, the clerk was to forward the opinion to the State Bar under Business and Professions Code § 6086.7(a)(3). Within 15 days of issuance, Floyd was to give his client a copy and file a certification with the court confirming he had done so."
   },
-  "notes": "Certified for publication, making it precedential. In the same opinion the trial court’s separate § 1008(d) sanctions award against counsel was vacated and the respondents’ own frivolous-appeal sanctions motion was denied. Counsel’s declaration hedged that the errors \"were not willful or AI-driven without review,\" and footnote 6 reserves on whether every citation error is attributable to AI, but that reservation covers only uncatalogued additional errors, not the fabricated quotations. Charlotin lists the court as the 4th District; it is the First Appellate District, Division Four, and the tracker PDF filename misspells the caption as \"Del Baggio.\"",
-  "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+  "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
   "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The court did not identify a product or attribute every citation error to AI.",
+    "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+    "No compliance, payment or disciplinary outcome is inferred from the orders."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-052",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2023-013-allegation.json",
   "id": "aiel-2023-013-allegation",
-  "text": "FTC alleged Rite Aid deployed facial recognition in stores and generated false-positive matches that disproportionately affected certain consumers, including people of color. Employees allegedly acted on false alerts by surveilling, searching, removing, or reporting customers.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The FTC alleged that false facial recognition alerts led Rite Aid employees to follow, search or eject customers or call police and that Rite Aid’s actions disproportionately harmed people of color.",
+  "summary": "The FTC alleged that false facial recognition alerts led Rite Aid employees to follow, search or eject customers or call police and that Rite Aid’s actions disproportionately harmed people of color.",
+  "asserted_by": "Federal Trade Commission",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2023-013#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2023-013-deployer.json"
@@ -33,14 +39,17 @@
   "domain": "retail / consumer protection",
   "error_type": "false match",
   "canonical_source_conflicted": "Accurate identity evidence and consumer-protection obligations",
-  "mitigation_gap": "Insufficient testing, monitoring, bias controls, employee training, and consumer notice before acting on face-recognition alerts.",
-  "reliance_or_harm": "Consumers were allegedly wrongly accused, embarrassed, or subjected to law-enforcement contact; FTC order banned Rite Aid from using facial recognition for five years.",
   "ai_incident_law_record_id": "AIEL-2023-013",
+  "allegation_source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
+  "allegation_locator": "FTC announcement, December 19, 2023, complaint summary, employee responses to alerts and Commission vote",
   "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
   "source_locator": "FTC v. Rite Aid facial-recognition enforcement",
   "evidence_type": "official statement",
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+  ]
 }

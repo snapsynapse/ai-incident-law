@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-058-allegation.json",
   "id": "aiel-2026-058-allegation",
-  "text": "Attorney Tyrone Blackburn admitted that his use of generative AI to draft briefs caused inaccurate citations and quotations, including inaccurate quotations from the court's own earlier opinion. The court rejected his explanation that the defects were an innocent mistake caused by technological ignorance, emphasized that he doubled down after opposing counsel identified the errors, and found his conduct sanctionable under Federal Rule of Civil Procedure 11.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Jakes’s counsel challenged citation errors in Blackburn’s brief supporting Youngblood’s motion to dismiss.",
+  "summary": "Jakes’s counsel challenged citation errors in Blackburn’s brief supporting Youngblood’s motion to dismiss.",
+  "asserted_by": "Counsel for Thomas Dexter Jakes",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-058#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-058-deployer.json"
@@ -33,9 +39,9 @@
   "domain": "legal services",
   "error_type": "hallucinated authority",
   "canonical_source_conflicted": "Accurate judicial authorities and quotations; Fed. R. Civ. P. 11",
-  "mitigation_gap": "Counsel used generative AI to draft briefing without verifying its citations and quotations, then repeated the defective material after the problem was raised.",
-  "reliance_or_harm": "The court ordered Blackburn to pay plaintiff’s counsel $5,000 in attorneys’ fees in monthly installments of at least $500. It revoked his pro hac vice admission and required him to attach the order to future notices of appearance or pro hac vice motions in the Western District of Pennsylvania.",
   "ai_incident_law_record_id": "AIEL-2026-058",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
+  "allegation_locator": "Jakes v. Youngblood, ECF 71, October 6, 2025, PDF page 2, final paragraph",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
   "source_locator": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
   "evidence_type": "primary record",
@@ -44,6 +50,6 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+    "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
   ]
 }

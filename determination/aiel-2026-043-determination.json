@@ -37,19 +37,23 @@
   "decides": [
     "https://aiincidentlaw.org/allegation/aiel-2026-043-allegation.json"
   ],
-  "disposition": "confirmed",
+  "disposition": "partial",
+  "summary": "The panel sanctioned Salah under Rule 46(c), admonished Chalisa without sanctioning her at that time and kept the show-cause order open.",
+  "issued_date": "2026-06-01",
   "remedy": {
     "status": "sanctioned",
-    "notes": "$5,000 on Salah (not $4,997 as in tracker); ARDC referral for Chalisa; 24 fabricated quotations and 7 wrong-circuit citations documented."
+    "notes": "The panel fined Salah $5,000 and directed the clerk to send the opinion, both briefs, responses and oral argument recording to the Illinois Attorney Registration and Disciplinary Commission. Both lawyers must report whether the commission investigated within seven days of final action or one year after the decision, whichever comes first."
   },
-  "notes": "$5,000 on Salah (not $4,997 as in tracker); ARDC referral for Chalisa; 24 fabricated quotations and 7 wrong-circuit citations documented.",
   "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
   "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-043",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

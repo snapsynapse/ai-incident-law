@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-052-proceeding.json",
   "id": "aiel-2026-052-proceeding",
   "title": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
-  "filed_date": "2026-07-10",
-  "filing_date_source": "2026-07-10",
   "heardBy": [
     "https://aiincidentlaw.org/authority/california-court-of-appeal-first-appellate-district.json"
   ],
@@ -53,14 +52,20 @@
   "hasDetermination": [
     "https://aiincidentlaw.org/determination/aiel-2026-052-determination.json"
   ],
-  "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+  "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
   "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The court did not identify a product or attribute every citation error to AI.",
+    "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+    "No compliance, payment or disciplinary outcome is inferred from the orders."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-052",
   "matter_type": "sanctions order (appellate, published opinion)",
-  "filing_status": "sanctioned"
+  "filing_status": "sanctioned",
+  "procedural_stage": "appeal"
 }

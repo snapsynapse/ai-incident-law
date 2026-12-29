@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-050-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found that Roots violated Rule 11(b)(3) by submitting inaccurate and unsupported representations.",
+  "issued_date": "2026-04-01",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Charlotin tracker date (Feb 27) is the Show Cause Order; actual sanctions order is April 1, 2026. Case involves Joseph Maldonado-Passage (Joe Exotic), federally incarcerated."
+    "notes": "The court ordered Roots to pay $1,500 to the clerk and directed the clerk to send the opinion and show-cause order to Rhode Island’s attorney-disciplinary authority."
   },
-  "notes": "Charlotin tracker date (Feb 27) is the Show Cause Order; actual sanctions order is April 1, 2026. Case involves Joseph Maldonado-Passage (Joe Exotic), federally incarcerated.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
   "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "No specific product, fabricated case, payment or disciplinary outcome is established."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-050",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

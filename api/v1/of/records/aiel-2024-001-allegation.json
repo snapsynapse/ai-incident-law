@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2024-001-allegation.json",
   "id": "aiel-2024-001-allegation",
-  "text": "The decision records that Air Canada's support chatbot told a passenger they could request a reduced bereavement fare retroactively within 90 days of ticket issuance. The linked Bereavement travel page said the policy did not apply after travel was completed. The tribunal found Air Canada responsible for information on its website and liable for negligent misrepresentation; the decision does not establish the chatbot's technical architecture.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Moffatt said they relied on Air Canada’s chatbot, which advised that passengers could request a reduced bereavement fare within 90 days of ticket issuance, even after travel. The linked policy excluded requests once travel was complete.",
+  "summary": "Moffatt said they relied on Air Canada’s chatbot, which advised that passengers could request a reduced bereavement fare within 90 days of ticket issuance, even after travel. The linked policy excluded requests once travel was complete.",
+  "asserted_by": "Jake Moffatt",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2024-001#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2024-001-deployer.json"
@@ -33,9 +39,9 @@
   "domain": "consumer travel",
   "error_type": "policy misstatement",
   "canonical_source_conflicted": "Air Canada bereavement-fare policy",
-  "mitigation_gap": "The tribunal found that Air Canada did not take reasonable care to ensure its chatbot was accurate. The decision does not identify the model architecture, technical guardrails, or escalation controls.",
-  "reliance_or_harm": "The tribunal accepted that the passenger reasonably relied on the chatbot information, purchased two flights, and suffered C$650.88 in damages.",
   "ai_incident_law_record_id": "AIEL-2024-001",
+  "allegation_source": "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
+  "allegation_locator": "Moffatt v. Air Canada, 2024 BCCRT 149, paragraphs 3, 15–17 and 24",
   "source": "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
   "source_locator": "Moffatt v. Air Canada, 2024 BCCRT 149",
   "source_citation": "2024 BCCRT 149",
@@ -45,7 +51,7 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+    "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
     "The exact proceeding filing date and any current appeal or judicial-review status were not established."
   ]
 }

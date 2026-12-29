@@ -8,7 +8,10 @@ import { LEGACY_SHA256, hash, validateAdmission } from "./lib/source-admission.m
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 function git(root, args) {
-  return spawnSync("git", args, { cwd: root, encoding: "utf8" });
+  // The retained receipt history exceeds spawnSync's default 1 MiB buffer.
+  const result = spawnSync("git", args, { cwd: root, encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+  if (result.error) throw result.error;
+  return result;
 }
 
 export function readPriorAdmissions(root, base, bootstrapCommit) {

@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2025-018-allegation.json",
   "id": "aiel-2025-018-allegation",
-  "text": "Plaintiff alleges Workday's AI screening tools caused discriminatory job-application rejections based on age, race, and disability-related factors. The case is included as a vendor-liability candidate because the public record identifies AI screening and a court allowed key claims to proceed, but discrete error rows may need to be split by plaintiff or application event.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Mobley alleged that Workday’s applicant recommendation system discriminated based on race, age and disability. Four other applicants over forty attributed repeated rejections to age discrimination.",
+  "summary": "Mobley alleged that Workday’s applicant recommendation system discriminated based on race, age and disability. Four other applicants over forty attributed repeated rejections to age discrimination.",
+  "asserted_by": "Derek Mobley and four other applicants over forty",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2025-018#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2025-018-deployer.json"
   ],
-  "ai_system_name": "Workday HiredScore / Candidate Skills Match tools",
+  "ai_system_name": "Workday applicant recommendation system (briefing discussed Candidate Skills Match and Workday Assessment Connector)",
   "deployer": "Workday, Inc. as HR software vendor",
   "domain": "employment",
   "error_type": "discriminatory output",
-  "canonical_source_conflicted": "ADEA, Title VII, ADA, FEHA, and employer-specific applicant records",
-  "mitigation_gap": "Alleged lack of disparate-impact audit, biased training/preferences, and absence of meaningful human review before rejection.",
-  "reliance_or_harm": "Plaintiff alleges repeated job rejections through Workday systems; ADEA collective certification was reported.",
+  "canonical_source_conflicted": "The court described claims of discriminatory screening and addressed preliminary collective certification under the Age Discrimination in Employment Act.",
   "ai_incident_law_record_id": "AIEL-2025-018",
+  "allegation_source": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
+  "allegation_locator": "Mobley v. Workday, Inc., No. 3:23-cv-00770, ECF 128, May 16, 2025, pages 1–2 and 4",
   "source": "https://govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
   "source_locator": "Mobley v. Workday, Inc., No. 3:23-cv-00770",
   "evidence_type": "primary record",
@@ -44,6 +50,6 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+    "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
   ]
 }

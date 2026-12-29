@@ -37,10 +37,17 @@ function validateClaim(record, datasetKey, id) {
     if (datasetKey !== "included") addIssue(`${id} requires an included record for a curated claim`);
   }
   if (Object.hasOwn(record, "counsel_role") && (!record.deployer ||
-      !["appellant counsel", "plaintiff counsel", "joint counsel"].includes(record.counsel_role))) {
+      !["appellant counsel", "petitioner counsel", "plaintiff counsel", "respondent counsel", "defense counsel", "joint counsel", "opposing counsel"].includes(record.counsel_role))) {
     addIssue(`${id} needs named counsel and a supported counsel_role`);
   }
   const rulingFields = ["determination_summary", "remedy_summary"];
+  for (const part of ["determination", "remedy"]) {
+    const source = part + "_source";
+    const locator = part + "_locator";
+    if (Object.hasOwn(record, source) || Object.hasOwn(record, locator)) {
+      rulingFields.push(source, locator);
+    }
+  }
   if (rulingFields.some(field => Object.hasOwn(record, field))) {
     for (const field of rulingFields) {
       if (typeof record[field] !== "string" || !record[field].trim() ||

@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2025-007-proceeding.json",
   "id": "aiel-2025-007-proceeding",
   "title": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
-  "filed_date": "2025-11-20",
-  "filing_date_source": "2025-11-20",
   "heardBy": [
     "https://aiincidentlaw.org/authority/u-s-district-court-northern-district-of-california.json"
   ],
@@ -58,9 +57,13 @@
   "evidence_type": "primary record",
   "verified": "2026-07-25",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+  ],
   "ai_incident_law_record_id": "AIEL-2025-007",
   "matter_type": "sanctions order",
-  "filing_status": "sanctioned"
+  "filing_status": "sanctioned",
+  "procedural_stage": "sanctions"
 }

@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2017-012-allegation.json",
   "id": "aiel-2017-012-allegation",
-  "text": "Arkansas replaced nurse assessment logic with a computerized RUGs allocation model that reduced home-care hours for many Medicaid beneficiaries. Litigation alleged the system failed to account for individualized conditions and was implemented without proper rulemaking or due process.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Seven beneficiaries alleged that Arkansas DHS failed to provide sufficient detail about its RUGs methodology during rulemaking.",
+  "summary": "Seven beneficiaries alleged that Arkansas DHS failed to provide sufficient detail about its RUGs methodology during rulemaking.",
+  "asserted_by": "Seven ARChoices beneficiaries",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2017-012#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2017-012-deployer.json"
@@ -31,16 +37,20 @@
   "ai_system_name": "Resource Utilization Groups (RUGs) computerized care-allocation algorithm",
   "deployer": "Arkansas Department of Human Services",
   "domain": "government services / healthcare",
-  "error_type": "wrongful eligibility / allocation",
-  "canonical_source_conflicted": "Medicaid home- and community-based services rules, state APA procedures, individualized care needs",
-  "mitigation_gap": "No adequate rulemaking, transparency, individualized validation, or notice process accompanied the algorithmic allocation change.",
-  "reliance_or_harm": "Disabled beneficiaries lost care hours and challenged the system; state-court rulings and later federal litigation led to relief and reforms.",
+  "error_type": "challenged allocation methodology and rulemaking notice",
+  "canonical_source_conflicted": "The issue on interlocutory appeal was the adequacy of notice for the change to RUGs under Arkansas rulemaking procedures.",
   "ai_incident_law_record_id": "AIEL-2017-012",
+  "allegation_source": "https://humanservices.arkansas.gov/divisions-shared-services/aging-adult-behavioral-health-services/find-home-community-based-services-for-adults-seniors/archoices-in-homecare/court-ordered-information/",
+  "allegation_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation, Arkansas DHS ARChoices court-ordered information, opening chronology, January 26, 2017 entry",
   "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-  "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
+  "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
   "evidence_type": "primary record",
   "verified": "2026-09-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+    "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+  ]
 }

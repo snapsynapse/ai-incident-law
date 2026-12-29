@@ -38,18 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-046-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court confirmed the missing quotation and found that Anderson and Goldin violated Rule 11 by signing and filing the defective motion without verifying its authorities.",
+  "issued_date": "2026-01-26",
   "remedy": {
     "status": "sanctioned",
-    "notes": "$4,000 on Anderson; local co-counsel Goldin also found to violate Rule 11 but not fined; LexisNexis tool attribution credited from firm's sworn show-cause response."
+    "notes": "Anderson must personally pay $4,000 to the City Bar Justice Center’s Neighborhood Entrepreneur Law Project. She must send its director a cover letter with payment, the order, memorandum and firm AI policy, request sharing with members’ attorneys and paraprofessionals, and show copies with attachments to all counsel and presiding judges in the two other affected matters. Goldin must send the order, memorandum and his AI policy to the Philadelphia Intellectual Property Lawyers Association president with a letter conveying the court’s request to share them at the next membership meeting. Goldin received no fine. The court declined disciplinary referrals."
   },
-  "notes": "$4,000 on Anderson; local co-counsel Goldin also found to violate Rule 11 but not fined; LexisNexis tool attribution credited from firm's sworn show-cause response.",
   "source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
   "source_locator": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-046",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

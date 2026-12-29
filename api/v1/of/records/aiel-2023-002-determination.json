@@ -38,19 +38,22 @@
     "https://aiincidentlaw.org/allegation/aiel-2023-002-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found that counsel submitted fictitious authorities and continued to stand by them after warnings. It found Rule 11 violations by Schwartz and LoDuca and held their firm jointly responsible.",
   "issued_date": "2023-06-22",
   "remedy": {
     "status": "sanctioned",
-    "notes": "The June 22, 2023 Opinion and Order on Sanctions imposed a $5,000 sanction jointly and severally on Peter LoDuca, Steven Schwartz, and Levidow, Levidow & Oberman P.C., and ordered notices to affected judges and the client. The indexed filing_date is the sanctions opinion and order filing date; the action entered federal court on removal on February 22, 2022."
+    "notes": "Within 14 days Schwartz, LoDuca and Levidow, Levidow & Oberman P.C. had to pay $5,000 jointly and severally into the court registry. Within that period they also had to mail individual first-class letters to Roberto Mata and each judge falsely named as author, attaching the order, June 8 transcript and April 25 affirmation with all exhibits for Mata and the relevant fabricated opinion for each judge, and file copies of the letters with the court."
   },
-  "notes": "The June 22, 2023 Opinion and Order on Sanctions imposed a $5,000 sanction jointly and severally on Peter LoDuca, Steven Schwartz, and Levidow, Levidow & Oberman P.C., and ordered notices to affected judges and the client. The indexed filing_date is the sanctions opinion and order filing date; the action entered federal court on removal on February 22, 2022.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
   "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
   "evidence_type": "primary record",
   "verified": "2026-09-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "curated-legal-graph",
-  "admission_status": "legacy-unreviewed",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2023-002",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

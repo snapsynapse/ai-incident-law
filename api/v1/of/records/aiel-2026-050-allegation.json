@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-050-allegation.json",
   "id": "aiel-2026-050-allegation",
-  "text": "Attorney Roger Roots, representing the imprisoned Joseph Maldonado (known as \"Joe Exotic\" of Tiger King), submitted filings containing fabricated and inaccurate citations. Roots' paralegal admitted in a sworn declaration that earlier drafts included \"AI-assisted research features\" from Lexis tools. Roots himself pledged to no longer rely on AI-assisted research summaries. The court imposed a $1,500 Rule 11 sanction and dismissed the case for lack of standing.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "On February 27, 2026 the court called on Roger Roots to explain inaccuracies and misrepresentations in filings for Joseph Maldonado.",
+  "summary": "On February 27, 2026 the court called on Roger Roots to explain inaccuracies and misrepresentations in filings for Joseph Maldonado.",
+  "asserted_by": "U.S. District Court, Northern District of Indiana",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-050#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-050-deployer.json"
   ],
-  "ai_system_name": "Unnamed generative AI (admitted by counsel; Lexis AI-assisted research features referenced)",
-  "deployer": "Roger Roots (counsel for Joseph Maldonado / Joe Exotic)",
+  "ai_system_name": "Unspecified AI assistance (inferred by court)",
+  "deployer": "Roger Roots, counsel for Joseph Maldonado",
   "domain": "legal services",
-  "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Non-existent or misrepresented federal civil rights and animal-law authorities; Fed. R. Civ. P. 11",
-  "mitigation_gap": "Counsel used AI-assisted research tools without adequate verification; admitted through pledged remedial measures and paralegal declaration.",
-  "reliance_or_harm": "$1,500 Rule 11 sanction; case dismissed for lack of Article III standing.",
+  "error_type": "inaccurate citations and unsupported propositions",
+  "canonical_source_conflicted": "The court identified incorrect citations and authorities that did not support the propositions asserted.",
   "ai_incident_law_record_id": "AIEL-2026-050",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
+  "allegation_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.), ECF 26, April 1, 2026, pages 4–5, 11–12 and 15–16",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
   "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "No specific product, fabricated case, payment or disciplinary outcome is established."
+  ]
 }

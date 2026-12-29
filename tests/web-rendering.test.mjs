@@ -63,15 +63,15 @@ test("Mata has a working human category route and keeps its machine identifier",
 
 test("legacy review is distinct from inclusion, a review flag and historical dates", () => {
   const { element } = browser();
-  element("searchInput").emit("input", "Mata");
+  element("searchInput").emit("input", "AIEL-2026-023");
   const card = element("cardsView").innerHTML;
   assert.match(card, />Included<\/span>/);
   assert.match(card, /Not flagged/);
   assert.match(card, /Legacy record, no admission receipt/);
   assert.match(card, /No change receipt exists under the current admission contract/);
-  assert.match(card, /verification <time datetime="2026-09-01">2026-09-01<\/time>; check Not recorded/);
+  assert.match(card, /verification <time datetime="2026-07-24">2026-07-24<\/time>; check Not recorded/);
   assert.match(element("tableView").innerHTML, /Legacy record, no admission receipt/);
-  assert.match(element("tableView").innerHTML, /2026-09-01/);
+  assert.match(element("tableView").innerHTML, /2026-07-24/);
   assert.match(card, /Earlier reviews may exist/);
   assert.doesNotMatch(card, /Verified seed|Fields have not been reviewed/);
   const options = element("reviewFilter").options.map(o => [o.text, o.value]);
@@ -88,7 +88,9 @@ test("changed-unit review retains unresolved questions rather than claiming whol
   assert.match(card, /Changed units reviewed/);
   assert.match(card, /not the whole record/);
   assert.match(card, /Open review questions/);
-  assert.match(card, /Human decision pending/);
+  assert.match(card, /searchable boundary example outside admitted AI-incident counts/);
+  assert.match(card, /appeal or judicial-review status were not established/);
+  assert.doesNotMatch(card, /Human decision pending/);
   assert.doesNotMatch(card, /Verified seed/);
 });
 
@@ -155,4 +157,25 @@ test("Torres Campos search shows affirmance and keeps the AI qualification", () 
   assert.match(card, /attribution not determined/);
   assert.match(card, /payment, State Bar reporting and any later discipline were not verified/);
   assert.doesNotMatch(card + element("tableView").innerHTML, /reversed|AI-hallucinated|admitted-ai|referral confirmed/i);
+});
+
+test("curated remedy and speaker searches return the supporting text on the case card", () => {
+  const { element } = browser();
+  element("searchInput").emit("input", "Higbie $500 December 31");
+  const card = element("cardsView").innerHTML;
+  assert.match(card, /card-case-AIEL-2026-070/);
+  assert.match(card, /Claim by Counsel for Thomas Murphy and counsel for Charlotte Mountain/);
+  assert.match(card, /<strong>Outcome<\/strong>.*Rule 11/);
+  assert.match(card, /<strong>Remedy<\/strong>.*\$500.*14 days.*December 31, 2026/);
+  element("searchInput").emit("input", "AIEL-2026-034");
+  assert.doesNotMatch(element("cardsView").innerHTML, /<summary>Claim/);
+});
+
+test("CNN shows a claim without promising an adjudication or remedy", () => {
+  const { element } = browser();
+  element("searchInput").emit("input", "AIEL-2026-020");
+  const card = element("cardsView").innerHTML;
+  assert.match(card, /<summary>Claim<\/summary>/);
+  assert.match(card, /information and belief.*17,000 CNN works/);
+  assert.doesNotMatch(card, /<strong>(Outcome|Remedy)<\/strong>/);
 });

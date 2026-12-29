@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-025-allegation.json",
   "id": "aiel-2026-025-allegation",
-  "text": "A district judge sanctioned plaintiff’s counsel Gavril T. Gabriel for citing a fabricated case (\"In re Shubert, 799 F.3d 1124\") three times across summary-judgment oppositions. Gabriel admitted using LexisNexis+ and its drafting feature Protégé. The court found bad faith, compounded by attempts to bury and minimize the misconduct.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+  "summary": "Ogilvie argued in reply that In re Shubert, cited in Chaney’s opposition to his summary judgment motion, was fictitious.",
+  "asserted_by": "Ogilvie",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-025#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-025-deployer.json"
   ],
   "ai_system_name": "LexisNexis+ (Protégé)",
-  "deployer": "Gavril T. Gabriel (plaintiff’s counsel)",
+  "deployer": "Gavril T. Gabriel, counsel for Chaney",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Genuine case law",
-  "mitigation_gap": "No verification of AI-generated citations; concealment of AI use until ordered to disclose.",
-  "reliance_or_harm": "Fabricated authority cited three times; bad-faith conduct found.",
+  "canonical_source_conflicted": "The court found the cited In re Shubert did not exist. The reporter reference led to the unrelated Cause of Action v. FTC.",
   "ai_incident_law_record_id": "AIEL-2026-025",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
+  "allegation_locator": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx), ECF 46, April 28, 2026, pages 8–9 including note 7 and pages 11–12",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
   "source_locator": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+  ]
 }

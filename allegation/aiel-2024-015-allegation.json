@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2024-015-allegation.json",
   "id": "aiel-2024-015-allegation",
-  "text": "A blurry fake-ID image was run through facial recognition and returned Nijeer Parks as a possible match. Police allegedly obtained a warrant without adequately verifying alibi evidence or disclosing the uncertainty of the technology.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The ACLU and ACLU of New Jersey argued that Woodbridge officers overstated a possible facial recognition match to Nijeer Parks and failed to corroborate the lead before seeking arrest warrants.",
+  "summary": "The ACLU and ACLU of New Jersey argued that Woodbridge officers overstated a possible facial recognition match to Nijeer Parks and failed to corroborate the lead before seeking arrest warrants.",
+  "asserted_by": "American Civil Liberties Union and American Civil Liberties Union of New Jersey, amici supporting Parks",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2024-015#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2024-015-deployer.json"
   ],
   "ai_system_name": "Out-of-state facial-recognition search run by a Rockland County (N.Y.) Sheriff's investigator via the New York State Intelligence Center; IDEMIA, Inc. pleaded as maker of the software (Clearview AI is not identified as the system used in the retrieved filings)",
-  "deployer": "Woodbridge Police Department and intelligence-center intermediaries",
+  "deployer": "Township of Woodbridge (Woodbridge Police Department use of a lead from outside investigators)",
   "domain": "criminal justice",
   "error_type": "false match",
   "canonical_source_conflicted": "Actual suspect identity, alibi evidence, and warrant probable-cause standards",
-  "mitigation_gap": "No adequate alibi check, DNA/fingerprint corroboration, or transparent disclosure of FRT provenance before arrest.",
-  "reliance_or_harm": "Parks spent about 10 days in jail before charges were dismissed; civil-rights litigation followed, and the Township of Woodbridge settled for $300,000 in 2024 without admitting liability.",
   "ai_incident_law_record_id": "AIEL-2024-015",
+  "allegation_source": "https://assets.aclu.org/live/uploads/2024/01/113-1.-ACLU-ACLU-NJ-Amicus-Brief-Filed.pdf",
+  "allegation_locator": "Parks v. McCormac, ECF 113-1, January 29, 2024, PDF pages 30–32 and 36",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.125.0.pdf",
   "source_locator": "Parks v. McCormac, No. 2:21-cv-04021 (D.N.J.)",
   "evidence_type": "primary record",
@@ -45,8 +51,8 @@
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
     "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-    "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-    "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+    "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+    "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
     "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
   ]
 }

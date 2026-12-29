@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2025-006-deployer.json",
   "id": "aiel-2025-006-deployer",
-  "name": "Counsel for Huffman Construction, LLC",
-  "party_kind": "organization",
+  "name": "Counsel for Huffman Construction, LLC (individual AI user not identified)",
+  "party_kind": "unknown",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
   "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
@@ -33,5 +33,10 @@
   "verified": "2026-04-22",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+    "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+    "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+  ]
 }

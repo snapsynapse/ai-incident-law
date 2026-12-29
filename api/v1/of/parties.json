@@ -40,7 +40,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ]
     },
@@ -68,10 +68,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2023-002-deployer.json",
       "id": "aiel-2023-002-deployer",
-      "name": "Levidow, Levidow & Oberman PC attorneys",
+      "name": "Steven A. Schwartz (research and drafting) and Peter LoDuca (signer), counsel for Mata",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
       "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
@@ -79,7 +79,10 @@
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ]
     },
     {
       "@context": [
@@ -147,10 +150,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2025-004-deployer.json",
       "id": "aiel-2025-004-deployer",
-      "name": "Morgan & Morgan attorneys",
+      "name": "Plaintiffs’ counsel Rudwin Ayala (drafter and MX2.law user) and T. Michael Morgan (supervisor), both of Morgan & Morgan, and Taly Goody (local counsel at a separate firm)",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
       "source_locator": "Wadsworth v. Walmart Inc.",
@@ -160,7 +163,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ]
     },
     {
@@ -187,10 +190,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-005-deployer.json",
       "id": "aiel-2026-005-deployer",
-      "name": "Heather Hersh / FCRA Attorneys",
-      "party_kind": "unknown",
+      "name": "Heather Hersh, appellate counsel and sole signer of the reply brief",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
       "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
@@ -198,7 +201,10 @@
       "verified": "2026-06-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ]
     },
     {
       "@context": [
@@ -224,10 +230,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2025-006-deployer.json",
       "id": "aiel-2025-006-deployer",
-      "name": "Counsel for Huffman Construction, LLC",
-      "party_kind": "organization",
+      "name": "Counsel for Huffman Construction, LLC (individual AI user not identified)",
+      "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
       "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
@@ -235,7 +241,12 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ]
     },
     {
       "@context": [
@@ -261,10 +272,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2025-007-deployer.json",
       "id": "aiel-2025-007-deployer",
-      "name": "Plaintiff class counsel in Vuori wage-and-hour case",
-      "party_kind": "unknown",
+      "name": "James Dal Bon, plaintiff’s counsel",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
       "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
@@ -272,7 +283,10 @@
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ]
     },
     {
       "@context": [
@@ -299,22 +313,22 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2024-008-deployer.json",
       "id": "aiel-2024-008-deployer",
       "name": "Thomas Grant Neusom",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ]
     },
     {
@@ -341,7 +355,7 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2023-009-deployer.json",
       "id": "aiel-2023-009-deployer",
-      "name": "iTutorGroup, Inc. and affiliates",
+      "name": "iTutorGroup, Inc., Shanghai Ping’An Intelligent Education Technology Co., Ltd. and Tutor Group Limited",
       "party_kind": "organization",
       "roles": [
         "deployer"
@@ -352,7 +366,10 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ]
     },
     {
       "@context": [
@@ -378,7 +395,7 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2024-010-deployer.json",
       "id": "aiel-2024-010-deployer",
-      "name": "SafeRent Solutions, LLC / tenant-screening users",
+      "name": "SafeRent Solutions, LLC (tenant screening)",
       "party_kind": "organization",
       "roles": [
         "deployer"
@@ -391,7 +408,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ]
     },
     {
@@ -429,7 +446,10 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ]
     },
     {
       "@context": [
@@ -461,12 +481,16 @@
         "deployer"
       ],
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
       "evidence_type": "primary record",
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ]
     },
     {
       "@context": [
@@ -503,7 +527,10 @@
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ]
     },
     {
       "@context": [
@@ -529,7 +556,7 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2024-014-deployer.json",
       "id": "aiel-2024-014-deployer",
-      "name": "Detroit Police Department and Michigan State Police",
+      "name": "City of Detroit (Detroit Police Department investigation following a Michigan State Police search)",
       "party_kind": "organization",
       "roles": [
         "deployer"
@@ -542,7 +569,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ]
     },
     {
@@ -569,7 +596,7 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2024-015-deployer.json",
       "id": "aiel-2024-015-deployer",
-      "name": "Woodbridge Police Department and intelligence-center intermediaries",
+      "name": "Township of Woodbridge (Woodbridge Police Department use of a lead from outside investigators)",
       "party_kind": "organization",
       "roles": [
         "deployer"
@@ -583,8 +610,8 @@
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ]
     },
@@ -612,7 +639,7 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2025-016-deployer.json",
       "id": "aiel-2025-016-deployer",
-      "name": "Detroit Police Department",
+      "name": "City of Detroit (Detroit Police Department investigation, including Detective LaShauntia Oliver’s warrant request)",
       "party_kind": "organization",
       "roles": [
         "deployer"
@@ -625,7 +652,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ]
     },
@@ -666,7 +693,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Status in the 125th Judicial District Court of Harris County after the 2024-08-14 remand is unknown; the district clerk's search is script-gated.",
+        "The petition matches the archived media copy and the federal court’s account of the claim. No clerk-certified copy or date of the comparison is established. State proceedings after remand are unverified.",
         "Whether Stites and Rodriguez were later dismissed, which could permit a second removal, is unknown."
       ]
     },
@@ -707,7 +734,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review."
+        "The scope of the matter remains broader than a single error event. Later docket activity, class certification and liability require separate source review. ECF 128 reports applications since 2017 without establishing the date range of the challenged decisions."
       ]
     },
     {
@@ -774,7 +801,7 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-021-deployer.json",
       "id": "aiel-2026-021-deployer",
-      "name": "Attorney respondent (Oklahoma bar disciplinary proceeding)",
+      "name": "Matthew Brett Reeves (Oklahoma disciplinary respondent)",
       "party_kind": "unknown",
       "roles": [
         "deployer"
@@ -786,7 +813,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ]
     },
     {
       "@context": [
@@ -812,7 +842,7 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-022-deployer.json",
       "id": "aiel-2026-022-deployer",
-      "name": "Pro se appellant",
+      "name": "Xingkui Guo, self-represented appellant",
       "party_kind": "unknown",
       "roles": [
         "deployer"
@@ -826,7 +856,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ]
     },
     {
@@ -890,10 +920,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-024-deployer.json",
       "id": "aiel-2026-024-deployer",
-      "name": "Webb Law Group, APC (Lenden Webb, supervising attorney)",
+      "name": "Katherine Cervantes (signer) and Lenden Webb (supervisor), counsel for Hill",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
       "source_locator": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
@@ -901,7 +931,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The individual tool operator, underlying case filing date and subsequent compliance remain unverified."
+      ]
     },
     {
       "@context": [
@@ -927,10 +960,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-025-deployer.json",
       "id": "aiel-2026-025-deployer",
-      "name": "Gavril T. Gabriel (plaintiff’s counsel)",
-      "party_kind": "unknown",
+      "name": "Gavril T. Gabriel, counsel for Chaney",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
       "source_locator": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
@@ -938,7 +971,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+      ]
     },
     {
       "@context": [
@@ -964,10 +1000,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-026-deployer.json",
       "id": "aiel-2026-026-deployer",
-      "name": "Tricia S. Lindsay (plaintiff’s counsel)",
-      "party_kind": "unknown",
+      "name": "Tricia S. Lindsay, counsel for Jimenez-Fogarty",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
       "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
@@ -975,7 +1011,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The AI product, commencement date, any objections and compliance remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1001,10 +1040,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-027-deployer.json",
       "id": "aiel-2026-027-deployer",
-      "name": "Appellants’ counsel (attorney \"Hall\")",
-      "party_kind": "unknown",
+      "name": "W. Perry Hall",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
       "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
@@ -1012,7 +1051,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1039,9 +1082,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-028-deployer.json",
       "id": "aiel-2026-028-deployer",
       "name": "Defendants’ counsel Raja Rajan",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
       "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
@@ -1049,7 +1092,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ]
     },
     {
       "@context": [
@@ -1075,7 +1121,7 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-029-deployer.json",
       "id": "aiel-2026-029-deployer",
-      "name": "Pro se plaintiff Ifeoma Delliane Chinedu Obi",
+      "name": "Ifeoma Delliane Chinedu Obi, pro se plaintiff",
       "party_kind": "unknown",
       "roles": [
         "deployer"
@@ -1086,7 +1132,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ]
     },
     {
       "@context": [
@@ -1124,7 +1173,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ]
     },
     {
       "@context": [
@@ -1188,9 +1241,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-032-deployer.json",
       "id": "aiel-2026-032-deployer",
       "name": "Roxanne Chung Bonar (appellate counsel)",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
       "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
@@ -1200,7 +1253,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ]
@@ -1229,10 +1282,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-033-deployer.json",
       "id": "aiel-2026-033-deployer",
-      "name": "Kenneth A. Mayeaux (Mayeaux & Associates)",
-      "party_kind": "unknown",
+      "name": "Kenneth A. Mayeaux, counsel for petitioner Amjad Mutie Kattom",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
       "source_locator": "Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.)",
@@ -1240,7 +1293,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish payment or the date the underlying case began."
+      ]
     },
     {
       "@context": [
@@ -1306,10 +1362,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-035-deployer.json",
       "id": "aiel-2026-035-deployer",
-      "name": "Respondent attorney (Ohio appellate counsel; name not stated in order)",
-      "party_kind": "unknown",
+      "name": "William B. Norman (counsel for Malikhi Jermaine Coleman)",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
       "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
@@ -1320,7 +1376,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ]
     },
     {
@@ -1347,10 +1403,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-036-deployer.json",
       "id": "aiel-2026-036-deployer",
-      "name": "Stephen Brigandi (pro hac vice lead counsel)",
+      "name": "Stephen Brigandi (lead counsel) and Timothy Murphy (local counsel), for plaintiffs",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
       "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
@@ -1358,7 +1414,10 @@
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ]
     },
     {
       "@context": [
@@ -1385,9 +1444,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-037-deployer.json",
       "id": "aiel-2026-037-deployer",
       "name": "Franklin Hollis Eaton, Jr. (plaintiff's counsel)",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
       "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
@@ -1395,7 +1454,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ]
     },
     {
       "@context": [
@@ -1421,10 +1483,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-038-deployer.json",
       "id": "aiel-2026-038-deployer",
-      "name": "Joshua B. Watkins (Burrill Watkins LLC)",
-      "party_kind": "organization",
+      "name": "Joshua Watkins, then with Burrill Watkins LLC, counsel for plaintiffs",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
       "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
@@ -1432,7 +1494,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ]
     },
     {
       "@context": [
@@ -1469,7 +1534,11 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1496,9 +1565,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-041-deployer.json",
       "id": "aiel-2026-041-deployer",
       "name": "Defense Counsel for Sushi Katsuei (unnamed in opinion)",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
       "source_locator": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
@@ -1506,7 +1575,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified."
+      ]
     },
     {
       "@context": [
@@ -1575,10 +1647,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-043-deployer.json",
       "id": "aiel-2026-043-deployer",
-      "name": "Abdullah Salah (counsel of record); Farah Chalisa (contracted brief-drafter)",
+      "name": "Abdullah Salah (counsel of record) and Farah Chalisa (contracted drafter who did not enter an appearance)",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
       "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
@@ -1586,7 +1658,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ]
     },
     {
       "@context": [
@@ -1612,10 +1687,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-044-deployer.json",
       "id": "aiel-2026-044-deployer",
-      "name": "Joshua A. Douglass (defense appellate counsel) and Jean LeTennier (defendant/client)",
-      "party_kind": "unknown",
+      "name": "Joshua A. Douglass, appellate counsel for Jean LeTennier",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
       "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
@@ -1623,7 +1698,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ]
     },
     {
       "@context": [
@@ -1691,10 +1769,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-046-deployer.json",
       "id": "aiel-2026-046-deployer",
-      "name": "Attorney Anderson (Anderson and Associates, specially admitted NY co-counsel)",
+      "name": "Yen-Yi Anderson and Jeffrey J. Goldin (signers for IBSpot.com, research by a law clerk)",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
       "source_locator": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
@@ -1702,7 +1780,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified."
+      ]
     },
     {
       "@context": [
@@ -1728,10 +1809,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-047-deployer.json",
       "id": "aiel-2026-047-deployer",
-      "name": "Sandeep Seth (drafting attorney); Kenneth P. Kula; Eric W. Joe; David R. Cooper (co-counsel)",
+      "name": "Counsel for Lexos: Sandeep Seth (primary drafter and reported ChatGPT user), Kenneth P. Kula and Christopher M. Joe (authorized signatures), Michael W. Doell (limited edits and signature) and David R. Cooper (local counsel, signed and filed)",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
       "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
@@ -1741,7 +1822,8 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ]
     },
     {
@@ -1779,7 +1861,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ]
     },
     {
       "@context": [
@@ -1845,10 +1930,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-050-deployer.json",
       "id": "aiel-2026-050-deployer",
-      "name": "Roger Roots (counsel for Joseph Maldonado / Joe Exotic)",
-      "party_kind": "unknown",
+      "name": "Roger Roots, counsel for Joseph Maldonado",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
       "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
@@ -1856,7 +1941,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ]
     },
     {
       "@context": [
@@ -1883,9 +1971,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-051-deployer.json",
       "id": "aiel-2026-051-deployer",
       "name": "Gregory W. Mitchell (counsel for the Petitioning Creditors)",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
       "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
@@ -1893,7 +1981,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ]
     },
     {
       "@context": [
@@ -1920,17 +2011,22 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-052-deployer.json",
       "id": "aiel-2026-052-deployer",
       "name": "Carlton Floyd (counsel for plaintiff and appellant Daniel Del Biaggio)",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
       "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ]
     },
     {
       "@context": [
@@ -1956,10 +2052,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-053-deployer.json",
       "id": "aiel-2026-053-deployer",
-      "name": "Anthony F. Sabatini (counsel for plaintiffs and appellants)",
-      "party_kind": "unknown",
+      "name": "Anthony F. Sabatini, counsel for appellants",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
       "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
@@ -1967,7 +2063,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ]
     },
     {
       "@context": [
@@ -2030,10 +2129,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-055-deployer.json",
       "id": "aiel-2026-055-deployer",
-      "name": "Kathleen M. Wilson (Wilson Law Firm LLC) and Kathryn Y. Williams (Daniel, Williams & Associates PLLC), with resident counsel Shauncey Hunter Ridgeway and Mark C. McClinton",
-      "party_kind": "organization",
+      "name": "Kathleen M. Wilson for Withers and Kathryn Y. Williams for the City of Aberdeen (lead lawyers)",
+      "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
       "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
@@ -2041,7 +2140,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ]
     },
     {
       "@context": [
@@ -2068,9 +2170,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-056-deployer.json",
       "id": "aiel-2026-056-deployer",
       "name": "Tyrone A. Blackburn (T.A. Blackburn Law, PLLC), defence counsel and himself a named defendant",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
       "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
@@ -2078,7 +2180,10 @@
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ]
     },
     {
       "@context": [
@@ -2142,9 +2247,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-058-deployer.json",
       "id": "aiel-2026-058-deployer",
       "name": "Tyrone Blackburn, counsel for defendant Duane Youngblood",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
       "source_locator": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
@@ -2154,7 +2259,7 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ]
     },
     {
@@ -2181,10 +2286,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-059-deployer.json",
       "id": "aiel-2026-059-deployer",
-      "name": "Jane Ashley Watson, with supervising attorneys Nick Norris and Louis H. Watson Jr. and Watson & Norris, PLLC",
+      "name": "Jane Watson (reported Grok use and signed), Nick Norris (signed and supervised) and Louis Watson (supervisory role), Watson & Norris, PLLC",
       "party_kind": "unknown",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
       "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
@@ -2192,7 +2297,10 @@
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+      ]
     },
     {
       "@context": [
@@ -2219,9 +2327,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-060-deployer.json",
       "id": "aiel-2026-060-deployer",
       "name": "Mason Cole, of Cole Sadkin, LLC, counsel for petitioner Kimberly Scott",
-      "party_kind": "organization",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
       "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
@@ -2229,7 +2337,11 @@
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ]
     },
     {
       "@context": [
@@ -2256,9 +2368,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-061-deployer.json",
       "id": "aiel-2026-061-deployer",
       "name": "Hilary Miller, defense counsel for Tacobarn Newtown LLC and Tacobarn Greenwich LLC",
-      "party_kind": "organization",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
       "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
@@ -2266,7 +2378,10 @@
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ]
     },
     {
       "@context": [
@@ -2293,9 +2408,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-062-deployer.json",
       "id": "aiel-2026-062-deployer",
       "name": "Jocelyn Stewart, counsel for plaintiff Joann LeDoux",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
       "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
@@ -2303,7 +2418,10 @@
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ]
     },
     {
       "@context": [
@@ -2329,10 +2447,10 @@
       "@type": "of:Party",
       "@id": "https://aiincidentlaw.org/party/aiel-2026-063-deployer.json",
       "id": "aiel-2026-063-deployer",
-      "name": "Ian G. Gottlieb and GLG Law, LLC",
-      "party_kind": "organization",
+      "name": "Ian G. Gottlieb (attorney for TOV Realty and Kosel Equity)",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
       "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
@@ -2340,7 +2458,12 @@
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ]
     },
     {
       "@context": [
@@ -2367,9 +2490,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-064-deployer.json",
       "id": "aiel-2026-064-deployer",
       "name": "Aaron Randall Rice, counsel for plaintiff Johnny Fuselier",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
       "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
@@ -2377,7 +2500,10 @@
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ]
     },
     {
       "@context": [
@@ -2414,7 +2540,10 @@
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ]
     },
     {
       "@context": [
@@ -2441,9 +2570,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-066-deployer.json",
       "id": "aiel-2026-066-deployer",
       "name": "Plaintiff's counsel (identified in the record only as \"Mr. Johnson\"), counsel for plaintiff Erin Booker",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
       "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
@@ -2451,7 +2580,10 @@
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ]
     },
     {
       "@context": [
@@ -2478,9 +2610,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-067-deployer.json",
       "id": "aiel-2026-067-deployer",
       "name": "Kenneth H. Keefe, The Keefe Law Firm, P.A., South Pasadena, Florida, counsel for appellants",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
       "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
@@ -2488,7 +2620,11 @@
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ]
     },
     {
       "@context": [
@@ -2515,9 +2651,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-068-deployer.json",
       "id": "aiel-2026-068-deployer",
       "name": "Elizabeth Tate, counsel for plaintiff Michael L. Ruiz",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
       "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
@@ -2525,7 +2661,10 @@
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "native-record-projection",
-      "admission_status": "legacy-unreviewed"
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ]
     },
     {
       "@context": [
@@ -2593,9 +2732,9 @@
       "@id": "https://aiincidentlaw.org/party/aiel-2026-070-deployer.json",
       "id": "aiel-2026-070-deployer",
       "name": "Brian M. Higbie, Law Offices of Brian M. Higbie, counsel for plaintiff",
-      "party_kind": "unknown",
+      "party_kind": "person",
       "roles": [
-        "deployer"
+        "counsel"
       ],
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
       "source_locator": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
@@ -2604,8 +2743,8 @@
       "projection_basis": "native-record-projection",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ]
     },
     {

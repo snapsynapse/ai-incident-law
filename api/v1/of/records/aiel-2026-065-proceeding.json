@@ -17,15 +17,14 @@
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
       "source_review_unresolved": "ail:sourceReviewUnresolved",
-      "filing_date_source": "ail:filingDateSource"
+      "filing_date_source": "ail:filingDateSource",
+      "procedural_stage": "ail:proceduralStage"
     }
   ],
   "@type": "of:Proceeding",
   "@id": "https://aiincidentlaw.org/proceeding/aiel-2026-065-proceeding.json",
   "id": "aiel-2026-065-proceeding",
   "title": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
-  "filed_date": "2026-07-27",
-  "filing_date_source": "2026-07-27",
   "heardBy": [
     "https://aiincidentlaw.org/authority/raad-van-discipline-s-hertogenbosch.json"
   ],
@@ -52,9 +51,13 @@
   "evidence_type": "primary record",
   "verified": "2026-08-19",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-record-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-065",
   "matter_type": "disciplinary decision on a dean's objection",
-  "filing_status": "reprimanded; costs ordered"
+  "filing_status": "reprimanded; costs ordered",
+  "procedural_stage": "trial"
 }

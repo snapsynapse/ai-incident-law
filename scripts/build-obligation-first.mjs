@@ -294,7 +294,7 @@ function buildPartyRecords(records, admissions) {
       "@id": uri,
       id,
       name: record.deployer,
-      party_kind: record.counsel_role === "joint counsel" ? "unknown"
+      party_kind: ["joint counsel", "opposing counsel"].includes(record.counsel_role) ? "unknown"
         : record.counsel_role ? "person" : partyKind(record.deployer),
       roles: record.counsel_role ? ["counsel"] : ["deployer"],
       describesSameEntityAs: prior ? [prior] : undefined,
@@ -420,12 +420,20 @@ function buildMatterRecords(records, admissions) {
         issued_date: normalizeDate(projection.issued_date),
         remedy: {
           status: record.filing_status,
-          notes: record.remedy_summary ?? record.notes_on_resolution
+          notes: record.remedy_summary ?? record.notes_on_resolution,
+          source: record.remedy_source,
+          source_locator: record.remedy_locator
         },
         notes: record.determination_summary ? undefined : record.notes_on_resolution,
         ...provenance(record, hasCuratedDeterminations ? "curated-legal-graph" : "legacy-filing-status-inference", status, sourceReviewUnresolved(record, admissions)),
         ai_incident_law_record_id: record.error_id
       };
+
+      if (record.determination_source) {
+        determination.source = record.determination_source;
+        determination.source_locator = record.determination_locator;
+        determination.evidence_type = "primary record";
+      }
 
       const anchors = stringArray(record.obligation_first_anchors);
       if (anchors.length > 0) determination.anchors = anchors;

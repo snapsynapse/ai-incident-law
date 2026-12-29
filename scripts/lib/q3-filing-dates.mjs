@@ -6,7 +6,7 @@ import { isValidIsoDate } from "../staleness-report.mjs";
 const root = fileURLToPath(new URL("../../", import.meta.url));
 // Pin the source/act/stage decisions separately from the editable historical
 // filing_date field. Any expansion requires review of the evidence map.
-const planHash = "9ca618c4911aef289a516e2ec2d026ec0536f2df940e5cabfae34f18d8895bbb";
+const planHash = "76df48237e5a2dbe76fea220b0ffba5321cb8aa70a4fc778b86cc19bf1e9a379";
 
 export function projectFilingDates(rows, cutoff, read = file => readRegular(root, file)) {
   const plan = JSON.parse(read("ops/q3-filing-dates.json"));

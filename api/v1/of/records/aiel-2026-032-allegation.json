@@ -16,14 +16,20 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-032-allegation.json",
   "id": "aiel-2026-032-allegation",
-  "text": "Respondent’s counsel Roxanne Chung Bonar cited two fictitious cases in appellate filings. She acknowledged using AI tools for research. The court described Teegarden as apparently AI-generated. A Reddit article discussed Twigg but did not contain the extra reporter citations and decision date Bonar supplied. The origin of those details remains uncertain.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "In his second motion to reinstate the appeal, Torres argued that the Twigg and Teegarden cases cited in the family court order and in Munoz’s opposition to his first motion did not exist.",
+  "summary": "In his second motion to reinstate the appeal, Torres argued that the Twigg and Teegarden cases cited in the family court order and in Munoz’s opposition to his first motion did not exist.",
+  "asserted_by": "Joan Pablo Torres Campos",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-032#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-032-deployer.json"
@@ -33,9 +39,9 @@
   "domain": "legal services",
   "error_type": "fabricated authority (AI attribution undetermined)",
   "canonical_source_conflicted": "Non-existent California authorities (Twigg and Teegarden); genuine California family-law caselaw",
-  "mitigation_gap": "Counsel relied on fictitious authorities without verifying them.",
-  "reliance_or_harm": "The appellate court found that the family court erred in relying on fictitious authorities, but Torres forfeited that objection. It affirmed the order and separately sanctioned Bonar $5,000. It directed the clerk to send the opinion to the State Bar upon issuance of the remittitur and ordered Bonar to report the sanction.",
   "ai_incident_law_record_id": "AIEL-2026-032",
+  "allegation_source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
+  "allegation_locator": "D085584, opinion filed March 5, 2026, page 5, Court of Appeal Proceedings, second motion to reinstate the appeal",
   "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
   "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
   "evidence_type": "primary record",
@@ -44,7 +50,7 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "The specified modification establishes no new sanction or later disciplinary outcome.",
+    "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
     "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
     "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
   ]

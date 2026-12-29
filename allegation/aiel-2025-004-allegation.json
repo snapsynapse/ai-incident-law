@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2025-004-allegation.json",
   "id": "aiel-2025-004-allegation",
-  "text": "The plaintiffs’ lawyers filed motions in limine citing nine cases, eight of which did not exist. The court recounted that Rudwin Ayala uploaded his draft to MX2.law to add case law and failed to verify the resulting citations. The court described the site as apparently an in-house Morgan & Morgan database and credited counsel’s account of the platform used.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "In their January 29, 2025 response, defendants suggested that AI might explain the miscited cases in plaintiffs’ January 22 motions in limine.",
+  "summary": "In their January 29, 2025 response, defendants suggested that AI might explain the miscited cases in plaintiffs’ January 22 motions in limine.",
+  "asserted_by": "Walmart Inc. and Jetson Electric Bikes, LLC, through counsel",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2025-004#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2025-004-deployer.json"
   ],
   "ai_system_name": "MX2.law",
-  "deployer": "Morgan & Morgan attorneys",
+  "deployer": "Plaintiffs’ counsel Rudwin Ayala (drafter and MX2.law user) and T. Michael Morgan (supervisor), both of Morgan & Morgan, and Taly Goody (local counsel at a separate firm)",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Actual case law and court record",
-  "mitigation_gap": "AI-generated legal citations were not verified against source materials before filing.",
-  "reliance_or_harm": "The plaintiffs withdrew the motions. The court sanctioned the three signing attorneys and declined to order their firms to show cause at that time.",
+  "canonical_source_conflicted": "The District of Wyoming found that eight of the nine cases cited in plaintiffs’ motions in limine (ECF 141) did not exist.",
   "ai_incident_law_record_id": "AIEL-2025-004",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
+  "allegation_locator": "Wadsworth v. Walmart Inc., No. 2:23-cv-00118-KHR (D. Wyo.), ECF 181, February 24, 2025, pages 3–5, notes 3 and 4, recounting ECF 150.",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
   "source_locator": "Wadsworth v. Walmart Inc.",
   "evidence_type": "primary record",
@@ -44,6 +50,6 @@
   "projection_basis": "native-record-projection",
   "admission_status": "source-consistency-reviewed-changes",
   "source_review_unresolved": [
-    "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+    "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
   ]
 }

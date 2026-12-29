@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { lstatSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
+import { WWW_REQUIRED_HOSTS } from "../url-policy.mjs";
 
 export const hash = value => createHash("sha256").update(value).digest("hex");
 export const LEGACY_SHA256 = "687290b9904a5c75d7c11f7f03a71ac524f13b529fea761b215d1c72c4aa6190";
@@ -76,7 +77,10 @@ function officialUrl(value) {
     throw new Error("Evidence official_url must be HTTPS");
   }
   requireValue(url.protocol === "https:" && !url.username && !url.password, "Evidence official_url must be HTTPS without credentials");
-  requireValue(!url.hostname.startsWith("www."), "Evidence official_url must use the bare domain");
+  // Only issuing servers with documented bare-host failures qualify.
+  const bare = url.hostname.slice(4);
+  const issuer = ["asbca.mil", "ca5.uscourts.gov", "oscn.net"].includes(bare) && WWW_REQUIRED_HOSTS.has(bare);
+  requireValue(issuer || !url.hostname.startsWith("www."), "Evidence official_url must use the bare domain");
   requireValue(url.hostname !== "aiincidentlaw.org", "Generated AI Incident Law surfaces cannot serve as primary admission evidence");
 }
 
@@ -129,6 +133,30 @@ const SOURCE_QUALITY = new Set([
   "party case page",
   "media-hosted pleading copy"
 ]);
+
+// The frozen edition has an independently reviewed document inventory. A
+// recomputed packet digest alone cannot authorize a different title or locator.
+// A later copy of an earlier event is eligible regardless of retrieval date.
+const q3Evidence = JSON.parse(readFileSync(new URL("./q3-evidence.json", import.meta.url), "utf8"));
+
+export function evidenceIdentity({ sha256, official_url, document_title, document_id,
+  document_type, issuing_body, version, locator }) {
+  return digest({ sha256, official_url, document_title, document_id, document_type, issuing_body, version, locator });
+}
+
+function checkEditionBinding(key, id, evidence, unit, review) {
+  if (!/^included\/AIEL-\d{4}-/.test(key)) return;
+  const ref = key.slice("included/".length) + "/" + id;
+  const entry = q3Evidence[ref];
+  requireValue(entry && evidenceIdentity(evidence) === (entry.identity ?? entry),
+    "Unreviewed Q3 document identity, title or locator: " + ref);
+  if (typeof entry === "string") return;
+  // Later events remain visible only in their exact, qualified context.
+  requireValue(entry.event_date > "2026-09-30" &&
+    ["field:secondary_source_links", "field:notes_on_resolution"].includes(unit) &&
+    entry.context[unit] === review.after_sha256,
+    "Post-cutoff evidence cannot support this Q3 field: " + ref + " " + unit);
+}
 
 function validateEvidence(evidence, root) {
   requireValue(evidence && typeof evidence === "object" && !Array.isArray(evidence), "Evidence must be an object");
@@ -316,8 +344,9 @@ export function validateAdmission({ data, legacy, admissions, root, priorAdmissi
         nonempty(evidenceId, "evidence reference");
         const evidence = receipt.evidence[evidenceId];
         requireValue(evidence, "Unknown evidence reference: " + evidenceId);
+        if (!usedEvidence.has(evidenceId)) validateEvidence(evidence, root);
         usedEvidence.add(evidenceId);
-        validateEvidence(evidence, root);
+        checkEditionBinding(key, evidenceId, evidence, unit, review);
       }
       if (unit === "field:last_verified_date") {
         requireValue(receipt.review.actor_type === "human", "Agent review cannot renew Verified");
@@ -341,14 +370,46 @@ export function validateAdmission({ data, legacy, admissions, root, priorAdmissi
           name + " must bind the cited allegation source");
       }
     }
-    for (const name of ["determination_summary", "remedy_summary"]) {
-      const unit = receipt.units["field:" + name];
-      if (unit && currentRecord[name] !== undefined) {
+    // A case overview may support the claim while a separate order controls
+    // the outcome. An executed agreement can support relief, never the ruling.
+    const rulingUrl = currentRecord.determination_source ?? currentRecord.public_record_link;
+    const citesRuling = evidence => evidence.official_url === rulingUrl
+      && evidence.document_type !== "settlement agreement"
+      && ADJUDICATIVE_DOCUMENT.test(evidence.document_type);
+    if (currentRecord.legal_graph?.determinations?.length || currentRecord.determination_summary) {
+      for (const name of ["legal_graph", "filing_status", "notes_on_resolution"]) {
+        const unit = receipt.units["field:" + name];
+        if (!unit || currentRecord[name] === undefined) continue;
+        const sources = unit.evidence.map(id => receipt.evidence[id]);
+        // Ledgerwood cites the issuing court's bulletin and retains a separate
+        // copy of the order. The agency narrative alone supports neither.
+        const bulletin = !currentRecord.determination_summary &&
+          sources.some(e => e.official_url === rulingUrl && e.document_type === "official summary") &&
+          sources.some(e => e.document_type === "order");
+        requireValue(sources.some(citesRuling) || bulletin, name + " must bind the cited ruling");
+      }
+    }
+    for (const part of ["determination", "remedy"]) {
+      const separate = Object.hasOwn(currentRecord, part + "_source");
+      const url = separate ? currentRecord[part + "_source"] : rulingUrl;
+      if (separate || Object.hasOwn(currentRecord, part + "_locator")) {
+        for (const suffix of ["source", "locator", "summary"]) {
+          const name = part + "_" + suffix;
+          nonempty(currentRecord[name], name);
+        }
+        requireValue(currentRecord.legal_graph?.determinations?.length === 1,
+          part + " source requires one curated ruling");
+      }
+      for (const suffix of ["source", "locator", "summary"]) {
+        const name = part + "_" + suffix;
+        const unit = receipt.units["field:" + name];
+        if (!unit || currentRecord[name] === undefined) continue;
         requireValue(unit.evidence.some(id => {
           const evidence = receipt.evidence[id];
-          return evidence.official_url === currentRecord.public_record_link
-            && ADJUDICATIVE_DOCUMENT.test(evidence.document_type);
-        }), name + " requires its own adjudicative evidence matching public_record_link");
+          if (evidence.official_url !== url) return false;
+          if (part === "remedy" && separate) return evidence.document_type === "settlement agreement";
+          return citesRuling(evidence);
+        }), name + " requires its own adjudicative evidence or a separately cited settlement agreement for relief");
       }
     }
     if (changed.includes("field:public_record_link")) {

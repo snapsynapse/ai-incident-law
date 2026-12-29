@@ -22,19 +22,19 @@
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-040-allegation.json",
   "id": "aiel-2026-040-allegation",
-  "text": "A second Rule 11 sanctions order in the Coomer v. Lindell/MyPillow litigation imposed a $5,000 sanction on attorney Christopher Kachouroff, who had earlier admitted to routinely using AI in drafting and whose prior brief contained approximately 30 defective or hallucinated AI-generated citations. The court also referred Kachouroff to the Colorado State Bar. Cumulative sanctions in the matter reached $8,000.",
+  "text": "Christopher Kachouroff admitted using AI to draft an earlier brief. A later response (Document 404) attributed Capital Solutions, a district court decision, to the Tenth Circuit and misstated its holding on punitive damages. The court questioned Kachouroff’s account but did not determine whether AI contributed to the later error. It imposed a single $5,000 sanction jointly and severally on Kachouroff and McSweeney Cynkar & Kachouroff PLLC.",
   "asserted_by": "asserting party not identified in the indexed source fields",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-040#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-040-deployer.json"
   ],
-  "ai_system_name": "Unnamed generative AI (admitted by counsel)",
+  "ai_system_name": "Unspecified AI (raised in the record; attribution not determined)",
   "deployer": "Christopher Kachouroff",
   "domain": "legal services",
-  "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Accurate legal authority; Fed. R. Civ. P. 11",
-  "mitigation_gap": "Counsel admitted routine AI use in drafting; failed to verify citations; second violation in same litigation.",
-  "reliance_or_harm": "$5,000 monetary sanction (second order); Bar referral; cumulative $8,000 in sanctions in this matter.",
+  "error_type": "Misattributed authority and misrepresented holding",
+  "canonical_source_conflicted": "Capital Solutions, LLC v. Konica Minolta Business Solutions USA, Inc., 695 F. Supp. 2d 1149 (D. Kan. 2010), addressed who initially determines the amount of punitive damages. It did not establish the finality of the jury’s award under the Reexamination Clause.",
+  "mitigation_gap": "Kachouroff failed to verify the court that issued Capital Solutions and whether the decision supported the claimed finality of the jury’s punitive damages award.",
+  "reliance_or_harm": "The misattribution of Capital Solutions to the Tenth Circuit and misstatement of its holding led to one $5,000 Rule 11 sanction against Kachouroff and McSweeney Cynkar & Kachouroff PLLC, jointly and severally.",
   "ai_incident_law_record_id": "AIEL-2026-040",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
   "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
@@ -42,5 +42,9 @@
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+    "Payment and any separate disciplinary action outside Document 424 remain unverified."
+  ]
 }

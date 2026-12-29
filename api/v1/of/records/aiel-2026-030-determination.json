@@ -38,19 +38,24 @@
     "https://aiincidentlaw.org/allegation/aiel-2026-030-allegation.json"
   ],
   "disposition": "confirmed",
+  "summary": "The court found that Hulvat’s initial brief cited nonexistent authorities and misrepresented real decisions. It found violations of Rule 375(a) and (b) and held that the Rule 375(a) violation was willful.",
+  "issued_date": "2026-04-09",
   "remedy": {
     "status": "sanctioned",
-    "notes": "Judgment for fees and costs of $3,178 entered against the appellant under Illinois Supreme Court Rule 375(b); dismissal of the complaint affirmed."
+    "notes": "The court sanctioned Hulvat under Illinois Supreme Court Rule 375(b). Under Rule 366, it entered a $3,178 judgment against Hulvat in favor of Juli Gumina and STG Divorce Law, including $3,151 in attorney fees and $27 in costs. The court declined to strike the brief and dismiss the appeal as a sanction."
   },
-  "notes": "Judgment for fees and costs of $3,178 entered against the appellant under Illinois Supreme Court Rule 375(b); dismissal of the complaint affirmed.",
   "source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
   "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
   "source_citation": "2026 IL App (3d) 240628-U",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
-  "projection_basis": "legacy-filing-status-inference",
-  "admission_status": "legacy-unreviewed",
+  "projection_basis": "curated-legal-graph",
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The order does not identify the AI product or establish which citations Hulvat checked.",
+    "The date the appeal began and whether the judgment was paid are unverified."
+  ],
   "ai_incident_law_record_id": "AIEL-2026-030",
   "anchors": [
     "https://everyailaw.com/obligation-category/human-oversight.json"

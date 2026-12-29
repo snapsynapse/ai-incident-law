@@ -42,12 +42,12 @@
         "https://aiincidentlaw.org/allegation/aiel-2024-001-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The British Columbia Civil Resolution Tribunal found that Moffatt reasonably relied on the chatbot’s inaccurate advice and established negligent misrepresentation by Air Canada.",
       "issued_date": "2024-02-14",
       "remedy": {
         "status": "ordered",
-        "notes": "The tribunal ordered Air Canada to pay C$812.02: C$650.88 in damages, C$36.14 in pre-judgment interest, and C$125 in tribunal fees. It dismissed the remaining claims and allowed post-judgment interest as applicable."
+        "notes": "The tribunal ordered Air Canada to pay Moffatt C$812.02 within 14 days of the order, including C$650.88 in damages, C$36.14 in pre-judgment interest and C$125 in tribunal fees. It allowed post-judgment interest as applicable and dismissed the remaining claims."
       },
-      "notes": "The tribunal ordered Air Canada to pay C$812.02: C$650.88 in damages, C$36.14 in pre-judgment interest, and C$125 in tribunal fees. It dismissed the remaining claims and allowed post-judgment interest as applicable.",
       "source": "https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do",
       "source_locator": "Moffatt v. Air Canada, 2024 BCCRT 149",
       "source_citation": "2024 BCCRT 149",
@@ -57,7 +57,7 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Human decision pending on whether a chatbot whose technical nature was not provided satisfies the corpus AI-attribution rule.",
+        "The decision does not identify the chatbot’s underlying technology. Under the Q3 AI-attribution rule this remains a searchable boundary example outside admitted AI-incident counts.",
         "The exact proceeding filing date and any current appeal or judicial-review status were not established."
       ],
       "ai_incident_law_record_id": "AIEL-2024-001",
@@ -106,19 +106,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2023-002-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that counsel submitted fictitious authorities and continued to stand by them after warnings. It found Rule 11 violations by Schwartz and LoDuca and held their firm jointly responsible.",
       "issued_date": "2023-06-22",
       "remedy": {
         "status": "sanctioned",
-        "notes": "The June 22, 2023 Opinion and Order on Sanctions imposed a $5,000 sanction jointly and severally on Peter LoDuca, Steven Schwartz, and Levidow, Levidow & Oberman P.C., and ordered notices to affected judges and the client. The indexed filing_date is the sanctions opinion and order filing date; the action entered federal court on removal on February 22, 2022."
+        "notes": "Within 14 days Schwartz, LoDuca and Levidow, Levidow & Oberman P.C. had to pay $5,000 jointly and severally into the court registry. Within that period they also had to mail individual first-class letters to Roberto Mata and each judge falsely named as author, attaching the order, June 8 transcript and April 25 affirmation with all exhibits for Mata and the relevant fabricated opinion for each judge, and file copies of the letters with the court."
       },
-      "notes": "The June 22, 2023 Opinion and Order on Sanctions imposed a $5,000 sanction jointly and severally on Peter LoDuca, Steven Schwartz, and Levidow, Levidow & Oberman P.C., and ordered notices to affected judges and the client. The indexed filing_date is the sanctions opinion and order filing date; the action entered federal court on removal on February 22, 2022.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
       "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
       "evidence_type": "primary record",
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-002",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -227,20 +230,21 @@
         "https://aiincidentlaw.org/allegation/aiel-2025-004-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The District of Wyoming found that eight of the nine cited cases did not exist and that Ayala, Morgan and Goody violated Rule 11(b)(2) by failing to conduct a reasonable inquiry.",
+      "issued_date": "2025-02-24",
       "remedy": {
         "status": "sanctioned",
-        "notes": "On February 24, 2025, the court revoked Rudwin Ayala’s pro hac vice admission, removed him as counsel and ordered him to pay $3,000 to the court registry. It ordered T. Michael Morgan and Taly Goody to pay $1,000 each. The retained document is the signed ECF 181 order."
+        "notes": "The court ordered Ayala to pay $3,000, Morgan $1,000 and Goody $1,000 into the court registry, each within 14 days of the order. It revoked only Ayala’s pro hac vice admission and removed him as counsel."
       },
-      "notes": "On February 24, 2025, the court revoked Rudwin Ayala’s pro hac vice admission, removed him as counsel and ordered him to pay $3,000 to the court registry. It ordered T. Michael Morgan and Taly Goody to pay $1,000 each. The retained document is the signed ECF 181 order.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wyd.64014/gov.uscourts.wyd.64014.181.0_1.pdf",
       "source_locator": "Wadsworth v. Walmart Inc.",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Payment, subsequent proceedings, compliance and the underlying model used by MX2.law were not verified."
+        "Payment, later proceedings, compliance, the underlying model and the action’s filing date remain unverified. The order distinguishes Goody’s firm from Morgan & Morgan but reports different versions of its name in note 8."
       ],
       "ai_incident_law_record_id": "AIEL-2025-004",
       "anchors": [
@@ -287,18 +291,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-005-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The Fifth Circuit found that Hersh filed an unverified AI-assisted reply containing fabricated quotations and unsupported assertions. Her later lack of candor also supported the sanction.",
+      "issued_date": "2026-02-18",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Fifth Circuit Feb 18, 2026 final order: $2,500 sanction on appellate counsel Heather Hersh under inherent power; district-court counsel Shawn Jaffer Rule 11/$1927 sanctions vacated by separate order. Both Casetext/CoCounsel and vLex named as candidate products; Hersh admitted AI use when asked directly."
+        "notes": "The court ordered Hersh to pay $2,500 to the Fifth Circuit clerk within 30 days of the February 18, 2026 opinion."
       },
-      "notes": "Fifth Circuit Feb 18, 2026 final order: $2,500 sanction on appellate counsel Heather Hersh under inherent power; district-court counsel Shawn Jaffer Rule 11/$1927 sanctions vacated by separate order. Both Casetext/CoCounsel and vLex named as candidate products; Hersh admitted AI use when asked directly.",
       "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
       "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
       "evidence_type": "primary record",
       "verified": "2026-06-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-005",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -344,18 +352,24 @@
         "https://aiincidentlaw.org/allegation/aiel-2025-006-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The Armed Services Board of Contract Appeals found over 70% of the citations in Huffman’s reply brief inaccurate, including errors beyond those identified by the Corps. It found fictitious cases and inaccurate citations to the transcript and Rule 4 file.",
+      "issued_date": "2025-10-23",
       "remedy": {
         "status": "ordered",
-        "notes": "Reply brief struck; corrected reply denied; board issued broader AI-use caution."
+        "notes": "The Board granted the Corps’ motion to strike Huffman’s reply brief in its entirety and denied Huffman leave to file a revised reply brief."
       },
-      "notes": "Reply brief struck; corrected reply denied; board issued broader AI-use caution.",
       "source": "https://www.asbca.mil/LinkClick.aspx?fileticket=eAIy2KSL_Zg%3D&portalid=143",
       "source_locator": "Huffman Construction, LLC, ASBCA Nos. 62591, 62783",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Board decision was checked through indexed text. Direct retrieval returned HTTP 403, so no government PDF byte comparison is claimed.",
+        "The decision does not specify a product, identify an individual AI user or establish the precise scope of verification.",
+        "The historical filing_date describes the order. The two underlying appeals have different filing dates and the order does not resolve their merits."
+      ],
       "ai_incident_law_record_id": "AIEL-2025-006",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -401,18 +415,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2025-007-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found Dal Bon violated Rule 11 by failing to conduct a reasonable inquiry and violated Civil Local Rule 11-4.",
+      "issued_date": "2025-11-20",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Court struck settlement motions with prejudice, imposed a monetary fine, and referred counsel for professional conduct review."
+        "notes": "The court struck both motions (ECF 81 and 89) without leave to refile, ordered Dal Bon to pay $250 to the clerk by December 5, 2025 and referred him to the court’s Standing Committee on Professional Conduct."
       },
-      "notes": "Court struck settlement motions with prejudice, imposed a monetary fine, and referred counsel for professional conduct review.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.409525/gov.uscourts.cand.409525.96.0.pdf",
       "source_locator": "Buchanan v. Vuori, Inc., No. 5:23-cv-01121-NC",
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not verify payment, disciplinary outcome, individual resolution or date the action began."
+      ],
       "ai_incident_law_record_id": "AIEL-2025-007",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -458,24 +476,24 @@
         "https://aiincidentlaw.org/allegation/aiel-2024-008-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The Middle District of Florida adopted the committee report identifying fabricated authorities and misrepresented case law. The court found multiple professional conduct violations by clear and convincing evidence.",
       "issued_date": "2024-03-08",
       "remedy": {
         "status": "resolved",
-        "notes": "The Grievance Committee reported that counsel said he \"may have used artificial intelligence to draft the filing(s)\". The March 8, 2024 federal Opinion and Order adopted and incorporated that report, found multiple forms of misconduct, imposed federal-bar suspension and conditions, and directed service on the Florida Bar. AI attribution was not determined; the cited sources do not establish that AI caused the fabricated authorities. The federal documents do not establish a separate Florida Supreme Court disposition, later state disciplinary outcome, or current reinstatement/compliance status."
+        "notes": "The court prohibited Neusom from taking new cases in the Middle District of Florida immediately until reinstatement. His one-year suspension from that court’s bar began 30 days after the order. Before petitioning for reinstatement, he had to complete the prescribed professionalism workshop, two CLE programs and counseling during suspension, pay outstanding sanctions, fees and costs, complete required remediation and reporting, reread the professional conduct and local rules and certify that in writing. He had to report completion to the court by the end of the suspension."
       },
-      "notes": "The Grievance Committee reported that counsel said he \"may have used artificial intelligence to draft the filing(s)\". The March 8, 2024 federal Opinion and Order adopted and incorporated that report, found multiple forms of misconduct, imposed federal-bar suspension and conditions, and directed service on the Florida Bar. AI attribution was not determined; the cited sources do not establish that AI caused the fabricated authorities. The federal documents do not establish a separate Florida Supreme Court disposition, later state disciplinary outcome, or current reinstatement/compliance status.",
       "source": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2024-00002-6-2-mc",
-      "source_locator": "In re Thomas Grant Neusom / The Florida Bar v. Neusom",
+      "source_locator": "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Whether AI caused the fabricated authorities, and the exact tool or architecture, remain undetermined. The committee recounts may-have-used-AI; adoption does not make that affirmative causation.",
-        "These federal documents do not establish a separate FloridaSupremeCourt/FloridaBar adjudication, later state disciplinary outcome, current federal reinstatement or compliance, or complete later docket. No absence of such events is inferred.",
-        "Unchanged composite public_matter_name/jurisdiction and legal_graph remain legacy units; this changed-unit qualification neither newly accepts nor expands them.",
-        "Agent source-consistency review applies the existing undetermined-attribution policy to exactly7nativefields only. No human source/legal acceptance, human verification date renewal, new proceeding, status change or delivery is granted."
+        "The committee reported only possible AI use. Neither the product nor AI causation was established.",
+        "The federal sources do not establish a separate Florida Supreme Court or Florida Bar adjudication, later proceedings, current reinstatement or compliance.",
+        "March 8, 2024 is the ruling date. The federal disciplinary proceeding’s filing date remains unverified.",
+        "The suspension addressed multiple violations. The isolated effect of the citation misconduct on the sanction is undetermined."
       ],
       "ai_incident_law_record_id": "AIEL-2024-008",
       "anchors": [
@@ -522,19 +540,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2023-009-allegation.json"
       ],
       "disposition": "settled",
-      "issued_date": "2023-09-11",
+      "summary": "Judge Pamela K. Chen of the Eastern District of New York entered a consent decree settling the EEOC suit against all three companies. The decree records their denial of discrimination.",
+      "issued_date": "2023-09-08",
       "remedy": {
         "status": "settled",
-        "notes": "EEOC announced $365,000 settlement and remedial measures."
+        "notes": "The defendants had to pay $365,000 to the claims administrator within 21 days of the effective date. A company resuming U.S. tutor recruitment must submit the email text to the EEOC for approval at least 56 days before resumption, email affected applicants notice and an invitation to reapply at least 21 days beforehand and interview those who reapply."
       },
-      "notes": "EEOC announced $365,000 settlement and remedial measures.",
-      "source": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
-      "source_locator": "EEOC v. iTutorGroup, Inc., et al., No. 1:22-cv-02565",
-      "evidence_type": "official statement",
+      "source": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/160671.pdf",
+      "source_locator": "E.D.N.Y., EEOC v. iTutorGroup, Inc. et al., consent decree, September 8, 2023, recitals, section 301(A–B, I–J) and signature block.",
+      "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The screening audit and override arrangements, individual application dates, payment, resumption and compliance remain unverified. The decree is a reproduced text, not a docket image."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-009",
       "anchors": [
         "https://everyailaw.com/obligation-category/bias-prevention.json"
@@ -580,21 +601,21 @@
         "https://aiincidentlaw.org/allegation/aiel-2024-010-allegation.json"
       ],
       "disposition": "settled",
+      "summary": "The District of Massachusetts certified the classes for settlement only, approved the settlement with SafeRent and dismissed the claims against SafeRent with prejudice. The settlement cannot be used as an admission of wrongdoing.",
       "issued_date": "2024-11-20",
       "remedy": {
         "status": "settled",
-        "notes": "On November 20, 2024, the District of Massachusetts approved the class settlement and dismissed the claims against SafeRent with prejudice (ECF 135). The order limits certification to settlement purposes and precludes using the settlement as an admission of wrongdoing."
+        "notes": "The order directed implementation of the agreement, including payments to eligible class members and notice and administration costs. It retained enforcement jurisdiction for five years from SafeRent’s confirmation of the specified practice changes."
       },
-      "notes": "On November 20, 2024, the District of Massachusetts approved the class settlement and dismissed the claims against SafeRent with prejudice (ECF 135). The order limits certification to settlement purposes and precludes using the settlement as an admission of wrongdoing.",
-      "source": "https://justice.gov/crt/case/louis-et-al-v-saferent-et-al-d-mass",
-      "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al.",
-      "evidence_type": "official statement",
+      "source": "https://cohenmilstein.com/wp-content/uploads/2022/05/SafeRent-Final-Approval-Order-11-20-2024.pdf",
+      "source_locator": "Louis et al. v. SafeRent Solutions, LLC et al., No. 1:22-cv-10800-AK, ECF 135, November 20, 2024, paragraphs 3–4, 9–13, 17–19.",
+      "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The DOJ case page documents the government’s participation. Later enforcement, payment completion and contested FHA liability have not been verified."
+        "The DOJ overview reports allegations and government participation. No conclusion about disparate-impact testing, contested liability, the other defendant’s outcome, payment completion or later enforcement is drawn."
       ],
       "ai_incident_law_record_id": "AIEL-2024-010",
       "anchors": [
@@ -641,19 +662,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2022-011-allegation.json"
       ],
       "disposition": "partial",
+      "summary": "The Michigan Supreme Court held that the plaintiffs stated a constitutional due process claim for which money damages could be recovered and upheld denial of summary disposition to the agency.",
       "issued_date": "2022-07-26",
       "remedy": {
-        "status": "settled",
-        "notes": "Michigan announced $20 million settlement; Michigan Supreme Court recognized damages availability for the constitutional tort theory."
+        "status": "Michigan Supreme Court allowed the damages claim to proceed",
+        "notes": "The court allowed the damages claim to proceed and remanded to the Court of Claims. It made no award of damages."
       },
-      "notes": "Michigan announced $20 million settlement; Michigan Supreme Court recognized damages availability for the constitutional tort theory.",
-      "source": "https://michigan.gov/ag/news/press-releases/2022/10/20/som-settlement-of-civil-rights-class-action-alleging-false-accusations-of-unemployment-fraud",
-      "source_locator": "Bauserman v. Unemployment Insurance Agency",
-      "evidence_type": "official statement",
+      "source": "https://courts.michigan.gov/4a1c19/siteassets/case-documents/opinions-orders/msc-term-opinions-%28manually-curated%29/21-22/bauserman-op.pdf",
+      "source_locator": "Michigan Supreme Court, No. 160813, July 26, 2022, majority opinion pages 1–4 and conclusion",
+      "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The October 2022 announcement is retained as an indexed extract. Later approval, payments and individual outcomes were not assessed. The appellate ruling concerns remedy availability only."
+      ],
       "ai_incident_law_record_id": "AIEL-2022-011",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json",
@@ -700,19 +724,24 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2017-012-allegation.json"
       ],
-      "disposition": "confirmed",
+      "disposition": "partial",
+      "issued_date": "2017-11-09",
       "remedy": {
-        "status": "resolved",
-        "notes": "Algorithm invalidated on rulemaking grounds; later proceedings addressed successor systems and systemic relief."
+        "status": "temporary relief affirmed",
+        "notes": "On November 9, 2017, the Arkansas Supreme Court affirmed the temporary restraining order protecting the plaintiffs from reassessments and reductions in care hours. It found a likelihood of success on notice, without resolving the merits."
       },
-      "notes": "Algorithm invalidated on rulemaking grounds; later proceedings addressed successor systems and systemic relief.",
+      "notes": "On November 9, 2017, the Arkansas Supreme Court affirmed the temporary restraining order protecting the plaintiffs from reassessments and reductions in care hours. It found a likelihood of success on notice, without resolving the merits.",
       "source": "https://arcourts.gov/sites/default/files/Appellate%20Update%20November%202017.pdf",
-      "source_locator": "Ledgerwood v. Arkansas Department of Human Services / related federal litigation",
+      "source_locator": "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
       "evidence_type": "primary record",
       "verified": "2026-09-01",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "curated-legal-graph",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The appellate ruling concerns temporary relief only. The separate May 14, 2018 circuit ruling restricted RUGs use until proper promulgation. No federal or successor outcome is attributed to the Arkansas Supreme Court.",
+        "The court opinion is a Justia reproduction. It and DHS date the circuit complaint January 26, 2017, correcting January 27. The appeal filing date remains unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2017-012",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json",
@@ -759,18 +788,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2023-013-allegation.json"
       ],
       "disposition": "settled",
+      "summary": "The FTC recorded that a federal stipulated order resolved the complaint. With Rite Aid’s consent, the Commission reopened its 2010 proceeding and modified the earlier order. This was a consent resolution, not a finding that the alleged matches occurred.",
+      "issued_date": "2024-03-05",
       "remedy": {
         "status": "settled",
-        "notes": "FTC announced five-year facial-recognition ban and algorithmic fairness/monitoring requirements."
+        "notes": "The Commission reopened C-4308 and modified its 2010 order through a new decision and order with Rite Aid’s consent. The separate federal injunction was entered by the Eastern District of Pennsylvania."
       },
-      "notes": "FTC announced five-year facial-recognition ban and algorithmic fairness/monitoring requirements.",
-      "source": "https://ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
-      "source_locator": "FTC v. Rite Aid facial-recognition enforcement",
-      "evidence_type": "official statement",
+      "source": "https://ftc.gov/system/files/ftc_gov/pdf/c4308riteaidorderreopeningproceedings.pdf",
+      "source_locator": "FTC Docket C-4308, March 5, 2024, pages 1–2, reopening and modification of the 2010 order",
+      "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The December announcement describes proposed terms. Neither bankruptcy approval nor the operative terms of the separate federal injunction or compliance were independently verified. The complaint date is not commencement of C-4308."
+      ],
       "ai_incident_law_record_id": "AIEL-2023-013",
       "anchors": [
         "https://everyailaw.com/obligation-category/bias-prevention.json"
@@ -816,20 +849,21 @@
         "https://aiincidentlaw.org/allegation/aiel-2024-014-allegation.json"
       ],
       "disposition": "settled",
+      "summary": "By stipulation the Eastern District of Michigan dismissed Williams’s claims against the City of Detroit, Chief James White in his official capacity and Detective Donald Bussa in his individual capacity with prejudice and without costs. The settlement did not admit liability.",
+      "issued_date": "2024-06-28",
       "remedy": {
         "status": "settled",
-        "notes": "On June 28, 2024, the district court dismissed all claims with prejudice by stipulation and retained jurisdiction for four years to enforce the settlement (ECF 73). The agreement requires Detroit police to implement the revised facial-recognition directive. It puts damages, fees and costs in a separately redacted release."
+        "notes": "The court retained jurisdiction to enforce the settlement for four years from entry of the order. The agreement requires Detroit police policy changes, training and an audit. Damages, fees and costs are addressed in a separate redacted release."
       },
-      "notes": "On June 28, 2024, the district court dismissed all claims with prejudice by stipulation and retained jurisdiction for four years to enforce the settlement (ECF 73). The agreement requires Detroit police to implement the revised facial-recognition directive. It puts damages, fees and costs in a separately redacted release.",
-      "source": "https://aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest",
-      "source_locator": "Williams v. City of Detroit, No. 2:21-cv-10827",
-      "evidence_type": "party case page",
+      "source": "https://assets.aclu.org/live/uploads/2024/06/Final-Order-of-Dismissal-and-Settlement-Agreement.pdf",
+      "source_locator": "Williams v. City of Detroit, No. 2:21-cv-10827, ECF 73, June 28, 2024, caption and paragraphs 1–3, attached agreement sections 2–9.",
+      "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The ACLU case page describes its client’s settlement. The reported $300,000 amount requires separate evidence from the redacted monetary release. Later enforcement and implementation have not been verified."
+        "The ACLU reports the allegations. The search product is unverified. The reported $300,000 amount requires separate evidence from the redacted release. Later implementation and enforcement have not been verified."
       ],
       "ai_incident_law_record_id": "AIEL-2024-014",
       "anchors": [
@@ -877,12 +911,14 @@
         "https://aiincidentlaw.org/allegation/aiel-2024-015-allegation.json"
       ],
       "disposition": "settled",
+      "summary": "Following settlement in principle, the court administratively terminated the action and pending motions on July 9, 2024. The order expressly excluded a Rule 41 dismissal and did not decide the warrant allegations on the merits.",
       "issued_date": "2024-07-09",
       "remedy": {
         "status": "settled",
-        "notes": "At a 2024-07-08 settlement conference the parties reached a settlement in principle, and Magistrate Judge Wettre administratively terminated the action on 2024-07-09 by a 60-day order that is expressly not a Rule 41 dismissal (Dkt. 125). On 2024-09-05 defense counsel filed the executed Settlement Agreement and Release, under which the Township of Woodbridge pays $300,000 with no admission of liability, together with stipulations of dismissal (Dkt. 126). No merits ruling on the facial-recognition claims was issued; defendants' summary-judgment motion was pending when the case settled. An entered dismissal order after Dkt. 126 was not located."
+        "notes": "Under the agreement, the Township of Woodbridge agreed to pay Nijeer Parks and Daniel W. Sexton, Esq., LLC a total of $300,000 within 30 days after delivery to Township counsel of the duly executed and acknowledged agreement with all required attachments. Release of funds also required the certified judgment search specified in paragraph 3. Neither the Township nor the non-settling defendants admitted liability. Parks released the Township, John E. McCormac, Robert Hubner, Andrew Lyszyk, Joseph Licciardi and related persons and entities specified in paragraph 9 from known and unknown claims through the agreement date, including lawsuit claims, fees and costs. The parties filed separate stipulations of dismissal with prejudice for the Township and the four individuals.",
+        "source": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.126.0.pdf",
+        "source_locator": "Parks v. McCormac, ECF 126, filed September 5, 2024, PDF pages 2–6 and 11–13, recitals and paragraphs 1, 3 and 9, accompanying stipulations at pages 21–22"
       },
-      "notes": "At a 2024-07-08 settlement conference the parties reached a settlement in principle, and Magistrate Judge Wettre administratively terminated the action on 2024-07-09 by a 60-day order that is expressly not a Rule 41 dismissal (Dkt. 125). On 2024-09-05 defense counsel filed the executed Settlement Agreement and Release, under which the Township of Woodbridge pays $300,000 with no admission of liability, together with stipulations of dismissal (Dkt. 126). No merits ruling on the facial-recognition claims was issued; defendants' summary-judgment motion was pending when the case settled. An entered dismissal order after Dkt. 126 was not located.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.njd.462874/gov.uscourts.njd.462874.125.0.pdf",
       "source_locator": "Parks v. McCormac, No. 2:21-cv-04021 (D.N.J.)",
       "evidence_type": "primary record",
@@ -892,8 +928,8 @@
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
         "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked.",
-        "filing_date '2022-09' is unsupported by any retrieved document; docket metadata indicates 2021-03-03 but no primary document states the removal date.",
-        "Image-only pages 20-22 and 27 of Dkt. 126 (stipulations) were not read.",
+        "The retained papers do not establish the date of removal or support September 2022 as commencement of this action.",
+        "The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds.",
         "The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents."
       ],
       "ai_incident_law_record_id": "AIEL-2024-015"
@@ -937,21 +973,22 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2025-016-allegation.json"
       ],
-      "disposition": "dismissed",
+      "disposition": "rejected",
+      "summary": "The court rejected Woodruff’s challenge to Oliver’s warrant request. It found no indication that Oliver knew Woodruff was eight months pregnant when drafting the request. It expressly left open the separate argument by amici that the role of facial recognition undermined probable cause.",
+      "issued_date": "2025-08-05",
       "remedy": {
-        "status": "city dismissed; summary judgment for Oliver; appeal listed pending 2026-11-20",
-        "notes": "The City of Detroit was dismissed by stipulation on November 6, 2024. On August 5, 2025, the district court granted Oliver summary judgment and denied Woodruff partial summary judgment. The Sixth Circuit listed appeal 25-1788 as awaiting submission to a panel on November 20, 2026."
+        "status": "summary judgment for Oliver",
+        "notes": "The court granted LaShauntia Oliver’s motion for summary judgment and denied Woodruff’s motion for partial summary judgment."
       },
-      "notes": "The City of Detroit was dismissed by stipulation on November 6, 2024. On August 5, 2025, the district court granted Oliver summary judgment and denied Woodruff partial summary judgment. The Sixth Circuit listed appeal 25-1788 as awaiting submission to a panel on November 20, 2026.",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-mied-5_23-cv-11886/pdf/USCOURTS-mied-5_23-cv-11886-1.pdf",
       "source_locator": "Woodruff v. Oliver, No. 5:23-cv-11886",
       "evidence_type": "primary record",
       "verified": "2026-04-22",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The appellate listing reports status through November 20, 2026. Later filings and disposition require a new docket check.",
+        "Appeal tracking outside this edition is excluded. No appellate outcome is inferred.",
         "The filing month in the legacy record requires confirmation from the original complaint or docket."
       ],
       "ai_incident_law_record_id": "AIEL-2025-016",
@@ -1000,19 +1037,23 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-021-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The Oklahoma Supreme Court concluded that presenting false AI-generated citations constituted professional misconduct warranting reciprocal discipline.",
+      "issued_date": "2026-05-27",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Public reprimand (reciprocal; also reprimanded/censured in TX, TN, AL federal court). ChatGPT named and admitted by respondent. Underlying Johnson v. Dunn sanctions order, ECF No. 204, filed 2025-07-23, independently verified against the RECAP PDF."
+        "notes": "The Oklahoma Supreme Court publicly reprimanded Matthew Brett Reeves."
       },
-      "notes": "Public reprimand (reciprocal; also reprimanded/censured in TX, TN, AL federal court). ChatGPT named and admitted by respondent. Underlying Johnson v. Dunn sanctions order, ECF No. 204, filed 2025-07-23, independently verified against the RECAP PDF.",
       "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
       "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
       "source_citation": "2026 OK 37",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-021",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1059,21 +1100,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-022-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "In reviewing the denial of relief, the Sixth District found that Davis, also cited in Guo’s July 10 opposition, did not exist at the citation provided. It concluded that Guo had not established a meritorious defense and that the trial court did not abuse its discretion in denying relief.",
+      "issued_date": "2026-05-26",
       "remedy": {
-        "status": "sanctioned",
-        "notes": "The Sixth District affirmed the denial of relief from the $100 sanction on May 26, 2026. The Supreme Court of Ohio declined review on September 15 and denied reconsideration on November 10 (No. 2026-0841)."
+        "status": "denial of relief from trial sanction affirmed",
+        "notes": "The Sixth District affirmed the denial of relief from the trial court’s $100 award to Meade and ordered Guo to pay appeal costs. The $100 was not a new appellate sanction."
       },
-      "notes": "The Sixth District affirmed the denial of relief from the $100 sanction on May 26, 2026. The Supreme Court of Ohio declined review on September 15 and denied reconsideration on November 10 (No. 2026-0841).",
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/6/2026/2026-Ohio-1930.pdf",
       "source_locator": "Guo v. Meade Motorcars, L.L.C., 2026-Ohio-1930 (No. S-25-035)",
       "source_citation": "2026-Ohio-1930",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The cited decisions establish the rulings. Collection of the award and further proceedings were not verified."
+        "The appeal filing date, collection of the trial award and later outcomes are not established for this edition. The later reconsideration record is outside the cutoff."
       ],
       "ai_incident_law_record_id": "AIEL-2026-022",
       "anchors": [
@@ -1178,18 +1220,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-024-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found defects in the letter and sanctioned Webb for supervisory and response failures. ECF 230 concerns Webb, while ECF 161 separately addressed Cervantes.",
+      "issued_date": "2026-04-28",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$1,001 personal sanction + 4 hours CLE + circulation/certification requirements; associate Katherine Cervantes was separately sanctioned (Dkt. 161). Caption shares the name \"Workday\" with AIEL-2025-018 (Mobley) but is unrelated to the hiring-tool matter — here Workday is merely the opposing party and the AI misconduct is by plaintiff’s counsel."
+        "notes": "Webb personally owed the court clerk $1,001 by May 22, 2026 with a copy of the order. He had to circulate ECF 129, 177, 178, 228 and 230 to firm attorneys and paralegals and certify within 10 days of completion. Within six months he had to complete at least four live in-person hours from California Bar-approved providers, at least two each on supervision and ethical AI use, then file a sworn declaration with attendance certificates within 10 days. He had to distribute each course’s materials to attorneys, paralegals and law clerks within 10 business days of completion and certify under oath within 10 days of final circulation."
       },
-      "notes": "$1,001 personal sanction + 4 hours CLE + circulation/certification requirements; associate Katherine Cervantes was separately sanctioned (Dkt. 161). Caption shares the name \"Workday\" with AIEL-2025-018 (Mobley) but is unrelated to the hiring-tool matter — here Workday is merely the opposing party and the AI misconduct is by plaintiff’s counsel.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cand.422617/gov.uscourts.cand.422617.230.0.pdf",
       "source_locator": "Hill v. Workday, Inc., No. 3:23-cv-06558-PHK",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The individual tool operator, underlying case filing date and subsequent compliance remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-024",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1235,18 +1281,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-025-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found In re Shubert fictitious and found bad faith in Gabriel’s conduct, separately identifying two more uses beyond Ogilvie’s objection.",
+      "issued_date": "2026-04-28",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$2,500 total ($500 + $1,000 + $1,000) for bad faith; ordered to file a disclosure declaration in every Central District of California case in which he appears."
+        "notes": "Gabriel owed the court $2,500 and had to file proof of payment by May 28, 2026. By May 12 he had to explain his generative AI use and the bad-faith findings in a declaration filed in every Central District of California case in which he appeared and emailed to the chambers of each judge in that district before whom he was not appearing. The order conditioned further disciplinary proceedings, including contempt proceedings and a California State Bar referral, on noncompliance."
       },
-      "notes": "$2,500 total ($500 + $1,000 + $1,000) for bad faith; ordered to file a disclosure declaration in every Central District of California case in which he appears.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.951252/gov.uscourts.cacd.951252.46.0.pdf",
       "source_locator": "Chaney v. Transdev Services Inc., No. 2:24-cv-10761-ODW (AJRx)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The exact opposition dates, action filing date, payment and any subsequent discipline remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-025",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1292,18 +1342,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-026-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court confirmed the citation defects and found clear and convincing evidence of bad faith. It sanctioned Lindsay under Rule 11.",
+      "issued_date": "2026-04-29",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$2,500 Rule 11 sanction; ordered to notify the judge in every pending case where she appears; separately referred (with co-counsel Jo Saint-George) to the Second Circuit Grievance Panel per Ioio v. City of New York (2d Cir. Mar. 16, 2026). NOTE: the Charlotin \"LexisNexis\" tool tag is NOT supported — the court declined to credit LexisNexis as the source. Merged 2026-07-24 with the duplicate record AIEL-2026-039, which described the same order in the same docket on the same date; AIEL-2026-039 is retired and must not be reused."
+        "notes": "By May 14, 2026 Lindsay had to deliver a $2,500 check payable to the S.D.N.Y. clerk to the cashier, give her client the order, notify the judge by docket letter in every pending case in which she was counsel of record, serve those letters on opposing counsel and file a sworn compliance statement. Timely Rule 72 objections automatically extended the deadlines to seven days after disposition if the order was affirmed."
       },
-      "notes": "$2,500 Rule 11 sanction; ordered to notify the judge in every pending case where she appears; separately referred (with co-counsel Jo Saint-George) to the Second Circuit Grievance Panel per Ioio v. City of New York (2d Cir. Mar. 16, 2026). NOTE: the Charlotin \"LexisNexis\" tool tag is NOT supported — the court declined to credit LexisNexis as the source. Merged 2026-07-24 with the duplicate record AIEL-2026-039, which described the same order in the same docket on the same date; AIEL-2026-039 is retired and must not be reused.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.631979/gov.uscourts.nysd.631979.192.0.pdf",
       "source_locator": "Jimenez-Fogarty v. Fogarty, No. 1:24-cv-08705-JLR-GWG (S.D.N.Y.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The AI product, commencement date, any objections and compliance remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-026",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1349,18 +1403,23 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-027-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The Supreme Court of Alabama found that the appellants’ briefs misquoted authorities and cited nonexistent cases. It held that the way Hall presented the appeal made it frivolous.",
+      "issued_date": "2026-04-24",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Counsel ordered to pay $17,200 in attorney fees and costs to the appellee, plus double costs, and barred from further filings absent leave; appeal dismissed."
+        "notes": "The court dismissed the appeal for deficient briefing. The court ordered Hall to pay Bruce Stewart $17,200 in attorney fees and costs, including any amount already paid to Stewart. It also ordered Hall to pay double the appeal costs payable to the court. Hall is prohibited from filing anything further in the Supreme Court of Alabama unless another attorney in good standing with the Alabama State Bar signs the filing under Rule 25A, Ala. R. App. P. The court also referred Hall to the Alabama State Bar for possible discipline."
       },
-      "notes": "Counsel ordered to pay $17,200 in attorney fees and costs to the appellee, plus double costs, and barred from further filings absent leave; appeal dismissed.",
       "source": "https://publicportal-api.alappeals.gov/courts/68f021c4-6a44-4735-9a76-5360b2e8af13/cms/case/47683afc-2f85-469d-8562-9dca094bb680/docketentrydocuments/d95cdd15-7428-4cc9-8389-3cc27ac88089",
       "source_locator": "Ibach v. Stewart, No. SC-2025-0106 (Ala.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The retained opinion does not establish the filing dates of the appeal or briefs. The preserved error year is the year of the ruling, not a verified brief date.",
+        "The court reported that Hall said he delivered a check. Satisfaction of the award and the outcome of the separate bar referral remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-027",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1406,18 +1465,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-028-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Rajan again violated Rule 11 by submitting unverified, erroneous authority in his omnibus motion.",
+      "issued_date": "2026-04-20",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$5,000 Rule 11(c) sanction plus an AI-ethics CLE requirement; second AI-related sanction against the same attorney (prior sanctions exceeded $73,000)."
+        "notes": "Under ECF 226, within 30 days of docketing Rajan must pay $5,000 to the clerk and provide the court a certified Pennsylvania Continuing Legal Education Board record of all prior CLE courses on AI and legal ethics. Within six months of docketing, he must complete three additional CLE hours on AI and legal ethics."
       },
-      "notes": "$5,000 Rule 11(c) sanction plus an AI-ethics CLE requirement; second AI-related sanction against the same attorney (prior sanctions exceeded $73,000).",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.paed.609239/gov.uscourts.paed.609239.225.0.pdf",
       "source_locator": "Bunce v. Visual Technology Innovations, Inc., No. 2:23-cv-01740-KNS",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The dates of the omnibus motion and commencement were not established by these orders. Payment and training completion are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-028",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1463,18 +1526,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-029-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found fictitious authorities, quotations and false statements and imposed a Rule 11 sanction.",
+      "issued_date": "2026-04-09",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Motion struck (Local Rule 7.1) and $5,000 Rule 11 sanction. NOTE: Charlotin reported $4,999; the order imposes $5,000. Pro se status did not shelter the plaintiff from sanctions."
+        "notes": "The court ordered Obi to pay $5,000 to the clerk within two weeks of the corrected order under Rule 11."
       },
-      "notes": "Motion struck (Local Rule 7.1) and $5,000 Rule 11 sanction. NOTE: Charlotin reported $4,999; the order imposes $5,000. Pro se status did not shelter the plaintiff from sanctions.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
       "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-029",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1520,19 +1587,24 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-030-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Hulvat’s initial brief cited nonexistent authorities and misrepresented real decisions. It found violations of Rule 375(a) and (b) and held that the Rule 375(a) violation was willful.",
+      "issued_date": "2026-04-09",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Judgment for fees and costs of $3,178 entered against the appellant under Illinois Supreme Court Rule 375(b); dismissal of the complaint affirmed."
+        "notes": "The court sanctioned Hulvat under Illinois Supreme Court Rule 375(b). Under Rule 366, it entered a $3,178 judgment against Hulvat in favor of Juli Gumina and STG Divorce Law, including $3,151 in attorney fees and $27 in costs. The court declined to strike the brief and dismiss the appeal as a sanction."
       },
-      "notes": "Judgment for fees and costs of $3,178 entered against the appellant under Illinois Supreme Court Rule 375(b); dismissal of the complaint affirmed.",
       "source": "https://illinoiscourts.gov/resources/63539016-cb02-4575-b3da-0dd0632244c1/file",
       "source_locator": "Hulvat v. Gumina, 2026 IL App (3d) 240628-U",
       "source_citation": "2026 IL App (3d) 240628-U",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not identify the AI product or establish which citations Hulvat checked.",
+        "The date the appeal began and whether the judgment was paid are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-030",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1636,20 +1708,21 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-032-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Bonar cited fictitious authority without verification in opposing reinstatement. She persisted in defending Twigg and supplied fabricated citation details after the first opposition was challenged.",
+      "issued_date": "2026-03-05",
       "remedy": {
         "status": "sanctioned",
-        "notes": "On March 5, 2026, the court affirmed the order and directed Bonar to pay $5,000 to the court clerk within 30 days after the remittitur issues. The opinion describes Teegarden as “apparently generated by AI” and records Bonar’s concession that the additional Twigg information “may have” come from her use of AI tools. The March 13 modification expanded footnote 3 on verifying citations in proposed orders and left the judgment unchanged."
+        "notes": "Bonar must pay $5,000 to the appellate court clerk within 30 days after the remittitur issues. Upon issuance, the clerk must send the opinion to the State Bar of California. Bonar must also report the sanction personally to the State Bar."
       },
-      "notes": "On March 5, 2026, the court affirmed the order and directed Bonar to pay $5,000 to the court clerk within 30 days after the remittitur issues. The opinion describes Teegarden as “apparently generated by AI” and records Bonar’s concession that the additional Twigg information “may have” come from her use of AI tools. The March 13 modification expanded footnote 3 on verifying citations in proposed orders and left the judgment unchanged.",
       "source": "https://courts.ca.gov/opinions/archive/D085584.PDF",
       "source_locator": "Torres Campos v. Munoz, No. D085584 (Cal. Ct. App., 4th Dist., Div. One)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The specified modification establishes no new sanction or later disciplinary outcome.",
+        "The appellate oppositions followed the August 2025 dismissal. Their dates and the appeal filing date are not established by the retained rulings. The modification imposes no new sanction.",
         "The precise role of AI in the fictitious citations and the identity of any tool remain undetermined.",
         "Issuance of the remittitur, payment, State Bar reporting and any later discipline were not verified."
       ],
@@ -1698,18 +1771,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-033-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Mayeaux violated Rule 11 by submitting unverified, fictitious authority.",
+      "issued_date": "2026-03-06",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$1,000 personal sanction (2026 WL 637419); attorney admitted ChatGPT use and failure to verify."
+        "notes": "Mayeaux must personally pay $1,000 to the district court clerk by April 3, 2026 at 5 p.m. His firm may not pay for him."
       },
-      "notes": "$1,000 personal sanction (2026 WL 637419); attorney admitted ChatGPT use and failure to verify.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.lawd.213966/gov.uscourts.lawd.213966.28.0.pdf",
       "source_locator": "Kattom v. Bondi, No. 25-1497 SEC P (W.D. La.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish payment or the date the underlying case began."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-033",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1815,21 +1892,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-035-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that the prosecutor quotations were fabricated by ChatGPT after Norman’s paralegal uploaded the draft and that Norman filed them without independently checking the trial transcript.",
+      "issued_date": "2026-03-20",
       "remedy": {
         "status": "sanctioned",
-        "notes": "The Eleventh District struck the May 19, 2025 application to reopen, removed counsel, made a disciplinary referral and credited the full $2,000 already paid against its $2,000 fine. The Supreme Court of Ohio accepted review on July 21, 2026 (No. 2026-0547). Its calendar lists the case for the January 27, 2027 oral argument session."
+        "notes": "The court imposed a $2,000 fine with full credit for the $2,000 already paid to the prosecutor’s office. It referred Norman’s conduct to Ohio disciplinary counsel for investigation, directing the court administrator to email the judgment with the referral upon filing. It struck the application and removed Norman from this case and related proceedings. Coleman may file a new application within 90 days of filing of the judgment. Within 14 days of that filing, Norman must serve Coleman with the order, explain his misconduct and removal in plain writing, explain the options of new counsel or self-representation and give state and county public defender contacts. Proof is due within seven days of service and communication. For two years from judgment, Norman must serve the presiding or administrative judge of every court where he undertakes representation within 14 days of his first filing there and file proof within seven days of service. For two years, every Ohio court filing must include his signed certification of verified authorities, quotations and facts, disclosure of generative AI drafting assistance and independent verification of its output where used, and personal review of the entire filing. Within 150 days of filing of the judgment, Norman must complete at least six additional CLE hours on AI ethics, professional responsibility, supervision, candor and verification, with proof within seven days of completion. Within 30 days of filing of the judgment, he must deliver four written apologies to the trial prosecutor, trial judge, trial attorney and prior appellate counsel, acknowledging false AI-generated statements or accusations filed without verification. Each letter must include the judgment. Copies and proof of delivery are due within seven days of sending."
       },
-      "notes": "The Eleventh District struck the May 19, 2025 application to reopen, removed counsel, made a disciplinary referral and credited the full $2,000 already paid against its $2,000 fine. The Supreme Court of Ohio accepted review on July 21, 2026 (No. 2026-0547). Its calendar lists the case for the January 27, 2027 oral argument session.",
       "source": "https://supremecourt.ohio.gov/rod/docs/pdf/11/2026/2026-Ohio-965.pdf",
       "source_locator": "State v. Coleman, 2026-Ohio-965, No. 2024-A-0040 (Ohio Ct. App., 11th Dist.)",
       "source_citation": "2026-Ohio-965",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The calendar reports a scheduled session. An argument, merits disposition, stay or disciplinary outcome was not established."
+        "The date of the original appeal and compliance with the nonmonetary orders were not verified. The retained calendar does not establish a scheduling date within the edition. No argument, merits ruling on review, stay or disciplinary outcome is inferred."
       ],
       "ai_incident_law_record_id": "AIEL-2026-035",
       "anchors": [
@@ -1876,19 +1954,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-036-allegation.json"
       ],
-      "disposition": "confirmed",
+      "disposition": "partial",
+      "summary": "The court quantified fees and expenses resulting from the briefing violations addressed in the earlier sanctions ruling. It separately found that Murphy willfully failed to participate meaningfully as local counsel.",
+      "issued_date": "2026-03-23",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Two-order matter: Dec 12, 2025 (AI sanction + $15,500 + claims dismissed); March 23, 2026 (fee split finalized). Total exposure ~$110,204. On March 24, 2026, ECF No. 226 recorded a Rule 60(a) administrative correction because an incorrect PDF had been attached to ECF No. 225. The court replaced that attachment with a corrected PDF for scrivener's errors. The corrected ECF No. 225 retains the $94,704.38 total and exact 85/15 allocation ($80,498.72 to Brigandi and $14,205.66 to Murphy), so the corpus figures are unchanged."
+        "notes": "The court awarded defendants $94,704.38. Brigandi was ordered to pay $80,498.72 and Murphy $14,205.66 within 30 days of the March 23 order. Murphy must attach the order to any future pro hac vice motion he sponsors as local counsel in the district."
       },
-      "notes": "Two-order matter: Dec 12, 2025 (AI sanction + $15,500 + claims dismissed); March 23, 2026 (fee split finalized). Total exposure ~$110,204. On March 24, 2026, ECF No. 226 recorded a Rule 60(a) administrative correction because an incorrect PDF had been attached to ECF No. 225. The court replaced that attachment with a corrected PDF for scrivener's errors. The corrected ECF No. 225 retains the $94,704.38 total and exact 85/15 allocation ($80,498.72 to Brigandi and $14,205.66 to Murphy), so the corpus figures are unchanged.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ord.158388/gov.uscourts.ord.158388.225.0.pdf",
       "source_locator": "Couvrette v. Wisnovsky, No. 1:21-cv-00157-CL (D. Or.)",
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The relationship between ECF 212 and 215 and the reported correction of ECF 225 under ECF 226 remain unverified. The individual AI operator, separate penalty, effect on the pleadings and payment status are outside this fee determination."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-036",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1933,19 +2015,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-037-allegation.json"
       ],
-      "disposition": "confirmed",
+      "disposition": "partial",
+      "summary": "The court found misstatements of law and rejected the opposition’s legal arguments. It granted the sanctions motions in part but declined to strike Doc. 296, preserving it in the record.",
+      "issued_date": "2026-03-31",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$55,597.00 confirmed; counsel denied AI use but court expressly found he \"clearly used it at some point\"; denial not credited."
+        "notes": "Eaton must pay defense counsel $55,597 in fees. He received a public reprimand and must file the order publicly in all cases where he appeared without final judgment and in any court where he appears for twelve months after the order. He must give copies to all licensing jurisdictions within two business days and file notice of compliance by the third business day. The court referred him for review by the Southern District of Alabama judges and directed the clerk to send the order to Alabama State Bar General Counsel and all three Alabama federal district chief judges and submit it for publication in the Federal Supplement."
       },
-      "notes": "$55,597.00 confirmed; counsel denied AI use but court expressly found he \"clearly used it at some point\"; denial not credited.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alsd.70919/gov.uscourts.alsd.70919.353.0.pdf",
       "source_locator": "Heimkes v. Fairhope Motorcoach Resort Condominium Owners Association et al., No. 1:22-cv-00448-TFM-N (S.D. Ala.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Later CoCounsel attachments do not identify the source of each citation. Payment, compliance and disciplinary outcomes are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-037",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -1991,18 +2077,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-038-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court granted sanctions for filing issues and improper generative AI use. It publicly reprimanded Watkins and Burrill Watkins LLC and disqualified both from the case.",
+      "issued_date": "2026-03-31",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$47,056.90 total ($35,603.90 + $11,453); ChatGPT workspace forensically examined; both admission and court finding confirmed."
+        "notes": "Burrill Watkins LLC alone owed the Triad defendants $11,453. Watkins and the firm owed the Fite defendants $35,603.90 jointly and severally. Both had to distribute the order to clients, opposing counsel and presiding judges in each pending state or federal case in which they were counsel of record and to all firm attorneys within ten days, then certify compliance within 24 hours. Watkins had to list his licensing jurisdictions within 24 hours of the order. The clerk was directed to submit the order for publication and serve Alabama State Bar General Counsel and other applicable licensing authorities."
       },
-      "notes": "$47,056.90 total ($35,603.90 + $11,453); ChatGPT workspace forensically examined; both admission and court finding confirmed.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
       "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-038",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2050,16 +2140,20 @@
       "disposition": "confirmed",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Second standalone sanctions order ($5,000); first order imposed $3,000 on Kachouroff + $3,000 on co-counsel DeMaster. Bar referral confirmed."
+        "notes": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13)."
       },
-      "notes": "Second standalone sanctions order ($5,000); first order imposed $3,000 on Kachouroff + $3,000 on co-counsel DeMaster. Bar referral confirmed.",
+      "notes": "The court imposed a $5,000 sanction jointly and severally on Christopher Kachouroff and McSweeney Cynkar & Kachouroff PLLC. The earlier order imposed $3,000 on Kachouroff and his firm and a separate $3,000 on Jennifer DeMaster. The court reported cumulative sanctions of $8,000 for Kachouroff. The court considered referring Kachouroff to the Virginia Bar and declined to do so. The court said reasonable review should have corrected the later citation “regardless of whether it was initially AI-generated or not” (Document 424, page 13).",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.cod.215068/gov.uscourts.cod.215068.424.0.pdf",
       "source_locator": "Coomer v. Lindell/MyPillow Inc., No. 1:22-cv-01129-NYW-SBP (D. Colo.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
       "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not establish whether AI caused the error in Document 404 or whether the firm used AI.",
+        "Payment and any separate disciplinary action outside Document 424 remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-040",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2105,18 +2199,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-041-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found bad faith in defense counsel’s use of generative AI without the necessary checks and sanctioned counsel for submitting false and misapplied authority.",
+      "issued_date": "2026-05-19",
       "remedy": {
         "status": "sanctioned",
-        "notes": "AI-attributable sanction $2,710 ($1,710 fees + $1,000 penalty); LexisNexis AI confirmed by counsel admission and court finding. Separate $46,980 discovery sanction not AI-related."
+        "notes": "Defense counsel must reimburse Class Counsel $1,710 for responding to improper authority and pay a separate $1,000 penalty to the district court clerk by check or money order within 30 days."
       },
-      "notes": "AI-attributable sanction $2,710 ($1,710 fees + $1,000 penalty); LexisNexis AI confirmed by counsel admission and court finding. Separate $46,980 discovery sanction not AI-related.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.605627/gov.uscourts.nysd.605627.142.0.pdf",
       "source_locator": "Chakma v. Sushi Katsuei Inc., No. 1:23-cv-07804-KPF (S.D.N.Y.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The July 8 letter is one identified filing, not necessarily the first. The court did not apply the penalty deadline to the fee award. Payment and commencement dates are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-041",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2225,19 +2323,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-043-allegation.json"
       ],
-      "disposition": "confirmed",
+      "disposition": "partial",
+      "summary": "The panel sanctioned Salah under Rule 46(c), admonished Chalisa without sanctioning her at that time and kept the show-cause order open.",
+      "issued_date": "2026-06-01",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$5,000 on Salah (not $4,997 as in tracker); ARDC referral for Chalisa; 24 fabricated quotations and 7 wrong-circuit citations documented."
+        "notes": "The panel fined Salah $5,000 and directed the clerk to send the opinion, both briefs, responses and oral argument recording to the Illinois Attorney Registration and Disciplinary Commission. Both lawyers must report whether the commission investigated within seven days of final action or one year after the decision, whichever comes first."
       },
-      "notes": "$5,000 on Salah (not $4,997 as in tracker); ARDC referral for Chalisa; 24 fabricated quotations and 7 wrong-circuit citations documented.",
       "source": "https://media.ca7.uscourts.gov/cgi-bin/OpinionsWeb/processWebInputExternal.pl?Submit=Display&Path=Y2026/D06-01/C:25-1988:J:Brennan:aut:T:fnOp:N:3550588:S:0",
       "source_locator": "Perez-Castillo v. Blanche (Att'y Gen.), No. 25-1988 (7th Cir.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opening brief date, filing date of the petition, exact role of the tool and later disciplinary steps are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-043",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2282,19 +2384,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-044-allegation.json"
       ],
-      "disposition": "confirmed",
+      "disposition": "partial",
+      "summary": "The panel confirmed the fictitious citations and granted the sanctions motion in part under 22 NYCRR 130-1.1. It separated counsel’s misuse of generative AI from pursuit of the frivolous appeal.",
+      "issued_date": "2026-01-08",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$7,500 on counsel + $2,500 on client = $10,000; metadata showed filings originated from client's AI program; first NY appellate-level GenAI sanctions decision. Source is the New York Official Reports slip opinion (official reporter, HTML). Tooling note: nycourts.gov returns HTTP 403 to bare scripted requests but 200 to a browser-like User-Agent, so an automated link-check failure here is a known false negative; both the bare and www hosts serve the document."
+        "notes": "The court imposed $5,000 on Joshua A. Douglass for misuse and $2,500 each on Douglass and Jean LeTennier for pursuing the appeal. Within 60 days of the order Douglass had to deposit $7,500 with the Lawyers’ Fund for Client Protection and LeTennier $2,500 with the court clerk for transmission to the Commissioner of Taxation and Finance. Proof of payment was to be filed with the court. The sanctions motion was granted in part with costs."
       },
-      "notes": "$7,500 on counsel + $2,500 on client = $10,000; metadata showed filings originated from client's AI program; first NY appellate-level GenAI sanctions decision. Source is the New York Official Reports slip opinion (official reporter, HTML). Tooling note: nycourts.gov returns HTTP 403 to bare scripted requests but 200 to a browser-like User-Agent, so an automated link-check failure here is a known false negative; both the bare and www hosts serve the document.",
       "source": "https://nycourts.gov/reporter/3dseries/2026/2026_00040.htm",
       "source_locator": "Deutsche Bank Natl. Trust Co. v. LeTennier, 2026 NY Slip Op 00040, Docket No. CV-23-0713 (N.Y. App. Div., 3d Dep’t)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not identify the product or establish the opening brief date, appeal commencement, payment or a distinct operator from document metadata."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-044",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2402,18 +2508,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-046-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court confirmed the missing quotation and found that Anderson and Goldin violated Rule 11 by signing and filing the defective motion without verifying its authorities.",
+      "issued_date": "2026-01-26",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$4,000 on Anderson; local co-counsel Goldin also found to violate Rule 11 but not fined; LexisNexis tool attribution credited from firm's sworn show-cause response."
+        "notes": "Anderson must personally pay $4,000 to the City Bar Justice Center’s Neighborhood Entrepreneur Law Project. She must send its director a cover letter with payment, the order, memorandum and firm AI policy, request sharing with members’ attorneys and paraprofessionals, and show copies with attachments to all counsel and presiding judges in the two other affected matters. Goldin must send the order, memorandum and his AI policy to the Philadelphia Intellectual Property Lawyers Association president with a letter conveying the court’s request to share them at the next membership meeting. Goldin received no fine. The court declined disciplinary referrals."
       },
-      "notes": "$4,000 on Anderson; local co-counsel Goldin also found to violate Rule 11 but not fined; LexisNexis tool attribution credited from firm's sworn show-cause response.",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-paed-2_25-cv-05135/pdf/USCOURTS-paed-2_25-cv-05135-0.pdf",
       "source_locator": "Lifetime Well LLC v. IBSpot.com Inc., No. 2:25-cv-05135-MAK (E.D. Pa.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Anderson’s account and detector reports do not establish which product generated each error. Payment and delivery are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-046",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2459,20 +2569,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-047-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Doc. 194 contained nonexistent quotations, defective citations and misrepresentations of authority. All five Lexos lawyers violated Rule 11(b) by signing or allowing their names on the filings without reasonable inquiry.",
+      "issued_date": "2026-02-02",
       "remedy": {
         "status": "sanctioned",
-        "notes": "The court publicly admonished all five attorneys under Rule 11(b). It fined Seth $5,000, Kula and Joe $3,000 each, and Cooper $1,000. It revoked Seth’s pro hac vice admission and released Doell from further sanctions."
+        "notes": "For the two filings together, the court publicly admonished Seth, Kula, Joe, Cooper and Doell and released Doell from further sanctions. It fined Seth $5,000, Kula and Joe $3,000 each and Cooper $1,000, payable to the court registry within 14 days of the order. It revoked Seth’s pro hac vice admission to that court and required him to self-report by providing the order to the state disciplinary authorities where he was licensed. Seth and Joe each had to file a certificate by February 28, 2026 specifying their respective firms’ procedures for ensuring accurate legal authority in future filings."
       },
-      "notes": "The court publicly admonished all five attorneys under Rule 11(b). It fined Seth $5,000, Kula and Joe $3,000 each, and Cooper $1,000. It revoked Seth’s pro hac vice admission and released Doell from further sanctions.",
       "source": "https://govinfo.gov/content/pkg/USCOURTS-ksd-2_22-cv-02324/pdf/USCOURTS-ksd-2_22-cv-02324-9.pdf",
       "source_locator": "Lexos Media IP, LLC v. Overstock.com, Inc., No. 2:22-cv-02324-JAR (D. Kan.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified."
+        "The order establishes the sanctions imposed. Payment, self-reporting and subsequent proceedings were not verified.",
+        "The order groups the filings under July 7, 2025. It does not separately date the replacement of Doc. 192 by Doc. 194 or establish the action’s filing date. The linked objection is limited to Doc. 194. The sanctions covered both filings."
       ],
       "ai_incident_law_record_id": "AIEL-2026-047",
       "anchors": [
@@ -2519,18 +2631,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-048-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The Tenth Circuit found nonexistent citations and misattributions in Amarsingh’s brief and imposed sanctions for her conduct.",
+      "issued_date": "2026-02-09",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$1,000 to Frontier (fee offset); mandatory Maryland bar referral; attorney appeared pro se on her own employment appeal."
+        "notes": "Amarsingh must pay Frontier $1,000 within 30 days of filing of the decision to offset fees and costs, and file sworn certification of compliance with the court. The clerk must send the order and judgment to the appropriate Maryland attorney disciplinary authority."
       },
-      "notes": "$1,000 to Frontier (fee offset); mandatory Maryland bar referral; attorney appeared pro se on her own employment appeal.",
       "source": "https://ca10.uscourts.gov/sites/ca10/files/opinions/010111382504.pdf",
       "source_locator": "Amarsingh v. Frontier Airlines, Inc., No. 24-1391 (10th Cir.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The opinion does not establish appeal commencement, payment or a Maryland disciplinary outcome. No separate certification deadline is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-048",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2578,9 +2694,9 @@
       "disposition": "confirmed",
       "remedy": {
         "status": "sanctioned",
-        "notes": "$900 on Azar alone; AI tool unnamed (accessed via unnamed AI \"consultant\"); co-counsel Keiter exonerated. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314)."
+        "notes": "Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The sanction was payable to the court clerk within 30 days after the remittitur was filed. The opinion did not identify the AI system. The March 13, 2026 modification concerned a different passage and left the judgment unchanged. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314)."
       },
-      "notes": "$900 on Azar alone; AI tool unnamed (accessed via unnamed AI \"consultant\"); co-counsel Keiter exonerated. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
+      "notes": "Mitchell Keiter signed the reply brief and stated that his responsibility was limited to formatting and filing it. The court imposed the $900 sanction on David Azar alone. The sanction was payable to the court clerk within 30 days after the remittitur was filed. The opinion did not identify the AI system. The March 13, 2026 modification concerned a different passage and left the judgment unchanged. On June 10, 2026, the California Supreme Court denied the petition for review (S295965, appellate case B329314).",
       "source": "https://courts.ca.gov/opinions/nonpub/B329314.PDF",
       "source_locator": "EFD USA, Inc. v. Band Pro Film and Digital, Inc., No. B329314 (Cal. Ct. App., 2d Dist., Div. Three) (unpublished)",
       "evidence_type": "primary record",
@@ -2636,18 +2752,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-050-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Roots violated Rule 11(b)(3) by submitting inaccurate and unsupported representations.",
+      "issued_date": "2026-04-01",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Charlotin tracker date (Feb 27) is the Show Cause Order; actual sanctions order is April 1, 2026. Case involves Joseph Maldonado-Passage (Joe Exotic), federally incarcerated."
+        "notes": "The court ordered Roots to pay $1,500 to the clerk and directed the clerk to send the opinion and show-cause order to Rhode Island’s attorney-disciplinary authority."
       },
-      "notes": "Charlotin tracker date (Feb 27) is the Show Cause Order; actual sanctions order is April 1, 2026. Case involves Joseph Maldonado-Passage (Joe Exotic), federally incarcerated.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.innd.124045/gov.uscourts.innd.124045.26.0.pdf",
       "source_locator": "Maldonado v. Professional Animal Retirement Center (PARC), No. 1:25-cv-00454-HAB-ALT (N.D. Ind.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No specific product, fabricated case, payment or disciplinary outcome is established."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-050",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2693,18 +2813,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-051-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found Mitchell violated Rule 11(b), applicable through Bankruptcy Rule 9011, by submitting the motions to quash with unverified and inaccurate authority.",
+      "issued_date": "2026-07-14",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Memorandum Opinion (ECF 312) by Chief Judge Eduardo V. Rodriguez; a conforming separate order was entered simultaneously and is a second primary document. The court did not find that Westlaw Precision produced the fabrications and expressly held causation immaterial, so the AI-establishment basis is counsel’s admission of use, not a judicial finding of tool output. The fee award is compensatory and joint and several with the Petitioning Creditors, not a penalty against counsel alone; the Fifth Circuit bars fee awards for court-initiated Rule 11(c)(1)(B) sanctions, which is why it rests on inherent power and § 105(a). Fee total verified by itemized arithmetic."
+        "notes": "Mitchell must register for and complete six hours of State Bar of Texas continuing legal education on generative AI in courts and file a compliance certificate with the court clerk by August 31, 2026."
       },
-      "notes": "Memorandum Opinion (ECF 312) by Chief Judge Eduardo V. Rodriguez; a conforming separate order was entered simultaneously and is a second primary document. The court did not find that Westlaw Precision produced the fabrications and expressly held causation immaterial, so the AI-establishment basis is counsel’s admission of use, not a judicial finding of tool output. The fee award is compensatory and joint and several with the Petitioning Creditors, not a penalty against counsel alone; the Fifth Circuit bars fee awards for court-initiated Rule 11(c)(1)(B) sanctions, which is why it rests on inherent power and § 105(a). Fee total verified by itemized arithmetic.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.485264/gov.uscourts.txsb.485264.312.0.pdf",
       "source_locator": "In re Rosslyn2016, LLC, Texas Esencia 2019 LLC and Timbers2020 LLC, No. 25-34507 (Bankr. S.D. Tex., Houston Div.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The record does not establish that Westlaw Precision generated the quotations. Commencement, training and payment remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-051",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2750,18 +2874,24 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-052-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Del Biaggio’s opening brief attributed fictitious quotations to PLCM Group, Inc. v. Drexler and that the decision did not address paralegal fees.",
+      "issued_date": "2026-07-10",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Certified for publication, making it precedential. In the same opinion the trial court’s separate § 1008(d) sanctions award against counsel was vacated and the respondents’ own frivolous-appeal sanctions motion was denied. Counsel’s declaration hedged that the errors \"were not willful or AI-driven without review,\" and footnote 6 reserves on whether every citation error is attributable to AI, but that reservation covers only uncatalogued additional errors, not the fabricated quotations. Charlotin lists the court as the 4th District; it is the First Appellate District, Division Four, and the tracker PDF filename misspells the caption as \"Del Baggio.\""
+        "notes": "The court declined to award sanctions to the Bansens. The court ordered Floyd to pay $1,500 to the appellate court clerk within 30 days after the remittitur was filed. Upon issuance of the remittitur, the clerk was to forward the opinion to the State Bar under Business and Professions Code § 6086.7(a)(3). Within 15 days of issuance, Floyd was to give his client a copy and file a certification with the court confirming he had done so."
       },
-      "notes": "Certified for publication, making it precedential. In the same opinion the trial court’s separate § 1008(d) sanctions award against counsel was vacated and the respondents’ own frivolous-appeal sanctions motion was denied. Counsel’s declaration hedged that the errors \"were not willful or AI-driven without review,\" and footnote 6 reserves on whether every citation error is attributable to AI, but that reservation covers only uncatalogued additional errors, not the fabricated quotations. Charlotin lists the court as the 4th District; it is the First Appellate District, Division Four, and the tracker PDF filename misspells the caption as \"Del Baggio.\"",
-      "source": "https://courts.ca.gov/opinions/documents/A174647.PDF",
+      "source": "https://courts.ca.gov/opinions/archive/A174647.PDF",
       "source_locator": "Del Biaggio v. Bansen, No. A174647 (Cal. Ct. App., 1st Dist., Div. 4) (Humboldt County Super. Ct. No. CV1901078)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The court did not identify a product or attribute every citation error to AI.",
+        "The notice filing date, appellate case summary filing date and notice receipt date differ. The opinion date is not used for the appeal filing date.",
+        "No compliance, payment or disciplinary outcome is inferred from the orders."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-052",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2806,19 +2936,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-053-allegation.json"
       ],
-      "disposition": "partial",
+      "disposition": "confirmed",
+      "summary": "The panel confirmed that the opening brief cited nonexistent cases and found Sabatini violated professional obligations.",
+      "issued_date": "2026-07-10",
       "remedy": {
-        "status": "referred for discipline",
-        "notes": "Marked FOR PUBLICATION; appeal from S.D. Fla. No. 1:22-cv-23519-KMM; panel Rosenbaum, Grant, and Kidd, opinion by Grant. Gate 1 rests on the court’s own finding, not an admission: \"By outsourcing his legal work to an AI algorithm, Sabatini violated his ethical duties to both his clients and this Court.\" Charlotin tags the tool \"Implied,\" which understates the record. No monetary sanction. The referral itself issues by a separate order through the Chief Judge, which is a distinct primary document not yet obtained. Tracker PDF filename misspells the defendant as \"Altas Air\" and omits co-defendant Flight Services International, LLC."
+        "status": "referral announced",
+        "notes": "The panel announced that the Chief Judge would refer the matter to the Committee on Lawyer Qualifications and Conduct by separate order."
       },
-      "notes": "Marked FOR PUBLICATION; appeal from S.D. Fla. No. 1:22-cv-23519-KMM; panel Rosenbaum, Grant, and Kidd, opinion by Grant. Gate 1 rests on the court’s own finding, not an admission: \"By outsourcing his legal work to an AI algorithm, Sabatini violated his ethical duties to both his clients and this Court.\" Charlotin tags the tool \"Implied,\" which understates the record. No monetary sanction. The referral itself issues by a separate order through the Chief Judge, which is a distinct primary document not yet obtained. Tracker PDF filename misspells the defendant as \"Altas Air\" and omits co-defendant Flight Services International, LLC.",
       "source": "https://media.ca11.uscourts.gov/opinions/pub/files/202411033.pdf",
       "source_locator": "Akerlund v. Atlas Air, Inc., Flight Services International, LLC, No. 24-11033 (11th Cir.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product, appellate filing dates, entry of a separate referral order and any disciplinary outcome remain unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-053",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2918,18 +3052,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-055-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that both sides filed hallucinated citations. It found bad faith by Wilson and Williams and negligent oversight by Ridgeway and McClinton, without finding bad faith by resident counsel.",
+      "issued_date": "2026-06-08",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Sanctions Order, Doc. 123, by Senior U.S. District Judge Sharion Aycock. The $8,000 is an aggregate of four separate per-attorney fines, not a single award. Bad faith was found only as to the two lead attorneys; the resident attorneys were found negligent and careless but not in bad faith. Do not attribute the defence tool to “First Drafts” — the order treats them as two distinct tools and names no vendor for either. Related but distinct corpus record: AIEL-2026-031 (In re Wise, Bankr. W.D. La.) involves the same plaintiff-side attorney; this order discusses that matter as later repeat conduct, and the Withers conduct predates it."
+        "notes": "The court revoked Wilson’s and Williams’s pro hac vice admissions and barred each from appearing in the district for two years. It disqualified Ridgeway and McClinton. Fines payable to the court registry within 30 days of the June 8 order were $2,500 for Wilson, $3,500 for Williams and $1,000 each for Ridgeway and McClinton. Wilson must attend AI training with an ethics component and submit proof within 60 days. The clerk must send the order to the Mississippi, Louisiana and Texas bars and through court clerks to the judges handling Wise and Marinesi."
       },
-      "notes": "Sanctions Order, Doc. 123, by Senior U.S. District Judge Sharion Aycock. The $8,000 is an aggregate of four separate per-attorney fines, not a single award. Bad faith was found only as to the two lead attorneys; the resident attorneys were found negligent and careless but not in bad faith. Do not attribute the defence tool to “First Drafts” — the order treats them as two distinct tools and names no vendor for either. Related but distinct corpus record: AIEL-2026-031 (In re Wise, Bankr. W.D. La.) involves the same plaintiff-side attorney; this order discusses that matter as later repeat conduct, and the Withers conduct predates it.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.50181/gov.uscourts.msnd.50181.123.0_1.pdf",
       "source_locator": "Withers v. City of Aberdeen, No. 1:24-CV-218-SA-RP (N.D. Miss.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order identifies separate supervisory duties, not tool use by resident counsel. Precise filing dates, compliance and later disposition are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-055",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -2974,19 +3112,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-056-allegation.json"
       ],
-      "disposition": "partial",
+      "disposition": "confirmed",
+      "summary": "The court confirmed that Blackburn’s dismissal briefing cited nonexistent authority and misstated the law.",
+      "issued_date": "2026-03-10",
       "remedy": {
         "status": "admonished",
-        "notes": "Opinion and Order, Dkt. 161, by Judge Jennifer L. Rochon; the AI discussion is a threshold section preceding the merits. This is the first AI-related judicial finding in this matter and the one that carries gate-1 weight: two later orders (Dkt. 206 of 2026-06-23 and an order of 2026-07-10) reference AI only as allegation, denial, or recitation of sanctions in other matters, and the Grievance Committee referral that followed rests on deposition conduct rather than AI use. Record the vendor attribution as claimed-and-denied, not as established. Related matters involving the same attorney, none yet in the corpus: Jakes v. Youngblood (W.D. Pa.), Facey v. Fisher (N.Y. Sup. Ct.), and Flycatcher Corp. v. Affable Ave. LLC (S.D.N.Y.)."
+        "notes": "The court publicly admonished Blackburn. It declined to strike defendants’ submissions or award Cartagena fees for these defects. Further misconduct could lead to sanctions or disciplinary referral."
       },
-      "notes": "Opinion and Order, Dkt. 161, by Judge Jennifer L. Rochon; the AI discussion is a threshold section preceding the merits. This is the first AI-related judicial finding in this matter and the one that carries gate-1 weight: two later orders (Dkt. 206 of 2026-06-23 and an order of 2026-07-10) reference AI only as allegation, denial, or recitation of sanctions in other matters, and the Grievance Committee referral that followed rests on deposition conduct rather than AI use. Record the vendor attribution as claimed-and-denied, not as established. Related matters involving the same attorney, none yet in the corpus: Jakes v. Youngblood (W.D. Pa.), Facey v. Fisher (N.Y. Sup. Ct.), and Flycatcher Corp. v. Affable Ave. LLC (S.D.N.Y.).",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.641455/gov.uscourts.nysd.641455.161.0.pdf",
       "source_locator": "Joseph Cartagena v. Terrance Dixon, Tyrone Blackburn, and T.A. Blackburn Law, PLLC, No. 1:25-cv-03552 (JLR) (S.D.N.Y.)",
       "evidence_type": "primary record",
       "verified": "2026-07-24",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "Product attribution and verification remain unresolved. The warning does not establish a subsequent sanction or disciplinary referral."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-056",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3089,20 +3231,21 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-058-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found Blackburn’s briefing contained inaccurate citations and quotations, including misquotations of its own opinion. It found the same problems in the reply and imposed Rule 11 sanctions.",
+      "issued_date": "2025-10-06",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Memorandum Order, ECF No. 71, by Judge William S. Stickman IV. The native image-only order was verified through RECAP against its caption, docket, filing date, entry number, and PACER case ID, then OCR-reviewed across all six pages. Corrects the review draft's mistaken first name: the sanctioned attorney is Tyrone Blackburn, not Arthur Aidala Blackburn."
+        "notes": "Blackburn must pay Jakes’s counsel $5,000 in attorneys’ fees in monthly installments of at least $500 until paid in full, with the first $500 due by November 15, 2025. The court denied the rest of the fee petition, revoked Blackburn’s pro hac vice status and granted his withdrawal. He must attach this order to each future notice of appearance or motion to appear pro hac vice in the Western District of Pennsylvania."
       },
-      "notes": "Memorandum Order, ECF No. 71, by Judge William S. Stickman IV. The native image-only order was verified through RECAP against its caption, docket, filing date, entry number, and PACER case ID, then OCR-reviewed across all six pages. Corrects the review draft's mistaken first name: the sanctioned attorney is Tyrone Blackburn, not Arthur Aidala Blackburn.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.pawd.314851/gov.uscourts.pawd.314851.71.0.pdf",
       "source_locator": "Jakes v. Youngblood, No. 2:24-cv-01608-WSS (W.D. Pa.)",
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
+      "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "The order sets the payment obligation. Payment and subsequent proceedings were not verified."
+        "The dismissal brief filing date is distinct from the unverified date this action began. Payment, later compliance and subsequent proceedings were not verified."
       ],
       "ai_incident_law_record_id": "AIEL-2026-058",
       "anchors": [
@@ -3149,18 +3292,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-059-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found Rule 11 violations by signers Jane Watson and Nick Norris, held Watson & Norris, PLLC jointly responsible and sanctioned Louis Watson in his supervisory capacity.",
+      "issued_date": "2025-12-19",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Sanctions Order, ECF No. 79, by Senior Judge Sharion Aycock. The native order was verified through RECAP against its caption, docket, filing date, entry number, and PACER case ID. The order names Grok as Watson's external AI tool and separately describes the firm's permitted Smokeball tool, Archie; do not attribute the defective filing to Archie. The court found a monetary fine would not provide meaningful deterrence and imposed structural and practice restrictions instead."
+        "notes": "The court disqualified all three attorneys and their respective firms from this case. Jane Watson must seek withdrawal from cases assigned to Judge Aycock and may not appear in other cases assigned to her for two years. All three lawyers must notify all presiding judges in their pending state and federal cases by providing the order within 30 days, a continuing duty for those cases, and certify by docket notice within seven days of completion. The clerk must send the order to the Mississippi Bar. Within 60 days the firm must report an audit of substantive filings Jane Watson signed since becoming an associate, identifying cases, errors and corrective actions, with sworn certifications by all three lawyers. Separately, the court stayed the case for 60 days for new counsel and directed Norris to provide Billups’s contact information."
       },
-      "notes": "Sanctions Order, ECF No. 79, by Senior Judge Sharion Aycock. The native order was verified through RECAP against its caption, docket, filing date, entry number, and PACER case ID. The order names Grok as Watson's external AI tool and separately describes the firm's permitted Smokeball tool, Archie; do not attribute the defective filing to Archie. The court found a monetary fine would not provide meaningful deterrence and imposed structural and practice restrictions instead.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.msnd.49169/gov.uscourts.msnd.49169.79.0.pdf",
       "source_locator": "Billups v. Louisville Municipal School District, No. 1:24-cv-00074-SA-RP (N.D. Miss.)",
       "evidence_type": "primary record",
       "verified": "2026-07-25",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "No other lawyer’s use of Grok, compliance or subsequent bar outcome is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-059",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3206,18 +3353,23 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-060-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court confirmed the misquotations but declined to strike the brief or dismiss the appeal. It found Cole’s violation of Rule 341(h)(5) willful under Rule 375(a) and his arguments frivolous under Rule 375(b).",
+      "issued_date": "2026-07-28",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Published opinion filed 28 July 2026, Second Division, Presiding Justice Van Tine. Verified against the Illinois courts' own resource copy; caption, docket number, neutral citation and filing date all match. The $1,500-per-item rate is the court's own stated calculation and is higher than the $1,000-per-fabrication rate it surveyed from other Illinois decisions."
+        "notes": "Cole was ordered to pay the First District appellate clerk $15,000 within 30 days of the July 28, 2026 opinion, calculated at $1,500 for each of ten defects in the briefs. The court directed the clerk to send the opinion to the Illinois Attorney Registration and Disciplinary Commission."
       },
-      "notes": "Published opinion filed 28 July 2026, Second Division, Presiding Justice Van Tine. Verified against the Illinois courts' own resource copy; caption, docket number, neutral citation and filing date all match. The $1,500-per-item rate is the court's own stated calculation and is higher than the $1,000-per-fabrication rate it surveyed from other Illinois decisions.",
       "source": "https://illinoiscourts.gov/resources/23d7df84-ed51-48df-8477-3a6872db40d5/file",
       "source_locator": "Scott v. Illinois Human Rights Commission, 2026 IL App (1st) 251462, No. 1-25-1462",
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The date of the defective opening brief is unverified. July 29, 2025 dates the judicial review request.",
+        "Cole’s account and the court’s assessment differ on verification. Payment and any later discipline are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-060",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3263,18 +3415,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-061-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Miller’s submission of unverified AI-generated legal authorities warranted Rule 11 sanctions.",
+      "issued_date": "2026-08-04",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Order Imposing Sanctions by Judge Vernon D. Oliver. The native order was resolved through the CourtListener RECAP API using the PACER case id (ctd.169303) and the filepath_local value for entry 43, then verified against its caption, docket number, entry number and 08/04/26 filing stamp. Open Law is a paid legal-research tool distinct from the general-purpose assistants; the order names all three."
+        "notes": "The court imposed $3,500 on Miller for deposit with the clerk by August 14, 2026 and referred the matter to the Grievance Committee under Local Rule 83(c)(2). The exclusion motion was withdrawn and the dismissal motion terminated. Defendants could file a corrected dismissal motion by August 14. Plaintiffs could respond by September 4 and defendants reply by September 18. Every legal authority defendants cite in future filings must link to its Westlaw or Lexis entry."
       },
-      "notes": "Order Imposing Sanctions by Judge Vernon D. Oliver. The native order was resolved through the CourtListener RECAP API using the PACER case id (ctd.169303) and the filepath_local value for entry 43, then verified against its caption, docket number, entry number and 08/04/26 filing stamp. Open Law is a paid legal-research tool distinct from the general-purpose assistants; the order names all three.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.ctd.169303/gov.uscourts.ctd.169303.43.0.pdf",
       "source_locator": "Barteca Holdings LLC v. Tacobarn Newtown LLC, No. 3:26-cv-00250-VDO (D. Conn.), ECF No. 43",
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish which tool generated a particular error. Deposit, refiling, disciplinary outcome and commencement date are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-061",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3319,19 +3475,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-062-allegation.json"
       ],
-      "disposition": "dismissed",
+      "disposition": "confirmed",
+      "summary": "The court found false citations in LeDoux’s Daubert motion and held Stewart responsible under Rule 11(b) for failing to verify citations across multiple filings.",
+      "issued_date": "2026-07-24",
       "remedy": {
-        "status": "sanctioned; case dismissed with prejudice",
-        "notes": "Order on Sanctions by Judge Tiffany M. Cartwright, discharging the 4 February 2026 show-cause order at ECF No. 209. The native order was resolved through the CourtListener RECAP API using the PACER case id (wawd.339711) and the filepath_local value for entry 265, then verified against caption, docket number, entry number and 07/24/26 filing stamp. The closed-system belief is recorded by the court as counsel's explanation, not as a finding that such systems cannot hallucinate. Updated 19 August 2026 for the Order Granting Defendants' Motion for Summary Judgment at ECF No. 269, filed 18 August 2026, resolved through the RECAP path for entry 269 and byte-identical to the tracker's copy at 304,135 bytes. That order extends the incident from counsel-side to expert-side AI use: the fabricated citations reached an expert report, the expert was excluded, and the case ended. It is the corpus's first record in which AI-hallucinated authority is the stated basis for excluding an expert witness."
+        "status": "sanctioned",
+        "notes": "Stewart must personally pay $3,000 to the clerk within 21 days of the order, give Joann LeDoux a copy of the order and certify delivery to the court by July 28, 2026. She must certify in all subsequent briefing in this case that all citations were verified and accurately support the propositions stated."
       },
-      "notes": "Order on Sanctions by Judge Tiffany M. Cartwright, discharging the 4 February 2026 show-cause order at ECF No. 209. The native order was resolved through the CourtListener RECAP API using the PACER case id (wawd.339711) and the filepath_local value for entry 265, then verified against caption, docket number, entry number and 07/24/26 filing stamp. The closed-system belief is recorded by the court as counsel's explanation, not as a finding that such systems cannot hallucinate. Updated 19 August 2026 for the Order Granting Defendants' Motion for Summary Judgment at ECF No. 269, filed 18 August 2026, resolved through the RECAP path for entry 269 and byte-identical to the tracker's copy at 304,135 bytes. That order extends the incident from counsel-side to expert-side AI use: the fabricated citations reached an expert report, the expert was excluded, and the case ended. It is the corpus's first record in which AI-hallucinated authority is the stated basis for excluding an expert witness.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.339711/gov.uscourts.wawd.339711.265.0.pdf",
       "source_locator": "LeDoux v. Outliers, Inc., No. 3:24-cv-05808-TMC (W.D. Wash.), ECF No. 265",
       "evidence_type": "primary record",
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The later merits ruling is outside the citation claim. No payment, delivery or subsequent compliance is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-062",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3374,18 +3534,24 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-063-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found erroneous citations in both briefs and a Rule 1.1 competence violation. It attributed the errors to negligence, not intentional deception. GLG Law shared responsibility for lacking safeguards. The court did not decide whether other rules were violated.",
+      "issued_date": "2026-07-31",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Per curiam order of 31 July 2026, the Connecticut Supreme Court's first generative-AI hallucination sanction, consolidating two docket numbers. Verified against the Judicial Branch's own advance-release copy. The order names no AI product, so the record uses the unnamed-but-admitted qualifier. The monetary component is a charitable donation of $1,000 each by counsel and the firm, not a fine, and the third-party hallucination tracker recorded only a single $1,000 figure and omitted the firm's parallel obligation."
+        "notes": "The court ordered Gottlieb to complete six additional hours of ethics and law office management education beyond his annual twelve, including three on generative AI. Gottlieb and GLG Law must each donate $1,000 to CT Bar Institute, Inc. Within six months of issuance they must report whether they complied under both dockets through the Appellate Clerk, copying the Statewide Grievance Committee. Gottlieb must comply with reciprocal discipline obligations elsewhere. The court’s courtesy copy to the committee is not a further disciplinary referral."
       },
-      "notes": "Per curiam order of 31 July 2026, the Connecticut Supreme Court's first generative-AI hallucination sanction, consolidating two docket numbers. Verified against the Judicial Branch's own advance-release copy. The order names no AI product, so the record uses the unnamed-but-admitted qualifier. The monetary component is a charitable donation of $1,000 each by counsel and the firm, not a fine, and the third-party hallucination tracker recorded only a single $1,000 figure and omitted the firm's parallel obligation.",
       "source": "https://jud.ct.gov/external/supapp/Cases/AROcr/CR355/ORD355.3.pdf",
       "source_locator": "TOV Realty, LLC v. Suarez (SC 21183) and Kosel Equity, LLC v. MacGregor (SC 21184), 355 Conn. 902 (2026)",
       "evidence_type": "primary record",
       "verified": "2026-08-16",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The amici who raised the issue are identified collectively through their counsel. The order does not specify which individual amici spoke.",
+        "The application year uses two mirrored merits opinions. The sanction order is a Judicial Branch release, not a certification of later case status. No single commencement date is inferred for the two appeals.",
+        "Compliance with the sanctions and any reciprocal proceedings were not verified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-063",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3430,19 +3596,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-064-allegation.json"
       ],
-      "disposition": "partial",
+      "disposition": "confirmed",
+      "summary": "The court found that the Rodriguez authority as cited did not exist and that two quotations attributed to Mansky were absent. It did not determine whether AI supplied the citation.",
+      "issued_date": "2026-05-22",
       "remedy": {
         "status": "admonished; no sanction imposed",
-        "notes": "Order of Chief District Judge Halil S. Ozerden, 22 May 2026, resolving the 1 May 2026 show-cause order at ECF No. 25. Admitted under the undetermined-attribution rule in INTENT.md: AI is raised in the primary source and remains undisplaced, but no tribunal finding attributes the citation to it. Counsel's own words, quoted by the court, are that he was \"not certain it came from the AI preview\" though \"it may have appeared there.\" The court itself made no attribution finding, observing only that \"[i]n the age of artificial intelligence, all attorneys must remember their obligations under Rule 11.\" The implicated mechanism is passive exposure to an AI-generated summary in general web search results rather than use of a legal-research AI tool, which distinguishes this record from the corpus's tool-attributed sanctions and connects it to AIEL-GLOB-013 on Google AI Overviews. Both orders resolved through the CourtListener RECAP API and verified against caption, docket number, entry number and filing stamp."
+        "notes": "The court admonished Rice and warned that future conduct of this kind would result in sanctions. It imposed no sanction in this order."
       },
-      "notes": "Order of Chief District Judge Halil S. Ozerden, 22 May 2026, resolving the 1 May 2026 show-cause order at ECF No. 25. Admitted under the undetermined-attribution rule in INTENT.md: AI is raised in the primary source and remains undisplaced, but no tribunal finding attributes the citation to it. Counsel's own words, quoted by the court, are that he was \"not certain it came from the AI preview\" though \"it may have appeared there.\" The court itself made no attribution finding, observing only that \"[i]n the age of artificial intelligence, all attorneys must remember their obligations under Rule 11.\" The implicated mechanism is passive exposure to an AI-generated summary in general web search results rather than use of a legal-research AI tool, which distinguishes this record from the corpus's tool-attributed sanctions and connects it to AIEL-GLOB-013 on Google AI Overviews. Both orders resolved through the CourtListener RECAP API and verified against caption, docket number, entry number and filing stamp.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.mssd.130336/gov.uscourts.mssd.130336.28.0.pdf",
       "source_locator": "Fuselier v. Riscassi, No. 1:25-cv-268-HSO-BWR (S.D. Miss.), ECF No. 28",
       "evidence_type": "primary record",
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The source of the web citation, AI involvement and any intended alternative authority remain unresolved. No commencement date or later sanction is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-064"
     },
     {
@@ -3481,19 +3651,23 @@
       "decides": [
         "https://aiincidentlaw.org/allegation/aiel-2026-065-allegation.json"
       ],
-      "disposition": "confirmed",
+      "disposition": "partial",
+      "summary": "The council upheld the inadequate representation objection concerning M and A. It rejected the separate confidentiality allegation and upheld the remainder of the dean’s objection.",
+      "issued_date": "2026-07-27",
       "remedy": {
         "status": "reprimanded; costs ordered",
-        "notes": "Decision of 27 July 2026, Raad van Discipline in het ressort 's-Hertogenbosch (mr. E. Loesberg presiding), on the official Dutch government tuchtrecht publication. Promoted from AIEL-GLOB-016 under the jurisdiction rule in INTENT.md: source language does not block admission. Operative language quoted in the original with English renderings. Measure: \"legt aan verweerster de maatregel van berisping\" (imposes on the respondent the measure of reprimand). Costs: \"veroordeelt verweerster tot betaling van de proceskosten van EUR 1.250,- aan de Nederlandse Orde van Advocaten\", split at 7.1 into \"EUR 750,-\" for the Netherlands Bar and \"EUR 500,- kosten van de Staat\". This is a costs order (proceskosten), not a fine; a third-party tracker recorded it as a monetary fine and that characterisation is not adopted. On AI attribution, the tool is NOT named for these matters: asked \"Welke AI-tool heeft u gebruikt in de hiervoor genoemde zaken?\" the advocate answered \"Ik heb niet kunnen achterhalen welke AI-tool ik heb gebruikt\" (I have not been able to determine which AI tool I used), and identified LegalPA only as \"de laatste tool die ik heb gebruikt\" (the last tool I used), cancelled the month before. An earlier draft of this record attributed the matter to LegalPA; that overstated the source and has been corrected. The decision records the defect as \"onjuiste verwijzingen naar (deels niet bestaande) rechtspraak\" (incorrect references to partly nonexistent case law) and ECLI references that \"na controle niet traceerbaar bleken\" (proved untraceable on verification). The confidentiality limb of the objection was rejected because she entered no confidential data into the tool."
+        "notes": "The council reprimanded the lawyer and ordered one €1,250 payment to the Netherlands Bar within four weeks after the decision becomes final. The amount includes €750 in Bar costs and €500 in State costs."
       },
-      "notes": "Decision of 27 July 2026, Raad van Discipline in het ressort 's-Hertogenbosch (mr. E. Loesberg presiding), on the official Dutch government tuchtrecht publication. Promoted from AIEL-GLOB-016 under the jurisdiction rule in INTENT.md: source language does not block admission. Operative language quoted in the original with English renderings. Measure: \"legt aan verweerster de maatregel van berisping\" (imposes on the respondent the measure of reprimand). Costs: \"veroordeelt verweerster tot betaling van de proceskosten van EUR 1.250,- aan de Nederlandse Orde van Advocaten\", split at 7.1 into \"EUR 750,-\" for the Netherlands Bar and \"EUR 500,- kosten van de Staat\". This is a costs order (proceskosten), not a fine; a third-party tracker recorded it as a monetary fine and that characterisation is not adopted. On AI attribution, the tool is NOT named for these matters: asked \"Welke AI-tool heeft u gebruikt in de hiervoor genoemde zaken?\" the advocate answered \"Ik heb niet kunnen achterhalen welke AI-tool ik heb gebruikt\" (I have not been able to determine which AI tool I used), and identified LegalPA only as \"de laatste tool die ik heb gebruikt\" (the last tool I used), cancelled the month before. An earlier draft of this record attributed the matter to LegalPA; that overstated the source and has been corrected. The decision records the defect as \"onjuiste verwijzingen naar (deels niet bestaande) rechtspraak\" (incorrect references to partly nonexistent case law) and ECLI references that \"na controle niet traceerbaar bleken\" (proved untraceable on verification). The confidentiality limb of the objection was rejected because she entered no confidential data into the tool.",
       "source": "https://tuchtrecht.overheid.nl/zoeken/resultaat/uitspraak/2026/ECLI_NL_TADRSHE_2026_93",
       "source_locator": "Beslissing in de zaak 26-379/DB/LI/D, ECLI:NL:TADRSHE:2026:93 (Raad van Discipline in het ressort 's-Hertogenbosch)",
       "evidence_type": "primary record",
       "verified": "2026-08-19",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "July 10 dates only M’s answer. The product used for either pleading, finality and payment remain unverified. English summary of the Dutch decision."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-065"
     },
     {
@@ -3536,18 +3710,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-066-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found repeated Rule 11 violations for fake, false and misleading authorities and found that Johnson lied about AI use.",
+      "issued_date": "2026-08-28",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Opinion and Order of Sanctions by Judge Steven D. Grimberg, resolved through the CourtListener RECAP path (PACER case id gand.358237, entry 66). No AI product is named anywhere in the order — \"ChatGPT\" appears only inside the title of a CLE course counsel claimed to have completed (\"ChatGPT, Alexa, and Siri Are Out to Get You!\") — so the tracker's implied product tag does not survive. The tracker's outcome tag (\"Monetary Sanctions; CLE\") is inaccurate: the court expressly declined to order additional CLE and instead required documentation of previously completed training."
+        "notes": "The court doubled $4,000 ($1,000 per selected example) to $8,000 for dishonesty. Johnson must pay the court registry’s general sanctions fund within 30 days of the order and include case and order numbers on the check. Within seven days he must file a notice attaching documentation of all ethics and technology CLE courses enrolled in and completed from the June 26 hearing through his August 11 response. The court reserved further sanctions and declined defense fees."
       },
-      "notes": "Opinion and Order of Sanctions by Judge Steven D. Grimberg, resolved through the CourtListener RECAP path (PACER case id gand.358237, entry 66). No AI product is named anywhere in the order — \"ChatGPT\" appears only inside the title of a CLE course counsel claimed to have completed (\"ChatGPT, Alexa, and Siri Are Out to Get You!\") — so the tracker's implied product tag does not survive. The tracker's outcome tag (\"Monetary Sanctions; CLE\") is inaccurate: the court expressly declined to order additional CLE and instead required documentation of previously completed training.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.gand.358237/gov.uscourts.gand.358237.66.0.pdf",
       "source_locator": "Erin Booker v. The Kroger Co., No. 1:26-cv-02006-SDG (N.D. Ga.), ECF No. 66",
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The product and extent of generation remain unknown. No payment or completed training is inferred."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-066",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3593,18 +3771,23 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-067-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court confirmed the two misrepresentations identified by U.S. Bank and documented additional citation defects. It sanctioned Keefe under Rule 9.410(a) for AI misuse and his late show-cause response.",
+      "issued_date": "2026-08-21",
       "remedy": {
-        "status": "sanctioned; judgment affirmed",
-        "notes": "Opinion by Rothstein-Youakim, J. (Northcutt and Smith, JJ., concurring), marked subject to revision prior to official publication at the time of verification — recheck for a final So. 3d citation. Counsel admitted using AI as \"a supplemental research tool\" but did not \"fully appreciate that such tools can generate inaccurate or nonexistent citations.\" The opinion itself cites Damien Charlotin's hallucination database at footnote 2 and discusses the June 15, 2026 amendment to Fla. R. Gen. Prac. & Jud. Admin. 2.515(d), which now requires an express representation that cited authorities exist and are accurately cited."
+        "status": "sanctioned",
+        "notes": "The court struck the amended initial and reply briefs on February 20 and allowed rebriefing. It ordered Keefe to pay the appellate clerk $1,500 within 14 days of the August 21 opinion, $500 for the late response and $1,000 for AI misuse. The trial court was to determine reasonable fees for U.S. Bank’s work researching and answering the amended initial brief only. Keefe alone owed both the fine and fees and could not charge his clients. The court referred him to The Florida Bar."
       },
-      "notes": "Opinion by Rothstein-Youakim, J. (Northcutt and Smith, JJ., concurring), marked subject to revision prior to official publication at the time of verification — recheck for a final So. 3d citation. Counsel admitted using AI as \"a supplemental research tool\" but did not \"fully appreciate that such tools can generate inaccurate or nonexistent citations.\" The opinion itself cites Damien Charlotin's hallucination database at footnote 2 and discusses the June 15, 2026 amendment to Fla. R. Gen. Prac. & Jud. Admin. 2.515(d), which now requires an express representation that cited authorities exist and are accurately cited.",
       "source": "https://flcourts-media.flcourts.gov/content/download/2494161/opinion/Opinion_2024-1392.pdf",
       "source_locator": "Capital Standard, LLC v. U.S. Bank National Association, as trustee for Bear Stearns Asset Backed Securities I Trust 2005-AC9, No. 2D2024-1392 (Fla. 2d DCA)",
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The January 8, 2026 order supplies only a latest bound for the challenged briefs. The proceeding filing date is unverified.",
+        "The tool and extent of checking are uncertain. The opinion was subject to revision. The fee amount, payment and later discipline are unverified."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-067",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3650,18 +3833,22 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-068-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court confirmed the two false quotations in the fee response and found violations including Rule 11(b)(2). It considered additional briefs when assessing discipline.",
+      "issued_date": "2026-08-24",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Order by Judge Dominic W. Lanza, resolved through the CourtListener RECAP path (PACER case id azd.1348340, entry 179). This is the terminal order of a three-stage proceeding (Doc. 163 order to show cause, Doc. 172 finding of AI misuse, Doc. 179 final reprimand); no earlier phase of this matter previously existed in the corpus. Note: the hallucination tracker's separate entry for an earlier July 28, 2026 phase of this same matter attributes one of the fabricated quotations to \"Claude AI,\" but this order quotes counsel's own admission that she \"utilized ChatGPT\" for that same brief — treat any future Claude attribution for this matter with caution pending re-verification against Doc. 172."
+        "notes": "The court issued a formal public reprimand. Tate must disclose this discipline wherever she is required to report past attorney discipline."
       },
-      "notes": "Order by Judge Dominic W. Lanza, resolved through the CourtListener RECAP path (PACER case id azd.1348340, entry 179). This is the terminal order of a three-stage proceeding (Doc. 163 order to show cause, Doc. 172 finding of AI misuse, Doc. 179 final reprimand); no earlier phase of this matter previously existed in the corpus. Note: the hallucination tracker's separate entry for an earlier July 28, 2026 phase of this same matter attributes one of the fabricated quotations to \"Claude AI,\" but this order quotes counsel's own admission that she \"utilized ChatGPT\" for that same brief — treat any future Claude attribution for this matter with caution pending re-verification against Doc. 172.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.azd.1348340/gov.uscourts.azd.1348340.179.0.pdf",
       "source_locator": "Michael L. Ruiz v. Magellan Financial & Insurance Services, No. CV-23-02090-PHX-DWL (D. Ariz.), Doc. 179",
       "evidence_type": "primary record",
       "verified": "2026-09-02",
       "asserted_by_adopter": "https://aiincidentlaw.org/",
-      "projection_basis": "legacy-filing-status-inference",
-      "admission_status": "legacy-unreviewed",
+      "projection_basis": "curated-legal-graph",
+      "admission_status": "source-consistency-reviewed-changes",
+      "source_review_unresolved": [
+        "The order does not establish exact filing dates or a post-warning sequence for all four briefs. No single product is assigned to every defect."
+      ],
       "ai_incident_law_record_id": "AIEL-2026-068",
       "anchors": [
         "https://everyailaw.com/obligation-category/human-oversight.json"
@@ -3766,12 +3953,12 @@
         "https://aiincidentlaw.org/allegation/aiel-2026-070-allegation.json"
       ],
       "disposition": "confirmed",
+      "summary": "The court found that Higbie violated Rule 11 by presenting nonexistent quotations and misrepresenting what cited opinions said without a reasonable inquiry. The court found bad faith, considering his conduct after the replies alerted him to the defects.",
       "issued_date": "2026-09-14",
       "remedy": {
         "status": "sanctioned",
-        "notes": "Order of Judge Cathy Seibel, 14 September 2026, resolving a sua sponte Rule 11 order to show cause. The forward-looking GenAI certification requirement is the distinguishing feature: it binds counsel on any future filing rather than only in this case, and the corpus holds no comparable standing disclosure remedy. The order places the conduct in the middle of a three-part hallucination taxonomy, fabricated quotations attributed to real decisions rather than wholly nonexistent cases. The denial of opposing counsel’s fee requests turns on the procedural posture, not on the gravity of the conduct."
+        "notes": "The court ordered Higbie to pay $500 to the Clerk of Court, S.D.N.Y., within 30 days of the order and to serve the order on Stuart Tiekert and file proof of service within 14 days of the order. By December 31, 2026, he must submit verification of at least two New York CLE credits in Ethics and Professionalism on AI and its ethical use in practice. Each future filing Higbie submits in that court for which he uses GenAI in research or drafting must certify which portions it assisted, which tools he used, how he used them and how he verified the cases, quotations and legal statements he relied on."
       },
-      "notes": "Order of Judge Cathy Seibel, 14 September 2026, resolving a sua sponte Rule 11 order to show cause. The forward-looking GenAI certification requirement is the distinguishing feature: it binds counsel on any future filing rather than only in this case, and the corpus holds no comparable standing disclosure remedy. The order places the conduct in the middle of a three-part hallucination taxonomy, fabricated quotations attributed to real decisions rather than wholly nonexistent cases. The denial of opposing counsel’s fee requests turns on the procedural posture, not on the gravity of the conduct.",
       "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.607614/gov.uscourts.nysd.607614.100.0.pdf",
       "source_locator": "Tiekert v. Village of Mamaroneck, No. 23-CV-8714 (CS) (S.D.N.Y.), ECF No. 100",
       "evidence_type": "primary record",
@@ -3779,8 +3966,8 @@
       "projection_basis": "curated-legal-graph",
       "admission_status": "source-consistency-reviewed-changes",
       "source_review_unresolved": [
-        "Professional-discipline outcomes referred to a bar or disciplinary authority are not resolved by this order and were not followed up.",
-        "No date is established for the underlying filing that carried the defective citations, so no incident date is recorded."
+        "The order does not establish payment, service, completion of training or future compliance. It does not order a disciplinary referral.",
+        "The order distinguishes state commencement on August 28, 2023 from federal removal on October 4, 2023. The historical filing_date is the ruling date, so it does not supply a proceeding filing date."
       ],
       "ai_incident_law_record_id": "AIEL-2026-070"
     },

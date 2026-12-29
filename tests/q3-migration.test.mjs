@@ -99,10 +99,16 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.ok(changes.every(c => c.new_targets.length === 0));
   assert.deepEqual(relationshipChanges(withdrawal, before), [], "no new edges");
 
-  // Derive the remedy narrative and five source qualifications from admitted inputs.
+  // The first Campos correction predates the later claim and remedy review.
+  // Derive that historical result from the exact pre-pilot packet.
+  const pilotBase = "e864dde413275110680644ffe2e77631e40f8b89";
+  const original = file => JSON.parse(execFileSync("git", ["show", pilotBase + ":" + file],
+    { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
+  const oldRecords = original("data/data.json").datasets.included.records;
+  const oldReceipts = original("data/admission/receipts.json").records;
   const [data, receipts] = loadInputs();
-  const campos = data.datasets.included.records.find(row => row.error_id === "AIEL-2026-032");
-  const limits = receipts.records["included/AIEL-2026-032"].unresolved;
+  const campos = oldRecords.find(row => row.error_id === "AIEL-2026-032");
+  const limits = oldReceipts["included/AIEL-2026-032"].unresolved;
   const corrected = structuredClone(withdrawal);
   const decision = "https://aiincidentlaw.org/determination/aiel-2026-032-determination.json";
   corrected.nested_semantics[decision].remedy.notes = campos.notes_on_resolution;
@@ -113,16 +119,26 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.equal(corrected.naming_profile_version, "2.0.0");
   corrected.naming_profile_version = "2.0.1";
   // Replay the Campos-only result independently of the later citation corrections.
-  // Restore only the pilot inputs from pre-pilot main. Other drift must still fail.
-  const pilotBase = "e864dde413275110680644ffe2e77631e40f8b89";
-  const original = file => JSON.parse(execFileSync("git", ["show", pilotBase + ":" + file],
-    { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
-  const oldRecords = original("data/data.json").datasets.included.records;
-  const oldReceipts = original("data/admission/receipts.json").records;
+  // Restore only named owner corrections from pre-pilot main. Other drift must still fail.
   const replay = structuredClone(data);
   const replayReceipts = structuredClone(receipts);
-  const pilot = ["AIEL-2024-003", "AIEL-2026-042", "AIEL-2026-072", "AIEL-2026-073"];
-  for (const id of pilot) {
+  const corrections = [
+    "AIEL-2024-003", "AIEL-2026-042", "AIEL-2026-072", "AIEL-2026-073",
+    "AIEL-2024-001", "AIEL-2025-006", "AIEL-2026-027", "AIEL-2026-030", "AIEL-2026-052",
+    "AIEL-2026-034", "AIEL-2026-040", "AIEL-2026-049", "AIEL-2026-070", "AIEL-2026-071",
+    "AIEL-2025-004", "AIEL-2024-008", "AIEL-2026-032", "AIEL-2026-035", "AIEL-2026-047",
+    "AIEL-2024-010", "AIEL-2024-014", "AIEL-2024-015", "AIEL-2025-016", "AIEL-2026-020",
+    "AIEL-2026-022", "AIEL-2026-058", "AIEL-2026-060", "AIEL-2026-063", "AIEL-2026-067",
+    "AIEL-2026-024", "AIEL-2026-025", "AIEL-2026-033", "AIEL-2026-041", "AIEL-2026-046",
+    "AIEL-2023-002", "AIEL-2026-005", "AIEL-2025-007", "AIEL-2026-028", "AIEL-2026-037",
+    "AIEL-2026-026", "AIEL-2026-038", "AIEL-2026-051", "AIEL-2026-055", "AIEL-2026-059",
+    "AIEL-2026-050", "AIEL-2026-053", "AIEL-2026-056", "AIEL-2026-061", "AIEL-2026-062",
+    "AIEL-2026-029", "AIEL-2026-043", "AIEL-2026-044", "AIEL-2026-066", "AIEL-2026-068",
+    "AIEL-2023-009", "AIEL-2023-013", "AIEL-2024-017", "AIEL-2025-018", "AIEL-2026-021",
+    "AIEL-2026-036", "AIEL-2026-048", "AIEL-2026-064", "AIEL-2026-065", "AIEL-2017-012",
+    "AIEL-2022-011"
+  ];
+  for (const id of corrections) {
     const key = "included/" + id;
     const index = replay.datasets.included.records.findIndex(row => row.error_id === id);
     assert.ok(index >= 0 && receipts.records[key]);
@@ -138,20 +154,75 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.deepEqual(await snapshot(prePilot, "pre-pilot", profilePath), corrected);
   assert.deepEqual(actual.exact_edges, corrected.exact_edges);
   assert.deepEqual(actual.nested_edges, corrected.nested_edges);
-  const pilotSources = new Set(oldRecords.filter(row => pilot.includes(row.error_id)).map(row => row.public_record_link));
+  const correctedSources = new Set(oldRecords.filter(row => corrections.includes(row.error_id)).map(row => row.public_record_link));
+  // The California archive replaces an earlier court URL.
+  // Bind each move to the same owner and court.
+  const relocated = new Map([
+    ["california-court-of-appeal-first-appellate-district", ["AIEL-2026-052", "https://courts.ca.gov/opinions/archive/A174647.PDF"]]
+  ]);
+  // Both the live federal court and the retired composite notice inherit
+  // the source locator. Keep the notice retired and its historical reason intact.
+  const neusom = new Set([
+    "u-s-district-court-middle-district-of-florida",
+    "u-s-district-court-middle-district-of-florida-florida-supreme-court"
+  ]);
+  const ledgerwood = new Set([
+    "arkansas-supreme-court",
+    "arkansas-supreme-court-u-s-district-court-eastern-district-of-arkansas-eighth-circuit"
+  ]);
   const priorRows = new Map(Object.values(prePilot).flat().map(row => [row["@id"], row]));
   for (const row of records) {
     const priorRow = priorRows.get(row["@id"]);
     assert.ok(priorRow, row["@id"]);
-    if (row["@type"] === "of:Authority" && pilotSources.has(priorRow.source)) {
+    if (ledgerwood.delete(row.id)) {
+      assert.equal(priorRow.source_locator, "Ledgerwood v. Arkansas Department of Human Services / related federal litigation");
+      assert.deepEqual(row, {
+        ...JSON.parse(JSON.stringify(priorRow)),
+        source_locator: "Arkansas Department of Human Services v. Ledgerwood, CV-17-183, 2017 Ark. 308",
+        admission_status: "source-consistency-reviewed-changes",
+        source_review_unresolved: receipts.records["included/AIEL-2017-012"].unresolved
+      });
+    } else if (neusom.delete(row.id)) {
+      assert.equal(priorRow.source_locator, "In re Thomas Grant Neusom / The Florida Bar v. Neusom");
+      assert.deepEqual(row, {
+        ...JSON.parse(JSON.stringify(priorRow)),
+        source_locator: "In re Thomas Grant Neusom, No. 2:24-mc-2-JES (M.D. Fla.)",
+        source_review_unresolved: receipts.records["included/AIEL-2024-008"].unresolved
+      });
+    } else if (["eeoc-u-s-district-court-eastern-district-of-new-york",
+                "harris-county-texas-state-court-remanded-from-s-d-tex",
+                "michigan-court-of-claims-michigan-supreme-court"].includes(row.id)) {
+      assert.equal(priorRow["@type"], "of:Tombstone");
+      assert.deepEqual(row, {
+        ...JSON.parse(JSON.stringify(priorRow)),
+        admission_status: "source-consistency-reviewed-changes",
+        source_review_unresolved: receipts.records["included/" + priorRow.ai_incident_law_record_id].unresolved
+      });
+    } else if (row.id === "u-s-district-court-district-of-massachusetts-doj-hud") {
+      // Louis retains the retired composite authority. Only the receipt limits change.
+      assert.deepEqual(row, {
+        ...JSON.parse(JSON.stringify(priorRow)),
+        source_review_unresolved: receipts.records["included/AIEL-2024-010"].unresolved
+      });
+    } else if (row["@type"] === "of:Authority" && correctedSources.has(priorRow.source)) {
       // A shared court can inherit receipt metadata but no change of identity or scope.
       const { admission_status, source_review_unresolved, ...identity } = row;
       const { admission_status: oldStatus, source_review_unresolved: oldQuestions, ...oldIdentity } = priorRow;
+      if (relocated.has(row.id)) {
+        const [id, target] = relocated.get(row.id);
+        assert.equal(priorRow.source, oldRecords.find(item => item.error_id === id).public_record_link);
+        assert.equal(data.datasets.included.records.find(item => item.error_id === id).public_record_link, target);
+        oldIdentity.source = target;
+        relocated.delete(row.id);
+      }
       assert.deepEqual(identity, JSON.parse(JSON.stringify(oldIdentity)));
-    } else if (!pilot.some(id => priorRow.id.startsWith(id.toLowerCase() + "-"))) {
+    } else if (!corrections.some(id => priorRow.id.startsWith(id.toLowerCase() + "-"))) {
       assert.deepEqual(row, JSON.parse(JSON.stringify(priorRow)));
     }
   }
+  assert.equal(ledgerwood.size, 0);
+  assert.equal(neusom.size, 0);
+  assert.equal(relocated.size, 0);
   const checked = await checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: published });
   const base = process.env.SOURCE_ADMISSION_BASE || "HEAD";
   const committed = JSON.parse(execFileSync("git", ["show", base + ":tests/fixtures/of-contract-fingerprint.json"],
@@ -161,6 +232,32 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   // The signed four-record pilot at 03a538e precedes the remedy corrections.
   const initialPilot = "ce917e366a46c0ecff78a76c4fe2ce721fb15d3bd20fed62d6d689623f4a7924";
   const acceptedBases = [
+    // Final four-record pilot merged in f1a7cfe.
+    "290258a68438b48b05131deefc1c0c8bd3121d1d4b5641478be4c91bdd67f594",
+    // Five approved claim corrections at 0d463c2.
+    "85728df02360623c9e8d19be338786edf91bd8799cb1aeacaa5a7f421531b70a",
+    // Four bounded wording changes and the Tiekert claim at 4acc850.
+    "3197727cf3f0508aef272db0c09eab64a764e4d35c135e196ddd5a33987f1222",
+    // The five court corrections at 42f50bc.
+    "65140c4486cd8c1116e869244563d2df0383b08aef3924ad03483f25e15c76cd",
+    // Five civil claims at 75c6ae5.
+    "2615f2fe0102efcc6042bead0c512ffe44baa6dc5e46b3c44aacf1367a9c513b",
+    // Batch 5 at 418fbdc.
+    "6541ba57cb27c0b9c672b8895676addb8f58a9ed919d653f7f8c998f2c5a2b70",
+    // Batch 6 at 7ff7e90.
+    "802ad831b262e65825096550d5842c9b1c861909d2128315f9aa4e09b23d4771",
+    // Batch 7 at 3afb283.
+    "fde236e1ab14d8002d03ec9a0abe531168dd29e5ff72ccd6025b395c9751dc0f",
+    // Batch 8 at 8003e90.
+    "506ce3215d748f3ae11d740876c01fa3fda20ce7c93746e7a480e46b4fa76bdb",
+    // Batch 9 at 75ab470.
+    "4847d49389cb00f8b3efb36bbba8882bc6f191f0e760a8079b9e7e6191fac6c0",
+    // Batch 10 at 09329ab.
+    "4d9155d18192a0b48d24be6fad21e8c1ab3118bc0c66fc7b76bee0d94921d11c",
+    // Batch 11 at af43ffb.
+    "79e5e56f9628c81599a3e160db49617e132085860f991c7576f109dd00ca6c06",
+    // Batch 12 at 2e22784.
+    "ebd2ba9c64592c80d708c53ec1f86d9276bd1c71163366152999d8982a886bf2",
     initialPilot,
     digest(withdrawal), beforeProfileCorrection, digest(actual),
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)

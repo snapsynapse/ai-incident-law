@@ -22,10 +22,10 @@
   "@type": "of:Party",
   "@id": "https://aiincidentlaw.org/party/aiel-2026-005-deployer.json",
   "id": "aiel-2026-005-deployer",
-  "name": "Heather Hersh / FCRA Attorneys",
-  "party_kind": "unknown",
+  "name": "Heather Hersh, appellate counsel and sole signer of the reply brief",
+  "party_kind": "person",
   "roles": [
-    "deployer"
+    "counsel"
   ],
   "source": "https://www.ca5.uscourts.gov/opinions/pub/25/25-20086-CV0.pdf",
   "source_locator": "Fletcher v. Experian Information Solutions, Inc., No. 25-20086",
@@ -33,5 +33,8 @@
   "verified": "2026-06-02",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The specific product, possible firm renaming, appeal filing date and payment remain unverified."
+  ]
 }

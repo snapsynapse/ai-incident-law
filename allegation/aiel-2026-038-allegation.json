@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-038-allegation.json",
   "id": "aiel-2026-038-allegation",
-  "text": "Attorney Joshua B. Watkins of Burrill Watkins LLC was publicly reprimanded, disqualified from the case, and sanctioned a combined $47,056.90 after forensic examination of his firm's ChatGPT Business Plan workspace confirmed hallucinated citations in filings. Counsel admitted generative-AI use and the court made an independent finding of false statements of law. The order was published in the Federal Supplement; the Bar was notified.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "In July 2025 the Fite defendants alleged that Watkins had improperly used AI and had not been candid about the filings.",
+  "summary": "In July 2025 the Fite defendants alleged that Watkins had improperly used AI and had not been candid about the filings.",
+  "asserted_by": "Fite defendants",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-038#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-038-deployer.json"
   ],
-  "ai_system_name": "ChatGPT (named; court-found)",
-  "deployer": "Joshua B. Watkins (Burrill Watkins LLC)",
+  "ai_system_name": "ChatGPT (attributed by Watkins)",
+  "deployer": "Joshua Watkins, then with Burrill Watkins LLC, counsel for plaintiffs",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Non-existent federal case citations; genuine federal civil rights and landlord-tenant law",
-  "mitigation_gap": "Attorney used ChatGPT to draft legal briefs and filed without verifying citations; forensic examination of the firm's ChatGPT workspace confirmed the AI origin.",
-  "reliance_or_harm": "$35,603.90 to Fite Defendants + $11,453 to Triad Defendants = $47,056.90; public reprimand; disqualification; Bar referral; order published.",
+  "canonical_source_conflicted": "The plaintiffs’ May 2025 submissions included citations and quotations that opposing counsel could not verify.",
   "ai_incident_law_record_id": "AIEL-2026-038",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
+  "allegation_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.), ECF 116, March 31, 2026, pages 6–7, 35, 66–67, 70 and 102–105",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.alnd.192599/gov.uscourts.alnd.192599.116.0.pdf",
   "source_locator": "Rivera v. Triad Properties Corporation et al., No. 2:24-cv-01802-AMM (N.D. Ala.)",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The conflicting middle initial is omitted. Attribution of any deletion and subsequent compliance are unverified."
+  ]
 }

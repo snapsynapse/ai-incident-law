@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-029-allegation.json",
   "id": "aiel-2026-029-allegation",
-  "text": "A district court struck a pro se plaintiff’s Rule 59(e) motion and sanctioned her $5,000 under Rule 11 after finding she \"generated each brief using AI.\" The filings contained at least 13 hallucinated cases, quotations, and statements of law and fact.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The chart at Dkt. 92-1 identified 13 fabricated cases, quotations and statements of law in Obi’s Rule 59(e) motion.",
+  "summary": "The chart at Dkt. 92-1 identified 13 fabricated cases, quotations and statements of law in Obi’s Rule 59(e) motion.",
+  "asserted_by": "Chart filed at Dkt. 92-1 (author unidentified)",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-029#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-029-deployer.json"
   ],
   "ai_system_name": "Unnamed generative AI (court finding)",
-  "deployer": "Pro se plaintiff Ifeoma Delliane Chinedu Obi",
+  "deployer": "Ifeoma Delliane Chinedu Obi, pro se plaintiff",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Genuine case law; Rule 11",
-  "mitigation_gap": "No verification of AI-generated content; repeated violations after notice.",
-  "reliance_or_harm": "Multiple filings riddled with fabricated authority; motion struck.",
+  "canonical_source_conflicted": "The court distinguished the 13 items identified in the motion from at least 17 instances in an earlier filing.",
   "ai_incident_law_record_id": "AIEL-2026-029",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
+  "allegation_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096, Corrected ECF 97, April 9, 2026, pages 1–3 and 5",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.475370/gov.uscourts.ilnd.475370.97.0.pdf",
   "source_locator": "Obi v. Cook County, Illinois, No. 1:25-cv-03096",
   "evidence_type": "primary record",
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The chart author, notice, verification steps, tool, case commencement date and payment are unresolved."
+  ]
 }

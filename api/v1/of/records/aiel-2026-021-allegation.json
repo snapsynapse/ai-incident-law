@@ -16,26 +16,32 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2026-021-allegation.json",
   "id": "aiel-2026-021-allegation",
-  "text": "In reciprocal attorney discipline, the Oklahoma Supreme Court publicly reprimanded attorney Matthew Brett Reeves (2026 OK 37, decided 2026-05-27) for filing five fabricated citations across two motions in the underlying federal matter Johnson v. Dunn, No. 2:21-cv-1701-AMM (N.D. Ala.). Reeves admitted the citations were \"hallucinated by ChatGPT\" and that he failed to verify them, violating his firm’s AI policy. The OBA noted this is the first reported Oklahoma attorney-discipline case involving AI-fabricated citations.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "The Oklahoma Bar Association alleged professional misconduct over five unchecked ChatGPT citations in two filings and requested reciprocal public reprimand of Matthew Brett Reeves.",
+  "summary": "The Oklahoma Bar Association alleged professional misconduct over five unchecked ChatGPT citations in two filings and requested reciprocal public reprimand of Matthew Brett Reeves.",
+  "asserted_by": "Oklahoma Bar Association",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2026-021#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2026-021-deployer.json"
   ],
   "ai_system_name": "ChatGPT",
-  "deployer": "Attorney respondent (Oklahoma bar disciplinary proceeding)",
+  "deployer": "Matthew Brett Reeves (Oklahoma disciplinary respondent)",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Genuine case law and the duty of candor to the tribunal",
-  "mitigation_gap": "No verification of AI-generated citations against a real reporter before filing.",
-  "reliance_or_harm": "Fabricated authorities submitted to a court; attorney received a public reprimand.",
+  "canonical_source_conflicted": "The Oklahoma court applied ORPC 1.3, 3.2, 3.3 and 8.4(d) and RGDP 1.3. Its ruling is separate from the federal sanctions order.",
   "ai_incident_law_record_id": "AIEL-2026-021",
+  "allegation_source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
+  "allegation_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37, 2026 OK 37, May 27, 2026, paragraphs 8–12 and 24",
   "source": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=551746",
   "source_locator": "State of Oklahoma ex rel. Oklahoma Bar Association v. Reeves, 2026 OK 37",
   "source_citation": "2026 OK 37",
@@ -43,5 +49,8 @@
   "verified": "2026-07-24",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "The Alabama federal court’s account of the joint response is distinct from Reeves’s explanation in Oklahoma. No further discipline is inferred."
+  ]
 }

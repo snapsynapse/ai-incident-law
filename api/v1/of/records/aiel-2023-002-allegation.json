@@ -16,31 +16,40 @@
       "reliance_or_harm": "ail:relianceOrHarm",
       "projection_basis": "ail:projectionBasis",
       "admission_status": "ail:admissionStatus",
-      "source_review_unresolved": "ail:sourceReviewUnresolved"
+      "source_review_unresolved": "ail:sourceReviewUnresolved",
+      "allegation_source": {
+        "@id": "ail:allegationSource",
+        "@type": "@id"
+      },
+      "allegation_locator": "ail:allegationLocator"
     }
   ],
   "@type": "of:Allegation",
   "@id": "https://aiincidentlaw.org/allegation/aiel-2023-002-allegation.json",
   "id": "aiel-2023-002-allegation",
-  "text": "Counsel filed a brief containing nonexistent cases, false quotations, and false citations generated through ChatGPT. The lawyer then asked ChatGPT whether the cases were real and relied on the chatbot's answer instead of checking legal databases.",
-  "asserted_by": "asserting party not identified in the indexed source fields",
+  "text": "Avianca’s counsel said in the March 15, 2023 reply that most authorities in Mata’s March 1 opposition could not be located and the rest did not support the propositions cited.",
+  "summary": "Avianca’s counsel said in the March 15, 2023 reply that most authorities in Mata’s March 1 opposition could not be located and the rest did not support the propositions cited.",
+  "asserted_by": "Avianca’s counsel",
   "related_to": "https://aiincidentlaw.org/incident/aiel-2023-002#ai-system",
   "related_to_party": [
     "https://aiincidentlaw.org/party/aiel-2023-002-deployer.json"
   ],
   "ai_system_name": "ChatGPT",
-  "deployer": "Levidow, Levidow & Oberman PC attorneys",
+  "deployer": "Steven A. Schwartz (research and drafting) and Peter LoDuca (signer), counsel for Mata",
   "domain": "legal services",
   "error_type": "hallucinated authority",
-  "canonical_source_conflicted": "Federal reporters, legal research databases, and actual case law",
-  "mitigation_gap": "No independent cite-checking against legal databases; AI self-verification was substituted for source verification; supervising attorney signed without adequate review.",
-  "reliance_or_harm": "Underlying lawsuit was dismissed and counsel/firm were sanctioned.",
+  "canonical_source_conflicted": "The court identified fictitious decisions and false quotations and citations in the submissions.",
   "ai_incident_law_record_id": "AIEL-2023-002",
+  "allegation_source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
+  "allegation_locator": "Mata v. Avianca, Inc., No. 22-cv-1461, ECF 54, June 22, 2023, findings 5–7 and 45–47, conclusions on Rule 11 and pages 33–34",
   "source": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_8.pdf",
   "source_locator": "Mata v. Avianca, Inc., No. 22-cv-1461",
   "evidence_type": "primary record",
   "verified": "2026-09-01",
   "asserted_by_adopter": "https://aiincidentlaw.org/",
   "projection_basis": "native-record-projection",
-  "admission_status": "legacy-unreviewed"
+  "admission_status": "source-consistency-reviewed-changes",
+  "source_review_unresolved": [
+    "Schwartz’s accounts of chatbot verification conflict. Later compliance and payment are unverified."
+  ]
 }
