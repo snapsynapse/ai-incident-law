@@ -218,7 +218,7 @@ test("Moffatt keeps the decision date off the proceeding and exposes reviewed-ch
   const determination = determinations.find(record => record.id === "aiel-2024-001-determination");
 
   assert.equal(authority.projection_basis, "legacy-jurisdiction-inference");
-  assert.deepEqual(authority.sameAs, ["https://wikidata.org/entity/Q22631709"]);
+  assert.equal(Object.hasOwn(authority, "sameAs"), false);
   assert.equal(proceeding.filed_date, undefined);
   assert.equal(proceeding.filing_date_source, undefined);
   assert.deepEqual(proceeding.describesSameEntityAs, ["https://canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html"]);
