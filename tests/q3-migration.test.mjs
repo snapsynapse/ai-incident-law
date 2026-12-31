@@ -28,6 +28,18 @@ const read = file => JSON.parse(readFileSync(file, "utf8"));
 const profilePath = path.join(root, ".well-known/obligation-first-naming-profile.jsonld");
 const expectedPath = fixture("of-contract-fingerprint");
 
+// Only the frozen replays reconstruct the withdrawn inference table.
+function replayProjection(data, receipts) {
+  const graph = historicalProjection(data, receipts);
+  const map = read(fixture("pre-withdrawal-authority-map"));
+  for (const court of graph.authorities) {
+    if (court.projection_basis === "legacy-jurisdiction-inference" && map[court.id]) {
+      court.sameAs = ["https://wikidata.org/entity/" + map[court.id]];
+    }
+  }
+  return graph;
+}
+
 test("Q3 graph preserves dates and identifiers and withdraws only the reviewed claims", async t => {
   const temp = mkdtempSync(path.join(tmpdir(), "ail-q3-migration-"));
   t.after(() => rmSync(temp, { recursive: true, force: true }));
@@ -46,7 +58,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const predecessor = "fa6d8bf4a23564e69188c4da37a59e0d86c3e650";
   const frozen = file => JSON.parse(execFileSync("git", ["show",
     predecessor + ":" + file], { cwd: root, maxBuffer: 32 * 1024 * 1024 }));
-  const historical = historicalProjection(frozen("data/data.json"), frozen("data/admission/receipts.json"));
+  const historical = replayProjection(frozen("data/data.json"), frozen("data/admission/receipts.json"));
   const retired = retireSwanson(historical, loadRetirementPlan());
   // Freeze the profile version with the graph. Current exports still use profilePath.
   const historicalProfile = path.join(temp, "historical-profile.jsonld");
@@ -150,9 +162,14 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     if (oldReceipts[key]) replayReceipts.records[key] = oldReceipts[key];
     else delete replayReceipts.records[key];
   }
-  const prePilot = retireSwanson(historicalProjection(replay, replayReceipts), loadRetirementPlan());
+  const prePilot = retireSwanson(replayProjection(replay, replayReceipts), loadRetirementPlan());
   assert.deepEqual(await snapshot(prePilot, "pre-pilot", profilePath), corrected);
-  assert.deepEqual(actual.exact_edges, corrected.exact_edges);
+  const withdrawn = read(fixture("authority-identities-2026-12-31")).items;
+  assert.equal(withdrawn.length, 34);
+  const targets = new Map(withdrawn.map(item => [item.subject, item.object]));
+  assert.equal(relationshipChanges(corrected, actual).length, 34);
+  assert.deepEqual(actual.exact_edges, corrected.exact_edges.filter(([subject, predicate, object]) =>
+    predicate !== "sameAs" || targets.get(subject) !== object));
   assert.deepEqual(actual.nested_edges, corrected.nested_edges);
   const correctedSources = new Set(oldRecords.filter(row => corrections.includes(row.error_id)).map(row => row.public_record_link));
   // The California archive replaces an earlier court URL.
@@ -174,6 +191,12 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   for (const row of records) {
     const priorRow = priorRows.get(row["@id"]);
     assert.ok(priorRow, row["@id"]);
+    if (targets.has(row["@id"])) {
+      assert.deepEqual(priorRow.sameAs, [targets.get(row["@id"])]);
+      assert.equal(Object.hasOwn(row, "sameAs"), false);
+      delete priorRow.sameAs;
+      targets.delete(row["@id"]);
+    }
     if (ledgerwood.delete(row.id)) {
       assert.equal(priorRow.source_locator, "Ledgerwood v. Arkansas Department of Human Services / related federal litigation");
       assert.deepEqual(row, {
@@ -220,6 +243,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
       assert.deepEqual(row, JSON.parse(JSON.stringify(priorRow)));
     }
   }
+  assert.equal(targets.size, 0);
   assert.equal(ledgerwood.size, 0);
   assert.equal(neusom.size, 0);
   assert.equal(relocated.size, 0);
@@ -231,7 +255,8 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const firstPair = "a72886b967d54b05466f8a2011238594bb2c3cd0cb584224a8e2602a8d478193";
   // The signed four-record pilot at 03a538e precedes the remedy corrections.
   const initialPilot = "ce917e366a46c0ecff78a76c4fe2ce721fb15d3bd20fed62d6d689623f4a7924";
-  const acceptedBases = [
+  const beforeIdentityReview = "de133f2844fe0fbeeb5598342628fa8c75c86166af96749eba33e00b7b8bb9d9";
+  const acceptedBases = [beforeIdentityReview,
     // Final four-record pilot merged in f1a7cfe.
     "290258a68438b48b05131deefc1c0c8bd3121d1d4b5641478be4c91bdd67f594",
     // Five approved claim corrections at 0d463c2.
@@ -267,7 +292,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     digest(original("tests/fixtures/of-contract-fingerprint.json")), firstPair, digest(published)
   ];
   assert.ok(acceptedBases.includes(digest(committed)), "Land the retirement separately");
-  assert.equal(checked.changes, 0);
+  assert.equal(checked.changes, digest(committed) === beforeIdentityReview ? 34 : 0);
   const wrong = { ...published, exact_edges: published.exact_edges.slice(1) };
   await assert.rejects(checkRelationshipMigrations({ expectedPath, recordsDir: publishedDir, actual: wrong }),
     /Only the six reviewed|Unreviewed AIL candidate fingerprint|migration receipt/i);
@@ -292,12 +317,24 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   assert.deepEqual(relationshipChanges(actual, after), []);
   // Neither the native correction nor the later date preview can travel
   // under the previous six-edge exception, even with a refreshed fingerprint.
-  for (const candidate of [recordsDir, dir]) {
+  // Exercise both rejection paths. Restore the old inferred identities
+  // in a separate preview to reach the original native-input check.
+  const previousDir = path.join(temp, "prior-identities");
+  mkdirSync(previousDir);
+  const priorTargets = new Map(withdrawn.map(item => [item.subject, item.object]));
+  for (const row of records) {
+    const uri = priorTargets.get(row["@id"]);
+    writeFileSync(path.join(previousDir, row.id + ".json"),
+      JSON.stringify(uri ? { ...row, sameAs: [uri] } : row), { flag: "wx" });
+  }
+  for (const candidate of [recordsDir, dir, previousDir]) {
     const combined = spawnSync(process.execPath, [
       path.resolve(of, "scripts/check-adopter-fingerprint.mjs"), "--records", candidate,
       "--profile", profilePath, "--expected", expectedPath
     ], { cwd: root, encoding: "utf8", env: { ...process.env, CI: "true", SOURCE_ADMISSION_BASE: predecessor } });
     assert.equal(combined.status, 1);
-    assert.match(combined.stderr, /Swanson withdrawal cannot change data\/data\.json/);
+    assert.match(combined.stderr, candidate === previousDir
+      ? /Swanson withdrawal cannot change data\/data\.json/
+      : /Only the six reviewed Swanson withdrawals are allowed/);
   }
 });

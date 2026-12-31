@@ -830,7 +830,7 @@
     },
     "included/AIEL-2024-015": {
       "baseline_sha256": "804f2c0187a9ed5863c268d7c123eef5360ad6c7117de042a012cd227d1892f7",
-      "record_sha256": "d3725d018b25b3180090a25205bfcd4b4a28c79b2e728a110ecf075e08f831e7",
+      "record_sha256": "9bc23b00e0eaeec92a23724e8a2ab916f01a47f20a56e1c50c19337529fb2d09",
       "evidence": {
         "aclu-party-case-page": {
           "path": "data/admission/raw/aiel-2024-015/aclu-case-page.html.txt",
@@ -996,7 +996,7 @@
         },
         "field:legal_graph": {
           "before_sha256": null,
-          "after_sha256": "512801ca714c47d13ed25fbed1a52d6efea8623be607bde6a797e087b440686b",
+          "after_sha256": "cbcd4514810b68e39c739021ba01fd077953a55ea5b344a4f41673ac8a61715b",
           "candidate_content": {
             "authorities": [
               {
@@ -1004,9 +1004,6 @@
                 "name": "U.S. District Court, District of New Jersey",
                 "territorial_scope": [
                   "us-nj"
-                ],
-                "same_as": [
-                  "https://wikidata.org/entity/Q775899"
                 ]
               }
             ],
@@ -1039,7 +1036,7 @@
               }
             ]
           },
-          "reason": "Preserve the settlement link as procedural resolution of the action only. Withhold the unsupported proceeding date.",
+          "reason": "Preserve the settlement link as procedural resolution of the action only. Withhold the unsupported proceeding date. Withdraw unrelated Q775899 per tests/fixtures/authority-identities-2026-12-31.json. The case source supports the local forum only.",
           "qualifications": {
             "scope": "Preserve the settlement link as procedural resolution of the action only. Withhold the unsupported proceeding date.",
             "exceptions": "Whether a Rule 41 dismissal order or so-ordered stipulation was entered after 2024-09-05; RECAP holds nothing after Dkt. 126 and the docket page is script-blocked. The retained papers do not establish the date of removal or support September 2022 as commencement of this action. The signatures and handwritten dates on the scanned exhibits have not been authenticated. The payment term does not verify receipt of funds. The disposition of claims against IDEMIA, Inc. is not visible in the retrieved documents.",
@@ -1335,9 +1332,9 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Review of listed changes to attribution, timing and resolution, preserving earlier evidence and qualifications.",
-        "reviewed_at": "2026-12-29T05:37:48.528Z",
-        "packet_sha256": "a701969bb56069a003b4a8b057f747c8b9ce38868385e8d388606d0c2a0a0744"
+        "scope": "Review of listed changes to attribution, timing and resolution, preserving earlier evidence and qualifications. Remove external court identity only. Prior source qualifications remain.",
+        "reviewed_at": "2026-12-31T18:52:00.354Z",
+        "packet_sha256": "5031e333a28735f11f58a2296d7cf27f846176b785ce1e64beab2abbe594cc86"
       }
     },
     "included/AIEL-2024-017": {
@@ -6320,7 +6317,7 @@
     },
     "included/AIEL-2024-008": {
       "baseline_sha256": "9ad14d47cd0cd30bc6540ab901f95783534e351a3214e08385f4e32e736a18d0",
-      "record_sha256": "dcdc5668e3f8c4309accafc7f9e10182dcd5adc5952427f1aa1eac6dcfeb61a1",
+      "record_sha256": "3821d30ce477ccf3006e8a0f8719338964167eac308ad085aa5fd964a6fb2840",
       "evidence": {
         "federal-adopting-order": {
           "path": "data/admission/raw/aiel-2024-008/federal-opinion-order.txt",
@@ -6590,7 +6587,7 @@
         },
         "field:legal_graph": {
           "before_sha256": "baae3a2beb0806bbe25640b9845d27389f55425dfe8e00cc7a852e6aed9fe622",
-          "after_sha256": "a52106ad9ab56a365570393fbc2e1bf789efb09c617edb256d59efcb15aad868",
+          "after_sha256": "2b703411b57738db275b789adb486eebffd787bb2211c5e6310eaf956e3d239d",
           "candidate_content": {
             "authorities": [
               {
@@ -6598,9 +6595,6 @@
                 "name": "U.S. District Court, Middle District of Florida",
                 "territorial_scope": [
                   "us-fl"
-                ],
-                "same_as": [
-                  "https://wikidata.org/entity/Q1384933"
                 ]
               }
             ],
@@ -6639,7 +6633,7 @@
               }
             ]
           },
-          "reason": "The federal order adopted Doc. 3. Its account of citation misconduct and possible AI use does not establish a separate state ruling or affirmative AI attribution.",
+          "reason": "The federal order adopted Doc. 3. Its account of citation misconduct and possible AI use does not establish a separate state ruling or affirmative AI attribution. Withdraw unrelated Q1384933 per tests/fixtures/authority-identities-2026-12-31.json. The case source supports the local forum only.",
           "qualifications": {
             "scope": "AIEL-2024-008 legal_graph only.",
             "exceptions": "Federal discipline only. No state outcome, AI causation or compliance is inferred.",
@@ -6703,9 +6697,9 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Federal grievance matter only. Distinguish Joseph’s challenge, possible AI use and the order’s separate restrictions. Preserve retirement of the composite court identifier.",
-        "reviewed_at": "2026-12-29T05:25:01.437Z",
-        "packet_sha256": "fc1a1c3be244b5f9753f0f75ec90ad10bd7786350c717be0c5ff59864fd80653"
+        "scope": "Federal grievance matter only. Distinguish Joseph’s challenge, possible AI use and the order’s separate restrictions. Preserve retirement of the composite court identifier. Remove external court identity only. Prior source qualifications remain.",
+        "reviewed_at": "2026-12-31T18:52:00.354Z",
+        "packet_sha256": "0eb0bfac18bac12e283ba49491ec28bace4d47924056cbcdab9bb705ffd519f2"
       }
     },
     "included/AIEL-2025-016": {
@@ -15046,7 +15040,7 @@
     },
     "included/AIEL-2023-002": {
       "baseline_sha256": "5fdda89b2ecf5abe535936a3eac901bed32d6daced63eca7cb0b23ea3986d633",
-      "record_sha256": "25439f33d09567c6499bd816f8336250e0dc56888cf4667c9fecb5a17c572257",
+      "record_sha256": "85c07021a02958ef041df0ed1ef25272f250054d2af64d316dc186914637c910",
       "evidence": {
         "order": {
           "path": "data/admission/raw/aiel-2023-002/002.txt",
@@ -15257,6 +15251,55 @@
           "evidence": [
             "order"
           ]
+        },
+        "field:legal_graph": {
+          "before_sha256": "3945fdc5e5dc6d75922776eb2f910cc46ff7816f58c1026962b5464c2b60c659",
+          "evidence": [
+            "order"
+          ],
+          "reason": "Preserve the forum identified in the order. Withdraw unrelated Q673281 per tests/fixtures/authority-identities-2026-12-31.json. The case source supports the local forum only.",
+          "qualifications": {
+            "scope": "Named court and case only.",
+            "exceptions": "No external identity inferred.",
+            "time": "As recorded in the order."
+          },
+          "after_sha256": "416794cb2697b639cd77e8fb5a41654bfe805230b9cf8cfa9e515bb930604a45",
+          "candidate_content": {
+            "authorities": [
+              {
+                "id": "u-s-district-court-southern-district-of-new-york",
+                "name": "U.S. District Court, Southern District of New York",
+                "territorial_scope": [
+                  "us-ny"
+                ]
+              }
+            ],
+            "proceedings": [
+              {
+                "id": "aiel-2023-002-proceeding",
+                "heard_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "filed_date": "2022-02-22",
+                "parties": [],
+                "determination_ids": [
+                  "aiel-2023-002-determination"
+                ],
+                "matter_type": "federal civil action with ancillary sanctions proceeding",
+                "procedural_stage": "federal-civil-action-after-removal"
+              }
+            ],
+            "determinations": [
+              {
+                "id": "aiel-2023-002-determination",
+                "issued_by": [
+                  "u-s-district-court-southern-district-of-new-york"
+                ],
+                "issued_date": "2023-06-22",
+                "disposition": "confirmed"
+              }
+            ]
+          }
         }
       },
       "unresolved": [
@@ -15266,9 +15309,9 @@
         "actor": "Codex",
         "actor_type": "agent",
         "decision": "source-consistency-reviewed-changes",
-        "scope": "Only the source-bound claim by Avianca’s counsel, related findings, roles, dates and orders. No attestation of later compliance.",
-        "reviewed_at": "2026-12-29T05:54:50.863Z",
-        "packet_sha256": "0b399686d8c54dedb316b9b8fa0b880d733649602bf50cafd18504da3aa74f5b"
+        "scope": "Only the source-bound claim by Avianca’s counsel, related findings, roles, dates and orders. No attestation of later compliance. Remove external court identity only. Prior source qualifications remain.",
+        "reviewed_at": "2026-12-31T18:52:00.354Z",
+        "packet_sha256": "564449b907d64885fa076d09e1572b2ef1579d8962fb2cc4f5b2078274d80752"
       }
     },
     "included/AIEL-2026-005": {

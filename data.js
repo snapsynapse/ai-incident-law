@@ -105,9 +105,6 @@ window.AIEL_DATA = {
                 "name": "U.S. District Court, Southern District of New York",
                 "territorial_scope": [
                   "us-ny"
-                ],
-                "same_as": [
-                  "https://wikidata.org/entity/Q673281"
                 ]
               }
             ],
@@ -505,9 +502,6 @@ window.AIEL_DATA = {
                 "name": "U.S. District Court, Middle District of Florida",
                 "territorial_scope": [
                   "us-fl"
-                ],
-                "same_as": [
-                  "https://wikidata.org/entity/Q1384933"
                 ]
               }
             ],
@@ -1061,9 +1055,6 @@ window.AIEL_DATA = {
                 "name": "U.S. District Court, District of New Jersey",
                 "territorial_scope": [
                   "us-nj"
-                ],
-                "same_as": [
-                  "https://wikidata.org/entity/Q775899"
                 ]
               }
             ],
