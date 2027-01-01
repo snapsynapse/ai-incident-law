@@ -6,32 +6,32 @@
     "registry_server_name": "io.github.snapsynapse/ai-incident-law"
   },
   "release_source": {
-    "version": "0.4.5",
+    "version": "1.0.0",
     "status": "published-release",
-    "commit": "504f56ed741c9c719aceab2bb2b68b8f16031ac8",
-    "tag": "v0.4.5"
+    "commit": "08ae58d741304875b95e9bea3944bbe5e6155c22",
+    "tag": "v1.0.0"
   },
   "observations": {
     "npm": {
       "status": "published",
-      "version": "0.4.5",
-      "observed_at": "2026-11-25T05:18:33Z",
-      "evidence_url": "https://registry.npmjs.org/ai-incident-law/0.4.5",
-      "evidence_path": "design/provider-evidence/npm-0.4.5.json",
-      "integrity": "sha256:856d02e597d3f6f85739878d1b9665284b6217474ffa55456df952a2b2103762",
+      "version": "1.0.0",
+      "observed_at": "2027-01-01T04:01:25.649Z",
+      "evidence_url": "https://registry.npmjs.org/ai-incident-law/1.0.0",
+      "evidence_path": "design/provider-evidence/npm-1.0.0.json",
+      "integrity": "sha256:2e54f34b9b302d6421284fb5e94d5310e66cc651a0fad66353a7f1b2bdef3077",
       "http_status": 200,
-      "tarball_sha256": "f90f9cf00e5c07f26091e7094f491bc253ddc25255e21ad3ab24e9505ff7eaa7",
-      "artifact_snapshot_path": "design/PUBLISHED-MCP-0.4.5.snapshot.json",
-      "artifact_snapshot_sha256": "d382807c087b1fdd4227ff2c73e5284be24c2773e2139e0897667e59cc6aa4f4",
+      "tarball_sha256": "a891a209ccf0c59e34a5ed995c8e52d895bbb9fcc4ace52802d7e86e67f8308c",
+      "artifact_snapshot_path": "design/PUBLISHED-MCP-1.0.0.snapshot.json",
+      "artifact_snapshot_sha256": "bf62eb11d890f52da9b5112c5c5cbccbec79dca9610e70d82f47557b8994f0f1",
       "error": null
     },
     "mcp_registry": {
       "status": "published",
-      "version": "0.4.5",
-      "observed_at": "2026-11-25T05:18:33Z",
-      "evidence_url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.snapsynapse%2Fai-incident-law/versions/0.4.5",
-      "evidence_path": "design/provider-evidence/mcp-registry-0.4.5.json",
-      "integrity": "sha256:3c34defc9b78fc9c6c773f8d9d65671dbed4757160f06653ec6aea5566d8d569",
+      "version": "1.0.0",
+      "observed_at": "2027-01-01T04:01:25.649Z",
+      "evidence_url": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.snapsynapse%2Fai-incident-law/versions/1.0.0",
+      "evidence_path": "design/provider-evidence/mcp-registry-1.0.0.json",
+      "integrity": "sha256:1c39465dd7fdd96e65bb6f6ef244e171107f15eb11616e4e16fceca50d07123d",
       "http_status": 200,
       "tarball_sha256": null,
       "artifact_snapshot_path": null,
@@ -40,11 +40,11 @@
     },
     "github_tag": {
       "status": "published",
-      "version": "0.4.5",
-      "observed_at": "2026-11-25T05:18:33Z",
-      "evidence_url": "https://api.github.com/repos/snapsynapse/ai-incident-law/git/ref/tags/v0.4.5",
-      "evidence_path": "design/provider-evidence/github-tag-v0.4.5.json",
-      "integrity": "sha256:3732b5b8d9db81ade52f5c4e1168441fd8a9adbb03d33c4bed9fe67ed6e5273f",
+      "version": "1.0.0",
+      "observed_at": "2027-01-01T04:01:25.649Z",
+      "evidence_url": "https://api.github.com/repos/snapsynapse/ai-incident-law/git/ref/tags/v1.0.0",
+      "evidence_path": "design/provider-evidence/github-tag-v1.0.0.json",
+      "integrity": "sha256:b580f37b8cc5e6720d7baab5413b127a7df7c19d494eab30c7a2748f0626be8a",
       "http_status": 200,
       "tarball_sha256": null,
       "artifact_snapshot_path": null,
@@ -53,11 +53,11 @@
     },
     "github_release": {
       "status": "published",
-      "version": "0.4.5",
-      "observed_at": "2026-11-25T05:18:33Z",
-      "evidence_url": "https://api.github.com/repos/snapsynapse/ai-incident-law/releases/tags/v0.4.5",
-      "evidence_path": "design/provider-evidence/github-release-v0.4.5.json",
-      "integrity": "sha256:4adb8492814944ebfbb04fe957acaf045057ccc6fffe9b619cf3c1233546e1fb",
+      "version": "1.0.0",
+      "observed_at": "2027-01-01T04:01:25.649Z",
+      "evidence_url": "https://api.github.com/repos/snapsynapse/ai-incident-law/releases/tags/v1.0.0",
+      "evidence_path": "design/provider-evidence/github-release-v1.0.0.json",
+      "integrity": "sha256:5d6e6fac0800562416a1e114b71a32f580654b8975672bcb0a6b5d33887439db",
       "http_status": 200,
       "tarball_sha256": null,
       "artifact_snapshot_path": null,
@@ -72,19 +72,13 @@
     "hosted_site_status": "post-publication-evidence",
     "hosted_site_version_from": "release_source.version",
     "public_guide_artifact_from": "observations.npm.artifact_snapshot_path",
-    "source_release_url": "https://github.com/snapsynapse/ai-incident-law/tree/504f56ed741c9c719aceab2bb2b68b8f16031ac8"
+    "source_release_url": "https://github.com/snapsynapse/ai-incident-law/tree/08ae58d741304875b95e9bea3944bbe5e6155c22"
   },
   "limitations": [
-    "The hosted source includes post-publication evidence for the independently published 0.4.5 artifact.",
+    "The hosted source includes post-publication evidence for the independently published 1.0.0 artifact.",
     "A Git tag is recorded independently and does not prove that a GitHub Release or registry artifact exists.",
     "Provider observations can become stale or fail; unknown and error states must not promote a release claim.",
     "Published capabilities come only from the retained exact npm artifact snapshot, not from later source documentation.",
-    "The 0.4.5 assistant-guide bytes and manifest are bound to the verified npm tarball and GitHub Release; this does not renew source or legal-currentness review."
-  ],
-  "source_candidate": {
-    "version": "1.0.0",
-    "status": "unpublished-source",
-    "base_commit": "7458d39c66972f260293e4116045eb6ae4f76c62",
-    "working_tree": true
-  }
+    "The 1.0.0 assistant-guide bytes and manifest are bound to the verified npm tarball and GitHub Release; this does not renew source or legal-currentness review."
+  ]
 }

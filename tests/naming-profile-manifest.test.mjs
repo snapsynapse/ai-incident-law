@@ -4,11 +4,16 @@ import { readFileSync } from "node:fs";
 import { validateNamingProfileManifest } from "../scripts/check-naming-profile-manifest.mjs";
 
 const profile = readFileSync(new URL("../.well-known/obligation-first-naming-profile.jsonld", import.meta.url));
-const staged = readFileSync(new URL("../.well-known/obligation-first-naming-profile-manifest.txt", import.meta.url), "utf8");
+const manifest = readFileSync(new URL("../.well-known/obligation-first-naming-profile-manifest.txt", import.meta.url), "utf8");
 
 const candidate = { status: "unpublished-source", version: "1.0.0" };
-// Synthetic released form exercises the separate published-manifest contract.
-const manifest = staged + "released-at: 2026-09-07T15:28:05Z\n";
+const staged = manifest.replace(/^released-at: .+\n/m, "");
+const release = JSON.parse(readFileSync(new URL("../design/provider-evidence/github-release-v1.0.0.json", import.meta.url)));
+
+test("the hosted profile records the v1 release time", () => {
+  assert.equal(validateNamingProfileManifest(profile, manifest)["released-at"], release.published_at);
+});
+
 test("a draft cannot carry a publication timestamp or stand in for a release", () => {
   assert.doesNotThrow(() => validateNamingProfileManifest(profile, staged, candidate));
   assert.throws(() => validateNamingProfileManifest(profile, staged), /field/);

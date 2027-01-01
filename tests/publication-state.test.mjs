@@ -42,12 +42,16 @@ test("publication timestamp matches retained npm time evidence", () => {
   assert.equal(snapshot.artifact.published_at, JSON.parse(bytes)[snapshot.artifact.version]);
 });
 
-test("a source version bump remains separate from the recorded published release", () => {
+test("the hosted release and all four verified providers agree on v1.0.0", () => {
   const value = fixture();
   const publishedVersion = value.state.observations.npm.version;
   assert.equal(value.pkg.version, "1.0.0");
-  assert.equal(value.state.source_candidate.version, value.pkg.version);
-  assert.equal(value.state.release_source.version, "0.4.5");
+  assert.equal(value.state.source_candidate, undefined);
+  for (const item of Object.values(value.state.observations)) {
+    assert.equal(item.status, "published");
+    assert.equal(item.version, value.pkg.version);
+  }
+  assert.equal(value.state.release_source.version, "1.0.0");
   assert.deepEqual(validatePublicationState(value), []);
   assert.equal(value.state.observations.npm.version, publishedVersion);
 });
@@ -121,24 +125,24 @@ test("public guide bytes and immutable anchors remain bound to the published art
   assert.match(validatePublicationState(absentRelease).join("\n"), /verified GitHub Release anchor/i);
 });
 
-test("a later source candidate preserves the published 0.4.5 evidence", () => {
+test("a later source candidate preserves the published 1.0.0 evidence", () => {
   const value = fixture();
-  assert.equal(value.state.source_candidate.status, "unpublished-source");
-  value.pkg.version = "0.4.6";
-  value.server.version = "0.4.6";
-  value.server.packages[0].version = "0.4.6";
+  assert.equal(value.state.source_candidate, undefined);
+  value.pkg.version = "1.0.1";
+  value.server.version = "1.0.1";
+  value.server.packages[0].version = "1.0.1";
   value.state.source_candidate = {
-    version: "0.4.6",
+    version: "1.0.1",
     status: "unpublished-source",
     base_commit: value.state.release_source.commit,
     working_tree: true,
   };
-  value.guideManifest = value.guideManifest.replaceAll("v1.0.0", "v0.4.6");
-  assert.equal(value.state.observations.npm.version, "0.4.5");
+  value.guideManifest = value.guideManifest.replaceAll("v1.0.0", "v1.0.1");
+  assert.equal(value.state.observations.npm.version, "1.0.0");
   assert.deepEqual(validatePublicationState(value), []);
-  value.state.source_candidate.version = "0.4.7";
+  value.state.source_candidate.version = "1.0.2";
   assert.match(validatePublicationState(value).join("\n"), /source candidate must identify/);
-  value.state.source_candidate.version = "0.4.6";
+  value.state.source_candidate.version = "1.0.1";
   value.guideBytes = Buffer.concat([value.guideBytes, Buffer.from("candidate-only\n")]);
   assert.match(validatePublicationState(value).join("\n"), /candidate guide manifest does not bind/);
 });
