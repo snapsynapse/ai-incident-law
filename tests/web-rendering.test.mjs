@@ -18,6 +18,8 @@ function browser(data) {
     if (!elements.has(id)) elements.set(id, {
       value: "", innerHTML: "", textContent: "", options: [], handlers: {},
       classList: { toggle() {} },
+      attributes: {},
+      setAttribute(name, value) { this.attributes[name] = String(value); },
       appendChild(option) { this.options.push(option); },
       addEventListener(type, handler) { this.handlers[type] = handler; },
       emit(type, value) {
@@ -178,4 +180,19 @@ test("CNN shows a claim without promising an adjudication or remedy", () => {
   assert.match(card, /<summary>Claim<\/summary>/);
   assert.match(card, /information and belief.*17,000 CNN works/);
   assert.doesNotMatch(card, /<strong>(Outcome|Remedy)<\/strong>/);
+});
+
+test("the header group has a name and the pressed view follows the active view", () => {
+  const html = readFileSync(new URL("index.html", root), "utf8");
+  assert.match(html, /class="header-actions" role="group" aria-label="App actions"/);
+  assert.match(html, /id="cardViewButton"[^>]*aria-pressed="true"/);
+  assert.match(html, /id="tableViewButton"[^>]*aria-pressed="false"/);
+  const { element } = browser();
+  const cards = element("cardViewButton");
+  const table = element("tableViewButton");
+  for (const target of [table, cards]) {
+    target.emit("click");
+    assert.equal(cards.attributes["aria-pressed"], String(target === cards));
+    assert.equal(table.attributes["aria-pressed"], String(target === table));
+  }
 });
