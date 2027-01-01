@@ -55,7 +55,7 @@
         Search and filter public matters where AI-related incidents, failures, or automated decision harms became visible through litigation,
         tribunal records, enforcement actions, sanctions, or review queues.
       </p>
-      <div class="header-actions" aria-label="App actions">
+      <div class="header-actions" role="group" aria-label="App actions">
         <button id="themeToggle" class="button secondary" type="button" data-testid="button-theme-toggle">
           Toggle theme
         </button>
@@ -147,8 +147,8 @@
               <p id="resultCount">Showing 0 records</p>
             </div>
             <div class="view-toggle" role="group" aria-label="View mode">
-              <button id="cardViewButton" class="segmented active" type="button" data-testid="button-card-view">Cards</button>
-              <button id="tableViewButton" class="segmented" type="button" data-testid="button-table-view">Table</button>
+              <button id="cardViewButton" aria-pressed="true" class="segmented" type="button" data-testid="button-card-view">Cards</button>
+              <button id="tableViewButton" aria-pressed="false" class="segmented" type="button" data-testid="button-table-view">Table</button>
             </div>
           </div>
 

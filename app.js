@@ -360,8 +360,8 @@
 
   function setView(view) {
     state.view = view;
-    elements.cardViewButton.classList.toggle("active", view === "cards");
-    elements.tableViewButton.classList.toggle("active", view === "table");
+    elements.cardViewButton.setAttribute("aria-pressed", String(view === "cards"));
+    elements.tableViewButton.setAttribute("aria-pressed", String(view === "table"));
     elements.cardsView.classList.toggle("hidden", view !== "cards");
     elements.tableView.classList.toggle("hidden", view !== "table");
   }
