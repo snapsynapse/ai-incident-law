@@ -112,9 +112,14 @@ try {
   assert.ok(expectedGuideHash, "installed assistant-guide manifest lacks a SHA-256");
   assert.equal(createHash("sha256").update(guide).digest("hex"), expectedGuideHash, "installed assistant-guide hash differs from its manifest");
 
+  // The mutable state stays outside the package. Bind its candidate signal
+  // to the version actually installed before checking the sidecar.
+  const state = JSON.parse(await readFile(path.join(ROOT, "design/publication-state.json"), "utf8"));
+  if (state.source_candidate) assert.equal(state.source_candidate.version, installedPackage.version);
   validateNamingProfileManifest(
     await readFile(path.join(installedRoot, ".well-known/obligation-first-naming-profile.jsonld")),
-    await readFile(path.join(installedRoot, ".well-known/obligation-first-naming-profile-manifest.txt"), "utf8")
+    await readFile(path.join(installedRoot, ".well-known/obligation-first-naming-profile-manifest.txt"), "utf8"),
+    state.source_candidate
   );
 
   const mcpInput = [

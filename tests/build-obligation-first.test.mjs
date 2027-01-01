@@ -194,7 +194,8 @@ test("Mata source projection separates federal removal from sanctions issuance",
   assert.equal(proceeding.source_locator, matter.public_matter_name);
   assert.equal(proceeding.verified, "2026-09-01");
 
-  assert.equal(allegation.text, matter.allegation_summary);
+  assert.equal(Object.hasOwn(allegation, "text"), false);
+  assert.equal(allegation.summary, matter.allegation_summary);
   assert.equal(allegation.projection_basis, "native-record-projection");
   assert.equal(allegation.admission_status, "source-consistency-reviewed-changes");
   assert.equal(allegation.source, matter.public_record_link);
@@ -353,9 +354,9 @@ test("reviewed citation claims preserve the speaker, ruling scope and existing l
     assert.equal(native.error_date, event);
     assert.match(claim.asserted_by, speaker);
     assert.match(claim.summary, subject);
-    assert.equal(claim.text, native.allegation_summary);
-    assert.equal(claim.text, claim.summary);
-    assert.notEqual(claim.text, native.error_description);
+    assert.equal(claim.summary, native.allegation_summary);
+    assert.equal(Object.hasOwn(claim, "text"), false);
+    assert.notEqual(claim.summary, native.error_description);
     assert.equal(claim.mitigation_gap, undefined);
     assert.equal(claim.reliance_or_harm, undefined);
     assert.equal(ruling.notes, undefined);
@@ -435,7 +436,7 @@ test("approved claims keep attributed allegations separate from decisions and re
       ["allegation", "determination", "proceeding"].map(read));
     assert.equal(claim.asserted_by, speaker);
     assert.match(claim.summary, subject);
-    assert.equal(claim.text, claim.summary);
+    assert.equal(Object.hasOwn(claim, "text"), false);
     assert.ok(claim.allegation_source && claim.allegation_locator);
     assert.equal(claim.reliance_or_harm, undefined);
     assert.equal(claim.mitigation_gap, undefined);
@@ -455,8 +456,8 @@ test("bounded wording corrections preserve the distinction between corrected des
   for (const id of ["034", "040", "049", "071"]) {
     const row = data.datasets.included.records.find(r => r.error_id === "AIEL-2026-" + id);
     const claim = JSON.parse(await readFile(path.join(ROOT, "allegation", "aiel-2026-" + id + "-allegation.json"), "utf8"));
-    assert.equal(claim.text, row.allegation_summary);
-    assert.notEqual(claim.text, row.error_description);
+    assert.equal(Object.hasOwn(claim, "text"), false);
+    assert.notEqual(claim.summary, row.error_description);
     assert.equal(claim.summary, row.allegation_summary);
     assert.equal(claim.allegation_source, row.public_record_link);
     assert.equal(row.legal_graph.proceedings[0].filed_date, null);
@@ -526,16 +527,16 @@ test("civil claims preserve their speakers, source roles and scope of relief", a
     const [claim, proceeding, outcome] = await Promise.all(
       ["allegation", "proceeding", "determination"].map(read));
     assert.match(claim.asserted_by, speaker);
-    assert.equal(claim.text, native.allegation_summary);
-    assert.equal(claim.text, claim.summary);
+    assert.equal(claim.summary, native.allegation_summary);
+    assert.equal(Object.hasOwn(claim, "text"), false);
     assert.equal(claim.allegation_source, native.allegation_source);
     assert.equal(claim.reliance_or_harm, undefined);
     assert.equal(proceeding.filed_date, filed);
     assert.equal(proceeding.filing_date_source, filed);
     assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
     if (id === "2026-020") {
-      assert.match(claim.text, /information and belief.*17,000 CNN works/);
-      assert.doesNotMatch(claim.text, /registrations|oral argument/);
+      assert.match(claim.summary, /information and belief.*17,000 CNN works/);
+      assert.doesNotMatch(claim.summary, /registrations|oral argument/);
       assert.deepEqual(proceeding.hasDetermination, []);
       assert.equal(outcome["@type"], "of:Tombstone");
       assert.equal(outcome.deprecated, true);
@@ -557,7 +558,7 @@ test("civil claims preserve their speakers, source roles and scope of relief", a
     if (id === "2024-010") {
       assert.match(outcome.source_locator, /ECF 135/);
       assert.match(outcome.summary, /settlement only.*against SafeRent with prejudice/);
-      assert.doesNotMatch(claim.text, /testing/i);
+      assert.doesNotMatch(claim.summary, /testing/i);
     } else if (id === "2024-014") {
       assert.match(outcome.source_locator, /ECF 73/);
       assert.match(outcome.remedy.notes, /four years/);
@@ -600,9 +601,9 @@ test("citation objections retain their own scope, dates and stage-specific relie
     assert.equal(native.error_date, event);
     assert.match(claim.asserted_by, speaker);
     assert.match(claim.summary, subject);
-    assert.equal(claim.text, native.allegation_summary);
-    assert.equal(claim.text, claim.summary);
-    assert.doesNotMatch(claim.text, /ChatGPT|DeepSeek|\$|Rule 375|Rule 9\.410/);
+    assert.equal(claim.summary, native.allegation_summary);
+    assert.equal(Object.hasOwn(claim, "text"), false);
+    assert.doesNotMatch(claim.summary, /ChatGPT|DeepSeek|\$|Rule 375|Rule 9\.410/);
     assert.equal(claim.reliance_or_harm, undefined);
     assert.equal(proceeding.filed_date, id === "060" ? "2025-07-29" : undefined);
     assert.deepEqual(proceeding.hasAllegation, [claim["@id"]]);
@@ -669,7 +670,7 @@ test("reviewed proceedings preserve the scope of each objection and its relief",
     const [claim, proceeding, ruling] = await Promise.all(
       ["allegation", "proceeding", "determination"].map(read));
     assert.match(claim.summary, objection, id);
-    assert.equal(claim.text, native.allegation_summary);
+    assert.equal(claim.summary, native.allegation_summary);
     assert.equal(claim.asserted_by, native.allegation_speaker);
     assert.equal(claim.reliance_or_harm, undefined);
     assert.equal(claim.allegation_source, native.allegation_source);

@@ -163,7 +163,12 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
     else delete replayReceipts.records[key];
   }
   const prePilot = retireSwanson(replayProjection(replay, replayReceipts), loadRetirementPlan());
-  assert.deepEqual(await snapshot(prePilot, "pre-pilot", profilePath), corrected);
+  const pilotProfile = path.join(temp, "pilot-profile.jsonld");
+  const originalProfile = original(".well-known/obligation-first-naming-profile.jsonld");
+  assert.equal(originalProfile.profileVersion, "2.0.1");
+  writeFileSync(pilotProfile, JSON.stringify(originalProfile));
+  assert.deepEqual(await snapshot(prePilot, "pre-pilot", pilotProfile), corrected);
+  assert.equal(actual.naming_profile_version, "2.0.2");
   const withdrawn = read(fixture("authority-identities-2026-12-31")).items;
   assert.equal(withdrawn.length, 34);
   const targets = new Map(withdrawn.map(item => [item.subject, item.object]));
@@ -257,6 +262,7 @@ test("Q3 graph preserves dates and identifiers and withdraws only the reviewed c
   const initialPilot = "ce917e366a46c0ecff78a76c4fe2ce721fb15d3bd20fed62d6d689623f4a7924";
   const beforeIdentityReview = "de133f2844fe0fbeeb5598342628fa8c75c86166af96749eba33e00b7b8bb9d9";
   const acceptedBases = [beforeIdentityReview,
+    "6e64a5cd9fe6c8672bf95c9510854ac07f8a078d0299da4e5bc406e073a3bb7c",
     // Final four-record pilot merged in f1a7cfe.
     "290258a68438b48b05131deefc1c0c8bd3121d1d4b5641478be4c91bdd67f594",
     // Five approved claim corrections at 0d463c2.

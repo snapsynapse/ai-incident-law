@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "document_updated": "2026-11-25",
+  "document_updated": "2026-12-31",
   "package": {
     "name": "ai-incident-law",
     "registry_server_name": "io.github.snapsynapse/ai-incident-law"
@@ -80,5 +80,11 @@
     "Provider observations can become stale or fail; unknown and error states must not promote a release claim.",
     "Published capabilities come only from the retained exact npm artifact snapshot, not from later source documentation.",
     "The 0.4.5 assistant-guide bytes and manifest are bound to the verified npm tarball and GitHub Release; this does not renew source or legal-currentness review."
-  ]
+  ],
+  "source_candidate": {
+    "version": "1.0.0",
+    "status": "unpublished-source",
+    "base_commit": "7458d39c66972f260293e4116045eb6ae4f76c62",
+    "working_tree": true
+  }
 }

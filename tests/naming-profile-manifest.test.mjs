@@ -4,13 +4,25 @@ import { readFileSync } from "node:fs";
 import { validateNamingProfileManifest } from "../scripts/check-naming-profile-manifest.mjs";
 
 const profile = readFileSync(new URL("../.well-known/obligation-first-naming-profile.jsonld", import.meta.url));
-const manifest = readFileSync(new URL("../.well-known/obligation-first-naming-profile-manifest.txt", import.meta.url), "utf8");
+const staged = readFileSync(new URL("../.well-known/obligation-first-naming-profile-manifest.txt", import.meta.url), "utf8");
+
+const candidate = { status: "unpublished-source", version: "1.0.0" };
+// Synthetic released form exercises the separate published-manifest contract.
+const manifest = staged + "released-at: 2026-09-07T15:28:05Z\n";
+test("a draft cannot carry a publication timestamp or stand in for a release", () => {
+  assert.doesNotThrow(() => validateNamingProfileManifest(profile, staged, candidate));
+  assert.throws(() => validateNamingProfileManifest(profile, staged), /field/);
+  assert.throws(() => validateNamingProfileManifest(profile, manifest, candidate), /field/);
+  assert.throws(() => validateNamingProfileManifest(profile, staged, { ...candidate, version: "0.4.5" }));
+  assert.throws(() => validateNamingProfileManifest(profile, staged, { ...candidate, status: "published" }));
+  assert.throws(() => validateNamingProfileManifest(profile, staged.replace("profile-sha256: ", "profile-sha256: f"), candidate), /sha256/);
+});
 
 function replaceField(key, value) {
   return manifest.replace(new RegExp(`^${key}: .+$`, "m"), `${key}: ${value}`);
 }
 
-test("current naming-profile manifest matches its exact canonical bytes", () => {
+test("timestamped naming-profile manifest matches its exact canonical bytes", () => {
   assert.doesNotThrow(() => validateNamingProfileManifest(profile, manifest));
 });
 
