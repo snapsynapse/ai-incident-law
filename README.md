@@ -11,6 +11,9 @@ When an AI system causes harm, the legal and regulatory fallout ends up scattere
 It ships as a standalone, dependency-free single-page application over a curated dataset of public matters involving AI-related incidents, failures, and resulting legal or regulatory action.
 
 ## Frozen corpus
+
+PAICE.work PBC prepared this edition. Snap Synapse is taking responsibility for the domain, repository and accounts. Existing license terms apply. Monitoring and updates have ended. No ongoing support is promised.
+
 Frozen by the owner on November 18, 2026. The retained dataset snapshot is September 22, 2026; individual record dates and unresolved source qualifications still apply. This is not a current or complete account of later legal developments. The website, existing npm package and MCP artifacts remain available, and [correction/source-challenge issues](https://github.com/snapsynapse/ai-incident-law/issues/new?template=record_correction.md) remain open. Routine discovery and curation have stopped. There is no promised response time, update cadence or support period.
 
 ## Who this is for

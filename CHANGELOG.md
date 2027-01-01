@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0] - 2026-12-31
+
+Keep allegations distinct from findings. For 65 allegations, read the editorial account in summary. The former text copy is removed from all three representations. Six held mappings and twelve dependent links remain outside source acceptance. Moffatt stays a searchable boundary example, Matos a methodology example and Swanson a historical lead. Five proceedings omit unsupported initiation dates and their source strings. Allow either field to be absent. Read inferred dispositions separately from the relief summaries in Wise and CVTEK. No independent finding follows from a status label. See [migration and edition limits](RELEASE_NOTES-v1.0.0.md).
+
 ## [Unreleased]
 
 ### Fixed

@@ -2,6 +2,7 @@ import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { existsSync, realpathSync } from "node:fs";
 
+import { distinguishRulings } from "./lib/filing-and-relief.mjs";
 import { retireSwanson } from "./lib/swanson-retirement.mjs";
 import { readRegular, LEGACY_SHA256, hash, validateAdmission, admissionStatus, sourceReviewUnresolved } from "./lib/source-admission.mjs";
 
@@ -348,7 +349,8 @@ function buildMatterRecords(records, admissions) {
       "@id": allegationUri,
       id: allegationId,
       // OF 0.6 requires text even for a paraphrase. Keep its compatibility copy claim-only.
-      text: record.allegation_summary ?? record.error_description,
+      // A paraphrase belongs in summary. Retain the six held legacy mappings.
+      text: record.allegation_summary ? undefined : record.error_description,
       summary: record.allegation_summary,
       asserted_by: record.allegation_speaker ?? "asserting party not identified in the indexed source fields",
       related_to: `${SITE_BASE}/incident/${stem}#ai-system`,
@@ -523,6 +525,7 @@ async function main() {
     throw new Error(`Source admission failed before projection:\n${admission.errors.join("\n")}`);
   }
   const graph = retireSwanson(historicalProjection(source, admissions), loadRetirementPlan());
+  distinguishRulings(graph);
   graph.tombstones.push(...duplicateNotices(graph));
   await writeRecords(graph, source.generated_at);
   console.log(`Built Obligation-First binding with ${graph.proceedings.length} proceedings and ${graph.tombstones.length} retirement notices.`);

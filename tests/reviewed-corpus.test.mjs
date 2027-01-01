@@ -56,12 +56,26 @@ function snapshots(data, graph) {
       graph.determinations.map(d => [d.id, d.issued_date, d.disposition, d.source, d.source_locator]).sort()
     ]),
     claims: digest(graph.allegations.map(a =>
-      [a.id, a.text, a.asserted_by, a.allegation_source, a.allegation_locator]).sort())
+      [a.id, a.summary ?? a.text, a.asserted_by, a.allegation_source, a.allegation_locator]).sort())
   };
 }
 
 function checkBaseline(data, graph) {
-  const current = snapshots(data, graph);
+  // Restore the five source strings solely to compare the immutable prior
+  // stage digest. The export itself must supply neither filing field.
+  const prior = structuredClone(graph);
+  for (const [suffix, date] of Object.entries({
+    "023": "2026-04-03", "031": "2026-04-09", "045": "2026-01-16",
+    "054": "2026-05-05", "057": "2026-02-12"
+  })) {
+    const id = "AIEL-2026-" + suffix;
+    const row = prior.proceedings.find(p => p.ai_incident_law_record_id === id);
+    assert.equal(row.filed_date, undefined, id);
+    assert.equal(row.filing_date_source, undefined, id);
+    assert.equal(data.datasets.included.records.find(r => r.error_id === id).filing_date, date);
+    row.filed_date = row.filing_date_source = date;
+  }
+  const current = snapshots(data, prior);
   for (const [name, value] of Object.entries(current)) {
     assert.equal(value, baseline[name], "Review Q3 " + name + " drift");
   }
@@ -90,7 +104,8 @@ function checkMatter(r, graph) {
     }
     return;
   }
-  for (const [field, key] of [["summary", "summary"], ["text", "summary"], ["asserted_by", "speaker"],
+  assert.equal(Object.hasOwn(a, "text"), false, id + " editorial summary in text");
+  for (const [field, key] of [["summary", "summary"], ["asserted_by", "speaker"],
     ["allegation_source", "source"], ["allegation_locator", "locator"]]) {
     assert.ok(a[field]?.trim(), id + " missing " + field);
     assert.equal(a[field], r["allegation_" + key], id + " " + field);
@@ -153,6 +168,26 @@ test("Q3 identity, link, retirement, chronology, anchor and claim baselines hold
   checkBaseline(data, graph);
 });
 
+test("rulings stay separate from initiation, held allegations and remedy compliance", () => {
+  const decision = n => graph.determinations.find(r => r.id === "aiel-2026-" + n + "-determination");
+  const inferred = graph.determinations.filter(d => d.projection_basis === "legacy-filing-status-inference");
+  assert.equal(inferred.length, 5);
+  for (const row of inferred) assert.match(row.notes, /inferred from the indexed status/);
+  assert.match(decision("031").remedy.notes, /within ten days.*barred.*proof to chambers.*ethics and professionalism/);
+  assert.match(decision("057").remedy.notes, /denied.*declined to impose sanctions.*warned/);
+  assert.doesNotMatch(JSON.stringify(decision("057")), /Akamai|Tooling note/);
+  for (const [id, date] of [["2025-018", "2023-02-21"], ["2026-020", "2026-05-28"]]) {
+    const p = graph.proceedings.find(row => row.id === "aiel-" + id + "-proceeding");
+    assert.equal(p.filed_date, date);
+    assert.equal(p.filing_date_source, date);
+  }
+  for (const field of ["filed_date", "filing_date_source"]) {
+    const copy = structuredClone(graph);
+    copy.proceedings.find(p => p.id === "aiel-2026-031-proceeding")[field] = "2026-04-09";
+    assert.throws(() => checkBaseline(data, copy), /031/);
+  }
+});
+
 test("65 reviewed claims preserve speakers, stages and relief with six holds", () => {
   const records = data.datasets.included.records;
   assert.equal(records.filter(r => r.allegation_summary).length, 65);
@@ -192,7 +227,7 @@ test("claim leakage, swapped stages, revived dates and retargeted links fail ind
 const fixture = name => readFileSync(new URL("./fixtures/of-v1-candidate/" + name, import.meta.url));
 const sha256 = bytes => createHash("sha256").update(bytes).digest("hex");
 
-test("development candidate is complete and distinct from the live 0.6 profile", () => {
+test("v1 profile matches the independently reviewed fixture", () => {
   const bytes = fixture("candidate.json");
   assert.equal(sha256(bytes), "fd6d283a32b11e7ecab8d88f508dd99525a5f6ac70cf2c25dfab639365c47858");
   const candidate = JSON.parse(bytes);
@@ -201,8 +236,8 @@ test("development candidate is complete and distinct from the live 0.6 profile",
   }
   assert.equal(candidate.records, Object.values(graph).flat().length);
   const live = read(".well-known/obligation-first-naming-profile.jsonld");
-  assert.equal(live.profileVersion, "2.0.1");
-  assert.equal(live.appliesTo, "obligation-first >=0.6.0 <0.7.0");
+  assert.equal(live.profileVersion, "2.0.2");
+  assert.equal(live.appliesTo, "obligation-first >=1.0.0 <1.0.1");
   assert.deepEqual(JSON.parse(fixture("profile.jsonld")), {
     ...live, profileVersion: "2.0.2", appliesTo: "obligation-first >=1.0.0 <1.0.1"
   });
@@ -234,6 +269,6 @@ test("v1 source exclusions cover six held mappings and their links while 65 copi
     const record = data.datasets.included.records.find(r => r.error_id === copy.ai_incident_law_record_id);
     assert.ok(copy.summary?.trim(), copy.id);
     assert.equal(copy.summary, record.allegation_summary, copy.id);
-    assert.equal(text, copy.summary, copy.id);
+    assert.equal(text, undefined, copy.id);
   }
 });

@@ -4,6 +4,7 @@ import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync } from "node
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { tmpdir } from "node:os";
+import { distinguishRulings } from "../scripts/lib/filing-and-relief.mjs";
 import { prepare } from "../scripts/prepare-q3-graph.mjs";
 import { duplicateNotices, historicalProjection, loadRetirementPlan } from "../scripts/build-obligation-first.mjs";
 import { retireSwanson } from "../scripts/lib/swanson-retirement.mjs";
@@ -45,7 +46,24 @@ test("only four exact Swanson representations retire, all five old routes still 
         assert.deepEqual(notice.replaced_by, [notice["@id"].replace("-039-", "-026-")]);
       }
     }
-    assert.deepEqual(aggregate, published);
+    // The historical preview remains unchanged. Only the later filing
+    // and relief review intervenes between these active records and export.
+    const current = structuredClone(aggregate);
+    if (kind === "proceedings" || kind === "determinations") {
+      distinguishRulings({ proceedings: [], determinations: [], ...current });
+      const changed = current[kind].filter((r, j) =>
+        JSON.stringify(r) !== JSON.stringify(aggregate[kind][j]));
+      assert.deepEqual(changed.map(r => r.ai_incident_law_record_id).sort(),
+        ["023", "031", "045", "054", "057"].map(n => "AIEL-2026-" + n));
+      for (const r of changed) {
+        const prior = aggregate[kind].find(x => x.id === r.id);
+        const fields = [...new Set([...Object.keys(prior), ...Object.keys(r)])]
+          .filter(k => JSON.stringify(prior[k]) !== JSON.stringify(r[k])).sort();
+        assert.deepEqual(fields, kind === "proceedings" ? ["filed_date", "filing_date_source"]
+          : /-(031|057)-/.test(r.id) ? ["notes", "remedy"] : ["notes"]);
+      }
+    }
+    assert.deepEqual(current, published);
     for (const record of aggregate[kind]) {
       const iri = record["@id"];
       const route = new URL(iri).pathname.slice(1);
@@ -55,8 +73,10 @@ test("only four exact Swanson representations retire, all five old routes still 
       const raw = readFileSync(path.join(output, route));
       assert.deepEqual(raw, readFileSync(path.join(output, "api/v1/of/records", record.id + ".json")));
       assert.deepEqual(JSON.parse(raw), record);
-      assert.deepEqual(raw, readFileSync(new URL(route, root)));
-      assert.deepEqual(raw, readFileSync(new URL("api/v1/of/records/" + record.id + ".json", root)));
+      const expected = current[kind].find(r => r["@id"] === iri);
+      const exported = Buffer.from(JSON.stringify(expected, null, 2) + "\n");
+      assert.deepEqual(exported, readFileSync(new URL(route, root)));
+      assert.deepEqual(exported, readFileSync(new URL("api/v1/of/records/" + record.id + ".json", root)));
       if (!affected.has(record.id)) {
         assert.equal(raw.toString(), JSON.stringify(prior, null, 2) + "\n");
         continue;

@@ -114,7 +114,11 @@ test("published release identity and install identity remain explicit", () => {
   assert.equal(registry.packages[0].identifier, pkg.name);
   assert.equal(registry.packages[0].version, pkg.version);
   assert.equal(discovery.package.name, pkg.name);
-  assert.ok(Number(publication.release_source.version.split(".")[2]) <= Number(pkg.version.split(".")[2]));
+  const published = publication.release_source.version.split(".").map(Number);
+  const local = pkg.version.split(".").map(Number);
+  const firstDifference = published.findIndex((v, i) => v !== local[i]);
+  assert.ok(firstDifference === -1 || published[firstDifference] < local[firstDifference]);
+  if (firstDifference !== -1) assert.equal(publication.source_candidate.version, pkg.version);
   assert.equal(publication.release_source.status, "published-release");
   assert.equal(discovery.hosted_source.version, publication.release_source.version);
   assert.equal(discovery.hosted_source.status, "published-release");

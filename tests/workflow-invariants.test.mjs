@@ -58,7 +58,7 @@ test("reviewed npm publication is first-attempt only and reruns verify pinned by
   }
   assert.match(npmPublishWorkflow, /for attempt in \{1\.\.37\}; do/);
   assert.match(npmPublishWorkflow, /probe=\$\{attempt\}/);
-  assert.match(npmPublishWorkflow, /sha256sum "\$RUNNER_TEMP\/published\.tgz"[\s\S]*f90f9cf00e5c07f26091e7094f491bc253ddc25255e21ad3ab24e9505ff7eaa7/);
+  assert.match(npmPublishWorkflow, /sha256sum "\$RUNNER_TEMP\/published\.tgz"[\s\S]*a891a209ccf0c59e34a5ed995c8e52d895bbb9fcc4ace52802d7e86e67f8308c/);
 });
 
 for (const file of ['check-search.mjs', 'check-production-search.mjs']) {

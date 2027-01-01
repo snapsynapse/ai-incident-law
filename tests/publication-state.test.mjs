@@ -45,9 +45,9 @@ test("publication timestamp matches retained npm time evidence", () => {
 test("a source version bump remains separate from the recorded published release", () => {
   const value = fixture();
   const publishedVersion = value.state.observations.npm.version;
-  value.pkg.version = "0.4.5";
-  value.server.version = "0.4.5";
-  value.server.packages[0].version = "0.4.5";
+  assert.equal(value.pkg.version, "1.0.0");
+  assert.equal(value.state.source_candidate.version, value.pkg.version);
+  assert.equal(value.state.release_source.version, "0.4.5");
   assert.deepEqual(validatePublicationState(value), []);
   assert.equal(value.state.observations.npm.version, publishedVersion);
 });
@@ -123,7 +123,7 @@ test("public guide bytes and immutable anchors remain bound to the published art
 
 test("a later source candidate preserves the published 0.4.5 evidence", () => {
   const value = fixture();
-  assert.equal(value.state.source_candidate, undefined);
+  assert.equal(value.state.source_candidate.status, "unpublished-source");
   value.pkg.version = "0.4.6";
   value.server.version = "0.4.6";
   value.server.packages[0].version = "0.4.6";
@@ -133,7 +133,7 @@ test("a later source candidate preserves the published 0.4.5 evidence", () => {
     base_commit: value.state.release_source.commit,
     working_tree: true,
   };
-  value.guideManifest = value.guideManifest.replaceAll("v0.4.5", "v0.4.6");
+  value.guideManifest = value.guideManifest.replaceAll("v1.0.0", "v0.4.6");
   assert.equal(value.state.observations.npm.version, "0.4.5");
   assert.deepEqual(validatePublicationState(value), []);
   value.state.source_candidate.version = "0.4.7";

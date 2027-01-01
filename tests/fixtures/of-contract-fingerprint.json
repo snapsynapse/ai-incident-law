@@ -6,7 +6,7 @@
     }
   },
   "adopter": "https://aiincidentlaw.org/",
-  "applies_to": "obligation-first >=0.6.0 <0.7.0",
+  "applies_to": "obligation-first >=1.0.0 <1.0.1",
   "contexts": {
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"allegation_source\":{\"@id\":\"ail:allegationSource\",\"@type\":\"@id\"},\"allegation_locator\":\"ail:allegationLocator\"}]": 65,
     "[\"https://obligationfirst.org/v1/context.jsonld\",{\"ail\":\"https://aiincidentlaw.org/vocab/\",\"id\":\"ail:id\",\"ai_incident_law_record_id\":\"ail:recordId\",\"matter_type\":\"ail:matterType\",\"filing_status\":\"ail:filingStatus\",\"ai_system_name\":\"ail:aiSystemName\",\"deployer\":\"ail:deployer\",\"domain\":\"ail:domain\",\"error_type\":\"ail:errorType\",\"canonical_source_conflicted\":\"ail:canonicalSourceConflicted\",\"mitigation_gap\":\"ail:mitigationGap\",\"reliance_or_harm\":\"ail:relianceOrHarm\",\"projection_basis\":\"ail:projectionBasis\",\"admission_status\":\"ail:admissionStatus\",\"source_review_unresolved\":\"ail:sourceReviewUnresolved\",\"filing_date_source\":\"ail:filingDateSource\",\"procedural_stage\":\"ail:proceduralStage\"}]": 53,
@@ -3314,9 +3314,9 @@
         "present": 65
       },
       "text": {
-        "missing": 0,
-        "populated": 71,
-        "present": 71
+        "missing": 65,
+        "populated": 6,
+        "present": 6
       },
       "verified": {
         "missing": 5,
@@ -3663,14 +3663,14 @@
         "present": 73
       },
       "filed_date": {
-        "missing": 55,
-        "populated": 18,
-        "present": 18
+        "missing": 60,
+        "populated": 13,
+        "present": 13
       },
       "filing_date_source": {
-        "missing": 55,
-        "populated": 18,
-        "present": 18
+        "missing": 60,
+        "populated": 13,
+        "present": 13
       },
       "filing_status": {
         "missing": 0,
@@ -3902,7 +3902,7 @@
     "Proceeding",
     "Tombstone"
   ],
-  "naming_profile_version": "2.0.1",
+  "naming_profile_version": "2.0.2",
   "nested_edges": [],
   "nested_edges_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "nested_semantics": {
@@ -4066,7 +4066,9 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-031-determination.json": {
       "remedy": {
-        "notes": "$2,750 monetary sanction payable to the Clerk plus six hours of in-person CLE focused on the use of generative AI; counsel admitted the AI use.",
+        "notes": "The court ordered Kathleen Wilson to pay the clerk $2,750 within ten days. It barred new bankruptcy filings and participation in other bankruptcy cases in that court pending proof to chambers of six hours of in-person education on AI in legal practice, including an hour each of ethics and professionalism. The discussion also refers to payment and generative AI. The court struck ECF 63, 67 and 78 and canceled the April 15 hearing. No completion or payment is inferred.",
+        "source": "https://govinfo.gov/content/pkg/USCOURTS-lawb-4_25-bk-51132/pdf/USCOURTS-lawb-4_25-bk-51132-0.pdf",
+        "source_locator": "ECF 84, pp. 6–7, discussion and operative order",
         "status": "sanctioned"
       }
     },
@@ -4216,7 +4218,9 @@
     },
     "https://aiincidentlaw.org/determination/aiel-2026-057-determination.json": {
       "remedy": {
-        "notes": "Broadens the corpus beyond court sanctions into federal administrative procurement adjudication. GAO issues protest decisions and does not impose Rule 11 sanctions, so the outcome is an on-the-record advisement plus a compelled-response order, not a sanction; the fabricated citations did not affect the result, as both protest grounds were denied on independent merits grounds. Underlying procurement: DHS/USCIS RFP No. 70SBUR25R00000009. The secondary landing page must keep the comma-joined file numbers — the shortened form is a hard 404. Tooling note: gao.gov returns 403 to plain scripted requests behind Akamai for both bare and www hosts, so an automated link check failing on this URL is a known false negative; the asset was confirmed by hash against an independently obtained copy. Three further GAO matters cited in this decision are queued leads: KE Systems Services (B-423881), Oready, LLC (B-423524.2), and Raven Investigations & Security Consulting (B-423447) — note the Oready number differs from the one recorded in AIEL-CAND-004.",
+        "notes": "GAO denied the procurement protest, declined to impose sanctions for the nonexistent citations and warned that future filings could lead to sanctions after consideration of the circumstances. The warning is distinct from the protest result.",
+        "source": "https://gao.gov/products/b-423943%2Cb-423943.2",
+        "source_locator": "B-423943 and B-423943.2, closing discussion of nonexistent citations",
         "status": "warned"
       }
     },
